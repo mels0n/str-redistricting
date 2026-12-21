@@ -1,8 +1,8 @@
 {
   "state": "OH",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
     "oh.csv": "bd6eec7bbb39b2607edbe640c26c3bcbf562239d5b93f779d1e4ccc6be0f39c6"
   },
   "byKey": {
@@ -36,7 +36,7 @@
         "website": "https://kaptur.house.gov",
         "social": {
           "x": "RepMarcyKaptur",
-          "facebook": "RepresentativeMarcyKaptur",
+          "facebook": "repmarcykaptur",
           "instagram": "repmarcykaptur"
         }
       }
@@ -90,7 +90,7 @@
         "website": "https://beatty.house.gov",
         "social": {
           "x": "RepBeatty",
-          "facebook": "RepJoyceBeatty",
+          "facebook": "656884781042633",
           "instagram": "repbeatty"
         }
       }
@@ -125,9 +125,9 @@
         "address": "2113 Rayburn House Office Building Washington DC 20515-3508",
         "website": "https://davidson.house.gov",
         "social": {
-          "x": "WarrenDavidson",
+          "x": "Rep_Davidson",
           "facebook": "CongressmanWarrenDavidson",
-          "instagram": "instawarrendavidson"
+          "instagram": "repwarrendavidson"
         }
       }
     ],
@@ -247,7 +247,11 @@
         "phone": "202-225-5705",
         "address": "421 Cannon House Office Building Washington DC 20515-3506",
         "website": "https://rulli.house.gov",
-        "social": {}
+        "social": {
+          "x": "repmichaelrulli",
+          "facebook": "RepMikeRulli",
+          "instagram": "repmikerulli"
+        }
       }
     ],
     "OH:us-senate:state": [
@@ -256,7 +260,7 @@
         "name": "Bernie Moreno",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": null,
+        "contactUrl": "https://www.moreno.senate.gov/contact/",
         "email": null,
         "phone": "202-224-2315",
         "address": "284 Russell Senate Office Building Washington DC 20510",
@@ -267,15 +271,15 @@
         }
       },
       {
-        "id": "H001104",
-        "name": "Jon Husted",
+        "id": "B000944",
+        "name": "Sherrod Brown",
         "office": "us-senate",
         "districtCode": null,
         "contactUrl": null,
         "email": null,
-        "phone": "202-224-3353",
-        "address": "304 Russell Senate Office Building Washington DC 20510",
-        "website": "https://www.husted.senate.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],

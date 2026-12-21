@@ -1,9 +1,9 @@
 {
   "state": "CT",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "ct.csv": "44c61cc950586acd498bbbb5161f2e568be33e1b81619baec28493bef33c3928"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "ct.csv": "e6afec96041bb0a30cba9a8f9f8925521e7328bbd00ebf8ab8e0c79b4803d2b7"
   },
   "byKey": {
     "CT:us-senate:state": [
@@ -53,7 +53,7 @@
         "website": "https://courtney.house.gov",
         "social": {
           "x": "RepJoeCourtney",
-          "facebook": "joecourtney",
+          "facebook": "repjoecourtney",
           "instagram": "repjoecourtney"
         }
       }
@@ -88,7 +88,7 @@
         "website": "https://himes.house.gov",
         "social": {
           "x": "jahimes",
-          "facebook": "CongressmanJimHimes",
+          "facebook": "repjimhimes",
           "instagram": "repjimhimes"
         }
       }

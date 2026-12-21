@@ -1,9 +1,9 @@
 {
   "state": "NJ",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "nj.csv": "c4ae4b89ee6075107456482108d483c25d5e0d18dc890c86cb5ae61ebe602c3e"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "nj.csv": "6096491408b6e19a286d35909109178d8ad4a308eb590341d2264ae594f4d202"
   },
   "byKey": {
     "NJ:us-house:06": [
@@ -36,7 +36,7 @@
         "address": "2373 Rayburn House Office Building Washington DC 20515-3004",
         "website": "https://chrissmith.house.gov",
         "social": {
-          "facebook": "RepChrisSmith",
+          "facebook": "371621772908416",
           "instagram": "repchrissmith"
         }
       }
@@ -63,7 +63,7 @@
         "name": "Andy Kim",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": null,
+        "contactUrl": "https://www.kim.senate.gov/contact/",
         "email": null,
         "phone": "202-224-4744",
         "address": "520 Hart Senate Office Building Washington DC 20510",
@@ -88,7 +88,7 @@
         "social": {
           "x": "DonaldNorcross",
           "facebook": "DonaldNorcrossNJ",
-          "instagram": "donald_norcross"
+          "instagram": "donaldnorcross"
         }
       }
     ],
@@ -228,9 +228,9 @@
         "address": "1007 Longworth House Office Building Washington DC 20515-3009",
         "website": "https://pou.house.gov",
         "social": {
-          "x": "caohouse",
-          "facebook": "CAOHouseofReps",
-          "instagram": "housecreativeservices"
+          "x": "RepNellie",
+          "facebook": "congresswomannelliepou",
+          "instagram": "RepNellie"
         }
       }
     ],
@@ -245,7 +245,11 @@
         "phone": "202-225-5034",
         "address": "1427 Longworth House Office Building Washington DC 20515-3011",
         "website": "https://mejia.house.gov",
-        "social": {}
+        "social": {
+          "x": "RepAnalilia",
+          "facebook": "repanalilia",
+          "instagram": "repanalilia"
+        }
       }
     ],
     "NJ:state-house:035": [

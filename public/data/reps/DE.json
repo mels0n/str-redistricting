@@ -1,9 +1,9 @@
 {
   "state": "DE",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "de.csv": "2f50408528912358dda21559fef9264ed1fb611a6b4e7a45e96d1287f458fb18"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "de.csv": "72895de6dfa14b0131224b18a91553e26613ee6f5a8b2009b224aab786cb6eca"
   },
   "byKey": {
     "DE:us-senate:state": [
@@ -28,7 +28,7 @@
         "name": "Lisa Blunt Rochester",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": null,
+        "contactUrl": "https://www.bluntrochester.senate.gov/contact/",
         "email": null,
         "phone": "202-224-2441",
         "address": "513 Hart Senate Office Building Washington DC 20510",
@@ -74,6 +74,48 @@
         }
       }
     ],
+    "DE:state-house:034": [
+      {
+        "id": "ocd-person/313def5a-852b-4196-b908-c2e7a7d474c0",
+        "name": "Annie Norman",
+        "office": "state-house",
+        "districtCode": "034",
+        "contactUrl": null,
+        "email": "annie.norman@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "DE:state-house:009": [
+      {
+        "id": "ocd-person/5b6dd6b0-4cfd-4510-9f8e-9fcb398ab859",
+        "name": "Ayanna Khan-Flowers",
+        "office": "state-house",
+        "districtCode": "009",
+        "contactUrl": null,
+        "email": "ayanna.khanflowers@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "DE:state-house:003": [
+      {
+        "id": "ocd-person/b88a6ab2-55ca-4612-a7dc-c1c8052e08a4",
+        "name": "Branden Fletcher-Dominguez",
+        "office": "state-house",
+        "districtCode": "003",
+        "contactUrl": null,
+        "email": "branden.fletcher@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "DE:state-house:036": [
       {
         "id": "ocd-person/11732933-9dce-46b4-8683-67e8449b315b",
@@ -91,20 +133,18 @@
         }
       }
     ],
-    "DE:state-house:033": [
+    "DE:state-house:038": [
       {
-        "id": "ocd-person/4f6f337c-16e7-4d39-a503-6b4b36650d2d",
-        "name": "Charles Postles",
+        "id": "ocd-person/0c3328ae-3140-40e9-8145-41eab5267c14",
+        "name": "Carlie Carey",
         "office": "state-house",
-        "districtCode": "033",
+        "districtCode": "038",
         "contactUrl": null,
-        "email": "charles.postles@delaware.gov",
+        "email": "carlie.carey@delaware.gov",
         "phone": null,
         "address": null,
         "website": null,
-        "social": {
-          "facebook": "Postles33rd"
-        }
+        "social": {}
       }
     ],
     "DE:state-house:014": [
@@ -154,6 +194,20 @@
         }
       }
     ],
+    "DE:state-house:023": [
+      {
+        "id": "ocd-person/757450dd-0cb4-480f-8131-d759a351328c",
+        "name": "Dave Redlawsk",
+        "office": "state-house",
+        "districtCode": "023",
+        "contactUrl": null,
+        "email": "david.redlawsk@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "DE:state-house:013": [
       {
         "id": "ocd-person/5c5f5bf8-d155-4911-8e06-eb6cc664859e",
@@ -168,24 +222,6 @@
         "social": {
           "x": "DeShanna4DE13",
           "facebook": "RepDeShannaNeal"
-        }
-      }
-    ],
-    "DE:state-house:006": [
-      {
-        "id": "ocd-person/7e631da1-ef0f-4c6f-ba17-e5ae2860dad6",
-        "name": "Debra Heffernan",
-        "office": "state-house",
-        "districtCode": "006",
-        "contactUrl": null,
-        "email": "debra.heffernan@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "x": "DebraHeffernan",
-          "facebook": "RepDebraHeffernan",
-          "instagram": "repdebheffernan"
         }
       }
     ],
@@ -241,31 +277,14 @@
         }
       }
     ],
-    "DE:state-house:016": [
-      {
-        "id": "ocd-person/0cac3293-534b-4188-93e3-37ef6cd333ae",
-        "name": "Frank Cooke",
-        "office": "state-house",
-        "districtCode": "016",
-        "contactUrl": null,
-        "email": "franklind.cooke@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "facebook": "repfranklincooke",
-          "instagram": "repfranklincooke"
-        }
-      }
-    ],
     "DE:state-house:004": [
       {
-        "id": "ocd-person/aa0846e8-7d8d-46ed-b4c9-54c9c2243d16",
-        "name": "Jeff Hilovsky",
+        "id": "ocd-person/471ede24-bbe9-46dd-acf4-9e89cb3596c5",
+        "name": "Gregg Lindner",
         "office": "state-house",
         "districtCode": "004",
         "contactUrl": null,
-        "email": "jeff.hilovsky@delaware.gov",
+        "email": "gregg.lindner@delaware.gov",
         "phone": null,
         "address": null,
         "website": null,
@@ -302,21 +321,18 @@
         "social": {}
       }
     ],
-    "DE:state-house:003": [
+    "DE:state-house:041": [
       {
-        "id": "ocd-person/d020ca16-1926-4279-adc8-c0a6cddeac6e",
-        "name": "Josue Ortega",
+        "id": "ocd-person/ae913229-aa7b-4f45-b65a-3f03a9f2e0ef",
+        "name": "John Atkins",
         "office": "state-house",
-        "districtCode": "003",
+        "districtCode": "041",
         "contactUrl": null,
-        "email": "josue.ortega@delaware.gov",
+        "email": "john.atkins@delaware.gov",
         "phone": null,
         "address": null,
         "website": null,
-        "social": {
-          "facebook": "RepOrtega",
-          "instagram": "electjosueortega"
-        }
+        "social": {}
       }
     ],
     "DE:state-house:015": [
@@ -367,22 +383,6 @@
           "x": "KEEVHA_DE",
           "facebook": "RepKerriEvelynHarris",
           "instagram": "repkerrievelynharris"
-        }
-      }
-    ],
-    "DE:state-house:009": [
-      {
-        "id": "ocd-person/d1020a85-27a1-4458-9ae2-90b09367be2c",
-        "name": "Kevin Hensley",
-        "office": "state-house",
-        "districtCode": "009",
-        "contactUrl": null,
-        "email": "kevin.hensley@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "facebook": "repkevinhensley"
         }
       }
     ],
@@ -437,22 +437,6 @@
         }
       }
     ],
-    "DE:state-house:034": [
-      {
-        "id": "ocd-person/85f716aa-751a-4258-a68b-f6ed94b2daa0",
-        "name": "Lyndon Yearick",
-        "office": "state-house",
-        "districtCode": "034",
-        "contactUrl": null,
-        "email": "lyndon.yearick@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "facebook": "YearickforDelaware"
-        }
-      }
-    ],
     "DE:state-house:026": [
       {
         "id": "ocd-person/6c816294-3378-48c1-b2fd-bb5cd57a9deb",
@@ -468,23 +452,6 @@
           "x": "MadinahForDE",
           "facebook": "RepMadinah",
           "instagram": "madinahfordelaware"
-        }
-      }
-    ],
-    "DE:state-house:023": [
-      {
-        "id": "ocd-person/1f51da39-f7e2-4489-9307-f2121e9e8adf",
-        "name": "Mara Gorman",
-        "office": "state-house",
-        "districtCode": "023",
-        "contactUrl": null,
-        "email": "mara.gorman@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "facebook": "RepMaraGorman",
-          "instagram": "repmaragorman"
         }
       }
     ],
@@ -541,6 +508,34 @@
         }
       }
     ],
+    "DE:state-house:002": [
+      {
+        "id": "ocd-person/ed866f1e-a0b6-4d1f-bba7-faf86dd3586a",
+        "name": "Michelle Booker",
+        "office": "state-house",
+        "districtCode": "002",
+        "contactUrl": null,
+        "email": "michelle.booker@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "DE:state-house:033": [
+      {
+        "id": "ocd-person/47810267-e9ae-430f-be2c-169cb9465b40",
+        "name": "Morgan Hudson",
+        "office": "state-house",
+        "districtCode": "033",
+        "contactUrl": null,
+        "email": "morgan.hudson@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "DE:state-house:001": [
       {
         "id": "ocd-person/fdf8cd7b-933f-469b-b1b7-119b39ba5e86",
@@ -558,34 +553,32 @@
         }
       }
     ],
-    "DE:state-house:041": [
+    "DE:state-house:016": [
       {
-        "id": "ocd-person/26490cf5-c29c-485e-bdc5-1e340a4c10f6",
-        "name": "Rich Collins",
+        "id": "ocd-person/d50be197-6fdd-4a74-81ed-8aa630e88c5d",
+        "name": "Pamela Salaam",
         "office": "state-house",
-        "districtCode": "041",
+        "districtCode": "016",
         "contactUrl": null,
-        "email": "rich.collins@delaware.gov",
+        "email": "pamela.salaam@delaware.gov",
         "phone": null,
         "address": null,
         "website": null,
         "social": {}
       }
     ],
-    "DE:state-house:038": [
+    "DE:state-house:006": [
       {
-        "id": "ocd-person/5cd844e2-9346-40d9-a804-7531aa49ccd4",
-        "name": "Ron Gray",
+        "id": "ocd-person/70f30eba-0fa5-4904-afe8-8bfacd51c7f2",
+        "name": "Rae Krantz",
         "office": "state-house",
-        "districtCode": "038",
+        "districtCode": "006",
         "contactUrl": null,
-        "email": "ronald.gray@delaware.gov",
+        "email": "rachel.krantz@delaware.gov",
         "phone": null,
         "address": null,
         "website": null,
-        "social": {
-          "facebook": "statereprongray"
-        }
+        "social": {}
       }
     ],
     "DE:state-house:031": [
@@ -638,23 +631,6 @@
         }
       }
     ],
-    "DE:state-house:002": [
-      {
-        "id": "ocd-person/3ad8467d-5ec5-4626-aab5-11e42b62ad60",
-        "name": "Stephanie Bolden",
-        "office": "state-house",
-        "districtCode": "002",
-        "contactUrl": null,
-        "email": "stephaniet.bolden@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "facebook": "RepBolden",
-          "instagram": "repbolden"
-        }
-      }
-    ],
     "DE:state-house:040": [
       {
         "id": "ocd-person/101c752d-fbe4-471c-ae50-f2b1409a328f",
@@ -671,6 +647,20 @@
           "facebook": "RepresentativeTimDukes",
           "instagram": "timothydukes"
         }
+      }
+    ],
+    "DE:state-house:028": [
+      {
+        "id": "ocd-person/7c4ac7e1-3907-4829-9692-8d24f38c89b3",
+        "name": "Tye Grier",
+        "office": "state-house",
+        "districtCode": "028",
+        "contactUrl": null,
+        "email": "shay.frisby@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
       }
     ],
     "DE:state-house:037": [
@@ -718,23 +708,6 @@
         "website": null,
         "social": {
           "facebook": "RepBillBush"
-        }
-      }
-    ],
-    "DE:state-house:028": [
-      {
-        "id": "ocd-person/35bf376a-ffc2-4468-b6ab-0ef72cc8d05b",
-        "name": "Bill Carson",
-        "office": "state-house",
-        "districtCode": "028",
-        "contactUrl": null,
-        "email": "william.carson@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "facebook": "RepWilliamCarson",
-          "instagram": "repwilliamcarson"
         }
       }
     ],
@@ -824,23 +797,6 @@
         }
       }
     ],
-    "DE:state-senate:015": [
-      {
-        "id": "ocd-person/44e38555-6698-43cb-aa8b-f47de87ba4e3",
-        "name": "Dave Lawson",
-        "office": "state-senate",
-        "districtCode": "015",
-        "contactUrl": null,
-        "email": "dave.lawson@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://legis.delaware.gov/AssemblyMember/150/Lawson",
-        "social": {
-          "x": "Lawson4Senate",
-          "facebook": "davelawsonforsenate"
-        }
-      }
-    ],
     "DE:state-senate:018": [
       {
         "id": "ocd-person/0b53dd28-648e-4fe1-a05a-36a21ec12e63",
@@ -857,20 +813,18 @@
         }
       }
     ],
-    "DE:state-senate:008": [
+    "DE:state-senate:015": [
       {
-        "id": "ocd-person/25071aeb-2a5c-4e8b-b166-4a313b3ac22d",
-        "name": "Dave Sokola",
+        "id": "ocd-person/63e5e87e-7b24-4f5e-a338-de1d87942dcd",
+        "name": "Emily Thompson",
         "office": "state-senate",
-        "districtCode": "008",
+        "districtCode": "015",
         "contactUrl": null,
-        "email": "david.sokola@delaware.gov",
+        "email": "emily.a.thompson@delaware.gov",
         "phone": null,
         "address": null,
-        "website": "https://legis.delaware.gov/AssemblyMember/150/Sokola",
-        "social": {
-          "facebook": "SenDaveSokola"
-        }
+        "website": null,
+        "social": {}
       }
     ],
     "DE:state-senate:016": [
@@ -956,6 +910,23 @@
         }
       }
     ],
+    "DE:state-senate:008": [
+      {
+        "id": "ocd-person/1f51da39-f7e2-4489-9307-f2121e9e8adf",
+        "name": "Mara Gorman",
+        "office": "state-senate",
+        "districtCode": "008",
+        "contactUrl": null,
+        "email": "mara.gorman@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {
+          "facebook": "RepMaraGorman",
+          "instagram": "repmaragorman"
+        }
+      }
+    ],
     "DE:state-senate:013": [
       {
         "id": "ocd-person/eee736fd-ee29-403a-9bbc-713961c734b7",
@@ -991,22 +962,6 @@
         }
       }
     ],
-    "DE:state-senate:005": [
-      {
-        "id": "ocd-person/e841e17b-6ea1-4401-b3d3-9b99237b6366",
-        "name": "Ray Seigfried",
-        "office": "state-senate",
-        "districtCode": "005",
-        "contactUrl": null,
-        "email": "ray.seigfried@delaware.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {
-          "facebook": "SenRaySeigfried"
-        }
-      }
-    ],
     "DE:state-senate:006": [
       {
         "id": "ocd-person/d96a4018-ca3f-40a6-a12c-cc38d757e9f0",
@@ -1039,6 +994,20 @@
           "x": "tizzylockmande",
           "facebook": "SenatorLockman"
         }
+      }
+    ],
+    "DE:state-senate:005": [
+      {
+        "id": "ocd-person/39b56c1b-fc31-49a8-89e3-e7d8c5c59e98",
+        "name": "Shay Frisby",
+        "office": "state-senate",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "shay.frisby@delaware.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
       }
     ],
     "DE:state-senate:007": [

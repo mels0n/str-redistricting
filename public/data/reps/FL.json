@@ -1,9 +1,9 @@
 {
   "state": "FL",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "fl.csv": "bc5654343c40dce538f901ec3709d804e626b5225b10f2ad107fbb91b0b09d2a"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "fl.csv": "42733355dd77898b269f735c1b1e81af2b74530158b25ec01964935e6af2976a"
   },
   "byKey": {
     "FL:us-house:12": [
@@ -92,7 +92,7 @@
         "social": {
           "x": "RepDWStweets",
           "facebook": "RepDWS",
-          "instagram": "RepDWSTweets"
+          "instagram": "repdws"
         }
       }
     ],
@@ -260,7 +260,7 @@
         "name": "Ashley Moody",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": null,
+        "contactUrl": "https://www.moody.senate.gov/contact-us/",
         "email": null,
         "phone": "202-224-3041",
         "address": "387 Russell Senate Office Building Washington DC 20510",
@@ -317,7 +317,7 @@
         "website": "https://donalds.house.gov",
         "social": {
           "x": "RepDonaldsPress",
-          "instagram": "byrondonalds"
+          "instagram": "repdonaldspress"
         }
       }
     ],
@@ -491,7 +491,11 @@
         "phone": "202-225-4136",
         "address": "2021 Rayburn House Office Building Washington DC 20515-0901",
         "website": "https://patronis.house.gov",
-        "social": {}
+        "social": {
+          "x": "PatronisFL",
+          "facebook": "61577293801543",
+          "instagram": "patronisfl"
+        }
       }
     ],
     "FL:us-house:06": [
@@ -505,7 +509,11 @@
         "phone": "202-225-2706",
         "address": "244 Cannon House Office Building Washington DC 20515-0906",
         "website": "https://fine.house.gov",
-        "social": {}
+        "social": {
+          "x": "RepFine",
+          "facebook": "CongressmanRandyFine",
+          "instagram": "repfine"
+        }
       }
     ],
     "FL:state-house:057": [
@@ -564,59 +572,101 @@
         "social": {}
       }
     ],
-    "FL:state-house:013": [
+    "FL:state-house:022": [
       {
-        "id": "ocd-person/66c3a112-3008-4332-a6b0-8990a7d992d5",
-        "name": "Angie Nixon",
+        "id": "ocd-person/b91c2548-26f6-4fb1-86c3-098bbbff304f",
+        "name": "Amy Trask",
         "office": "state-house",
-        "districtCode": "013",
+        "districtCode": "022",
         "contactUrl": null,
-        "email": "angela.nixon@flhouse.gov",
+        "email": "amy.trask@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4766&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5090",
         "social": {}
       }
     ],
-    "FL:state-house:042": [
+    "FL:state-house:085": [
       {
-        "id": "ocd-person/1f8e10ad-0047-4854-b696-38e15fda7afa",
-        "name": "Anna Eskamani",
+        "id": "ocd-person/36fc5c0f-2160-46e0-be34-87d12f0cd6d1",
+        "name": "Anthony Bonna",
         "office": "state-house",
-        "districtCode": "042",
+        "districtCode": "085",
         "contactUrl": null,
-        "email": "anna.eskamani@flhouse.gov",
+        "email": "anthony.bonna@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4746&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5092",
+        "social": {}
+      }
+    ],
+    "FL:state-house:047": [
+      {
+        "id": "ocd-person/1aa11aec-b8c0-42e2-8520-218766af6423",
+        "name": "Anthony Nieves",
+        "office": "state-house",
+        "districtCode": "047",
+        "contactUrl": null,
+        "email": "anthony.nieves@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5085",
+        "social": {}
+      }
+    ],
+    "FL:state-house:069": [
+      {
+        "id": "ocd-person/0644fe8c-44db-495b-9fd0-443b4c630457",
+        "name": "Ashley Herrmann",
+        "office": "state-house",
+        "districtCode": "069",
+        "contactUrl": null,
+        "email": "ashley.herrmann@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5100",
+        "social": {}
+      }
+    ],
+    "FL:state-house:116": [
+      {
+        "id": "ocd-person/72e79082-c6c3-41f8-a825-2141ed09da41",
+        "name": "Ashley Perez-Biliskov",
+        "office": "state-house",
+        "districtCode": "116",
+        "contactUrl": null,
+        "email": "ashley.perez-biliskov@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5086",
+        "social": {}
+      }
+    ],
+    "FL:state-house:013": [
+      {
+        "id": "ocd-person/96e8b5c1-6c40-4072-a9d0-f6b979bf013b",
+        "name": "Audrey Gibson",
+        "office": "state-house",
+        "districtCode": "013",
+        "contactUrl": null,
+        "email": "audrey.gibson@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4263",
         "social": {}
       }
     ],
     "FL:state-house:093": [
       {
-        "id": "ocd-person/ad877adf-e8f2-4f31-bdd2-38a6aaf74884",
-        "name": "Anne Gerwig",
+        "id": "ocd-person/5c4d6d67-6d28-4a91-8580-b7a49b39a02f",
+        "name": "August Mangeney",
         "office": "state-house",
         "districtCode": "093",
         "contactUrl": null,
-        "email": "anne.gerwig@flhouse.gov",
+        "email": "august.mangeney@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4925",
-        "social": {}
-      }
-    ],
-    "FL:state-house:109": [
-      {
-        "id": "ocd-person/2c62c9ae-8d1d-4dc3-a86a-fcc5dd7ba286",
-        "name": "Ashley Gantt",
-        "office": "state-house",
-        "districtCode": "109",
-        "contactUrl": null,
-        "email": "ashley.gantt@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4897&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5096",
         "social": {}
       }
     ],
@@ -676,6 +726,20 @@
         "social": {}
       }
     ],
+    "FL:state-house:053": [
+      {
+        "id": "ocd-person/d5f868de-cf70-4993-8745-0c97d66f8e05",
+        "name": "Brian Hawkins",
+        "office": "state-house",
+        "districtCode": "053",
+        "contactUrl": null,
+        "email": "brian.hawkins@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5108",
+        "social": {}
+      }
+    ],
     "FL:state-house:032": [
       {
         "id": "ocd-person/4737f2dc-8241-4329-85fc-59a9c405d7b6",
@@ -704,20 +768,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:022": [
-      {
-        "id": "ocd-person/2aa3b059-b565-413d-9eac-24e34b541c1d",
-        "name": "Chad Johnson",
-        "office": "state-house",
-        "districtCode": "022",
-        "contactUrl": null,
-        "email": "chad.johnson@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4908&LegislativeTermId=91",
-        "social": {}
-      }
-    ],
     "FL:state-house:030": [
       {
         "id": "ocd-person/47cd160b-1e9e-469c-a939-002be336302f",
@@ -729,20 +779,6 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4867&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:100": [
-      {
-        "id": "ocd-person/54cd0ebc-6f93-489e-a919-3583fa32b26a",
-        "name": "Chip LaMarca",
-        "office": "state-house",
-        "districtCode": "100",
-        "contactUrl": null,
-        "email": "chip.lamarca@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4722&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -774,6 +810,20 @@
         "social": {}
       }
     ],
+    "FL:state-house:033": [
+      {
+        "id": "ocd-person/64fac86b-dac5-4b68-b643-4a55b4fce772",
+        "name": "Dan McDow",
+        "office": "state-house",
+        "districtCode": "033",
+        "contactUrl": null,
+        "email": "daniel.mcdow@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5120",
+        "social": {}
+      }
+    ],
     "FL:state-house:084": [
       {
         "id": "ocd-person/767d2aef-21ee-4b6d-b64b-ed9350abaa60",
@@ -788,20 +838,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:069": [
-      {
-        "id": "ocd-person/5a852452-a855-44a6-aa71-1e07e48c0c89",
-        "name": "Danny Alvarez",
-        "office": "state-house",
-        "districtCode": "069",
-        "contactUrl": null,
-        "email": "danny.alvarez@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4889&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
     "FL:state-house:075": [
       {
         "id": "ocd-person/971fb9ac-b0f3-45df-89f0-f24b6ba9b5a3",
@@ -813,6 +849,34 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4921&LegislativeTermId=91",
+        "social": {}
+      }
+    ],
+    "FL:state-house:108": [
+      {
+        "id": "ocd-person/d344349d-157c-46cd-9b54-90ecdaf764e5",
+        "name": "Daphne Campbell",
+        "office": "state-house",
+        "districtCode": "108",
+        "contactUrl": null,
+        "email": "daphne.campbell@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4522",
+        "social": {}
+      }
+    ],
+    "FL:state-house:036": [
+      {
+        "id": "ocd-person/8a0e3a0f-1fdc-44e7-8ec6-8186c604909a",
+        "name": "Darryl Block",
+        "office": "state-house",
+        "districtCode": "036",
+        "contactUrl": null,
+        "email": "darryl.block@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5095",
         "social": {}
       }
     ],
@@ -841,20 +905,6 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4794&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:038": [
-      {
-        "id": "ocd-person/e4bf077a-8468-49a6-a75c-24ee5076352e",
-        "name": "Dave Smith",
-        "office": "state-house",
-        "districtCode": "038",
-        "contactUrl": null,
-        "email": "david.smith@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4718&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -900,87 +950,31 @@
         "social": {}
       }
     ],
-    "FL:state-house:063": [
+    "FL:state-house:094": [
       {
-        "id": "ocd-person/1be9ca60-ccf5-4beb-835a-3c292e04eaef",
-        "name": "Dianne Hart-Lowman",
+        "id": "ocd-person/c4e6b4e3-1dbb-424f-b6c6-cc1ace032cfd",
+        "name": "Elizabeth Holmes",
         "office": "state-house",
-        "districtCode": "063",
+        "districtCode": "094",
         "contactUrl": null,
-        "email": "dianne.hart-lowman@flhouse.gov",
+        "email": "elizabeth.holmes@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4736&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:108": [
-      {
-        "id": "ocd-person/bcb3b06f-882e-4012-af21-4c9ba68d093d",
-        "name": "Dotie Joseph",
-        "office": "state-house",
-        "districtCode": "108",
-        "contactUrl": null,
-        "email": "dotie.joseph@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4716&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:039": [
-      {
-        "id": "ocd-person/c585b9bb-83d4-4d01-8a02-778578cfe2d6",
-        "name": "Doug Bankson",
-        "office": "state-house",
-        "districtCode": "039",
-        "contactUrl": null,
-        "email": "doug.bankson@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4873&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:087": [
-      {
-        "id": "ocd-person/e2d16b6f-6522-46c6-9817-3d4f4d1b66ce",
-        "name": "Emily Gregory",
-        "office": "state-house",
-        "districtCode": "087",
-        "contactUrl": null,
-        "email": "emily.gregory@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5069",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5101",
         "social": {}
       }
     ],
     "FL:state-house:035": [
       {
-        "id": "ocd-person/30a6de56-a2b6-44b4-ab5a-e1bc6d944c93",
-        "name": "Erika Booth",
+        "id": "ocd-person/85bcfd63-660b-4eb6-a05b-7415be37ee58",
+        "name": "Eric Gray",
         "office": "state-house",
         "districtCode": "035",
         "contactUrl": null,
-        "email": "erika.booth@flhouse.gov",
+        "email": "eric.gray@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4914&LegislativeTermId=91",
-        "social": {}
-      }
-    ],
-    "FL:state-house:106": [
-      {
-        "id": "ocd-person/38674fed-3bec-4623-a5eb-d31e4851323f",
-        "name": "Fabián Basabe",
-        "office": "state-house",
-        "districtCode": "106",
-        "contactUrl": null,
-        "email": "fabian.basabe@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4900&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5093",
         "social": {}
       }
     ],
@@ -998,17 +992,17 @@
         "social": {}
       }
     ],
-    "FL:state-house:067": [
+    "FL:state-house:042": [
       {
-        "id": "ocd-person/5a138490-70a4-46fa-967e-8739d1ea7456",
-        "name": "Fentrice Driskell",
+        "id": "ocd-person/b645b3f1-8f1e-4a72-b2a9-c68fc7bffd98",
+        "name": "Felipe Sousa-Lazaballet",
         "office": "state-house",
-        "districtCode": "067",
+        "districtCode": "042",
         "contactUrl": null,
-        "email": "fentrice.driskell@flhouse.gov",
+        "email": "felipe.lazaballet@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4745&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5119",
         "social": {}
       }
     ],
@@ -1040,31 +1034,17 @@
         "social": {}
       }
     ],
-    "FL:state-house:051": [
+    "FL:state-house:113": [
       {
-        "id": "ocd-person/fd753355-7d8a-4eda-ab3c-8a6478e1ac73",
-        "name": "Hilary Holley",
+        "id": "ocd-person/9240841d-2f2d-462c-a97a-7649049fa2ba",
+        "name": "Gloria Romero Roses",
         "office": "state-house",
-        "districtCode": "051",
+        "districtCode": "113",
         "contactUrl": null,
-        "email": "hilary.holley@flhouse.gov",
+        "email": "gloria.romeroroses@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5072",
-        "social": {}
-      }
-    ],
-    "FL:state-house:101": [
-      {
-        "id": "ocd-person/d38a5a91-afd4-46d2-9bd3-7ccaf7aa0d2b",
-        "name": "Hillary Cassel",
-        "office": "state-house",
-        "districtCode": "101",
-        "contactUrl": null,
-        "email": "hillary.cassel@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4895&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5105",
         "social": {}
       }
     ],
@@ -1082,17 +1062,45 @@
         "social": {}
       }
     ],
-    "FL:state-house:074": [
+    "FL:state-house:021": [
       {
-        "id": "ocd-person/797767ca-fadc-49d9-a7a5-5722baf6557e",
-        "name": "James Buchanan",
+        "id": "ocd-person/3563b342-8943-4260-a192-908f7bfd0692",
+        "name": "Jackie Randall",
         "office": "state-house",
-        "districtCode": "074",
+        "districtCode": "021",
         "contactUrl": null,
-        "email": "james.buchanan@flhouse.gov",
+        "email": "jackie.randall@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4731&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5088",
+        "social": {}
+      }
+    ],
+    "FL:state-house:063": [
+      {
+        "id": "ocd-person/a0647e48-a5f5-4b34-91a5-e7509d39ce3c",
+        "name": "Jacqueline Coffie-Leeks",
+        "office": "state-house",
+        "districtCode": "063",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5082",
+        "social": {}
+      }
+    ],
+    "FL:state-house:109": [
+      {
+        "id": "ocd-person/d88849cd-aa61-48e2-a5a1-8f9fcb59f49e",
+        "name": "James Bush",
+        "office": "state-house",
+        "districtCode": "109",
+        "contactUrl": null,
+        "email": "james.bush@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4011",
         "social": {}
       }
     ],
@@ -1110,6 +1118,34 @@
         "social": {}
       }
     ],
+    "FL:state-house:037": [
+      {
+        "id": "ocd-person/d42cf617-3179-496d-b67b-28690dbb4780",
+        "name": "Jane Aman",
+        "office": "state-house",
+        "districtCode": "037",
+        "contactUrl": null,
+        "email": "jane.aman@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5097",
+        "social": {}
+      }
+    ],
+    "FL:state-house:039": [
+      {
+        "id": "ocd-person/36e6897c-f4a8-4c29-b4d4-04911b89afa6",
+        "name": "Jarod Fox",
+        "office": "state-house",
+        "districtCode": "039",
+        "contactUrl": null,
+        "email": "jarod.fox@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5106",
+        "social": {}
+      }
+    ],
     "FL:state-house:007": [
       {
         "id": "ocd-person/2bae38cc-f703-446b-93ec-576c0e388760",
@@ -1121,20 +1157,6 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4756&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:053": [
-      {
-        "id": "ocd-person/5bd19ebd-e225-49a5-b0f5-42f6380a9fa8",
-        "name": "Jeff Holcomb",
-        "office": "state-house",
-        "districtCode": "053",
-        "contactUrl": null,
-        "email": "jeff.holcomb@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4890&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -1208,20 +1230,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:043": [
-      {
-        "id": "ocd-person/fa6bc3c9-a107-4954-adf1-e1461e9f3520",
-        "name": "Johanna López",
-        "office": "state-house",
-        "districtCode": "043",
-        "contactUrl": null,
-        "email": "johanna.lopez@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4875&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
     "FL:state-house:086": [
       {
         "id": "ocd-person/5055fc3a-3cdd-4f4d-addb-23634fd1df92",
@@ -1247,6 +1255,48 @@
         "phone": null,
         "address": null,
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4917&LegislativeTermId=91",
+        "social": {}
+      }
+    ],
+    "FL:state-house:002": [
+      {
+        "id": "ocd-person/0c1ca1a7-f657-40a1-8746-4ddcf85e7f14",
+        "name": "Jon Fay",
+        "office": "state-house",
+        "districtCode": "002",
+        "contactUrl": null,
+        "email": "jon.fay@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5076",
+        "social": {}
+      }
+    ],
+    "FL:state-house:087": [
+      {
+        "id": "ocd-person/f83ef94e-012f-4c0f-8e75-86428ac85c32",
+        "name": "Jon Maples",
+        "office": "state-house",
+        "districtCode": "087",
+        "contactUrl": null,
+        "email": "jon.maples@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5094",
+        "social": {}
+      }
+    ],
+    "FL:state-house:071": [
+      {
+        "id": "ocd-person/fdc53d05-dd62-45bf-8dbe-f62065517868",
+        "name": "Jordan Varnadore",
+        "office": "state-house",
+        "districtCode": "071",
+        "contactUrl": null,
+        "email": "jordan.varnadore@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5078",
         "social": {}
       }
     ],
@@ -1404,31 +1454,17 @@
         "social": {}
       }
     ],
-    "FL:state-house:082": [
+    "FL:state-house:062": [
       {
-        "id": "ocd-person/f835385b-0837-4cfc-a81c-54982ba185d7",
-        "name": "Lauren Melo",
+        "id": "ocd-person/a575b986-2059-44a0-b187-6c487d6f2067",
+        "name": "Kyandra Darling",
         "office": "state-house",
-        "districtCode": "082",
+        "districtCode": "062",
         "contactUrl": null,
-        "email": "lauren.melo@flhouse.gov",
+        "email": "kyandra.darling@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4784&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:068": [
-      {
-        "id": "ocd-person/56263ea0-3c5c-45cb-998d-ac7cf8db5446",
-        "name": "Lawrence McClure",
-        "office": "state-house",
-        "districtCode": "068",
-        "contactUrl": null,
-        "email": "lawrence.mcclure@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4686&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5084",
         "social": {}
       }
     ],
@@ -1443,6 +1479,20 @@
         "phone": null,
         "address": null,
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4915&LegislativeTermId=91",
+        "social": {}
+      }
+    ],
+    "FL:state-house:082": [
+      {
+        "id": "ocd-person/03a1bda3-f817-48df-bee4-24efd7c8ffaf",
+        "name": "Liesa Priddy",
+        "office": "state-house",
+        "districtCode": "082",
+        "contactUrl": null,
+        "email": "liesa.priddy@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5091",
         "social": {}
       }
     ],
@@ -1462,15 +1512,15 @@
     ],
     "FL:state-house:060": [
       {
-        "id": "ocd-person/8bcd1df3-2697-42a9-842a-f3cced1fcb0f",
-        "name": "Lindsay Cross",
+        "id": "ocd-person/532793df-cca8-4520-92f9-3c8ac5a585d8",
+        "name": "Lindsay Polega-Quigley",
         "office": "state-house",
         "districtCode": "060",
         "contactUrl": null,
-        "email": "lindsay.cross@flhouse.gov",
+        "email": "lindsay.polega-quigley@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4887&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5107",
         "social": {}
       }
     ],
@@ -1488,6 +1538,48 @@
         "social": {}
       }
     ],
+    "FL:state-house:106": [
+      {
+        "id": "ocd-person/597061df-ccca-4ad9-8ffd-19eb649029ba",
+        "name": "Lucia Báez-Geller",
+        "office": "state-house",
+        "districtCode": "106",
+        "contactUrl": null,
+        "email": "lucia.baez-geller@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5098",
+        "social": {}
+      }
+    ],
+    "FL:state-house:064": [
+      {
+        "id": "ocd-person/b5738af7-cb07-45fe-9bdb-1c91a4cb1b12",
+        "name": "Luis Salazar",
+        "office": "state-house",
+        "districtCode": "064",
+        "contactUrl": null,
+        "email": "luis.salazar@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5073",
+        "social": {}
+      }
+    ],
+    "FL:state-house:067": [
+      {
+        "id": "ocd-person/9f37202b-19cb-4599-9714-58959ac73600",
+        "name": "Luis Viera",
+        "office": "state-house",
+        "districtCode": "067",
+        "contactUrl": null,
+        "email": "luis.viera@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.tampa.gov/city-council/about-us/luis-viera",
+        "social": {}
+      }
+    ],
     "FL:state-house:105": [
       {
         "id": "ocd-person/5eb39c7e-3582-4269-a012-7a88c54623c9",
@@ -1502,31 +1594,45 @@
         "social": {}
       }
     ],
-    "FL:state-house:094": [
+    "FL:state-house:010": [
       {
-        "id": "ocd-person/7079537f-b144-4304-b389-8e572e62e1c9",
-        "name": "Meg Weinberger",
+        "id": "ocd-person/28e47ebc-2873-49f6-8c3e-2198cd0fd9d9",
+        "name": "Marshall Rawson",
         "office": "state-house",
-        "districtCode": "094",
+        "districtCode": "010",
         "contactUrl": null,
-        "email": "meg.weinberger@flhouse.gov",
+        "email": "marshall.rawson@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4926",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5089",
         "social": {}
       }
     ],
-    "FL:state-house:102": [
+    "FL:state-house:031": [
       {
-        "id": "ocd-person/1c170657-03fb-4ab7-ae9f-f8e83568471e",
-        "name": "Mike Gottlieb",
+        "id": "ocd-person/59e3581a-a00d-4ec2-b0b2-377298de30cc",
+        "name": "Matt Woodside",
         "office": "state-house",
-        "districtCode": "102",
+        "districtCode": "031",
         "contactUrl": null,
-        "email": "mike.gottlieb@flhouse.gov",
+        "email": "matt.woodside@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4724&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5087",
+        "social": {}
+      }
+    ],
+    "FL:state-house:100": [
+      {
+        "id": "ocd-person/dbd60c80-40e9-4098-be56-39e0892cf7a8",
+        "name": "Michael Ferguson",
+        "office": "state-house",
+        "districtCode": "100",
+        "contactUrl": null,
+        "email": "michael.ferguson@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5103",
         "social": {}
       }
     ],
@@ -1544,20 +1650,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:062": [
-      {
-        "id": "ocd-person/9b6f17f5-ec19-4302-8a45-2b40175bb39b",
-        "name": "Michele Rayner",
-        "office": "state-house",
-        "districtCode": "062",
-        "contactUrl": null,
-        "email": "michele.rayner@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4781&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
     "FL:state-house:001": [
       {
         "id": "ocd-person/a3c0aa9f-c261-4904-b73b-4dc127778222",
@@ -1569,6 +1661,20 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4763&LegislativeTermId=90",
+        "social": {}
+      }
+    ],
+    "FL:state-house:102": [
+      {
+        "id": "ocd-person/b805b463-bd4f-4dbc-8621-676d0d334d7a",
+        "name": "Mike Friend",
+        "office": "state-house",
+        "districtCode": "102",
+        "contactUrl": null,
+        "email": "mike.friend@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5099",
         "social": {}
       }
     ],
@@ -1614,20 +1720,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:033": [
-      {
-        "id": "ocd-person/4a001cb2-e0ab-4036-a85d-b4f8ab3664cc",
-        "name": "Monique Miller",
-        "office": "state-house",
-        "districtCode": "033",
-        "contactUrl": null,
-        "email": "monique.miller@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4913",
-        "social": {}
-      }
-    ],
     "FL:state-house:026": [
       {
         "id": "ocd-person/609d82db-51d0-4705-a6c4-4d0bd487a61f",
@@ -1656,6 +1748,48 @@
         "social": {}
       }
     ],
+    "FL:state-house:074": [
+      {
+        "id": "ocd-person/b6d49c49-0da4-4822-81be-50ef9b372a7c",
+        "name": "Nick Pachota",
+        "office": "state-house",
+        "districtCode": "074",
+        "contactUrl": null,
+        "email": "nick.pachota@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://flhouse.gov/Sections/Representatives/details.aspx?MemberId=5079",
+        "social": {}
+      }
+    ],
+    "FL:state-house:038": [
+      {
+        "id": "ocd-person/a2c7d951-dd9f-45ca-a1fb-0997c234cd41",
+        "name": "Nik Dean",
+        "office": "state-house",
+        "districtCode": "038",
+        "contactUrl": null,
+        "email": "nik.dean@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5104",
+        "social": {}
+      }
+    ],
+    "FL:state-house:051": [
+      {
+        "id": "ocd-person/3a306c74-ab96-4dee-92fc-cc7c0cd8742a",
+        "name": "Octavio Hernandez",
+        "office": "state-house",
+        "districtCode": "051",
+        "contactUrl": null,
+        "email": "octavio.hernandez@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5110",
+        "social": {}
+      }
+    ],
     "FL:state-house:115": [
       {
         "id": "ocd-person/4bae75ba-b3df-4780-984b-144ae4d80a77",
@@ -1667,20 +1801,6 @@
         "phone": null,
         "address": null,
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4929",
-        "social": {}
-      }
-    ],
-    "FL:state-house:047": [
-      {
-        "id": "ocd-person/0a0ec0a3-4f1d-4cd8-b790-d51bff717798",
-        "name": "Paula Stark",
-        "office": "state-house",
-        "districtCode": "047",
-        "contactUrl": null,
-        "email": "paula.stark@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4878&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -1698,20 +1818,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:006": [
-      {
-        "id": "ocd-person/25748543-5a46-49c2-bc52-f7d39c18a2e6",
-        "name": "Griff Griffitts",
-        "office": "state-house",
-        "districtCode": "006",
-        "contactUrl": null,
-        "email": "griff.griffitts@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4862&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
     "FL:state-house:040": [
       {
         "id": "ocd-person/ff372569-d6f5-4bd0-8d36-569a7458f3e2",
@@ -1723,20 +1829,6 @@
         "phone": null,
         "address": null,
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=5065",
-        "social": {}
-      }
-    ],
-    "FL:state-house:036": [
-      {
-        "id": "ocd-person/1b25c111-e59b-429e-a6b7-fd22a38c1581",
-        "name": "Rachel Plakon",
-        "office": "state-house",
-        "districtCode": "036",
-        "contactUrl": null,
-        "email": "rachel.plakon@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4871&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -1796,34 +1888,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:002": [
-      {
-        "id": "ocd-person/de5ddba1-d7fe-41da-9f36-16a03b0b22fc",
-        "name": "Alex Andrade",
-        "office": "state-house",
-        "districtCode": "002",
-        "contactUrl": null,
-        "email": "alex.andrade@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4710&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:010": [
-      {
-        "id": "ocd-person/caf95c6f-3143-433e-8654-c17d39b94f88",
-        "name": "Chuck Brannan",
-        "office": "state-house",
-        "districtCode": "010",
-        "contactUrl": null,
-        "email": "chuck.brannan@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4708&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
     "FL:state-house:103": [
       {
         "id": "ocd-person/67c201cf-9aaa-4a06-8dda-28e93ea27f6b",
@@ -1849,6 +1913,20 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4901&LegislativeTermId=90",
+        "social": {}
+      }
+    ],
+    "FL:state-house:068": [
+      {
+        "id": "ocd-person/9ec4a593-9eca-4225-898f-85f430f68f5e",
+        "name": "Ryan Gill",
+        "office": "state-house",
+        "districtCode": "068",
+        "contactUrl": null,
+        "email": "ryan.gill@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5077",
         "social": {}
       }
     ],
@@ -1894,6 +1972,20 @@
         "social": {}
       }
     ],
+    "FL:state-house:043": [
+      {
+        "id": "ocd-person/cc431474-76ea-45d6-92aa-26e2d80d4968",
+        "name": "Samuel Vilchez Santiago",
+        "office": "state-house",
+        "districtCode": "043",
+        "contactUrl": null,
+        "email": "samuel.santiago@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5109",
+        "social": {}
+      }
+    ],
     "FL:state-house:005": [
       {
         "id": "ocd-person/c844e345-f2a8-42fa-9ef9-d278bcb8fa4c",
@@ -1908,31 +2000,17 @@
         "social": {}
       }
     ],
-    "FL:state-house:064": [
+    "FL:state-house:078": [
       {
-        "id": "ocd-person/811dfa67-2615-4d45-9cf9-bd1a587a34fe",
-        "name": "Susan Valdés",
+        "id": "ocd-person/d47c7708-9740-4006-9ebb-ed0856f9d2b6",
+        "name": "Susan Frantz",
         "office": "state-house",
-        "districtCode": "064",
+        "districtCode": "078",
         "contactUrl": null,
-        "email": "susan.valdes@flhouse.gov",
+        "email": "susan.frantz@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4752&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:037": [
-      {
-        "id": "ocd-person/a5af681e-9679-4fed-83a3-ed16405055cb",
-        "name": "Susan Plasencia",
-        "office": "state-house",
-        "districtCode": "037",
-        "contactUrl": null,
-        "email": "susan.plasencia@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4872&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5080",
         "social": {}
       }
     ],
@@ -1947,6 +2025,20 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4868&LegislativeTermId=90",
+        "social": {}
+      }
+    ],
+    "FL:state-house:012": [
+      {
+        "id": "ocd-person/1cd17701-a643-4dae-96e8-3dec462ad5ca",
+        "name": "Terrance Freeman",
+        "office": "state-house",
+        "districtCode": "012",
+        "contactUrl": null,
+        "email": "terrance.freeman@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5083",
         "social": {}
       }
     ],
@@ -1978,17 +2070,17 @@
         "social": {}
       }
     ],
-    "FL:state-house:085": [
+    "FL:state-house:101": [
       {
-        "id": "ocd-person/a44181b6-df0b-466d-9989-d369083201aa",
-        "name": "Toby Overdorf",
+        "id": "ocd-person/e6012f11-3350-4370-9579-446e21e8a5a4",
+        "name": "Todd Delmay",
         "office": "state-house",
-        "districtCode": "085",
+        "districtCode": "101",
         "contactUrl": null,
-        "email": "toby.overdorf@flhouse.gov",
+        "email": "todd.delmay@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4728&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5102",
         "social": {}
       }
     ],
@@ -2020,17 +2112,17 @@
         "social": {}
       }
     ],
-    "FL:state-house:031": [
+    "FL:state-house:006": [
       {
-        "id": "ocd-person/ac26aaa6-1f59-4893-ae7f-30f5d2e5d8fc",
-        "name": "Tyler Sirois",
+        "id": "ocd-person/9409f4d5-8f99-4b96-8184-9360f240fc6e",
+        "name": "Tricia Berry",
         "office": "state-house",
-        "districtCode": "031",
+        "districtCode": "006",
         "contactUrl": null,
-        "email": "tyler.sirois@flhouse.gov",
+        "email": "tricia.berry@flhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4748&LegislativeTermId=90",
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5081",
         "social": {}
       }
     ],
@@ -2062,6 +2154,20 @@
         "social": {}
       }
     ],
+    "FL:state-house:055": [
+      {
+        "id": "ocd-person/05b5c784-c1a3-42d4-80c4-d70c7c2660c9",
+        "name": "Walter Price",
+        "office": "state-house",
+        "districtCode": "055",
+        "contactUrl": null,
+        "email": "walter.price@flhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5075",
+        "social": {}
+      }
+    ],
     "FL:state-house:029": [
       {
         "id": "ocd-person/f2b23850-7feb-484e-8ed2-68e2f6108fbf",
@@ -2073,34 +2179,6 @@
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4770&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:071": [
-      {
-        "id": "ocd-person/042b27f1-ec82-497e-958c-ebe5da28b706",
-        "name": "Will Robinson",
-        "office": "state-house",
-        "districtCode": "071",
-        "contactUrl": null,
-        "email": "will.robinson@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4733&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-house:012": [
-      {
-        "id": "ocd-person/17ae3cd7-1aa0-44b4-baab-ed839b6776a6",
-        "name": "Wyman Duggan",
-        "office": "state-house",
-        "districtCode": "012",
-        "contactUrl": null,
-        "email": "wyman.duggan@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4712&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -2118,20 +2196,6 @@
         "social": {}
       }
     ],
-    "FL:state-house:021": [
-      {
-        "id": "ocd-person/0f5d2710-6b7c-4444-8a45-ea3e917805ba",
-        "name": "Yvonne Hinson",
-        "office": "state-house",
-        "districtCode": "021",
-        "contactUrl": null,
-        "email": "yvonne.hinson@flhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4768&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
     "FL:state-senate:038": [
       {
         "id": "ocd-person/7f1e874f-ae8b-42a0-90d9-fe867cf9fb45",
@@ -2139,7 +2203,7 @@
         "office": "state-senate",
         "districtCode": "038",
         "contactUrl": null,
-        "email": "calatayud.alexis.web@flsenate.gov",
+        "email": "calatayud.alexis@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S38",
@@ -2153,10 +2217,24 @@
         "office": "state-senate",
         "districtCode": "040",
         "contactUrl": null,
-        "email": "rodriguez.anamaria.web@flsenate.gov",
+        "email": "rodriguez.anamaria@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S40",
+        "social": {}
+      }
+    ],
+    "FL:state-senate:034": [
+      {
+        "id": "ocd-person/2c62c9ae-8d1d-4dc3-a86a-fcc5dd7ba286",
+        "name": "Ashley Gantt",
+        "office": "state-senate",
+        "districtCode": "034",
+        "contactUrl": null,
+        "email": "gantt.ashley@flsenate.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4897&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -2167,7 +2245,7 @@
         "office": "state-senate",
         "districtCode": "035",
         "contactUrl": null,
-        "email": "sharief.barbara.web@flsenate.gov",
+        "email": "sharief.barbara@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://www.flsenate.gov/Senators/S35",
@@ -2181,7 +2259,7 @@
         "office": "state-senate",
         "districtCode": "027",
         "contactUrl": null,
-        "email": "albritton.ben.web@flsenate.gov",
+        "email": "albritton.ben@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S27",
@@ -2195,7 +2273,7 @@
         "office": "state-senate",
         "districtCode": "014",
         "contactUrl": null,
-        "email": "nathan.brian.web@flsenate.gov",
+        "email": "nathan.brian@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://www.flsenate.gov/Senators/S14",
@@ -2209,10 +2287,24 @@
         "office": "state-senate",
         "districtCode": "017",
         "contactUrl": null,
-        "email": "smith.carlos.web@flsenate.gov",
+        "email": "smith.carlos@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://www.flsenate.gov/Senators/S17",
+        "social": {}
+      }
+    ],
+    "FL:state-senate:021": [
+      {
+        "id": "ocd-person/16f28812-9162-47fd-9389-12c89a81feef",
+        "name": "Chris Nocco",
+        "office": "state-senate",
+        "districtCode": "021",
+        "contactUrl": null,
+        "email": "nocco.chris@flsenate.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.flsenate.gov/Senators/S21",
         "social": {}
       }
     ],
@@ -2223,7 +2315,7 @@
         "office": "state-senate",
         "districtCode": "004",
         "contactUrl": null,
-        "email": "yarborough.clay.web@flsenate.gov",
+        "email": "yarborough.clay@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S4",
@@ -2237,7 +2329,7 @@
         "office": "state-senate",
         "districtCode": "012",
         "contactUrl": null,
-        "email": "burton.colleen.web@flsenate.gov",
+        "email": "burton.colleen@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S12",
@@ -2251,7 +2343,7 @@
         "office": "state-senate",
         "districtCode": "003",
         "contactUrl": null,
-        "email": "simon.corey.web@flsenate.gov",
+        "email": "simon.corey@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S3",
@@ -2265,24 +2357,24 @@
         "office": "state-senate",
         "districtCode": "023",
         "contactUrl": null,
-        "email": "burgess.danny.web@flsenate.gov",
+        "email": "burgess.danny@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S23",
         "social": {}
       }
     ],
-    "FL:state-senate:016": [
+    "FL:state-senate:026": [
       {
-        "id": "ocd-person/3de11937-c291-4561-bee5-4f747665cb37",
-        "name": "Darryl Rouson",
+        "id": "ocd-person/b7377e58-3efa-49b5-a1f0-83da9da3d715",
+        "name": "David Silvers",
         "office": "state-senate",
-        "districtCode": "016",
+        "districtCode": "026",
         "contactUrl": null,
-        "email": "rouson.darryl.web@flsenate.gov",
+        "email": "silvers.david@flsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S16",
+        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4627&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -2293,7 +2385,7 @@
         "office": "state-senate",
         "districtCode": "019",
         "contactUrl": null,
-        "email": "mayfield.debbie.web@flsenate.gov",
+        "email": "mayfield.debbie@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S19",
@@ -2307,24 +2399,10 @@
         "office": "state-senate",
         "districtCode": "001",
         "contactUrl": null,
-        "email": "gaetz.don.web@flsenate.gov",
+        "email": "gaetz.don@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://www.flsenate.gov/Senators/s1",
-        "social": {}
-      }
-    ],
-    "FL:state-senate:021": [
-      {
-        "id": "ocd-person/0e375630-02a4-4e59-ac80-869f9a199b2a",
-        "name": "Ed Hooper",
-        "office": "state-senate",
-        "districtCode": "021",
-        "contactUrl": null,
-        "email": "hooper.ed.web@flsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S21",
         "social": {}
       }
     ],
@@ -2335,10 +2413,24 @@
         "office": "state-senate",
         "districtCode": "029",
         "contactUrl": null,
-        "email": "grall.erin.web@flsenate.gov",
+        "email": "grall.erin@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S29",
+        "social": {}
+      }
+    ],
+    "FL:state-senate:016": [
+      {
+        "id": "ocd-person/5a138490-70a4-46fa-967e-8739d1ea7456",
+        "name": "Fentrice Driskell",
+        "office": "state-senate",
+        "districtCode": "016",
+        "contactUrl": null,
+        "email": "driskell.fentrice@flsenate.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4745&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -2349,7 +2441,7 @@
         "office": "state-senate",
         "districtCode": "031",
         "contactUrl": null,
-        "email": "harrell.gayle.web@flsenate.gov",
+        "email": "harrell.gayle@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S31",
@@ -2363,24 +2455,38 @@
         "office": "state-senate",
         "districtCode": "036",
         "contactUrl": null,
-        "email": "garcia.ileana.web@flsenate.gov",
+        "email": "garcia.ileana@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S36",
         "social": {}
       }
     ],
-    "FL:state-senate:010": [
+    "FL:state-senate:008": [
       {
-        "id": "ocd-person/b1525f57-c2db-407e-bca9-66675cc4d3ff",
-        "name": "Jason Brodeur",
+        "id": "ocd-person/c8ab5be5-a01f-4970-a44e-5951009e5cc5",
+        "name": "Jake Johansson",
         "office": "state-senate",
-        "districtCode": "010",
+        "districtCode": "008",
         "contactUrl": null,
-        "email": "brodeur.jason.web@flsenate.gov",
+        "email": "johansson.jake@flsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S10",
+        "website": "https://www.flsenate.gov/Senators/S8",
+        "social": {}
+      }
+    ],
+    "FL:state-senate:022": [
+      {
+        "id": "ocd-person/797767ca-fadc-49d9-a7a5-5722baf6557e",
+        "name": "James Buchanan",
+        "office": "state-senate",
+        "districtCode": "022",
+        "contactUrl": null,
+        "email": "buchanan.james@flsenate.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4731&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -2391,7 +2497,7 @@
         "office": "state-senate",
         "districtCode": "037",
         "contactUrl": null,
-        "email": "pizzo.jason.web@flsenate.gov",
+        "email": "pizzo.jason@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S37",
@@ -2405,7 +2511,7 @@
         "office": "state-senate",
         "districtCode": "002",
         "contactUrl": null,
-        "email": "trumbull.jay.web@flsenate.gov",
+        "email": "trumbull.jay@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S2",
@@ -2419,7 +2525,7 @@
         "office": "state-senate",
         "districtCode": "006",
         "contactUrl": null,
-        "email": "bradley.jennifer.web@flsenate.gov",
+        "email": "bradley.jennifer@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S6",
@@ -2433,24 +2539,24 @@
         "office": "state-senate",
         "districtCode": "020",
         "contactUrl": null,
-        "email": "boyd.jim.web@flsenate.gov",
+        "email": "boyd.jim@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S20",
         "social": {}
       }
     ],
-    "FL:state-senate:022": [
+    "FL:state-senate:010": [
       {
-        "id": "ocd-person/24b4458a-bc61-42f8-805a-6bc43edf6acb",
-        "name": "Joe Gruters",
+        "id": "ocd-person/7cf2fb1e-f4f1-43c3-b019-09a1c1f60164",
+        "name": "John Lowndes",
         "office": "state-senate",
-        "districtCode": "022",
+        "districtCode": "010",
         "contactUrl": null,
-        "email": "gruters.joe.web@flsenate.gov",
+        "email": "lowndes.john@flsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S22",
+        "website": "https://www.flsenate.gov/Senators/S10",
         "social": {}
       }
     ],
@@ -2461,24 +2567,10 @@
         "office": "state-senate",
         "districtCode": "033",
         "contactUrl": null,
-        "email": "martin.jonathan.web@flsenate.gov",
+        "email": "martin.jonathan@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S33",
-        "social": {}
-      }
-    ],
-    "FL:state-senate:028": [
-      {
-        "id": "ocd-person/ae123d54-1076-49b2-84f9-2897b7d60ebd",
-        "name": "Kathleen Passidomo",
-        "office": "state-senate",
-        "districtCode": "028",
-        "contactUrl": null,
-        "email": "passidomo.kathleen.web@flsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S28",
         "social": {}
       }
     ],
@@ -2489,7 +2581,7 @@
         "office": "state-senate",
         "districtCode": "013",
         "contactUrl": null,
-        "email": "truenow.keith.web@flsenate.gov",
+        "email": "truenow.keith@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4772&LegislativeTermId=90",
@@ -2503,7 +2595,7 @@
         "office": "state-senate",
         "districtCode": "025",
         "contactUrl": null,
-        "email": "arrington.kristen.web@flsenate.gov",
+        "email": "arrington.kristen@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4774&LegislativeTermId=90",
@@ -2517,24 +2609,38 @@
         "office": "state-senate",
         "districtCode": "015",
         "contactUrl": null,
-        "email": "bracydavis.lavon.web@flsenate.gov",
+        "email": "bracydavis.lavon@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4874&LegislativeTermId=90",
         "social": {}
       }
     ],
-    "FL:state-senate:026": [
+    "FL:state-senate:030": [
       {
-        "id": "ocd-person/762d321c-5bbe-4513-b9f0-7e3d8a6972f5",
-        "name": "Lori Berman",
+        "id": "ocd-person/565546dd-d03e-4062-85a4-ff095ad98c3b",
+        "name": "Lauren Book",
         "office": "state-senate",
-        "districtCode": "026",
+        "districtCode": "030",
         "contactUrl": null,
-        "email": "berman.lori.web@flsenate.gov",
+        "email": "book.lauren@flsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S26",
+        "website": "https://flsenate.gov/Senators/2022-2024/S35",
+        "social": {}
+      }
+    ],
+    "FL:state-senate:028": [
+      {
+        "id": "ocd-person/f835385b-0837-4cfc-a81c-54982ba185d7",
+        "name": "Lauren Melo",
+        "office": "state-senate",
+        "districtCode": "028",
+        "contactUrl": null,
+        "email": "melo.lauren@flsenate.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4784&LegislativeTermId=90",
         "social": {}
       }
     ],
@@ -2545,7 +2651,7 @@
         "office": "state-senate",
         "districtCode": "024",
         "contactUrl": null,
-        "email": "bernard.mack.web@flsenate.gov",
+        "email": "bernard.mack@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4422&SessionId=70",
@@ -2559,7 +2665,7 @@
         "office": "state-senate",
         "districtCode": "018",
         "contactUrl": null,
-        "email": "diceglie.nick.web@flsenate.gov",
+        "email": "diceglie.nick@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S18",
@@ -2573,7 +2679,7 @@
         "office": "state-senate",
         "districtCode": "011",
         "contactUrl": null,
-        "email": "massullo.ralph.web@flsenate.gov",
+        "email": "massullo.ralph@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4624&LegislativeTermId=90",
@@ -2587,24 +2693,10 @@
         "office": "state-senate",
         "districtCode": "032",
         "contactUrl": null,
-        "email": "osgood.rosalind.web@flsenate.gov",
+        "email": "osgood.rosalind@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S32",
-        "social": {}
-      }
-    ],
-    "FL:state-senate:034": [
-      {
-        "id": "ocd-person/a8a2eaa4-449b-441f-96bb-d8a3e8191479",
-        "name": "Shev Jones",
-        "office": "state-senate",
-        "districtCode": "034",
-        "contactUrl": null,
-        "email": "jones.shevrin.web@flsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S34",
         "social": {}
       }
     ],
@@ -2615,7 +2707,7 @@
         "office": "state-senate",
         "districtCode": "009",
         "contactUrl": null,
-        "email": "mcclain.stan.web@flsenate.gov",
+        "email": "mcclain.stan@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4658&LegislativeTermId=90",
@@ -2629,38 +2721,10 @@
         "office": "state-senate",
         "districtCode": "007",
         "contactUrl": null,
-        "email": "leek.tom.web@flsenate.gov",
+        "email": "leek.tom@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4662&LegislativeTermId=90",
-        "social": {}
-      }
-    ],
-    "FL:state-senate:030": [
-      {
-        "id": "ocd-person/8c728fd0-2a3b-48ea-88a9-c7d675eb05d0",
-        "name": "Tina Polsky",
-        "office": "state-senate",
-        "districtCode": "030",
-        "contactUrl": null,
-        "email": "polsky.tina.web@flsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S30",
-        "social": {}
-      }
-    ],
-    "FL:state-senate:008": [
-      {
-        "id": "ocd-person/4ae2bacf-d265-42a5-888d-5050015a6602",
-        "name": "Tommy Wright",
-        "office": "state-senate",
-        "districtCode": "008",
-        "contactUrl": null,
-        "email": "wright.tom.web@flsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://flsenate.gov/Senators/2022-2024/S8",
         "social": {}
       }
     ],
@@ -2671,7 +2735,7 @@
         "office": "state-senate",
         "districtCode": "005",
         "contactUrl": null,
-        "email": "davis.tracie.web@flsenate.gov",
+        "email": "davis.tracie@flsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://flsenate.gov/Senators/2022-2024/S5",

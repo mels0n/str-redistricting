@@ -1,9 +1,9 @@
 {
   "state": "IN",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "in.csv": "87589a47e5952b852e5845f30fa78921f0677642d85b035ac614e8516d9baa9a"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "in.csv": "06ba23abc59bd816b7c4b67669f08f8f2edae7ae0ce9f69bb329e968c03da862"
   },
   "byKey": {
     "IN:us-house:07": [
@@ -46,7 +46,7 @@
         "name": "Jim Banks",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": null,
+        "contactUrl": "https://www.banks.senate.gov/contact/",
         "email": null,
         "phone": "202-224-4814",
         "address": "303 Hart Senate Office Building Washington DC 20510",
@@ -225,6 +225,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:005": [
+      {
+        "id": "ocd-person/fb3cdd2d-0471-4f95-885c-d0dce3eb1632",
+        "name": "Alex Wait",
+        "office": "state-house",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "h5@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:067": [
       {
         "id": "ocd-person/7daef9db-7675-4d8e-8e78-b943a24fd5b7",
@@ -239,17 +253,31 @@
         "social": {}
       }
     ],
-    "IN:state-house:090": [
+    "IN:state-house:063": [
       {
-        "id": "ocd-person/27343a14-0487-4a7a-8ddd-1e0991c4a694",
-        "name": "Andrew Ireland",
+        "id": "ocd-person/64668fc4-53db-48bf-bb70-79c6a2e7a66a",
+        "name": "Amy Kippenbrock",
         "office": "state-house",
-        "districtCode": "090",
+        "districtCode": "063",
         "contactUrl": null,
-        "email": "h90@iga.in.gov",
+        "email": "h63@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2026/legislators/legislator_andrew_ireland_1",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "IN:state-house:062": [
+      {
+        "id": "ocd-person/414306fc-bd58-48a9-9a61-ea45e511a141",
+        "name": "Amy Oliver",
+        "office": "state-house",
+        "districtCode": "062",
+        "contactUrl": null,
+        "email": "h62@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -264,20 +292,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_beau_baird_1/",
-        "social": {}
-      }
-    ],
-    "IN:state-house:025": [
-      {
-        "id": "ocd-person/172ba652-d80a-45cd-a387-f072925561f7",
-        "name": "Becky Cash",
-        "office": "state-house",
-        "districtCode": "025",
-        "contactUrl": null,
-        "email": "h25@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2024/legislators/legislator_becky_cash_1",
         "social": {}
       }
     ],
@@ -306,34 +320,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2020/legislators/legislator_blake_johnson_1/",
-        "social": {}
-      }
-    ],
-    "IN:state-house:056": [
-      {
-        "id": "ocd-person/6629fcea-f482-4e63-872d-d2f8734502ca",
-        "name": "Brad Barrett",
-        "office": "state-house",
-        "districtCode": "056",
-        "contactUrl": null,
-        "email": "h56@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2019/legislators/legislator_bradford_barrett_1/",
-        "social": {}
-      }
-    ],
-    "IN:state-house:045": [
-      {
-        "id": "ocd-person/fe83212e-72d8-4d9c-80cb-338c7f318f09",
-        "name": "Bruce Borders",
-        "office": "state-house",
-        "districtCode": "045",
-        "contactUrl": null,
-        "email": "h45@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_bruce_borders_1",
         "social": {}
       }
     ],
@@ -407,20 +393,6 @@
         "social": {}
       }
     ],
-    "IN:state-house:088": [
-      {
-        "id": "ocd-person/8f56f62b-e700-4fdc-b35a-bba408d3e6cf",
-        "name": "Chris Jeter",
-        "office": "state-house",
-        "districtCode": "088",
-        "contactUrl": null,
-        "email": "h88@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2020/legislators/legislator_chris_jeter_1/",
-        "social": {}
-      }
-    ],
     "IN:state-house:083": [
       {
         "id": "ocd-person/35824e09-976c-44b7-9825-0787030f0e4e",
@@ -477,20 +449,6 @@
         "social": {}
       }
     ],
-    "IN:state-house:057": [
-      {
-        "id": "ocd-person/006e6bcf-0a2c-4eef-92e3-44714f31aa4e",
-        "name": "Craig Haggard",
-        "office": "state-house",
-        "districtCode": "057",
-        "contactUrl": null,
-        "email": "h57@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2024/legislators/legislator_craig_haggard_1",
-        "social": {}
-      }
-    ],
     "IN:state-house:022": [
       {
         "id": "ocd-person/d9c1cb89-9943-4afd-9353-8c771dcac356",
@@ -502,48 +460,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_craig_snow_1",
-        "social": {}
-      }
-    ],
-    "IN:state-house:005": [
-      {
-        "id": "ocd-person/da8afc87-2b9a-4544-8fb9-2f03f426a451",
-        "name": "Dale DeVon",
-        "office": "state-house",
-        "districtCode": "005",
-        "contactUrl": null,
-        "email": "h5@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_dale_devon_1108",
-        "social": {}
-      }
-    ],
-    "IN:state-house:039": [
-      {
-        "id": "ocd-person/7403f289-e044-47ad-b594-05d174ec486e",
-        "name": "Danny Lopez",
-        "office": "state-house",
-        "districtCode": "039",
-        "contactUrl": null,
-        "email": "h39@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2026/legislators/legislator_danny_lopez_1",
-        "social": {}
-      }
-    ],
-    "IN:state-house:062": [
-      {
-        "id": "ocd-person/e1599f41-bd7d-45c4-8a43-c25d8b519f53",
-        "name": "Dave Hall",
-        "office": "state-house",
-        "districtCode": "062",
-        "contactUrl": null,
-        "email": "h62@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2024/legislators/legislator_david_hall_1",
         "social": {}
       }
     ],
@@ -575,6 +491,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:090": [
+      {
+        "id": "ocd-person/5c647a78-e315-4332-92c9-3ab73255dc1b",
+        "name": "David Boyd",
+        "office": "state-house",
+        "districtCode": "090",
+        "contactUrl": null,
+        "email": "h90@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:048": [
       {
         "id": "ocd-person/5b58dd7d-acb3-4554-9e4e-c1281155f4ab",
@@ -600,34 +530,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_earl_harris_1",
-        "social": {}
-      }
-    ],
-    "IN:state-house:004": [
-      {
-        "id": "ocd-person/3fbcc2a9-c620-456c-b38f-03e0f9063c3f",
-        "name": "Ed Soliday",
-        "office": "state-house",
-        "districtCode": "004",
-        "contactUrl": null,
-        "email": "h4@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2019/legislators/legislator_edmond_soliday_864/",
-        "social": {}
-      }
-    ],
-    "IN:state-house:072": [
-      {
-        "id": "ocd-person/d01b6bbc-9c5e-4479-afd6-3e7410946367",
-        "name": "Ed Clere",
-        "office": "state-house",
-        "districtCode": "072",
-        "contactUrl": null,
-        "email": "h72@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_edward_clere_984",
         "social": {}
       }
     ],
@@ -687,6 +589,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:093": [
+      {
+        "id": "ocd-person/7045cf51-26cc-402a-b1ad-f3ebf90e7f52",
+        "name": "Eva Rosberg",
+        "office": "state-house",
+        "districtCode": "093",
+        "contactUrl": null,
+        "email": "h93@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:068": [
       {
         "id": "ocd-person/552456a4-62fc-4f94-a9f9-1c5dd8ebe57a",
@@ -715,20 +631,6 @@
         "social": {}
       }
     ],
-    "IN:state-house:040": [
-      {
-        "id": "ocd-person/3ee97114-199a-4084-903f-5eaa231ca656",
-        "name": "Greg Steuerwald",
-        "office": "state-house",
-        "districtCode": "040",
-        "contactUrl": null,
-        "email": "h40@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2019/legislators/legislator_gregory_steuerwald_927/",
-        "social": {}
-      }
-    ],
     "IN:state-house:015": [
       {
         "id": "ocd-person/b71e9f3a-2c59-4e18-80e6-da0a7cc51648",
@@ -754,20 +656,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_heath_vannatter_956",
-        "social": {}
-      }
-    ],
-    "IN:state-house:024": [
-      {
-        "id": "ocd-person/0950736c-1a85-4534-91dd-3538759e75cf",
-        "name": "Hunter Smith",
-        "office": "state-house",
-        "districtCode": "024",
-        "contactUrl": null,
-        "email": "h24@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2026/legislators/legislator_hunter_smith_1",
         "social": {}
       }
     ],
@@ -810,6 +698,20 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jake_teshka_1",
+        "social": {}
+      }
+    ],
+    "IN:state-house:091": [
+      {
+        "id": "ocd-person/1d13f5a0-36f0-4c75-805e-087170ade223",
+        "name": "Jarren Hurt",
+        "office": "state-house",
+        "districtCode": "091",
+        "contactUrl": null,
+        "email": "h91@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -869,6 +771,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:088": [
+      {
+        "id": "ocd-person/890a98e9-3bb4-4c8b-a4af-b5206769acad",
+        "name": "Jo Yocum",
+        "office": "state-house",
+        "districtCode": "088",
+        "contactUrl": null,
+        "email": "h88@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:049": [
       {
         "id": "ocd-person/e2a84cfb-4ec9-4c0c-879b-27e51dbd6674",
@@ -897,31 +813,17 @@
         "social": {}
       }
     ],
-    "IN:state-house:093": [
+    "IN:state-house:058": [
       {
-        "id": "ocd-person/d88b76c4-5b6b-4f93-9347-6ae335208679",
-        "name": "Julie McGuire",
+        "id": "ocd-person/222751b7-8c30-4915-a1f5-6cc269730555",
+        "name": "John Reed",
         "office": "state-house",
-        "districtCode": "093",
+        "districtCode": "058",
         "contactUrl": null,
-        "email": "h93@iga.in.gov",
+        "email": "h58@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2024/legislators/legislator_julie_mcguire_1",
-        "social": {}
-      }
-    ],
-    "IN:state-house:019": [
-      {
-        "id": "ocd-person/df8a1659-63b2-4e11-8dce-17bce11f8162",
-        "name": "Julie Olthoff",
-        "office": "state-house",
-        "districtCode": "019",
-        "contactUrl": null,
-        "email": "h19@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_julie_olthoff_1",
+        "website": null,
         "social": {}
       }
     ],
@@ -939,17 +841,17 @@
         "social": {}
       }
     ],
-    "IN:state-house:070": [
+    "IN:state-house:045": [
       {
-        "id": "ocd-person/efa78779-f35e-49fb-8b6b-5cccd00c870a",
-        "name": "Karen Engleman",
+        "id": "ocd-person/2eaf845a-2d83-4ac3-9a3d-697648519eeb",
+        "name": "Kellie Streeter",
         "office": "state-house",
-        "districtCode": "070",
+        "districtCode": "045",
         "contactUrl": null,
-        "email": "h70@iga.in.gov",
+        "email": "h45@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2019/legislators/legislator_karen_engleman_1/",
+        "website": null,
         "social": {}
       }
     ],
@@ -967,6 +869,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:036": [
+      {
+        "id": "ocd-person/3163a495-4609-4f2d-a30e-5e4dbc790db2",
+        "name": "Kim Townsend",
+        "office": "state-house",
+        "districtCode": "036",
+        "contactUrl": null,
+        "email": "h36@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:082": [
       {
         "id": "ocd-person/a67ee82c-450c-49ed-8862-f58e34a3dfbb",
@@ -981,17 +897,31 @@
         "social": {}
       }
     ],
-    "IN:state-house:036": [
+    "IN:state-house:037": [
       {
-        "id": "ocd-person/b5d0a278-d77b-49fe-88d4-2bd473055144",
-        "name": "Kyle Pierce",
+        "id": "ocd-person/69de982f-9923-4401-983d-ef79029bb922",
+        "name": "Lauren Cole",
         "office": "state-house",
-        "districtCode": "036",
+        "districtCode": "037",
         "contactUrl": null,
-        "email": "h36@iga.in.gov",
+        "email": "h37@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2024/legislators/legislator_kyle_pierce_1",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "IN:state-house:039": [
+      {
+        "id": "ocd-person/dd282007-f46f-49db-8073-6d4b07e55bcf",
+        "name": "Lindsay Gramlich",
+        "office": "state-house",
+        "districtCode": "039",
+        "contactUrl": null,
+        "email": "h39@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1135,34 +1065,6 @@
         "social": {}
       }
     ],
-    "IN:state-house:030": [
-      {
-        "id": "ocd-person/344cb784-deed-4671-94f1-0616555296e3",
-        "name": "Mike Karickhoff",
-        "office": "state-house",
-        "districtCode": "030",
-        "contactUrl": null,
-        "email": "h30@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_michael_karickhoff_1027",
-        "social": {}
-      }
-    ],
-    "IN:state-house:058": [
-      {
-        "id": "ocd-person/7580d002-efd7-461a-80ee-06c82ab0db71",
-        "name": "Michelle Davis",
-        "office": "state-house",
-        "districtCode": "058",
-        "contactUrl": null,
-        "email": "h58@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_michelle_davis_1",
-        "social": {}
-      }
-    ],
     "IN:state-house:012": [
       {
         "id": "ocd-person/14aac431-636f-483e-ac39-bf45be53af2f",
@@ -1191,6 +1093,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:084": [
+      {
+        "id": "ocd-person/9e3fea59-d127-4322-84e3-d1a06c576143",
+        "name": "Misti Meehan",
+        "office": "state-house",
+        "districtCode": "084",
+        "contactUrl": null,
+        "email": "h84@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:089": [
       {
         "id": "ocd-person/30a1de33-efbb-41e1-bf59-bf8171089a3a",
@@ -1202,6 +1118,34 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_mitch_gore_1",
+        "social": {}
+      }
+    ],
+    "IN:state-house:019": [
+      {
+        "id": "ocd-person/c5f40002-6dfc-4cf0-bded-21aa2044c250",
+        "name": "Nick Neal",
+        "office": "state-house",
+        "districtCode": "019",
+        "contactUrl": null,
+        "email": "h19@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "IN:state-house:030": [
+      {
+        "id": "ocd-person/f77be374-685a-4a5d-9c05-bcc0ccdf78fe",
+        "name": "Paula Davis",
+        "office": "state-house",
+        "districtCode": "030",
+        "contactUrl": null,
+        "email": "h30@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1233,6 +1177,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:024": [
+      {
+        "id": "ocd-person/cd82ebb8-2c6c-4dfc-b7a6-369e183fb956",
+        "name": "Racheal Bleicher",
+        "office": "state-house",
+        "districtCode": "024",
+        "contactUrl": null,
+        "email": "h24@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:003": [
       {
         "id": "ocd-person/4c9685ab-f2a4-46e0-980a-699bb01d26cf",
@@ -1258,6 +1216,20 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2025/legislators/legislator_randy_novak_1",
+        "social": {}
+      }
+    ],
+    "IN:state-house:056": [
+      {
+        "id": "ocd-person/f8a16213-ec7f-446c-a075-a0ffd0042b70",
+        "name": "Randy Retter",
+        "office": "state-house",
+        "districtCode": "056",
+        "contactUrl": null,
+        "email": "h56@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1289,20 +1261,6 @@
         "social": {}
       }
     ],
-    "IN:state-house:091": [
-      {
-        "id": "ocd-person/3d215bfb-c08a-47f0-91d3-eb114b33c56d",
-        "name": "Bob Behning",
-        "office": "state-house",
-        "districtCode": "091",
-        "contactUrl": null,
-        "email": "h91@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2019/legislators/legislator_robert_behning_187/",
-        "social": {}
-      }
-    ],
     "IN:state-house:046": [
       {
         "id": "ocd-person/791928fe-00bb-46bf-9b57-36b7a40e0250",
@@ -1314,20 +1272,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_robert_heaton_1030",
-        "social": {}
-      }
-    ],
-    "IN:state-house:084": [
-      {
-        "id": "ocd-person/20851625-bc7c-41ed-841e-27af062bc03e",
-        "name": "Bob Morris",
-        "office": "state-house",
-        "districtCode": "084",
-        "contactUrl": null,
-        "email": "h84@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_robert_morris_1021",
         "social": {}
       }
     ],
@@ -1359,6 +1303,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:004": [
+      {
+        "id": "ocd-person/38406bdb-e1f7-46cb-9bd5-3245b05e2cef",
+        "name": "Ryan Kominakis",
+        "office": "state-house",
+        "districtCode": "004",
+        "contactUrl": null,
+        "email": "h4@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:059": [
       {
         "id": "ocd-person/d96c807a-9e72-4861-bca4-67d787cbf49f",
@@ -1373,17 +1331,31 @@
         "social": {}
       }
     ],
-    "IN:state-house:063": [
+    "IN:state-house:034": [
       {
-        "id": "ocd-person/2a0b391a-a59d-4b7f-907b-87980c2714d8",
-        "name": "Shane Lindauer",
+        "id": "ocd-person/57cbd6eb-28cf-4fe5-a2c1-7b87f69256f1",
+        "name": "Sara Gullion",
         "office": "state-house",
-        "districtCode": "063",
+        "districtCode": "034",
         "contactUrl": null,
-        "email": "h63@iga.in.gov",
+        "email": "h34@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2019/legislators/legislator_shane_lindauer_1/",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "IN:state-house:070": [
+      {
+        "id": "ocd-person/4b4ea1e0-fcfe-4b1c-b139-d6825d2a0f27",
+        "name": "Scott Fluhr",
+        "office": "state-house",
+        "districtCode": "070",
+        "contactUrl": null,
+        "email": "h70@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1401,6 +1373,20 @@
         "social": {}
       }
     ],
+    "IN:state-house:072": [
+      {
+        "id": "ocd-person/4252f106-858b-4f30-9af2-0144557f123b",
+        "name": "Shelly Henry",
+        "office": "state-house",
+        "districtCode": "072",
+        "contactUrl": null,
+        "email": "h72@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:074": [
       {
         "id": "ocd-person/df749cfb-56e8-482f-bf4b-183a1fb52594",
@@ -1415,17 +1401,17 @@
         "social": {}
       }
     ],
-    "IN:state-house:034": [
+    "IN:state-house:025": [
       {
-        "id": "ocd-person/98feacbe-3be5-407e-a437-66d65a836a5e",
-        "name": "Sue Errington",
+        "id": "ocd-person/6b46da31-9677-408e-87e2-88b17859ed84",
+        "name": "Tiffany Stoner",
         "office": "state-house",
-        "districtCode": "034",
+        "districtCode": "025",
         "contactUrl": null,
-        "email": "h34@iga.in.gov",
+        "email": "h25@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2019/legislators/legislator_sue_errington_866/",
+        "website": null,
         "social": {}
       }
     ],
@@ -1468,20 +1454,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_timothy_wesco_1025",
-        "social": {}
-      }
-    ],
-    "IN:state-house:037": [
-      {
-        "id": "ocd-person/d2667b82-c381-495d-b533-c70a9ae92ec0",
-        "name": "Todd Huston",
-        "office": "state-house",
-        "districtCode": "037",
-        "contactUrl": null,
-        "email": "h37@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_todd_huston_1114",
         "social": {}
       }
     ],
@@ -1583,6 +1555,34 @@
         "social": {}
       }
     ],
+    "IN:state-house:057": [
+      {
+        "id": "ocd-person/d96836d4-7d25-4d07-a627-69605147efbb",
+        "name": "Wes Bennett",
+        "office": "state-house",
+        "districtCode": "057",
+        "contactUrl": null,
+        "email": "h58@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "IN:state-house:040": [
+      {
+        "id": "ocd-person/1fed6bef-744b-468f-8a1b-95d7bc47c8be",
+        "name": "Will Colteryahn",
+        "office": "state-house",
+        "districtCode": "040",
+        "contactUrl": null,
+        "email": "h40@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-house:066": [
       {
         "id": "ocd-person/a74de022-873d-4a31-986c-66e81356a6f2",
@@ -1613,8 +1613,8 @@
     ],
     "IN:state-senate:046": [
       {
-        "id": "ocd-person/f22b3c5a-950d-4e0c-83c8-bf9a7c005c73",
-        "name": "Andrea Hunley",
+        "id": "ocd-person/f9f2e632-23b5-4bac-9c47-4ae77d0489a2",
+        "name": "Allissa Impink",
         "office": "state-senate",
         "districtCode": "046",
         "contactUrl": null,
@@ -1636,6 +1636,20 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_blake_doriot_1",
+        "social": {}
+      }
+    ],
+    "IN:state-senate:019": [
+      {
+        "id": "ocd-person/2f934618-2a6c-4360-8704-82bd9ce91bda",
+        "name": "Blake Fiechter",
+        "office": "state-senate",
+        "districtCode": "019",
+        "contactUrl": null,
+        "email": "s19@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1681,6 +1695,20 @@
         "social": {}
       }
     ],
+    "IN:state-senate:017": [
+      {
+        "id": "ocd-person/afc48b83-3fee-4788-b7bf-8adbb1ffdc9f",
+        "name": "Chris Parker",
+        "office": "state-senate",
+        "districtCode": "017",
+        "contactUrl": null,
+        "email": "s17@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
     "IN:state-senate:036": [
       {
         "id": "ocd-person/f15e7d77-05df-4875-88a3-0a1aa40822ec",
@@ -1689,20 +1717,6 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "s36@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {}
-      }
-    ],
-    "IN:state-senate:001": [
-      {
-        "id": "ocd-person/bb961150-43c0-4535-bc67-a63127c90047",
-        "name": "Dan Dernulc",
-        "office": "state-senate",
-        "districtCode": "001",
-        "contactUrl": null,
-        "email": "s1@iga.in.gov",
         "phone": null,
         "address": null,
         "website": null,
@@ -1751,20 +1765,6 @@
         "social": {}
       }
     ],
-    "IN:state-senate:039": [
-      {
-        "id": "ocd-person/2d517236-2a88-435f-bc1f-ce09de86c6f9",
-        "name": "Eric Bassler",
-        "office": "state-senate",
-        "districtCode": "039",
-        "contactUrl": null,
-        "email": "s39@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_eric_bassler_1",
-        "social": {}
-      }
-    ],
     "IN:state-senate:044": [
       {
         "id": "ocd-person/a7974310-0d01-4bc1-9c14-29561ec68a60",
@@ -1794,6 +1794,20 @@
           "x": "SenFadyQaddoura",
           "facebook": "SenFadyQaddoura"
         }
+      }
+    ],
+    "IN:state-senate:011": [
+      {
+        "id": "ocd-person/23ad1d51-4fc2-4a58-b681-e07e95f2a72d",
+        "name": "Gabrianna Gratzol",
+        "office": "state-senate",
+        "districtCode": "011",
+        "contactUrl": null,
+        "email": "s11@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
       }
     ],
     "IN:state-senate:047": [
@@ -1841,51 +1855,6 @@
         }
       }
     ],
-    "IN:state-senate:041": [
-      {
-        "id": "ocd-person/0bee6f8c-db8b-4e92-8bd4-799c71c55c2c",
-        "name": "Greg Walker",
-        "office": "state-senate",
-        "districtCode": "041",
-        "contactUrl": null,
-        "email": "s41@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_greg_walker_867",
-        "social": {}
-      }
-    ],
-    "IN:state-senate:029": [
-      {
-        "id": "ocd-person/85b8c0cf-3df4-45a1-8c38-d220b7122226",
-        "name": "J.D. Ford",
-        "office": "state-senate",
-        "districtCode": "029",
-        "contactUrl": null,
-        "email": "s29@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jd_ford_1",
-        "social": {
-          "x": "fordsenator",
-          "facebook": "senatorjdford"
-        }
-      }
-    ],
-    "IN:state-senate:021": [
-      {
-        "id": "ocd-person/8c8f7869-329e-4063-ab55-30e4eca00529",
-        "name": "Jim Buck",
-        "office": "state-senate",
-        "districtCode": "021",
-        "contactUrl": null,
-        "email": "s21@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_james_buck_124",
-        "social": {}
-      }
-    ],
     "IN:state-senate:049": [
       {
         "id": "ocd-person/c2c98fe8-fef2-4d38-93f6-9eff4d591bed",
@@ -1897,6 +1866,20 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_james_tomes_1041",
+        "social": {}
+      }
+    ],
+    "IN:state-senate:006": [
+      {
+        "id": "ocd-person/21f85c66-bb37-47ff-aed5-9a72b314fd79",
+        "name": "Jay Starkey",
+        "office": "state-senate",
+        "districtCode": "006",
+        "contactUrl": null,
+        "email": "s6@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1914,6 +1897,20 @@
         "social": {}
       }
     ],
+    "IN:state-senate:039": [
+      {
+        "id": "ocd-person/613fe860-b0c3-4d2e-8af8-47a76ed5ebe9",
+        "name": "Jeff Ellington",
+        "office": "state-senate",
+        "districtCode": "039",
+        "contactUrl": null,
+        "email": "s39@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jeff_ellington_1",
+        "social": {}
+      }
+    ],
     "IN:state-senate:027": [
       {
         "id": "ocd-person/4267823b-aec1-452a-a040-25b337f04c54",
@@ -1925,6 +1922,20 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jeff_raatz_1",
+        "social": {}
+      }
+    ],
+    "IN:state-senate:015": [
+      {
+        "id": "ocd-person/99b3269a-d1bc-4271-90d8-b084254e5357",
+        "name": "Julie McGill",
+        "office": "state-senate",
+        "districtCode": "015",
+        "contactUrl": null,
+        "email": "s15@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1944,15 +1955,29 @@
     ],
     "IN:state-senate:031": [
       {
-        "id": "ocd-person/da010a7d-0344-48cb-b9ba-2eca71007cc6",
-        "name": "Kyle Walker",
+        "id": "ocd-person/f5e05025-0340-451c-bc6b-6c6f6bdc15da",
+        "name": "Kerry Forestal",
         "office": "state-senate",
         "districtCode": "031",
         "contactUrl": null,
         "email": "s31@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_kyle_walker_1",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "IN:state-senate:029": [
+      {
+        "id": "ocd-person/7a3e3dea-82ad-4ac6-830b-b3d753fe7580",
+        "name": "Kristina Moorhead",
+        "office": "state-senate",
+        "districtCode": "029",
+        "contactUrl": null,
+        "email": "s29@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1967,34 +1992,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_la_keisha_jackson_1",
-        "social": {}
-      }
-    ],
-    "IN:state-senate:011": [
-      {
-        "id": "ocd-person/b5f001ff-6e60-49b9-b074-bb83139410b4",
-        "name": "Linda Rogers",
-        "office": "state-senate",
-        "districtCode": "011",
-        "contactUrl": null,
-        "email": "s11@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_linda_rogers_1",
-        "social": {}
-      }
-    ],
-    "IN:state-senate:015": [
-      {
-        "id": "ocd-person/d9013459-1dea-46ee-bdd5-5b2874b76e0a",
-        "name": "Liz Brown",
-        "office": "state-senate",
-        "districtCode": "015",
-        "contactUrl": null,
-        "email": "s15@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_liz_brown_1",
         "social": {}
       }
     ],
@@ -2057,6 +2054,20 @@
         "social": {}
       }
     ],
+    "IN:state-senate:041": [
+      {
+        "id": "ocd-person/7580d002-efd7-461a-80ee-06c82ab0db71",
+        "name": "Michelle Davis",
+        "office": "state-senate",
+        "districtCode": "041",
+        "contactUrl": null,
+        "email": "s41@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_michelle_davis_1",
+        "social": {}
+      }
+    ],
     "IN:state-senate:008": [
       {
         "id": "ocd-person/9569c3da-b86b-4b33-a9ad-8d6174323569",
@@ -2085,17 +2096,17 @@
         "social": {}
       }
     ],
-    "IN:state-senate:017": [
+    "IN:state-senate:022": [
       {
-        "id": "ocd-person/b5f773c4-4e25-4fac-b905-5aca0023100d",
-        "name": "Nick McKinley",
+        "id": "ocd-person/6477dc52-711d-4e7a-ac05-ac8d7f0d967e",
+        "name": "Natasha Baker",
         "office": "state-senate",
-        "districtCode": "017",
+        "districtCode": "022",
         "contactUrl": null,
-        "email": "s17@iga.in.gov",
+        "email": "s22@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2026/legislators/legislator_nick_mckinley_1",
+        "website": null,
         "social": {}
       }
     ],
@@ -2110,20 +2121,6 @@
         "phone": null,
         "address": null,
         "website": null,
-        "social": {}
-      }
-    ],
-    "IN:state-senate:006": [
-      {
-        "id": "ocd-person/0b243d61-c607-4711-bc54-aecc21281540",
-        "name": "Rick Niemeyer",
-        "office": "state-senate",
-        "districtCode": "006",
-        "contactUrl": null,
-        "email": "s6@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_rick_niemeyer_1109",
         "social": {}
       }
     ],
@@ -2155,20 +2152,6 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_rodric_bray_1106",
-        "social": {}
-      }
-    ],
-    "IN:state-senate:022": [
-      {
-        "id": "ocd-person/91572a47-dcdf-4be5-8fec-99630da33a39",
-        "name": "Ron Alting",
-        "office": "state-senate",
-        "districtCode": "022",
-        "contactUrl": null,
-        "email": "s22@iga.in.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_ron_alting_538",
         "social": {}
       }
     ],
@@ -2211,6 +2194,20 @@
         "phone": null,
         "address": null,
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_scott_baldwin_1",
+        "social": {}
+      }
+    ],
+    "IN:state-senate:001": [
+      {
+        "id": "ocd-person/f0f31bfa-d6f1-47fe-889e-8205b6ff0563",
+        "name": "Scott Houldieson",
+        "office": "state-senate",
+        "districtCode": "001",
+        "contactUrl": null,
+        "email": "s1@iga.in.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -2273,17 +2270,17 @@
         "social": {}
       }
     ],
-    "IN:state-senate:019": [
+    "IN:state-senate:021": [
       {
-        "id": "ocd-person/aa948d0d-f7d1-4a11-a58b-986b0d61ebf7",
-        "name": "Travis Holdman",
+        "id": "ocd-person/fdfd9666-4550-4b88-ad37-529faf02f36f",
+        "name": "Tracey Powell",
         "office": "state-senate",
-        "districtCode": "019",
+        "districtCode": "021",
         "contactUrl": null,
-        "email": "s19@iga.in.gov",
+        "email": "s21@iga.in.gov",
         "phone": null,
         "address": null,
-        "website": "https://iga.in.gov/legislative/2021/legislators/legislator_travis_holdman_955",
+        "website": null,
         "social": {}
       }
     ],

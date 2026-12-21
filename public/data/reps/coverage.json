@@ -31,31 +31,24 @@
   },
   "AR": {
     "state-house": {
-      "matched": 99,
-      "unmatched": [
-        "008"
-      ]
+      "matched": 100,
+      "unmatched": []
     },
     "state-senate": {
-      "matched": 33,
+      "matched": 34,
       "unmatched": [
-        "001",
         "018"
       ]
     }
   },
   "CA": {
     "state-house": {
-      "matched": 79,
-      "unmatched": [
-        "003"
-      ]
+      "matched": 80,
+      "unmatched": []
     },
     "state-senate": {
-      "matched": 39,
-      "unmatched": [
-        "010"
-      ]
+      "matched": 40,
+      "unmatched": []
     }
   },
   "CO": {
@@ -95,13 +88,8 @@
       ]
     },
     "state-house": {
-      "matched": 116,
-      "unmatched": [
-        "055",
-        "078",
-        "113",
-        "116"
-      ]
+      "matched": 120,
+      "unmatched": []
     },
     "state-senate": {
       "matched": 39,
@@ -116,8 +104,10 @@
       "unmatched": []
     },
     "state-senate": {
-      "matched": 56,
-      "unmatched": []
+      "matched": 55,
+      "unmatched": [
+        "012"
+      ]
     }
   },
   "HI": {
@@ -199,7 +189,7 @@
       "matched": 103,
       "unmatched": [
         "077",
-        "092"
+        "103"
       ]
     },
     "state-senate": {
@@ -225,8 +215,10 @@
       "unmatched": []
     },
     "state-senate": {
-      "matched": 47,
-      "unmatched": []
+      "matched": 46,
+      "unmatched": [
+        "017"
+      ]
     }
   },
   "MA": {

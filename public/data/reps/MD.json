@@ -1,9 +1,9 @@
 {
   "state": "MD",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "md.csv": "c7dda6ed8becb43aab0b5d5c6c8bbda6df7bb1d44222cb8807658f6a4340dbac"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "md.csv": "1a47162efb5b6fb868febac1fb6fc2e3f4477ff273946c07eb9d03aa89c0b7e4"
   },
   "byKey": {
     "MD:us-house:01": [
@@ -63,11 +63,11 @@
         "name": "Angela D. Alsobrooks",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": "https://alsobrooks.senate.gov/",
+        "contactUrl": "https://www.alsobrooks.senate.gov/contact/",
         "email": null,
         "phone": "202-224-4524",
         "address": "374 Russell Senate Office Building Washington DC 20510",
-        "website": "https://www.alsobrooks.senate.gov",
+        "website": "https://alsobrooks.senate.gov",
         "social": {
           "facebook": "SenatorAlsobrooks",
           "instagram": "sen_alsobrooks"
@@ -1268,7 +1268,7 @@
     "MD:state-house:33C": [
       {
         "id": "ocd-person/396e14a6-1903-4a12-ad7b-aefae5263b0c",
-        "name": "Heather Bagnall Tudball",
+        "name": "Heather Bagnall",
         "office": "state-house",
         "districtCode": "33C",
         "contactUrl": null,
@@ -2152,20 +2152,6 @@
         "phone": null,
         "address": null,
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jackson02",
-        "social": {}
-      }
-    ],
-    "MD:state-senate:017": [
-      {
-        "id": "ocd-person/3b21ad36-c0bc-4341-9f55-c4529affc7f5",
-        "name": "Cheryl Kagan",
-        "office": "state-senate",
-        "districtCode": "017",
-        "contactUrl": null,
-        "email": "cheryl.kagan@senate.maryland.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kagan01",
         "social": {}
       }
     ],

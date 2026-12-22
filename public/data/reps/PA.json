@@ -1,9 +1,9 @@
 {
   "state": "PA",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "pa.csv": "3b32cc3feeed3451ed985c88acb086059ef376a018e5e946dd83a4962b67808e"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "pa.csv": "49f9d3cefacaaedf1d38d9ab3153a6b47ea319bd0692594ab16d3a13e91e6696"
   },
   "byKey": {
     "PA:us-house:16": [
@@ -19,7 +19,7 @@
         "website": "https://kelly.house.gov",
         "social": {
           "x": "MikeKellyPA",
-          "facebook": "191056827594903"
+          "facebook": "mikekellypa"
         }
       }
     ],
@@ -107,7 +107,7 @@
         "website": "https://fitzpatrick.house.gov",
         "social": {
           "x": "RepBrianFitz",
-          "facebook": "repbrianfitzpatrick",
+          "facebook": "repbrianfitz",
           "instagram": "repbrianfitz"
         }
       }
@@ -255,11 +255,11 @@
         "name": "David McCormick",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": "https://mccormick.senate.gov/",
+        "contactUrl": "https://www.mccormick.senate.gov/contact/",
         "email": null,
         "phone": "202-224-6324",
         "address": "702 Hart Senate Office Building Washington DC 20510",
-        "website": "https://www.mccormick.senate.gov",
+        "website": "https://mccormick.senate.gov",
         "social": {
           "facebook": "SenMcCormickPA",
           "instagram": "senmccormickpa"
@@ -427,20 +427,6 @@
         }
       }
     ],
-    "PA:state-house:022": [
-      {
-        "id": "ocd-person/19dca465-48d8-4b4a-84e2-79ef9797c986",
-        "name": "Ana Tiburcio",
-        "office": "state-house",
-        "districtCode": "022",
-        "contactUrl": null,
-        "email": "reptiburcio@pahouse.net",
-        "phone": null,
-        "address": null,
-        "website": "https://www.pahouse.com/Tiburcio/",
-        "social": {}
-      }
-    ],
     "PA:state-house:201": [
       {
         "id": "ocd-person/628312bf-7920-44b7-b226-90c92f92a123",
@@ -483,20 +469,6 @@
         "social": {
           "facebook": "RepKuzma"
         }
-      }
-    ],
-    "PA:state-house:045": [
-      {
-        "id": "ocd-person/999d1ffd-b893-4aac-9fbb-ae43b3039038",
-        "name": "Anita Kulik",
-        "office": "state-house",
-        "districtCode": "045",
-        "contactUrl": null,
-        "email": "akulik@pahouse.net",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1744",
-        "social": {}
       }
     ],
     "PA:state-house:138": [
@@ -566,6 +538,20 @@
         }
       }
     ],
+    "PA:state-house:050": [
+      {
+        "id": "ocd-person/4e3f8814-ae6e-4d67-9a0f-8b2c9c5a7d74",
+        "name": "Ben Humble",
+        "office": "state-house",
+        "districtCode": "050",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2068/rep-humble",
+        "social": {}
+      }
+    ],
     "PA:state-house:182": [
       {
         "id": "ocd-person/1f2c3093-8ce7-41f7-8df0-6cd14ddd354b",
@@ -600,6 +586,20 @@
         }
       }
     ],
+    "PA:state-house:041": [
+      {
+        "id": "ocd-person/f268d5f4-8364-452f-a179-b951115d197f",
+        "name": "Brad Chambers",
+        "office": "state-house",
+        "districtCode": "041",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2084/rep-chambers",
+        "social": {}
+      }
+    ],
     "PA:state-house:006": [
       {
         "id": "ocd-person/979ea568-4c43-41bd-ba1e-4c2da172bb82",
@@ -614,20 +614,6 @@
         "social": {
           "x": "RepRoae"
         }
-      }
-    ],
-    "PA:state-house:012": [
-      {
-        "id": "ocd-person/f619eb4d-d296-46b9-af60-12f33d90e6e0",
-        "name": "Brandon Dukes",
-        "office": "state-house",
-        "districtCode": "012",
-        "contactUrl": null,
-        "email": "repdukes@pahouse.net",
-        "phone": null,
-        "address": null,
-        "website": "https://www.pahouse.com/dukes/",
-        "social": {}
       }
     ],
     "PA:state-house:025": [
@@ -659,22 +645,6 @@
         "address": null,
         "website": "https://www.palegis.us/house/members/bio/2033/rep-pugh",
         "social": {}
-      }
-    ],
-    "PA:state-house:041": [
-      {
-        "id": "ocd-person/1a6e36d3-ff44-4e21-bb9d-397a56482b34",
-        "name": "Brett Miller",
-        "office": "state-house",
-        "districtCode": "041",
-        "contactUrl": null,
-        "email": "bmiller@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1699",
-        "social": {
-          "facebook": "RepMiller"
-        }
       }
     ],
     "PA:state-house:144": [
@@ -741,37 +711,32 @@
         }
       }
     ],
-    "PA:state-house:100": [
+    "PA:state-house:045": [
       {
-        "id": "ocd-person/fd5d0580-766c-482c-a12f-e4689e0bcf30",
-        "name": "Bryan Cutler",
+        "id": "ocd-person/374bdb16-088a-4e9c-91f9-0ddfc0230452",
+        "name": "Brittany Bloam",
         "office": "state-house",
-        "districtCode": "100",
+        "districtCode": "045",
         "contactUrl": null,
-        "email": "bcutler@pahousegop.com",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1105",
-        "social": {
-          "x": "repbryancutler",
-          "facebook": "RepBryanCutler"
-        }
+        "website": "https://www.palegis.us/house/members/bio/2081/rep-bloam",
+        "social": {}
       }
     ],
-    "PA:state-house:050": [
+    "PA:state-house:018": [
       {
-        "id": "ocd-person/9b9857aa-5fad-4678-a4f9-7e40bc642f64",
-        "name": "Bud Cook",
+        "id": "ocd-person/3b8a6b7f-2d33-45d0-87f8-7acf019874e3",
+        "name": "Bryan Allen",
         "office": "state-house",
-        "districtCode": "050",
+        "districtCode": "018",
         "contactUrl": null,
-        "email": "bcook@pahousegop.com",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1745",
-        "social": {
-          "facebook": "repbudcook"
-        }
+        "website": "https://www.palegis.us/house/members/bio/2080/rep-allen",
+        "social": {}
       }
     ],
     "PA:state-house:069": [
@@ -836,6 +801,20 @@
         "social": {}
       }
     ],
+    "PA:state-house:022": [
+      {
+        "id": "ocd-person/085a683a-2eab-4793-b6e5-59e91c07c6a3",
+        "name": "Ce-Ce Gerlach",
+        "office": "state-house",
+        "districtCode": "022",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2075/rep-gerlach",
+        "social": {}
+      }
+    ],
     "PA:state-house:090": [
       {
         "id": "ocd-person/851902e6-5649-4c0c-948a-57fb9c1dd40d",
@@ -864,6 +843,20 @@
         "social": {
           "facebook": "RepGrimmKrupa"
         }
+      }
+    ],
+    "PA:state-house:200": [
+      {
+        "id": "ocd-person/94a4425a-6e88-46f8-a736-b25260cb5a92",
+        "name": "Chris Johnson",
+        "office": "state-house",
+        "districtCode": "200",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2088/rep-johnson",
+        "social": {}
       }
     ],
     "PA:state-house:156": [
@@ -900,20 +893,6 @@
         }
       }
     ],
-    "PA:state-house:200": [
-      {
-        "id": "ocd-person/e6a8e555-0d65-4a1f-9673-56ad1e3c7855",
-        "name": "Chris Rabb",
-        "office": "state-house",
-        "districtCode": "200",
-        "contactUrl": null,
-        "email": "reprabb@pahouse.net",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1760",
-        "social": {}
-      }
-    ],
     "PA:state-house:068": [
       {
         "id": "ocd-person/626de4be-b2f3-4a37-bbbc-ede598381d6b",
@@ -941,22 +920,6 @@
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1707",
         "social": {
           "facebook": "PA-State-Rep-Craig-Staats"
-        }
-      }
-    ],
-    "PA:state-house:160": [
-      {
-        "id": "ocd-person/e17c51da-556e-4afe-aad4-137ee3a0881e",
-        "name": "Craig Williams",
-        "office": "state-house",
-        "districtCode": "160",
-        "contactUrl": null,
-        "email": "craig.williams@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1916",
-        "social": {
-          "facebook": "PA-State-Rep-Craig-Williams-100998925196205"
         }
       }
     ],
@@ -1153,6 +1116,20 @@
         }
       }
     ],
+    "PA:state-house:100": [
+      {
+        "id": "ocd-person/01d50576-8ff0-4a80-9fdd-ab5adf46a6af",
+        "name": "Dave Nissley",
+        "office": "state-house",
+        "districtCode": "100",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2070/rep-nissley",
+        "social": {}
+      }
+    ],
     "PA:state-house:099": [
       {
         "id": "ocd-person/2fbada46-9c48-4be5-a49f-e1ca0af132ed",
@@ -1169,22 +1146,6 @@
         }
       }
     ],
-    "PA:state-house:130": [
-      {
-        "id": "ocd-person/fb4a0115-dd63-4e25-8d36-0ea6afc55faf",
-        "name": "David Maloney",
-        "office": "state-house",
-        "districtCode": "130",
-        "contactUrl": null,
-        "email": "dmaloney@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1226",
-        "social": {
-          "facebook": "RepMaloney"
-        }
-      }
-    ],
     "PA:state-house:085": [
       {
         "id": "ocd-person/c88ccd9a-3378-4284-9dc6-767a4826526e",
@@ -1197,22 +1158,6 @@
         "address": null,
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1871",
         "social": {}
-      }
-    ],
-    "PA:state-house:147": [
-      {
-        "id": "ocd-person/5913495d-53f8-4c39-8507-650cfe51c08b",
-        "name": "Donna Scheuren",
-        "office": "state-house",
-        "districtCode": "147",
-        "contactUrl": null,
-        "email": "dscheuren@pahousegop.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1973",
-        "social": {
-          "facebook": "RepScheuren"
-        }
       }
     ],
     "PA:state-house:122": [
@@ -1248,23 +1193,6 @@
         }
       }
     ],
-    "PA:state-house:121": [
-      {
-        "id": "ocd-person/c1cb6f95-37c8-4e25-802e-80387e70ad74",
-        "name": "Eddie Pashinski",
-        "office": "state-house",
-        "districtCode": "121",
-        "contactUrl": null,
-        "email": "reppashinski@pahouse.net",
-        "phone": null,
-        "address": null,
-        "website": "https://pahouse.com/Pashinski",
-        "social": {
-          "x": "RepPashinski",
-          "facebook": "Rep-Eddie-Day-Pashinski"
-        }
-      }
-    ],
     "PA:state-house:184": [
       {
         "id": "ocd-person/90d95881-f6ae-4b29-af31-31a8821b8a7c",
@@ -1280,6 +1208,20 @@
           "x": "RepFiedler",
           "facebook": "RepFiedler"
         }
+      }
+    ],
+    "PA:state-house:160": [
+      {
+        "id": "ocd-person/977cb39a-d068-4a70-8185-87050fffb597",
+        "name": "Elizabeth Moro",
+        "office": "state-house",
+        "districtCode": "160",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2083/rep-moro",
+        "social": {}
       }
     ],
     "PA:state-house:020": [
@@ -1377,22 +1319,6 @@
         }
       }
     ],
-    "PA:state-house:187": [
-      {
-        "id": "ocd-person/3088ff8e-d2d9-46b9-8ea3-bd35af9438c2",
-        "name": "Gary Day",
-        "office": "state-house",
-        "districtCode": "187",
-        "contactUrl": null,
-        "email": "gday@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1190",
-        "social": {
-          "facebook": "RepGaryDay"
-        }
-      }
-    ],
     "PA:state-house:196": [
       {
         "id": "ocd-person/3beadda2-daa5-4006-a2eb-32f9d9abdc71",
@@ -1438,21 +1364,18 @@
         }
       }
     ],
-    "PA:state-house:166": [
+    "PA:state-house:044": [
       {
-        "id": "ocd-person/7a1f510f-12e0-4018-b6da-556b404399be",
-        "name": "Greg Vitali",
+        "id": "ocd-person/4a48a6a7-2bec-4403-8c76-604b539021e5",
+        "name": "Hadley Haas",
         "office": "state-house",
-        "districtCode": "166",
+        "districtCode": "044",
         "contactUrl": null,
-        "email": "repvitali@pahouse.net",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=210",
-        "social": {
-          "x": "GregVitali",
-          "facebook": "RepVitali"
-        }
+        "website": "https://www.palegis.us/house/members/bio/2089/rep-haas",
+        "social": {}
       }
     ],
     "PA:state-house:163": [
@@ -1669,6 +1592,20 @@
         "social": {}
       }
     ],
+    "PA:state-house:137": [
+      {
+        "id": "ocd-person/0a07af41-7b3a-4a1b-ad9a-9a2fd42d8e1b",
+        "name": "Jeff Warren",
+        "office": "state-house",
+        "districtCode": "137",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2086/rep-j-warren",
+        "social": {}
+      }
+    ],
     "PA:state-house:042": [
       {
         "id": "ocd-person/65b852b7-0c73-487d-aaf4-2b6648fa6383",
@@ -1743,6 +1680,20 @@
           "x": "RepBenham",
           "facebook": "RepBenham"
         }
+      }
+    ],
+    "PA:state-house:121": [
+      {
+        "id": "ocd-person/d9bb5305-10fa-427a-92ba-2ceeb2f1d7dc",
+        "name": "Jessica McClay",
+        "office": "state-house",
+        "districtCode": "121",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2077/rep-mcclay",
+        "social": {}
       }
     ],
     "PA:state-house:055": [
@@ -1856,22 +1807,6 @@
         }
       }
     ],
-    "PA:state-house:137": [
-      {
-        "id": "ocd-person/0e873ea0-c8a2-4fbb-a408-de0c5bd36de9",
-        "name": "Joe Emrick",
-        "office": "state-house",
-        "districtCode": "137",
-        "contactUrl": null,
-        "email": "jemrick@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1207",
-        "social": {
-          "facebook": "RepEmrick"
-        }
-      }
-    ],
     "PA:state-house:084": [
       {
         "id": "ocd-person/acc00fca-50e5-46f7-8676-d502ecfc94ac",
@@ -1885,22 +1820,6 @@
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1904",
         "social": {
           "facebook": "PA-State-Rep-Joe-Hamm-106088111338800"
-        }
-      }
-    ],
-    "PA:state-house:142": [
-      {
-        "id": "ocd-person/b1beaa5c-93d2-479e-9408-47c7687cd212",
-        "name": "Joe Hogan",
-        "office": "state-house",
-        "districtCode": "142",
-        "contactUrl": null,
-        "email": "jhogan@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1971",
-        "social": {
-          "facebook": "RepHogan"
         }
       }
     ],
@@ -1965,22 +1884,6 @@
         "social": {
           "x": "RepJohanny",
           "facebook": "RepJohanny"
-        }
-      }
-    ],
-    "PA:state-house:013": [
-      {
-        "id": "ocd-person/8c1966e4-80f4-4a98-bf55-b1de0b9705b3",
-        "name": "John Lawrence",
-        "office": "state-house",
-        "districtCode": "013",
-        "contactUrl": null,
-        "email": "jlawrenc@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1215",
-        "social": {
-          "facebook": "RepLawrence"
         }
       }
     ],
@@ -2127,6 +2030,20 @@
         }
       }
     ],
+    "PA:state-house:166": [
+      {
+        "id": "ocd-person/0320f786-ac49-4c38-9b4d-5f2566d9c05f",
+        "name": "Judy Trombetta",
+        "office": "state-house",
+        "districtCode": "166",
+        "contactUrl": null,
+        "email": "reptrombetta@pahouse.net",
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2085/rep-trombetta",
+        "social": {}
+      }
+    ],
     "PA:state-house:105": [
       {
         "id": "ocd-person/98b96b05-81eb-4871-a81b-2e03c0b92267",
@@ -2160,22 +2077,6 @@
         }
       }
     ],
-    "PA:state-house:018": [
-      {
-        "id": "ocd-person/26925ace-f614-409d-80a2-9b6a42e7ddb5",
-        "name": "K.C. Tomlinson",
-        "office": "state-house",
-        "districtCode": "018",
-        "contactUrl": null,
-        "email": "ktomlinson@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1876",
-        "social": {
-          "facebook": "RepTomlinson"
-        }
-      }
-    ],
     "PA:state-house:065": [
       {
         "id": "ocd-person/36348b5e-47fe-404a-b6c3-99359115846c",
@@ -2187,20 +2088,6 @@
         "phone": null,
         "address": null,
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1028",
-        "social": {}
-      }
-    ],
-    "PA:state-house:195": [
-      {
-        "id": "ocd-person/99c32bc9-33c2-4394-94e6-2f9d0ff43133",
-        "name": "Keith Harris",
-        "office": "state-house",
-        "districtCode": "195",
-        "contactUrl": null,
-        "email": "kharris@pahouse.net",
-        "phone": null,
-        "address": null,
-        "website": "https://www.pahouse.com/KHarris/",
         "social": {}
       }
     ],
@@ -2234,6 +2121,20 @@
         "social": {
           "facebook": "RepBenninghoff"
         }
+      }
+    ],
+    "PA:state-house:142": [
+      {
+        "id": "ocd-person/df6fc854-79f6-4507-ad86-a6f9d655f90d",
+        "name": "Kristin Egan",
+        "office": "state-house",
+        "districtCode": "142",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2090/rep-egan",
+        "social": {}
       }
     ],
     "PA:state-house:178": [
@@ -2399,6 +2300,20 @@
         }
       }
     ],
+    "PA:state-house:013": [
+      {
+        "id": "ocd-person/0120322d-c73e-43a8-beda-9bc0439ecb08",
+        "name": "Madelyn Alvarino",
+        "office": "state-house",
+        "districtCode": "013",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2087/rep-alvarino",
+        "social": {}
+      }
+    ],
     "PA:state-house:181": [
       {
         "id": "ocd-person/96711736-a47d-4bd6-bcc3-92297ec01516",
@@ -2480,6 +2395,20 @@
         }
       }
     ],
+    "PA:state-house:147": [
+      {
+        "id": "ocd-person/26d1c817-642d-4491-804d-eb3dde34104c",
+        "name": "Margaret Burke",
+        "office": "state-house",
+        "districtCode": "147",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2082/rep-burke",
+        "social": {}
+      }
+    ],
     "PA:state-house:128": [
       {
         "id": "ocd-person/cd92c819-d5aa-4df3-ba96-2315dbdf4555",
@@ -2544,23 +2473,6 @@
         }
       }
     ],
-    "PA:state-house:148": [
-      {
-        "id": "ocd-person/2b9c199b-dd4e-477a-a5d0-849180c956a0",
-        "name": "Mary Jo Daley",
-        "office": "state-house",
-        "districtCode": "148",
-        "contactUrl": null,
-        "email": "repmaryjodaley@pahouse.net",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1622",
-        "social": {
-          "x": "RepMJDaley",
-          "facebook": "RepMJDaley"
-        }
-      }
-    ],
     "PA:state-house:175": [
       {
         "id": "ocd-person/ac9d319c-4df3-489a-890e-f7daba8c4bda",
@@ -2612,6 +2524,34 @@
         }
       }
     ],
+    "PA:state-house:148": [
+      {
+        "id": "ocd-person/c7850785-1f1b-489e-b38a-95e5a026030a",
+        "name": "Megan Griffin-Shelley",
+        "office": "state-house",
+        "districtCode": "148",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2072/rep-griffin-shelley",
+        "social": {}
+      }
+    ],
+    "PA:state-house:130": [
+      {
+        "id": "ocd-person/7da79e00-1a0d-4ea4-aadc-bff4a72ec0f6",
+        "name": "Melissa Brewer",
+        "office": "state-house",
+        "districtCode": "130",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2069/rep-brewer",
+        "social": {}
+      }
+    ],
     "PA:state-house:151": [
       {
         "id": "ocd-person/610a353c-8973-48ea-a4d4-dac21efc3422",
@@ -2644,6 +2584,20 @@
           "x": "RepShusterman",
           "facebook": "RepShusterman"
         }
+      }
+    ],
+    "PA:state-house:131": [
+      {
+        "id": "ocd-person/63af6c8c-2104-4a0b-b27d-f659cf69d968",
+        "name": "Meriam Sabih",
+        "office": "state-house",
+        "districtCode": "131",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2091/rep-sabih",
+        "social": {}
       }
     ],
     "PA:state-house:108": [
@@ -2708,22 +2662,6 @@
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1842",
         "social": {
           "facebook": "RepMikeJonesPA"
-        }
-      }
-    ],
-    "PA:state-house:131": [
-      {
-        "id": "ocd-person/b4559406-2139-4c7c-9ce9-7a2a604a8a95",
-        "name": "Milou Mackenzie",
-        "office": "state-house",
-        "districtCode": "131",
-        "contactUrl": null,
-        "email": "mmackenzie@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1909",
-        "social": {
-          "facebook": "PA-State-Rep-Milou-Mackenzie-100834955213333"
         }
       }
     ],
@@ -2821,6 +2759,20 @@
         "phone": null,
         "address": null,
         "website": "https://www.pahouse.com/davidson/",
+        "social": {}
+      }
+    ],
+    "PA:state-house:098": [
+      {
+        "id": "ocd-person/af38be09-4e61-4853-8502-e359404e6f31",
+        "name": "Nicky Woods",
+        "office": "state-house",
+        "districtCode": "098",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2078/rep-woods",
         "social": {}
       }
     ],
@@ -2983,6 +2935,20 @@
         "social": {
           "facebook": "RepLeeJames"
         }
+      }
+    ],
+    "PA:state-house:187": [
+      {
+        "id": "ocd-person/f5e62c86-58b8-40f2-a89d-5ba1cc4cea4b",
+        "name": "Rachel Cuevas",
+        "office": "state-house",
+        "districtCode": "187",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.pahouse.com/Cuevas/",
+        "social": {}
       }
     ],
     "PA:state-house:185": [
@@ -3175,6 +3141,20 @@
         }
       }
     ],
+    "PA:state-house:088": [
+      {
+        "id": "ocd-person/d17c0884-ebd9-4d22-917d-ca634f0c594a",
+        "name": "Sara Agerton",
+        "office": "state-house",
+        "districtCode": "088",
+        "contactUrl": null,
+        "email": "repagerton@pahouse.net",
+        "phone": null,
+        "address": null,
+        "website": "https://www.pahouse.com/Agerton/",
+        "social": {}
+      }
+    ],
     "PA:state-house:080": [
       {
         "id": "ocd-person/983dc33a-559e-4f01-9c60-08fed48a1415",
@@ -3205,6 +3185,20 @@
         }
       }
     ],
+    "PA:state-house:012": [
+      {
+        "id": "ocd-person/327f6705-9250-4f8c-aa01-0c7bea0c3970",
+        "name": "Scott Timko",
+        "office": "state-house",
+        "districtCode": "012",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2076/rep-timko",
+        "social": {}
+      }
+    ],
     "PA:state-house:172": [
       {
         "id": "ocd-person/d8624d56-a38e-4918-98ac-d7795569ad06",
@@ -3219,36 +3213,18 @@
         "social": {}
       }
     ],
-    "PA:state-house:143": [
+    "PA:state-house:195": [
       {
-        "id": "ocd-person/7c0b9792-8ece-4ae8-b0f3-f5d4b79ff9f1",
-        "name": "Shelby Labs",
+        "id": "ocd-person/6447639c-c00e-48f2-a76f-48768bb211d7",
+        "name": "Sierra McNeil",
         "office": "state-house",
-        "districtCode": "143",
+        "districtCode": "195",
         "contactUrl": null,
-        "email": "slabs@pahousegop.com",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1911",
-        "social": {
-          "facebook": "PA-State-Rep-Shelby-Labs-103315218289766"
-        }
-      }
-    ],
-    "PA:state-house:088": [
-      {
-        "id": "ocd-person/9e4954ab-971c-4620-9f9d-ebb68311e3f1",
-        "name": "Sheryl Delozier",
-        "office": "state-house",
-        "districtCode": "088",
-        "contactUrl": null,
-        "email": "sdelozie@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1167",
-        "social": {
-          "facebook": "RepDelozier"
-        }
+        "website": "https://www.palegis.us/house/members/bio/2073/rep-s-mcneil",
+        "social": {}
       }
     ],
     "PA:state-house:076": [
@@ -3414,6 +3390,20 @@
         }
       }
     ],
+    "PA:state-house:143": [
+      {
+        "id": "ocd-person/d6bd55e5-e960-401e-bbe7-6abb0043a745",
+        "name": "Tim Hayes",
+        "office": "state-house",
+        "districtCode": "143",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/house/members/bio/2074/rep-hayes",
+        "social": {}
+      }
+    ],
     "PA:state-house:123": [
       {
         "id": "ocd-person/686cdc9c-8133-4c1b-a7f0-34b420884559",
@@ -3492,39 +3482,6 @@
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=97",
         "social": {
           "facebook": "RepPickett"
-        }
-      }
-    ],
-    "PA:state-house:098": [
-      {
-        "id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
-        "name": "Tom Jones",
-        "office": "state-house",
-        "districtCode": "098",
-        "contactUrl": null,
-        "email": "tjones@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1957",
-        "social": {
-          "facebook": "RepTomJones"
-        }
-      }
-    ],
-    "PA:state-house:044": [
-      {
-        "id": "ocd-person/590df273-5587-46bd-98dc-f3943cd1ddd8",
-        "name": "Valerie Gaydos",
-        "office": "state-house",
-        "districtCode": "044",
-        "contactUrl": null,
-        "email": "vgaydos@pahousegop.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1831",
-        "social": {
-          "facebook": "RepGaydos",
-          "instagram": "repgaydos"
         }
       }
     ],
@@ -3609,6 +3566,20 @@
         }
       }
     ],
+    "PA:state-senate:040": [
+      {
+        "id": "ocd-person/de500f64-b081-4ec4-849e-cb011f30ee11",
+        "name": "Brian Wrightson",
+        "office": "state-senate",
+        "districtCode": "040",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/senate/members/bio/2093/sen-wrightson",
+        "social": {}
+      }
+    ],
     "PA:state-senate:046": [
       {
         "id": "ocd-person/66b8c0a7-f8be-4acd-aafb-29ca02fcde65",
@@ -3642,6 +3613,20 @@
           "facebook": "SenatorComitta",
           "instagram": "senatorcomitta"
         }
+      }
+    ],
+    "PA:state-senate:024": [
+      {
+        "id": "ocd-person/86976590-e925-4d0b-9223-ee766148adb4",
+        "name": "Chris Thomas",
+        "office": "state-senate",
+        "districtCode": "024",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/senate/members/bio/2094/sen-thomas",
+        "social": {}
       }
     ],
     "PA:state-senate:002": [
@@ -3777,6 +3762,20 @@
         }
       }
     ],
+    "PA:state-senate:006": [
+      {
+        "id": "ocd-person/85ff64c6-12c5-4af6-be41-6e21f9500168",
+        "name": "Eileen Hartnett Albillar",
+        "office": "state-senate",
+        "districtCode": "006",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/senate/members/bio/2092/sen-albillar",
+        "social": {}
+      }
+    ],
     "PA:state-senate:047": [
       {
         "id": "ocd-person/8a2a9b56-cdfa-45e0-a26e-b45b547a2eae",
@@ -3792,23 +3791,6 @@
           "x": "SenElderVogelJr",
           "facebook": "senator.elder.vogel",
           "instagram": "seneldervogel"
-        }
-      }
-    ],
-    "PA:state-senate:006": [
-      {
-        "id": "ocd-person/611d3c65-f30f-4dde-8f80-7db4ec405a36",
-        "name": "Frank Farry",
-        "office": "state-senate",
-        "districtCode": "006",
-        "contactUrl": null,
-        "email": "ffarry@pasen.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://senatorfarry.com/",
-        "social": {
-          "x": "SenFrankFarry",
-          "facebook": "SenatorFarry"
         }
       }
     ],
@@ -3845,37 +3827,6 @@
           "x": "rothman_greg",
           "facebook": "SenatorRothman",
           "instagram": "senatorrothman"
-        }
-      }
-    ],
-    "PA:state-senate:036": [
-      {
-        "id": "ocd-person/fea0b7c4-d51a-463f-964a-75722678083b",
-        "name": "James Malone",
-        "office": "state-senate",
-        "districtCode": "036",
-        "contactUrl": null,
-        "email": "malone@pasenate.com",
-        "phone": null,
-        "address": null,
-        "website": "https://www.palegis.us/senate/members/bio/2061/sen-malone",
-        "social": {}
-      }
-    ],
-    "PA:state-senate:016": [
-      {
-        "id": "ocd-person/ecd51b53-a59b-4b92-b203-c1d24f748cb1",
-        "name": "Jarrett Coleman",
-        "office": "state-senate",
-        "districtCode": "016",
-        "contactUrl": null,
-        "email": "jcoleman@pasen.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://senatorcoleman.com/",
-        "social": {
-          "x": "SenatorJColeman",
-          "facebook": "SenatorJarrettColeman"
         }
       }
     ],
@@ -4115,6 +4066,20 @@
         }
       }
     ],
+    "PA:state-senate:016": [
+      {
+        "id": "ocd-person/a9cb78b3-a613-438e-b8d0-d9002364b170",
+        "name": "Mark Pinsley",
+        "office": "state-senate",
+        "districtCode": "016",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.palegis.us/senate/members/bio/2095/sen-pinsley",
+        "social": {}
+      }
+    ],
     "PA:state-senate:022": [
       {
         "id": "ocd-person/7061c75d-7eeb-40aa-841e-8121edba5d8a",
@@ -4233,23 +4198,6 @@
         }
       }
     ],
-    "PA:state-senate:040": [
-      {
-        "id": "ocd-person/3e2840e6-f904-43be-911e-235b906458a5",
-        "name": "Rosemary Brown",
-        "office": "state-senate",
-        "districtCode": "040",
-        "contactUrl": null,
-        "email": "rbrown@pasen.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://senatorbrown40.com/",
-        "social": {
-          "x": "SenatorRBrown",
-          "facebook": "SenatorRosemaryBrown"
-        }
-      }
-    ],
     "PA:state-senate:021": [
       {
         "id": "ocd-person/5d3e2203-b11c-4471-8f35-5106c30263ec",
@@ -4337,19 +4285,19 @@
         }
       }
     ],
-    "PA:state-senate:024": [
+    "PA:state-senate:036": [
       {
-        "id": "ocd-person/d9ad47a6-7e74-45f2-93a5-1b7e40ad36db",
-        "name": "Tracy Pennycuick",
+        "id": "ocd-person/7f6b3c0e-4446-4243-ae49-d2d33ab30273",
+        "name": "Tom Jones",
         "office": "state-senate",
-        "districtCode": "024",
+        "districtCode": "036",
         "contactUrl": null,
-        "email": "tpennycuick@pasen.gov",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://senatorpennycuick.com/",
+        "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1957",
         "social": {
-          "facebook": "PA-State-Rep-Tracy-Pennycuick-106417357971506"
+          "facebook": "RepTomJones"
         }
       }
     ],

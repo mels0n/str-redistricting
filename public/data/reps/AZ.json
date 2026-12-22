@@ -1,9 +1,9 @@
 {
   "state": "AZ",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "az.csv": "efaca0d9863b47a0220a507fe62ed6c9f1e47fe5c54e1acf9033d5aa0c2c482e"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "az.csv": "d015256896f9510c98c1ded55fb13483e169912398257ae130e535b8dcb09f5b"
   },
   "byKey": {
     "AZ:us-house:09": [
@@ -48,7 +48,7 @@
         "name": "Ruben Gallego",
         "office": "us-senate",
         "districtCode": null,
-        "contactUrl": null,
+        "contactUrl": "https://www.gallego.senate.gov/connect/",
         "email": null,
         "phone": "202-224-4521",
         "address": "302 Hart Senate Office Building Washington DC 20510",
@@ -176,7 +176,11 @@
         "phone": "202-225-4576",
         "address": "1722 Longworth House Office Building Washington DC 20515-0308",
         "website": "https://hamadeh.house.gov",
-        "social": {}
+        "social": {
+          "x": "RepAbeHamadeh",
+          "facebook": "RepAbeHamadeh",
+          "instagram": "repabehamadeh"
+        }
       }
     ],
     "AZ:us-house:07": [
@@ -190,7 +194,11 @@
         "phone": "202-225-2435",
         "address": "1203 Longworth House Office Building Washington DC 20515-0307",
         "website": "https://grijalva.house.gov",
-        "social": {}
+        "social": {
+          "x": "rep_grijalva",
+          "facebook": "repadelitasgrijalva",
+          "instagram": "repgrijalva"
+        }
       }
     ],
     "AZ:state-house:005": [

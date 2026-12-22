@@ -1,9 +1,9 @@
 {
   "state": "LA",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "la.csv": "e9f15e323358cdfcc6fadcb4dcd8b09c94a70ebd99975fe8892348a66e68ba0b"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "la.csv": "54a8da999d8047986695996d5f57731e9f050b3fefcb1817acaccb8f863b9cb6"
   },
   "byKey": {
     "LA:us-senate:state": [
@@ -32,7 +32,7 @@
         "email": null,
         "phone": "202-224-4623",
         "address": "437 Russell Senate Office Building Washington DC 20510",
-        "website": "https://www.kennedy.senate.gov/public",
+        "website": "https://www.kennedy.senate.gov",
         "social": {
           "x": "SenJohnKennedy",
           "facebook": "JohnKennedyLouisiana",
@@ -141,7 +141,7 @@
         "website": "https://fields.house.gov",
         "social": {
           "x": "repfields",
-          "facebook": "Congressman-Cleo-Fields",
+          "facebook": "61569937980769",
           "instagram": "repcleofields_"
         }
       }
@@ -650,6 +650,20 @@
         "social": {}
       }
     ],
+    "LA:state-house:092": [
+      {
+        "id": "ocd-person/1c35d5f0-f161-403a-a6eb-6b18c556acbe",
+        "name": "Greg Carroll",
+        "office": "state-house",
+        "districtCode": "092",
+        "contactUrl": null,
+        "email": "hse092@legis.la.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://house.louisiana.gov/H_Reps/members?ID=92",
+        "social": {}
+      }
+    ],
     "LA:state-house:013": [
       {
         "id": "ocd-person/2ed9a2e2-0f61-4de1-af10-e9e0dbf02492",
@@ -1067,20 +1081,6 @@
         "phone": null,
         "address": null,
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=27",
-        "social": {}
-      }
-    ],
-    "LA:state-house:103": [
-      {
-        "id": "ocd-person/e06c4ec7-9051-4489-b572-5b55e5fd4a68",
-        "name": "Mike Bayham",
-        "office": "state-house",
-        "districtCode": "103",
-        "contactUrl": null,
-        "email": "hse103@legis.la.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://house.louisiana.gov/H_Reps/members?ID=103",
         "social": {}
       }
     ],

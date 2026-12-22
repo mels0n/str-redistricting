@@ -31,7 +31,7 @@
   },
   "a12.asmdc.org": {
     "name": "Damon Connolly",
-    "office": "state-house",
+    "office": "state-senate",
     "state": "CA",
     "id": "ocd-person/32e06e60-77ac-4c5e-af1e-2110b602dc97"
   },
@@ -95,12 +95,6 @@
     "state": "CA",
     "id": "ocd-person/a86994f3-ffe3-4dc6-9e79-bcba7346f919"
   },
-  "a27.asmdc.org": {
-    "name": "Esmeralda Soria",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/d2a8e29a-5eac-4e2a-a686-d1bdb04927e7"
-  },
   "a28.asmdc.org": {
     "name": "Gail Pellerin",
     "office": "state-house",
@@ -112,12 +106,6 @@
     "office": "state-house",
     "state": "CA",
     "id": "ocd-person/eddfcfb5-2d07-4e5b-81a0-88e5703dc0bb"
-  },
-  "a31.asmdc.org": {
-    "name": "Joaquin Arambula",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/e2da0f08-1bd8-4ac2-95f1-002870238527"
   },
   "a38.asmdc.org": {
     "name": "Steve Bennett",
@@ -179,27 +167,9 @@
     "state": "CA",
     "id": "ocd-person/f2ba8154-6bf3-4e5e-af05-9412e2a189f2"
   },
-  "a65.asmdc.org": {
-    "name": "Mike Gipson",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/404dbee4-6b74-4249-ab26-9644cab7c7d5"
-  },
-  "a66.asmdc.org": {
-    "name": "Al Muratsuchi",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/78610d0e-c790-4fc9-ab8e-0887adbbe063"
-  },
-  "a67.asmdc.org": {
-    "name": "Sharon Quirk-Silva",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/840aa009-3ae4-4484-b9f0-5c5f5060e7db"
-  },
   "a68.asmdc.org": {
     "name": "Avelino Valencia",
-    "office": "state-house",
+    "office": "state-senate",
     "state": "CA",
     "id": "ocd-person/87062971-b583-4983-8ac5-4af98bef354d"
   },
@@ -245,12 +215,6 @@
     "state": "CA",
     "id": "ocd-person/c7a404d9-03f7-4e82-b730-1623da31d4cc"
   },
-  "ad07.asmrc.org": {
-    "name": "Joshua Hoover",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/71aa54c0-3fad-499c-928e-ffbb692a970b"
-  },
   "ad08.asmrc.org": {
     "name": "David Tangipa",
     "office": "state-house",
@@ -269,42 +233,6 @@
     "state": "CA",
     "id": "ocd-person/dfb00d6c-1d0d-410f-8a06-d54841495a62"
   },
-  "ad32.asmrc.org": {
-    "name": "Stan Ellis",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/01fddc24-a5ac-40b7-a9e1-80e918fee609"
-  },
-  "ad33.asmrc.org": {
-    "name": "Ali Macedo",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/eb9c8103-ac9d-4342-9d95-5086d867a9bd"
-  },
-  "ad34.asmrc.org": {
-    "name": "Tom Lackey",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/a8879d70-713c-4d0c-b723-77d0e96c18df"
-  },
-  "ad36.asmrc.org": {
-    "name": "Jeff Gonzalez",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/552b5bf7-472d-48a4-bb9a-132c1f044737"
-  },
-  "ad47.asmrc.org": {
-    "name": "Greg Wallis",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/50e55c91-8b18-45ea-a074-bf500e7a299e"
-  },
-  "ad58.asmrc.org": {
-    "name": "Leticia Castillo",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/06d4d543-2374-436f-978d-b924c7ec7d53"
-  },
   "ad59.asmrc.org": {
     "name": "Phillip Chen",
     "office": "state-house",
@@ -317,29 +245,11 @@
     "state": "CA",
     "id": "ocd-person/0c47a1ba-99a2-44a9-8c65-fcad12aeee97"
   },
-  "ad70.asmrc.org": {
-    "name": "Tri Ta",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/75229920-399d-4216-9b76-c27ea398665a"
-  },
   "ad71.asmrc.org": {
     "name": "Kate Sanchez",
     "office": "state-house",
     "state": "CA",
     "id": "ocd-person/76378b56-7ad9-463c-a4fd-47c665b26ee8"
-  },
-  "ad72.asmrc.org": {
-    "name": "Diane Dixon",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/0c4e1b43-c3d7-4a13-87c4-92e29903cb73"
-  },
-  "ad74.asmrc.org": {
-    "name": "Laurie Davies",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/1b3ac39e-7b50-4263-bd1d-add1e91d71b9"
   },
   "ad75.asmrc.org": {
     "name": "Carl DeMaio",
@@ -449,12 +359,6 @@
     "state": "AR",
     "id": "ocd-person/4dc31c5c-a5a5-417f-bbaa-d99442259b4f"
   },
-  "armstrong.senate.gov": {
-    "name": "Alan Armstrong",
-    "office": "us-senate",
-    "state": "OK",
-    "id": "A000383"
-  },
   "arrington.house.gov": {
     "name": "Jodey C. Arrington",
     "office": "us-house",
@@ -497,17 +401,17 @@
     "state": "NE",
     "id": "B001298"
   },
-  "bains.asmdc.org": {
-    "name": "Jasmeet Bains",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/b08199e4-63d9-4bd4-9be3-99e628fa7059"
-  },
   "baird.house.gov": {
     "name": "James R. Baird",
     "office": "us-house",
     "state": "IN",
     "id": "B001307"
+  },
+  "bakersfieldcity.us": {
+    "name": "Andrae Gonzales",
+    "office": "state-house",
+    "state": "CA",
+    "id": "ocd-person/d30daf73-19eb-4813-9e5d-fc891fba5995"
   },
   "balderson.house.gov": {
     "name": "Troy Balderson",
@@ -1571,6 +1475,12 @@
     "state": "IL",
     "id": "ocd-person/3806ac4f-5290-4eb7-ba30-aa406036dd7a"
   },
+  "fresno.gov": {
+    "name": "Annalisa Perea",
+    "office": "state-house",
+    "state": "CA",
+    "id": "ocd-person/4a0d472a-4495-4644-83c4-fb852555700b"
+  },
   "friedman.house.gov": {
     "name": "Laura Friedman",
     "office": "us-house",
@@ -1865,9 +1775,9 @@
     "state": "NM",
     "id": "H001046"
   },
-  "hern.house.gov": {
+  "hern.senate.gov": {
     "name": "Kevin Hern",
-    "office": "us-house",
+    "office": "us-senate",
     "state": "OK",
     "id": "H001082"
   },
@@ -1973,12 +1883,6 @@
     "state": "CO",
     "id": "H001100"
   },
-  "husted.senate.gov": {
-    "name": "Jon Husted",
-    "office": "us-senate",
-    "state": "OH",
-    "id": "H001104"
-  },
   "hutchingsforsenate.com": {
     "name": "Lynn Hutchings",
     "office": "state-senate",
@@ -2008,12 +1912,6 @@
     "office": "state-house",
     "state": "IA",
     "id": "ocd-person/bf9a43c8-3e2a-489f-94f6-b26035f7f9b9"
-  },
-  "irwin.asmdc.org": {
-    "name": "Jacqui Irwin",
-    "office": "state-house",
-    "state": "CA",
-    "id": "ocd-person/e7ad99fd-fda5-4114-af3e-320f5be9be3c"
   },
   "issa.house.gov": {
     "name": "Darrell Issa",
@@ -2476,6 +2374,12 @@
     "office": "us-house",
     "state": "OK",
     "id": "L000491"
+  },
+  "lucyformaine.com": {
+    "name": "Lucy Perkins",
+    "office": "state-house",
+    "state": "ME",
+    "id": "ocd-person/2c6deaa4-e111-4e2b-8a6c-d9373464275d"
   },
   "lujan.senate.gov": {
     "name": "Ben Ray Luján",
@@ -3383,6 +3287,12 @@
     "state": "CA",
     "id": "R000620"
   },
+  "riversideca.gov": {
+    "name": "Clarissa Cervantes",
+    "office": "state-house",
+    "state": "CA",
+    "id": "ocd-person/2647a4c5-8e4f-4453-9393-a9685787cca5"
+  },
   "robertgarcia.house.gov": {
     "name": "Robert Garcia",
     "office": "us-house",
@@ -3478,6 +3388,12 @@
     "office": "us-senate",
     "state": "VT",
     "id": "S000033"
+  },
+  "santa-ana.org": {
+    "name": "Jessie Lopez",
+    "office": "state-house",
+    "state": "CA",
+    "id": "ocd-person/c0579947-39e0-4a80-9eb1-e05d13b236f0"
   },
   "sarajacobs.house.gov": {
     "name": "Sara Jacobs",
@@ -3581,23 +3497,11 @@
     "state": "CA",
     "id": "P000608"
   },
-  "sd02.senate.ca.gov": {
-    "name": "Mike McGuire",
-    "office": "state-senate",
-    "state": "CA",
-    "id": "ocd-person/a1394aeb-094a-4fc0-b4d5-005104ceddc0"
-  },
   "sd03.senate.ca.gov": {
     "name": "Christopher Cabaldon",
     "office": "state-senate",
     "state": "CA",
     "id": "ocd-person/8833976f-b95a-45bf-bbd9-ccdb66946d20"
-  },
-  "sd04.senate.ca.gov": {
-    "name": "Marie Alvarado-Gil",
-    "office": "state-senate",
-    "state": "CA",
-    "id": "ocd-person/b6907bd6-05e1-44a4-bfc6-db4b672ff8b4"
   },
   "sd05.senate.ca.gov": {
     "name": "Jerry McNerney",
@@ -3636,10 +3540,10 @@
     "id": "ocd-person/c71137b2-3fc3-48bf-b0ad-6c29aff98268"
   },
   "sd14.senate.ca.gov": {
-    "name": "Anna Caballero",
+    "name": "Esmeralda Soria",
     "office": "state-senate",
     "state": "CA",
-    "id": "ocd-person/fe462917-df55-4a43-9fd8-970541544ca6"
+    "id": "ocd-person/d2a8e29a-5eac-4e2a-a686-d1bdb04927e7"
   },
   "sd15.senate.ca.gov": {
     "name": "Dave Cortese",
@@ -3683,23 +3587,11 @@
     "state": "CA",
     "id": "ocd-person/cb0f6477-568f-49db-aba3-f88e7bccbefc"
   },
-  "sd24.senate.ca.gov": {
-    "name": "Ben Allen",
-    "office": "state-senate",
-    "state": "CA",
-    "id": "ocd-person/e725b91e-1f7f-4510-a9cc-0b9a39d283c3"
-  },
   "sd25.senate.ca.gov": {
     "name": "Sasha Pérez",
     "office": "state-senate",
     "state": "CA",
     "id": "ocd-person/aa59bbc8-0f05-4974-a88a-2e805deb26b4"
-  },
-  "sd26.senate.ca.gov": {
-    "name": "María Elena Durazo",
-    "office": "state-senate",
-    "state": "CA",
-    "id": "ocd-person/b3f55460-f87b-4db4-b6a5-35a735f34076"
   },
   "sd27.senate.ca.gov": {
     "name": "Henry Stern",
@@ -3737,12 +3629,6 @@
     "state": "CA",
     "id": "ocd-person/cb6cc457-59f8-4dd8-aeb5-691c3795ffb7"
   },
-  "sd34.senate.ca.gov": {
-    "name": "Tom Umberg",
-    "office": "state-senate",
-    "state": "CA",
-    "id": "ocd-person/cecabb81-51ab-46f5-9815-cc3486da0632"
-  },
   "sd35.senate.ca.gov": {
     "name": "Laura Richardson",
     "office": "state-senate",
@@ -3779,18 +3665,6 @@
     "state": "PA",
     "id": "ocd-person/de81d407-bc84-48e6-9796-4a56be984cbd"
   },
-  "senatorbrown40.com": {
-    "name": "Rosemary Brown",
-    "office": "state-senate",
-    "state": "PA",
-    "id": "ocd-person/3e2840e6-f904-43be-911e-235b906458a5"
-  },
-  "senatorcoleman.com": {
-    "name": "Jarrett Coleman",
-    "office": "state-senate",
-    "state": "PA",
-    "id": "ocd-person/ecd51b53-a59b-4b92-b203-c1d24f748cb1"
-  },
   "senatorcosta.com": {
     "name": "Jay Costa",
     "office": "state-senate",
@@ -3820,12 +3694,6 @@
     "office": "state-senate",
     "state": "MI",
     "id": "ocd-person/4fc7e235-2446-405d-9a56-5e010017f617"
-  },
-  "senatorfarry.com": {
-    "name": "Frank Farry",
-    "office": "state-senate",
-    "state": "PA",
-    "id": "ocd-person/611d3c65-f30f-4dde-8f80-7db4ec405a36"
   },
   "senatorgebhard.com": {
     "name": "Chris Gebhard",
@@ -3916,12 +3784,6 @@
     "office": "state-senate",
     "state": "MI",
     "id": "ocd-person/0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53"
-  },
-  "senatorpennycuick.com": {
-    "name": "Tracy Pennycuick",
-    "office": "state-senate",
-    "state": "PA",
-    "id": "ocd-person/d9ad47a6-7e74-45f2-93a5-1b7e40ad36db"
   },
   "senatorpittman.com": {
     "name": "Joe Pittman",
@@ -4097,12 +3959,6 @@
     "state": "CA",
     "id": "ocd-person/fb1c2c06-108c-41bf-9f08-44a9f8e0cb08"
   },
-  "sr36.senate.ca.gov": {
-    "name": "Tony Strickland",
-    "office": "state-senate",
-    "state": "CA",
-    "id": "ocd-person/3dae8bef-7fb2-40a0-afee-78d79212521b"
-  },
   "sr37.senate.ca.gov": {
     "name": "Steve Choi",
     "office": "state-senate",
@@ -4240,6 +4096,12 @@
     "office": "us-house",
     "state": "CA",
     "id": "T000472"
+  },
+  "tampa.gov": {
+    "name": "Luis Viera",
+    "office": "state-house",
+    "state": "FL",
+    "id": "ocd-person/9f37202b-19cb-4599-9714-58959ac73600"
   },
   "taylor.house.gov": {
     "name": "David J. Taylor",

@@ -1,8 +1,8 @@
 {
   "state": "NY",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
     "ny.csv": "c72bf93f8346ee0eb320492a27629377375ba11911dadb11ac5d25983ef91c80"
   },
   "byKey": {
@@ -53,8 +53,8 @@
         "website": "https://clarke.house.gov",
         "social": {
           "x": "RepYvetteClarke",
-          "facebook": "repyvettedclarke",
-          "instagram": "repyvettedclarke"
+          "facebook": "repyvetteclarke",
+          "instagram": "repyvetteclarke"
         }
       }
     ],
@@ -71,7 +71,7 @@
         "website": "https://meeks.house.gov",
         "social": {
           "x": "RepGregoryMeeks",
-          "facebook": "gregorymeeksny05",
+          "facebook": "repgregorymeeks",
           "instagram": "repgregorymeeks"
         }
       }
@@ -124,7 +124,7 @@
         "website": "https://velazquez.house.gov",
         "social": {
           "x": "NydiaVelazquez",
-          "facebook": "8037068318"
+          "facebook": "repnydiavelazquez"
         }
       }
     ],
@@ -158,7 +158,7 @@
         "website": "https://jeffries.house.gov",
         "social": {
           "x": "RepJeffries",
-          "facebook": "RepHakeemJeffries",
+          "facebook": "repjeffries",
           "instagram": "repjeffries"
         }
       }
@@ -195,7 +195,7 @@
         "social": {
           "x": "RepEspaillat",
           "facebook": "RepEspaillat",
-          "instagram": "repadrianoespaillat"
+          "instagram": "repespaillat"
         }
       }
     ],
@@ -262,7 +262,7 @@
         "address": "1124 Longworth House Office Building Washington DC 20515-3211",
         "website": "https://malliotakis.house.gov",
         "social": {
-          "x": "RepMalliotakis",
+          "x": "RepNicole",
           "facebook": "RepNicole"
         }
       }

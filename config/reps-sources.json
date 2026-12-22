@@ -5,43 +5,43 @@
   },
   "al.csv": {
     "url": "https://data.openstates.org/people/current/al.csv",
-    "sha256": "11ea1a05785251ebb29abd93b771dbf3d0f6113911bfd6c67e030590a6d5559b"
+    "sha256": "7c678006c53f56f0bbc510346e3ce12731373f9fe4d3b10d69cfa7e1026b0e00"
   },
   "ar.csv": {
     "url": "https://data.openstates.org/people/current/ar.csv",
-    "sha256": "7a322270a61203fd444e7ca91ae29b44d53231af4b5e3af51f3b515e80d445fe"
+    "sha256": "89ef1cc53aa6bf0463578c33e3e995dcdfcc224fbced3ab8e80311a1a551d2e5"
   },
   "az.csv": {
     "url": "https://data.openstates.org/people/current/az.csv",
-    "sha256": "efaca0d9863b47a0220a507fe62ed6c9f1e47fe5c54e1acf9033d5aa0c2c482e"
+    "sha256": "d015256896f9510c98c1ded55fb13483e169912398257ae130e535b8dcb09f5b"
   },
   "ca.csv": {
     "url": "https://data.openstates.org/people/current/ca.csv",
-    "sha256": "cd1d23f2dd2fe0c123260e392d33ef481639c5c10710969d801a1cff43c27525"
+    "sha256": "1c8d6fbe2b9d4aa7db4f8e40dc5e9893bac529f8eb0ef9b5fac8cc625b4bca6c"
   },
   "co.csv": {
     "url": "https://data.openstates.org/people/current/co.csv",
-    "sha256": "2fcd489d6753de0bde7fa5e4f18a05eb8ab1dbf1de39c20e7d7ee6acbdec08e2"
+    "sha256": "ac2e093edf6ef1a711ee615219ebee73119583274f1e22b29d60f096e36c57c5"
   },
   "ct.csv": {
     "url": "https://data.openstates.org/people/current/ct.csv",
-    "sha256": "44c61cc950586acd498bbbb5161f2e568be33e1b81619baec28493bef33c3928"
+    "sha256": "e6afec96041bb0a30cba9a8f9f8925521e7328bbd00ebf8ab8e0c79b4803d2b7"
   },
   "de.csv": {
     "url": "https://data.openstates.org/people/current/de.csv",
-    "sha256": "2f50408528912358dda21559fef9264ed1fb611a6b4e7a45e96d1287f458fb18"
+    "sha256": "72895de6dfa14b0131224b18a91553e26613ee6f5a8b2009b224aab786cb6eca"
   },
   "fl.csv": {
     "url": "https://data.openstates.org/people/current/fl.csv",
-    "sha256": "bc5654343c40dce538f901ec3709d804e626b5225b10f2ad107fbb91b0b09d2a"
+    "sha256": "42733355dd77898b269f735c1b1e81af2b74530158b25ec01964935e6af2976a"
   },
   "ga.csv": {
     "url": "https://data.openstates.org/people/current/ga.csv",
-    "sha256": "37b281f372123f7bd5116f317f3305654c34e8dc11a45b24243e321e534278f8"
+    "sha256": "3ded374828165af543c8f684440cc61e2b8196907db3a284cb804354aba6a4c6"
   },
   "hi.csv": {
     "url": "https://data.openstates.org/people/current/hi.csv",
-    "sha256": "d9988647e82cfa4a9c735b829e4793c8f7df5c8b0bbcd35660e3c9d1eae8675a"
+    "sha256": "acbbf3f641b59f82eba0a7014d297afe71196ef20f730e5cb0290129574bb854"
   },
   "ia.csv": {
     "url": "https://data.openstates.org/people/current/ia.csv",
@@ -49,15 +49,15 @@
   },
   "id.csv": {
     "url": "https://data.openstates.org/people/current/id.csv",
-    "sha256": "7bb1b7bb0f247d0bb959ca0113a47ffa795ee2c65635699a80ed5a4771e5b9d7"
+    "sha256": "377fe52405d69755afe99ec137d9d6283b0fbe64d806f1cd221ee757ae0d5674"
   },
   "il.csv": {
     "url": "https://data.openstates.org/people/current/il.csv",
-    "sha256": "48bb8e63f3cd837f81ef7f2b42ca5155688050b074d4efd08f9a9d211cf79853"
+    "sha256": "5f7f3c79012cf89786c8a129cc6501b2c3b2bf3e1005a59ee693f5deb9981b5c"
   },
   "in.csv": {
     "url": "https://data.openstates.org/people/current/in.csv",
-    "sha256": "87589a47e5952b852e5845f30fa78921f0677642d85b035ac614e8516d9baa9a"
+    "sha256": "06ba23abc59bd816b7c4b67669f08f8f2edae7ae0ce9f69bb329e968c03da862"
   },
   "ks.csv": {
     "url": "https://data.openstates.org/people/current/ks.csv",
@@ -69,15 +69,15 @@
   },
   "la.csv": {
     "url": "https://data.openstates.org/people/current/la.csv",
-    "sha256": "e9f15e323358cdfcc6fadcb4dcd8b09c94a70ebd99975fe8892348a66e68ba0b"
+    "sha256": "54a8da999d8047986695996d5f57731e9f050b3fefcb1817acaccb8f863b9cb6"
   },
   "legislators-current.json": {
     "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
-    "sha256": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c"
+    "sha256": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49"
   },
   "legislators-social-media.json": {
     "url": "https://unitedstates.github.io/congress-legislators/legislators-social-media.json",
-    "sha256": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5"
+    "sha256": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41"
   },
   "ma.csv": {
     "url": "https://data.openstates.org/people/current/ma.csv",
@@ -85,11 +85,11 @@
   },
   "md.csv": {
     "url": "https://data.openstates.org/people/current/md.csv",
-    "sha256": "c7dda6ed8becb43aab0b5d5c6c8bbda6df7bb1d44222cb8807658f6a4340dbac"
+    "sha256": "1a47162efb5b6fb868febac1fb6fc2e3f4477ff273946c07eb9d03aa89c0b7e4"
   },
   "me.csv": {
     "url": "https://data.openstates.org/people/current/me.csv",
-    "sha256": "12e0f7761c081fe1859176c82af333ab919831ad685ba5abfb1c2e24e9a0e12b"
+    "sha256": "d6c411bb431c5c9961310770211f867276574fbeee8483ed2770c8ad4b66f89a"
   },
   "mi.csv": {
     "url": "https://data.openstates.org/people/current/mi.csv",
@@ -129,7 +129,7 @@
   },
   "nj.csv": {
     "url": "https://data.openstates.org/people/current/nj.csv",
-    "sha256": "c4ae4b89ee6075107456482108d483c25d5e0d18dc890c86cb5ae61ebe602c3e"
+    "sha256": "6096491408b6e19a286d35909109178d8ad4a308eb590341d2264ae594f4d202"
   },
   "nm.csv": {
     "url": "https://data.openstates.org/people/current/nm.csv",
@@ -157,7 +157,7 @@
   },
   "pa.csv": {
     "url": "https://data.openstates.org/people/current/pa.csv",
-    "sha256": "3b32cc3feeed3451ed985c88acb086059ef376a018e5e946dd83a4962b67808e"
+    "sha256": "49f9d3cefacaaedf1d38d9ab3153a6b47ea319bd0692594ab16d3a13e91e6696"
   },
   "ri.csv": {
     "url": "https://data.openstates.org/people/current/ri.csv",

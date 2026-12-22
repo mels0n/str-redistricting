@@ -1,8 +1,8 @@
 {
   "state": "TX",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
     "tx.csv": "dda6030dc197bfaff539dcb307c77853d58cca4ae1e57223347d98c10af52b3a"
   },
   "byKey": {
@@ -70,7 +70,7 @@
         "website": "https://cuellar.house.gov",
         "social": {
           "x": "RepCuellar",
-          "facebook": "152569121550",
+          "facebook": "repcuellar",
           "instagram": "RepCuellar"
         }
       }
@@ -88,7 +88,7 @@
         "website": "https://doggett.house.gov",
         "social": {
           "x": "RepLloydDoggett",
-          "facebook": "lloyddoggett",
+          "facebook": "replloyddoggett",
           "instagram": "replloyddoggett"
         }
       }
@@ -160,7 +160,7 @@
         "website": "https://castro.house.gov",
         "social": {
           "x": "JoaquinCastrotx",
-          "facebook": "326420614138023",
+          "facebook": "joaquincastrotx",
           "instagram": "joaquincastrotx"
         }
       }
@@ -230,8 +230,8 @@
         "website": "https://gonzalez.house.gov",
         "social": {
           "x": "RepGonzalez",
-          "facebook": "USCongressmanVicenteGonzalez",
-          "instagram": "repvicentegonzaleztx"
+          "facebook": "repvicentegonzalez",
+          "instagram": "repvicentegonzalez"
         }
       }
     ],
@@ -248,7 +248,7 @@
         "website": "https://arrington.house.gov",
         "social": {
           "x": "RepArrington",
-          "facebook": "JodeyArrington",
+          "facebook": "repjodeyarrington",
           "instagram": "repjodeyarrington"
         }
       }
@@ -265,9 +265,9 @@
         "address": "304 Cannon House Office Building Washington DC 20515-4327",
         "website": "https://cloud.house.gov",
         "social": {
-          "x": "RepCloudTX",
-          "facebook": "RepCloudTX",
-          "instagram": "repcloudtx"
+          "x": "RepMichaelCloud",
+          "facebook": "repmichaelcloud",
+          "instagram": "repmichaelcloud"
         }
       }
     ],
@@ -617,7 +617,7 @@
         "address": "1520 Longworth House Office Building Washington DC 20515-0001",
         "website": "https://hunt.house.gov",
         "social": {
-          "x": "RepWesleyHunt",
+          "x": "RepWPH",
           "facebook": "RepWesleyHunt",
           "instagram": "repwph"
         }
@@ -688,7 +688,11 @@
         "phone": "202-225-3816",
         "address": "1318 Longworth House Office Building Washington DC 20515-4318",
         "website": "https://menefee.house.gov",
-        "social": {}
+        "social": {
+          "x": "RepCDMenefee",
+          "facebook": "repcdmenefee",
+          "instagram": "repcdmenefee"
+        }
       }
     ],
     "TX:state-house:030": [

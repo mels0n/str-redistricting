@@ -1,9 +1,9 @@
 {
   "state": "GA",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "ga.csv": "37b281f372123f7bd5116f317f3305654c34e8dc11a45b24243e321e534278f8"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "ga.csv": "3ded374828165af543c8f684440cc61e2b8196907db3a284cb804354aba6a4c6"
   },
   "byKey": {
     "GA:us-house:02": [
@@ -36,7 +36,7 @@
         "website": "https://hankjohnson.house.gov",
         "social": {
           "x": "RepHankJohnson",
-          "facebook": "115356957005",
+          "facebook": "rephankjohnson",
           "instagram": "rephankjohnson"
         }
       }
@@ -264,7 +264,11 @@
         "phone": "202-225-5211",
         "address": "2201 Rayburn House Office Building Washington DC 20515-1014",
         "website": "https://fuller.house.gov",
-        "social": {}
+        "social": {
+          "x": "RepClayFuller",
+          "facebook": "61570681866170",
+          "instagram": "repclayfuller"
+        }
       }
     ],
     "GA:us-house:13": [
@@ -278,7 +282,10 @@
         "phone": "202-225-2939",
         "address": "468 Cannon House Office Building Washington DC 20515-1013",
         "website": "https://blair.house.gov/",
-        "social": {}
+        "social": {
+          "x": "repevertonblair",
+          "instagram": "congressmanblair"
+        }
       }
     ],
     "GA:state-house:106": [
@@ -3075,20 +3082,6 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "frank.ginn@senate.ga.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.ga.gov/members/senate",
-        "social": {}
-      }
-    ],
-    "GA:state-senate:012": [
-      {
-        "id": "ocd-person/a0bfdc0d-4110-4cd2-b83c-834bba4300f5",
-        "name": "Freddie Sims",
-        "office": "state-senate",
-        "districtCode": "012",
-        "contactUrl": null,
-        "email": "freddie.sims@senate.ga.gov",
         "phone": null,
         "address": null,
         "website": "https://www.legis.ga.gov/members/senate",

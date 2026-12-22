@@ -1,9 +1,9 @@
 {
   "state": "AR",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "ar.csv": "7a322270a61203fd444e7ca91ae29b44d53231af4b5e3af51f3b515e80d445fe"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "ar.csv": "89ef1cc53aa6bf0463578c33e3e995dcdfcc224fbced3ab8e80311a1a551d2e5"
   },
   "byKey": {
     "AR:us-senate:state": [
@@ -862,6 +862,20 @@
         "phone": null,
         "address": null,
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Gonzales",
+        "social": {}
+      }
+    ],
+    "AR:state-house:008": [
+      {
+        "id": "ocd-person/0cdbaecb-9f7c-49ce-b9f2-c7e76e6c7da2",
+        "name": "Kara Armas",
+        "office": "state-house",
+        "districtCode": "008",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Armas",
         "social": {}
       }
     ],
@@ -1809,6 +1823,20 @@
           "facebook": "gregleding",
           "instagram": "gregleding"
         }
+      }
+    ],
+    "AR:state-senate:001": [
+      {
+        "id": "ocd-person/561b24d2-9dbc-4d50-a453-84e9e67ebcfd",
+        "name": "Harrell Wilson",
+        "office": "state-senate",
+        "districtCode": "001",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://www.arkleg.state.ar.us/Legislators/Detail?member=Wilson",
+        "social": {}
       }
     ],
     "AR:state-senate:012": [

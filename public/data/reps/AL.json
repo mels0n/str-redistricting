@@ -1,9 +1,9 @@
 {
   "state": "AL",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "al.csv": "11ea1a05785251ebb29abd93b771dbf3d0f6113911bfd6c67e030590a6d5559b"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "al.csv": "7c678006c53f56f0bbc510346e3ce12731373f9fe4d3b10d69cfa7e1026b0e00"
   },
   "byKey": {
     "AL:us-house:04": [
@@ -141,7 +141,7 @@
         "website": "https://strong.house.gov",
         "social": {
           "x": "RepDaleStrong",
-          "facebook": "repdalestrong",
+          "facebook": "dalestrongal",
           "instagram": "repdalestrong"
         }
       }
@@ -159,7 +159,7 @@
         "website": "https://figures.house.gov",
         "social": {
           "x": "repscfigures",
-          "facebook": "congressman.shomari.figures",
+          "facebook": "61571773900898",
           "instagram": "repscfigures"
         }
       }
@@ -192,6 +192,20 @@
         "social": {}
       }
     ],
+    "AL:state-house:060": [
+      {
+        "id": "ocd-person/daa5180c-f2cf-4d46-b9b3-3c415f871e24",
+        "name": "Alicia Escott Lumpkin",
+        "office": "state-house",
+        "districtCode": "060",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/alicia-escott-lumpkin",
+        "social": {}
+      }
+    ],
     "AL:state-house:051": [
       {
         "id": "ocd-person/3f96a690-e9a3-4774-8484-49a5a079b18c",
@@ -202,7 +216,21 @@
         "email": "allen.treadaway@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/allen-treadaway",
+        "social": {}
+      }
+    ],
+    "AL:state-house:025": [
+      {
+        "id": "ocd-person/1e9ae951-d8ff-40ec-9e3a-11cc3004ca5b",
+        "name": "Ally Montgomery",
+        "office": "state-house",
+        "districtCode": "025",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/allison-montgomery",
         "social": {}
       }
     ],
@@ -216,7 +244,7 @@
         "email": "andy.whitt@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/andy-whitt",
         "social": {}
       }
     ],
@@ -262,20 +290,6 @@
         "social": {}
       }
     ],
-    "AL:state-house:032": [
-      {
-        "id": "ocd-person/a1033b9f-f53e-46b8-ab4e-508d87e0d8e8",
-        "name": "Barbara Boyd",
-        "office": "state-house",
-        "districtCode": "032",
-        "contactUrl": null,
-        "email": "barbara.boyd@alhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
     "AL:state-house:103": [
       {
         "id": "ocd-person/375419e1-4626-4a9a-92ed-15962de5be09",
@@ -300,7 +314,7 @@
         "email": "ben.harrison@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/ben-harrison",
         "social": {}
       }
     ],
@@ -346,31 +360,17 @@
         "social": {}
       }
     ],
-    "AL:state-house:037": [
+    "AL:state-house:050": [
       {
-        "id": "ocd-person/03d6bca3-9630-4173-a3c0-4ab4b5aaaedb",
-        "name": "Bob Fincher",
+        "id": "ocd-person/9f2282d0-f037-4297-9263-d40bf56483c1",
+        "name": "Bill Morris",
         "office": "state-house",
-        "districtCode": "037",
+        "districtCode": "050",
         "contactUrl": null,
-        "email": "rsfincher77@gmail.com",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-house:065": [
-      {
-        "id": "ocd-person/def57a9e-a907-4e62-b990-41dc19661c06",
-        "name": "Brett Easterbrook",
-        "office": "state-house",
-        "districtCode": "065",
-        "contactUrl": null,
-        "email": "brett.easterbrook@yahoo.com",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/bill-morris",
         "social": {}
       }
     ],
@@ -381,10 +381,10 @@
         "office": "state-house",
         "districtCode": "026",
         "contactUrl": null,
-        "email": "brock.colvin@alhouse.gov",
+        "email": "bcolvin@mclo.org",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/brock-colvin",
         "social": {}
       }
     ],
@@ -426,7 +426,7 @@
         "email": "chip.brown@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/chip-brown",
         "social": {}
       }
     ],
@@ -440,7 +440,7 @@
         "email": "chris.blackshear@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/chris-blackshear",
         "social": {}
       }
     ],
@@ -542,6 +542,20 @@
         "social": {}
       }
     ],
+    "AL:state-house:096": [
+      {
+        "id": "ocd-person/e64c9673-34d6-408d-b7fb-1479220552b2",
+        "name": "Danielle Duggar",
+        "office": "state-house",
+        "districtCode": "096",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/danielle-duggar",
+        "social": {}
+      }
+    ],
     "AL:state-house:005": [
       {
         "id": "ocd-person/749e2cb2-e087-4920-aea3-b40d28f56db5",
@@ -552,7 +566,7 @@
         "email": "danny.crawford@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/danny-crawford",
         "social": {}
       }
     ],
@@ -594,7 +608,21 @@
         "email": "david.standridge@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/david-standridge",
+        "social": {}
+      }
+    ],
+    "AL:state-house:032": [
+      {
+        "id": "ocd-person/a769ea06-5810-4ee0-b4c1-b342ceca178f",
+        "name": "Debra Foster",
+        "office": "state-house",
+        "districtCode": "032",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/debra-foster",
         "social": {}
       }
     ],
@@ -608,7 +636,7 @@
         "email": "donnagivens55@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/donna-givens",
         "social": {}
       }
     ],
@@ -622,7 +650,7 @@
         "email": "ed.oliver@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/ed-oliver",
         "social": {}
       }
     ],
@@ -654,6 +682,20 @@
         "social": {}
       }
     ],
+    "AL:state-house:052": [
+      {
+        "id": "ocd-person/37155101-e989-471e-9f52-08c5054efb42",
+        "name": "GiGi Hayes",
+        "office": "state-house",
+        "districtCode": "052",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/gigi-hayes",
+        "social": {}
+      }
+    ],
     "AL:state-house:039": [
       {
         "id": "ocd-person/08fce57e-b511-4572-bcb8-7c712d8e7d05",
@@ -665,20 +707,6 @@
         "phone": null,
         "address": null,
         "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-house:013": [
-      {
-        "id": "ocd-person/319cc74b-3113-4053-8bda-0e1903227207",
-        "name": "Greg Barnes",
-        "office": "state-house",
-        "districtCode": "013",
-        "contactUrl": null,
-        "email": "greg.barnes@alhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=barnes",
         "social": {}
       }
     ],
@@ -703,10 +731,10 @@
         "office": "state-house",
         "districtCode": "042",
         "contactUrl": null,
-        "email": "ivan.smith@alhouse.gov",
+        "email": "vansmith53@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/ivan-smith",
         "social": {}
       }
     ],
@@ -720,7 +748,7 @@
         "email": "jamesoliverlomax@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/james-lomax",
         "social": {}
       }
     ],
@@ -738,6 +766,20 @@
         "social": {}
       }
     ],
+    "AL:state-house:074": [
+      {
+        "id": "ocd-person/33474491-0b6a-4e3a-afdf-c99b5d23e561",
+        "name": "Jasmyne Crimiel",
+        "office": "state-house",
+        "districtCode": "074",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/jasmyne-crimiel",
+        "social": {}
+      }
+    ],
     "AL:state-house:027": [
       {
         "id": "ocd-person/70d0256c-91eb-4338-b86d-181e1db4d8f7",
@@ -749,6 +791,20 @@
         "phone": null,
         "address": null,
         "website": "https://alison.legislature.state.al.us/house-leaders-members?tab=1&search=Ross",
+        "social": {}
+      }
+    ],
+    "AL:state-house:037": [
+      {
+        "id": "ocd-person/21bc8577-752c-49db-9c59-bf8799112695",
+        "name": "Jeff Monroe",
+        "office": "state-house",
+        "districtCode": "037",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/jeff-monroe",
         "social": {}
       }
     ],
@@ -808,31 +864,17 @@
         "social": {}
       }
     ],
-    "AL:state-house:048": [
+    "AL:state-house:091": [
       {
-        "id": "ocd-person/0d7f5989-df17-4c90-8267-4914f5598712",
-        "name": "Jim Carns",
+        "id": "ocd-person/22261963-81bc-433d-96e4-06dd6b30fb25",
+        "name": "Jody Linton",
         "office": "state-house",
-        "districtCode": "048",
+        "districtCode": "091",
         "contactUrl": null,
-        "email": "jwcarns@gmail.com",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-house:050": [
-      {
-        "id": "ocd-person/1fda4118-bfb1-4ffa-b71a-a9d131feec6b",
-        "name": "Jim Hill",
-        "office": "state-house",
-        "districtCode": "050",
-        "contactUrl": null,
-        "email": "jim.hill@alhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/jody-linton",
         "social": {}
       }
     ],
@@ -850,31 +892,17 @@
         "social": {}
       }
     ],
-    "AL:state-house:060": [
+    "AL:state-house:065": [
       {
-        "id": "ocd-person/73cebf90-bf5a-444a-857e-b5bbddc374bf",
-        "name": "Juandalynn Givan",
+        "id": "ocd-person/8aceedf8-2dc8-4a66-a7fe-ee42dd1d5abe",
+        "name": "John Knapp",
         "office": "state-house",
-        "districtCode": "060",
+        "districtCode": "065",
         "contactUrl": null,
-        "email": "juandalynn.givan@alhouse.gov",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-house:052": [
-      {
-        "id": "ocd-person/441922a8-63c1-498b-9de5-f5ee85d9dcf3",
-        "name": "Kelvin Datcher",
-        "office": "state-house",
-        "districtCode": "052",
-        "contactUrl": null,
-        "email": "kelvin.datcher@alhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/john-knapp",
         "social": {}
       }
     ],
@@ -962,17 +990,17 @@
         "social": {}
       }
     ],
-    "AL:state-house:015": [
+    "AL:state-house:048": [
       {
-        "id": "ocd-person/f2489dbf-ac57-427f-8200-4cf6e6610980",
-        "name": "Leigh Hulsey",
+        "id": "ocd-person/d6600e87-17cc-48b7-8426-4187ec386a08",
+        "name": "Lloyd Peeples",
         "office": "state-house",
-        "districtCode": "015",
+        "districtCode": "048",
         "contactUrl": null,
-        "email": "leigh.hulsey@alhouse.gov",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/lloyd-peeples",
         "social": {}
       }
     ],
@@ -1074,20 +1102,6 @@
         "social": {}
       }
     ],
-    "AL:state-house:096": [
-      {
-        "id": "ocd-person/52046189-0464-4140-9cdf-b6c66312d49d",
-        "name": "Matt Simpson",
-        "office": "state-house",
-        "districtCode": "096",
-        "contactUrl": null,
-        "email": "mattsimpsonal96@gmail.com",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
     "AL:state-house:092": [
       {
         "id": "ocd-person/ff14c161-755d-44c8-a1e5-c2e3930a5317",
@@ -1098,7 +1112,35 @@
         "email": "matthew.hammett@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/matthew-hammett",
+        "social": {}
+      }
+    ],
+    "AL:state-house:001": [
+      {
+        "id": "ocd-person/c513be59-f918-49b8-9705-37928af603c4",
+        "name": "Maurice McCaney",
+        "office": "state-house",
+        "districtCode": "001",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/maurice-mccaney",
+        "social": {}
+      }
+    ],
+    "AL:state-house:013": [
+      {
+        "id": "ocd-person/624cef3e-d98e-4354-8e79-c3089508e3e8",
+        "name": "Mike Elliott",
+        "office": "state-house",
+        "districtCode": "013",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/mike-elliott",
         "social": {}
       }
     ],
@@ -1126,7 +1168,7 @@
         "email": "mike.shaw@alabama47.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/mike-shaw",
         "social": {}
       }
     ],
@@ -1168,7 +1210,21 @@
         "email": "reprafferty@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/neil-rafferty",
+        "social": {}
+      }
+    ],
+    "AL:state-house:015": [
+      {
+        "id": "ocd-person/53f86ea7-5838-465e-afae-03406e3ab67e",
+        "name": "Nell Brown",
+        "office": "state-house",
+        "districtCode": "015",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/nell-brown",
         "social": {}
       }
     ],
@@ -1228,6 +1284,20 @@
         "social": {}
       }
     ],
+    "AL:state-house:008": [
+      {
+        "id": "ocd-person/aa719c3f-ebb7-4338-85e7-79bc6c0ad38c",
+        "name": "Patrick Johnson",
+        "office": "state-house",
+        "districtCode": "008",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/house/leaders-and-members/patrick-johnson",
+        "social": {}
+      }
+    ],
     "AL:state-house:057": [
       {
         "id": "ocd-person/19244bfa-5953-4304-8955-cc58d0c5d16d",
@@ -1266,49 +1336,21 @@
         "email": "pebblinwarren@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/pebblin-w-warren",
         "social": {}
       }
     ],
-    "AL:state-house:074": [
+    "AL:state-house:017": [
       {
-        "id": "ocd-person/397cb6b4-54fe-42e2-9135-7b440d925649",
-        "name": "Phillip Ensler",
+        "id": "ocd-person/4cfd5176-1729-4b47-95c9-0426d505942e",
+        "name": "Phil Segraves",
         "office": "state-house",
-        "districtCode": "074",
+        "districtCode": "017",
         "contactUrl": null,
-        "email": "phillip.ensler@gmail.com",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-house:001": [
-      {
-        "id": "ocd-person/a84a3fe8-5444-4db3-9f64-06ea0cba0e90",
-        "name": "Phillip Pettus",
-        "office": "state-house",
-        "districtCode": "001",
-        "contactUrl": null,
-        "email": "phillip.pettus@alhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-house:025": [
-      {
-        "id": "ocd-person/78f07b0c-9939-4e03-81f8-f851511a46cb",
-        "name": "Phillip Rigsby",
-        "office": "state-house",
-        "districtCode": "025",
-        "contactUrl": null,
-        "email": "reprigsbydistrict25@gmail.com",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": null,
         "social": {}
       }
     ],
@@ -1336,7 +1378,7 @@
         "email": "strep36@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/randy-wood",
         "social": {}
       }
     ],
@@ -1350,7 +1392,7 @@
         "email": "reedingram75@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/reed-ingram",
         "social": {}
       }
     ],
@@ -1362,20 +1404,6 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "rex.reynolds@alhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-house:091": [
-      {
-        "id": "ocd-person/d9d5a3a8-71f6-4c2e-8805-3fa715b315f4",
-        "name": "Rhett Marques",
-        "office": "state-house",
-        "districtCode": "091",
-        "contactUrl": null,
-        "email": "rhett.marques@alhouse.gov",
         "phone": null,
         "address": null,
         "website": "https://alison.legislature.state.al.us/house-leaders-members",
@@ -1420,7 +1448,7 @@
         "email": "rolanda.hollis@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/rolanda-hollis",
         "social": {}
       }
     ],
@@ -1448,7 +1476,7 @@
         "email": "russell.bedsole@alhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/russell-bedsole",
         "social": {}
       }
     ],
@@ -1550,20 +1578,6 @@
         "social": {}
       }
     ],
-    "AL:state-house:008": [
-      {
-        "id": "ocd-person/902f0f81-a34c-4714-a3eb-bf563abbea96",
-        "name": "Terri Collins",
-        "office": "state-house",
-        "districtCode": "008",
-        "contactUrl": null,
-        "email": "terri@terricollins.org",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
     "AL:state-house:068": [
       {
         "id": "ocd-person/3d737a2a-6fdf-4939-838d-4f035a647e23",
@@ -1592,20 +1606,6 @@
         "social": {}
       }
     ],
-    "AL:state-house:017": [
-      {
-        "id": "ocd-person/25308613-cda5-4e1c-aef7-821ada580575",
-        "name": "Tracy Estes",
-        "office": "state-house",
-        "districtCode": "017",
-        "contactUrl": null,
-        "email": "tracy.estes@alhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
     "AL:state-house:055": [
       {
         "id": "ocd-person/03ab8e26-365c-4dab-8e49-df2a8b7613f8",
@@ -1616,7 +1616,7 @@
         "email": "hendrixfor55@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/house-leaders-members",
+        "website": "https://alaleg.gov/house/leaders-and-members/travis-hendrix",
         "social": {}
       }
     ],
@@ -1631,20 +1631,6 @@
         "phone": null,
         "address": null,
         "website": "https://alison.legislature.state.al.us/house-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-senate:010": [
-      {
-        "id": "ocd-person/84d43460-8578-4b85-b2ee-7f6849e270d8",
-        "name": "Andrew Jones",
-        "office": "state-senate",
-        "districtCode": "010",
-        "contactUrl": null,
-        "email": "andrew.jones@alsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
         "social": {}
       }
     ],
@@ -1686,7 +1672,7 @@
         "email": "bsingle362@gmail.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/bobby-d-singleton",
         "social": {}
       }
     ],
@@ -1712,20 +1698,6 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "clyde.chambliss@alsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-senate:015": [
-      {
-        "id": "ocd-person/c58c02cd-0f5c-4454-b5d9-6eb0e604ea25",
-        "name": "Dan Roberts",
-        "office": "state-senate",
-        "districtCode": "015",
-        "contactUrl": null,
-        "email": "dan.roberts@alsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://alison.legislature.state.al.us/senate-leaders-members",
@@ -1788,20 +1760,6 @@
         "social": {}
       }
     ],
-    "AL:state-senate:022": [
-      {
-        "id": "ocd-person/7b9adc85-fd70-470a-b1bf-44ed412f3ba0",
-        "name": "Greg Albritton",
-        "office": "state-senate",
-        "districtCode": "022",
-        "contactUrl": null,
-        "email": "greg.albritton@alsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
-        "social": {}
-      }
-    ],
     "AL:state-senate:016": [
       {
         "id": "ocd-person/bdfa9580-2ce0-4828-8f9e-52e6f066fbce",
@@ -1816,17 +1774,17 @@
         "social": {}
       }
     ],
-    "AL:state-senate:034": [
+    "AL:state-senate:007": [
       {
-        "id": "ocd-person/a7e333c5-03f2-4343-9981-956bcc1ea38e",
-        "name": "Jack Williams",
+        "id": "ocd-person/8d69e07f-c30f-4675-8486-da7d714089d9",
+        "name": "Jared Sluss",
         "office": "state-senate",
-        "districtCode": "034",
+        "districtCode": "007",
         "contactUrl": null,
-        "email": "jackwilliams55@icloud.com",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/jared-sluss",
         "social": {}
       }
     ],
@@ -1841,6 +1799,20 @@
         "phone": null,
         "address": null,
         "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "social": {}
+      }
+    ],
+    "AL:state-senate:010": [
+      {
+        "id": "ocd-person/0873ddcb-0c1e-4263-a307-900e5bd57bad",
+        "name": "Jesse Battles",
+        "office": "state-senate",
+        "districtCode": "010",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/senate/leaders-and-members/jesse-battles",
         "social": {}
       }
     ],
@@ -1882,7 +1854,7 @@
         "email": "kirk.hatcher@alsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/kirk-hatcher",
         "social": {}
       }
     ],
@@ -1924,7 +1896,7 @@
         "email": "lcolemanmadison926@yahoo.com",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/linda-coleman-madison",
         "social": {}
       }
     ],
@@ -1952,7 +1924,7 @@
         "email": "merika.coleman@alsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/merika-coleman",
         "social": {}
       }
     ],
@@ -1980,7 +1952,7 @@
         "email": "robert.stewart@alsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/robert-stewart",
         "social": {}
       }
     ],
@@ -1994,21 +1966,49 @@
         "email": "rodger.smitherman@alsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/rodger-m-smitherman",
         "social": {}
       }
     ],
-    "AL:state-senate:007": [
+    "AL:state-senate:002": [
       {
-        "id": "ocd-person/21753744-c2a0-45d4-90f8-3d4082c794d4",
-        "name": "Sam Givhan",
+        "id": "ocd-person/2e5eb825-3e01-4838-add6-507eaf95c307",
+        "name": "Rudolph Drake",
         "office": "state-senate",
-        "districtCode": "007",
+        "districtCode": "002",
         "contactUrl": null,
-        "email": "sam.givhan@alsenate.gov",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/rudolph-drake",
+        "social": {}
+      }
+    ],
+    "AL:state-senate:034": [
+      {
+        "id": "ocd-person/221718d2-092a-425b-9e0a-b7573f39d548",
+        "name": "Rusty Glover",
+        "office": "state-senate",
+        "districtCode": "034",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/senate/leaders-and-members/rusty-glover",
+        "social": {}
+      }
+    ],
+    "AL:state-senate:015": [
+      {
+        "id": "ocd-person/a330d695-4a39-4860-aae3-f727de34744f",
+        "name": "Scott Ortis",
+        "office": "state-senate",
+        "districtCode": "015",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/senate/leaders-and-members/scott-ortis",
         "social": {}
       }
     ],
@@ -2040,6 +2040,20 @@
         "social": {}
       }
     ],
+    "AL:state-senate:022": [
+      {
+        "id": "ocd-person/102997c5-4fb6-4df0-b0c7-e31f2cba9dcf",
+        "name": "Terry Waters",
+        "office": "state-senate",
+        "districtCode": "022",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://alaleg.gov/senate/leaders-and-members/terry-waters",
+        "social": {}
+      }
+    ],
     "AL:state-senate:001": [
       {
         "id": "ocd-person/2f934a90-dc27-4289-b571-36e80ea4384b",
@@ -2048,20 +2062,6 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "tim.melson@alsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
-        "social": {}
-      }
-    ],
-    "AL:state-senate:002": [
-      {
-        "id": "ocd-person/32e10f9c-d38c-472f-8fb0-03450c4b538a",
-        "name": "Tom Butler",
-        "office": "state-senate",
-        "districtCode": "002",
-        "contactUrl": null,
-        "email": "tom.butler@alsenate.gov",
         "phone": null,
         "address": null,
         "website": "https://alison.legislature.state.al.us/senate-leaders-members",
@@ -2078,7 +2078,7 @@
         "email": "vivian.figures@alsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/vivian-davis-figures",
         "social": {}
       }
     ],
@@ -2120,7 +2120,7 @@
         "email": "billy.beasley@alsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://alison.legislature.state.al.us/senate-leaders-members",
+        "website": "https://alaleg.gov/senate/leaders-and-members/william-m-beasley",
         "social": {}
       }
     ]

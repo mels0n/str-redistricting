@@ -1,9 +1,9 @@
 {
   "state": "IL",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "il.csv": "48bb8e63f3cd837f81ef7f2b42ca5155688050b074d4efd08f9a9d211cf79853"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "il.csv": "5f7f3c79012cf89786c8a129cc6501b2c3b2bf3e1005a59ee693f5deb9981b5c"
   },
   "byKey": {
     "IL:us-senate:state": [
@@ -52,7 +52,7 @@
         "website": "https://davis.house.gov",
         "social": {
           "x": "RepDannyDavis",
-          "facebook": "CongressmanDKDavis"
+          "facebook": "officialrepdannydavis"
         }
       }
     ],
@@ -1206,7 +1206,7 @@
     "IL:state-house:005": [
       {
         "id": "ocd-person/3b2af944-b2b7-4b13-87db-1c8cdd45de3c",
-        "name": "Kimberly Du Buclet",
+        "name": "Kimberly du Buclet",
         "office": "state-house",
         "districtCode": "005",
         "contactUrl": null,

@@ -1,9 +1,9 @@
 {
   "state": "HI",
   "generatedFrom": {
-    "legislators-current.json": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c",
-    "legislators-social-media.json": "c6eca1fcdb3a89901335eed51ca061daa4b60ad3243969a127e913bb9657fbc5",
-    "hi.csv": "d9988647e82cfa4a9c735b829e4793c8f7df5c8b0bbcd35660e3c9d1eae8675a"
+    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
+    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
+    "hi.csv": "acbbf3f641b59f82eba0a7014d297afe71196ef20f730e5cb0290129574bb854"
   },
   "byKey": {
     "HI:us-senate:state": [
@@ -156,6 +156,20 @@
         }
       }
     ],
+    "HI:state-house:039": [
+      {
+        "id": "ocd-person/972b6dbd-c845-4160-ba19-65bf151fa94d",
+        "name": "Corey Rosenlee",
+        "office": "state-house",
+        "districtCode": "039",
+        "contactUrl": null,
+        "email": "reprosenlee@capitol.hawaii.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=317",
+        "social": {}
+      }
+    ],
     "HI:state-house:035": [
       {
         "id": "ocd-person/00c3bae0-1087-4a2f-bee8-af0fbd2c6cf6",
@@ -262,21 +276,18 @@
         "social": {}
       }
     ],
-    "HI:state-house:026": [
+    "HI:state-house:021": [
       {
-        "id": "ocd-person/b3a0c91b-d6fd-4a54-9a34-2ba48cc53984",
-        "name": "Della Belatti",
+        "id": "ocd-person/f437c401-3aa0-4448-9301-ae17b344aecf",
+        "name": "Derek Turbin",
         "office": "state-house",
-        "districtCode": "026",
+        "districtCode": "021",
         "contactUrl": null,
-        "email": "repbelatti@capitol.hawaii.gov",
+        "email": "repturbin@capitol.hawaii.gov",
         "phone": null,
         "address": null,
-        "website": "https://capitol.hawaii.gov/memberpage.aspx?member=belatti&year=2019",
-        "social": {
-          "facebook": "repbelatti",
-          "instagram": "repbelatti"
-        }
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=315",
+        "social": {}
       }
     ],
     "HI:state-house:042": [
@@ -294,52 +305,6 @@
           "facebook": "repdiamondgarcia",
           "instagram": "repdiamondgarcia"
         }
-      }
-    ],
-    "HI:state-house:039": [
-      {
-        "id": "ocd-person/313f96df-c94e-45d7-8cc6-19465ad40612",
-        "name": "Elijah Pierick",
-        "office": "state-house",
-        "districtCode": "039",
-        "contactUrl": null,
-        "email": "reppierick@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=283",
-        "social": {
-          "x": "reppierick",
-          "facebook": "elijahforhawaii",
-          "instagram": "repelijahpierick"
-        }
-      }
-    ],
-    "HI:state-house:014": [
-      {
-        "id": "ocd-person/f7bd1cdd-c131-47eb-ab96-1a7c0599bfa7",
-        "name": "Elle Cochran",
-        "office": "state-house",
-        "districtCode": "014",
-        "contactUrl": null,
-        "email": "repcochran@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=253",
-        "social": {}
-      }
-    ],
-    "HI:state-house:032": [
-      {
-        "id": "ocd-person/9019d5ea-bfe8-4cca-9254-7960319a15bc",
-        "name": "Garner Shimizu",
-        "office": "state-house",
-        "districtCode": "032",
-        "contactUrl": null,
-        "email": "repshimizu@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=306",
-        "social": {}
       }
     ],
     "HI:state-house:034": [
@@ -376,6 +341,20 @@
         }
       }
     ],
+    "HI:state-house:026": [
+      {
+        "id": "ocd-person/465e2054-ff56-4f01-822a-90df34f9f1ec",
+        "name": "Ian Ross",
+        "office": "state-house",
+        "districtCode": "026",
+        "contactUrl": null,
+        "email": "repross@capitol.hawaii.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=316",
+        "social": {}
+      }
+    ],
     "HI:state-house:029": [
       {
         "id": "ocd-person/2f96974d-decf-46e2-8aed-adf60e072e1e",
@@ -404,21 +383,18 @@
         "social": {}
       }
     ],
-    "HI:state-house:021": [
+    "HI:state-house:018": [
       {
-        "id": "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
-        "name": "Jackson Sayama",
+        "id": "ocd-person/b054f351-a98e-42ab-af1f-154f07e01ddf",
+        "name": "Jamie Wataru",
         "office": "state-house",
-        "districtCode": "021",
+        "districtCode": "018",
         "contactUrl": null,
-        "email": "repsayama@capitol.hawaii.gov",
+        "email": "repwataru@capitol.hawaii.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=120",
-        "social": {
-          "facebook": "repsayama",
-          "instagram": "repsayama"
-        }
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=318",
+        "social": {}
       }
     ],
     "HI:state-house:005": [
@@ -450,20 +426,6 @@
           "facebook": "reptakenouchi",
           "instagram": "reptakenouchi"
         }
-      }
-    ],
-    "HI:state-house:018": [
-      {
-        "id": "ocd-person/06d54403-a57b-40f8-96a6-94b58f4b2a0c",
-        "name": "Joe Gedeon",
-        "office": "state-house",
-        "districtCode": "018",
-        "contactUrl": null,
-        "email": "repgedeon@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=309",
-        "social": {}
       }
     ],
     "HI:state-house:040": [
@@ -672,6 +634,23 @@
         "social": {}
       }
     ],
+    "HI:state-house:032": [
+      {
+        "id": "ocd-person/9a2b7a6a-2689-42f8-ac5a-9e1a23e5df06",
+        "name": "Micah Aiu",
+        "office": "state-house",
+        "districtCode": "032",
+        "contactUrl": null,
+        "email": "repaiu@capitol.hawaii.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=248",
+        "social": {
+          "facebook": "peoplestate-representative-micah-pk-aiu100089856578805",
+          "instagram": "repmicahaiu"
+        }
+      }
+    ],
     "HI:state-house:050": [
       {
         "id": "ocd-person/12d661c2-2391-4504-973d-e905022d3134",
@@ -714,6 +693,20 @@
         "phone": null,
         "address": null,
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=lowen&year=2019",
+        "social": {}
+      }
+    ],
+    "HI:state-house:014": [
+      {
+        "id": "ocd-person/a7008612-6484-4c41-9230-5c6ea482ec5e",
+        "name": "Pāʻele Kiakona",
+        "office": "state-house",
+        "districtCode": "014",
+        "contactUrl": null,
+        "email": "repkiakona@capitol.hawaii.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=319",
         "social": {}
       }
     ],
@@ -857,6 +850,20 @@
         "phone": null,
         "address": null,
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=mckelvey&year=2019",
+        "social": {}
+      }
+    ],
+    "HI:state-senate:020": [
+      {
+        "id": "ocd-person/4f069ee2-9761-4de3-925a-48843627beed",
+        "name": "Bob McDermott",
+        "office": "state-senate",
+        "districtCode": "020",
+        "contactUrl": null,
+        "email": "senmcdermott@capitol.hawaii.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://capitol.hawaii.gov/memberpage.aspx?member=mcdermott&year=2019",
         "social": {}
       }
     ],
@@ -1008,6 +1015,23 @@
         "social": {}
       }
     ],
+    "HI:state-senate:010": [
+      {
+        "id": "ocd-person/451d1a20-20d4-4c75-95b9-ca4ba6dd3d1d",
+        "name": "Jackson Sayama",
+        "office": "state-senate",
+        "districtCode": "010",
+        "contactUrl": null,
+        "email": "sensayama@capitol.hawaii.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=120",
+        "social": {
+          "facebook": "repsayama",
+          "instagram": "repsayama"
+        }
+      }
+    ],
     "HI:state-senate:024": [
       {
         "id": "ocd-person/07ed1559-820e-4ea1-803e-024ce5359a87",
@@ -1038,48 +1062,6 @@
           "facebook": "senjoydistrict2",
           "instagram": "senjoysanbuenaventura"
         }
-      }
-    ],
-    "HI:state-senate:013": [
-      {
-        "id": "ocd-person/099756de-3b84-4531-b5da-6d1c5d4c89ee",
-        "name": "Karl Rhoads",
-        "office": "state-senate",
-        "districtCode": "013",
-        "contactUrl": null,
-        "email": "senrhoads@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://capitol.hawaii.gov/memberpage.aspx?member=krhoads&year=2019",
-        "social": {}
-      }
-    ],
-    "HI:state-senate:020": [
-      {
-        "id": "ocd-person/e6bafd21-a2de-41b8-8139-fcbf5ea94cf4",
-        "name": "Kurt Fevella",
-        "office": "state-senate",
-        "districtCode": "020",
-        "contactUrl": null,
-        "email": "senfevella@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://capitol.hawaii.gov/memberpage.aspx?member=fevella&year=2019",
-        "social": {}
-      }
-    ],
-    "HI:state-senate:010": [
-      {
-        "id": "ocd-person/94e42ecd-2e4d-4502-8b50-c1c6324617f1",
-        "name": "Les Ihara",
-        "office": "state-senate",
-        "districtCode": "010",
-        "contactUrl": null,
-        "email": "senihara@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://capitol.hawaii.gov/memberpage.aspx?member=ihara&year=2019",
-        "social": {}
       }
     ],
     "HI:state-senate:001": [
@@ -1202,6 +1184,20 @@
         "phone": null,
         "address": null,
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=chang&year=2019",
+        "social": {}
+      }
+    ],
+    "HI:state-senate:013": [
+      {
+        "id": "ocd-person/4a9b508b-bea5-4d89-816b-691e50cd47eb",
+        "name": "Tricia Nakamatsu",
+        "office": "state-senate",
+        "districtCode": "013",
+        "contactUrl": null,
+        "email": "sennakamatsu@capitol.hawaii.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=320",
         "social": {}
       }
     ],

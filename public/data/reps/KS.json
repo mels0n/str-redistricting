@@ -1,9 +1,9 @@
 {
   "state": "KS",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ks.csv": "fa59e711867ea26ff7f1d2a02a29793a9ea11ec654108eef1d9eef0371fd46d5"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ks.csv": "edcf53792fbc4e81a859c8c49a8afb79be1ce9cfffa5be659ebfe5d071ceb92c"
   },
   "byKey": {
     "KS:us-senate:state": [
@@ -118,8 +118,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "abi.boatman@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7631",
+        "address": "State Capitol Room 174-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_boatman_abi_1/",
         "social": {}
       }
@@ -132,8 +132,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "adam.smith@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-0715",
+        "address": "State Capitol Room 185-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_smith_adam_1/",
         "social": {}
       }
@@ -146,8 +146,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "adam.turk@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7396",
+        "address": "State Capitol Room 151-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_turk_adam_1/",
         "social": {}
       }
@@ -160,8 +160,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "alexis.simmons@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7632",
+        "address": "State Capitol Room 43-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_simmons_alexis_1/",
         "social": {}
       }
@@ -174,8 +174,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "allen.reavis@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-8621",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_reavis_allen_1/",
         "social": {}
       }
@@ -188,8 +188,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "angel.roeser@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7402",
+        "address": "State Capitol Room 167-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_roeser_angelina_1/",
         "social": {}
       }
@@ -202,8 +202,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "angela.martinez@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7651",
+        "address": "State Capitol Room 174-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_martinez_angela_1/",
         "social": {}
       }
@@ -216,8 +216,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "angela.stiens@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7675",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_stiens_angela_1/",
         "social": {}
       }
@@ -230,8 +230,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "avery.anderson@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-2361",
+        "address": "State Capitol Room 561-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_anderson_avery_1/",
         "social": {}
       }
@@ -244,8 +244,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "barbara.ballard@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7697",
+        "address": "Room 451-S, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_ballard_barbara_1/",
         "social": {}
       }
@@ -258,8 +258,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "barb.wasinger@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-4683",
+        "address": "State Capitol Room 151-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_wasinger_barbara_1/",
         "social": {}
       }
@@ -272,8 +272,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "bill.rhiley@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7671",
+        "address": "State Capitol Room 166-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_rhiley_bill_1/",
         "social": {}
       }
@@ -286,8 +286,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "bill.sutton@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7676",
+        "address": "State Capitol Room 274-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_sutton_william_1/",
         "social": {}
       }
@@ -300,8 +300,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "blake.carpenter@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-291-3500",
+        "address": "State Capitol Room 381-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_carpenter_blake_1/",
         "social": {}
       }
@@ -314,8 +314,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "bob.lewis@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7461",
+        "address": "State Capitol Room 521-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_lewis_bob_1/",
         "social": {}
       }
@@ -328,8 +328,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "brad.barrett@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7557",
+        "address": "State Capitol Room 519-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_barrett_bradley_1/",
         "social": {}
       }
@@ -342,8 +342,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "brandon.woodard@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7630",
+        "address": "State Capitol Room 359-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_woodard_brandon_1/",
         "social": {}
       }
@@ -356,8 +356,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "brett.fairchild@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7667",
+        "address": "State Capitol Room 176-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_fairchild_brett_1/",
         "social": {}
       }
@@ -370,8 +370,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "brian.bergkamp@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-1177",
+        "address": "State Capitol Room 166-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://kslegislature.gov/li/b2025_26/members/rep_bergkamp_brian_1/",
         "social": {}
       }
@@ -384,8 +384,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "brooklynne.mosley@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7122",
+        "address": "State Capitol Room 174-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_mosley_brooklynne_1/",
         "social": {}
       }
@@ -398,8 +398,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "carl.turner@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7301",
+        "address": "State Capitol Room 521-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_turner_carl_1/",
         "social": {}
       }
@@ -412,8 +412,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "carolyn.caiharr@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-8153",
+        "address": "State Capitol Room 168-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_caiharr_carolyn_1/",
         "social": {}
       }
@@ -426,8 +426,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "chuck.smith@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7426",
+        "address": "State Capitol Room 519-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_smith_charles_1/",
         "social": {}
       }
@@ -440,8 +440,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "charlotte.esau@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7688",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/b2025_26/legislators/rep_esau_charlotte_1/",
         "social": {}
       }
@@ -454,8 +454,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "chip.vanhouden@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-3113",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_vanhouden_charles_1/",
         "social": {}
       }
@@ -468,8 +468,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "chris.croft@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7662",
+        "address": "State Capitol Room 372-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_croft_chris_1/",
         "social": {}
       }
@@ -482,8 +482,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "cindy.neighbor@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7690",
+        "address": "State Capitol Room 43-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_neighbor_cindy_1/",
         "social": {}
       }
@@ -496,8 +496,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "clarke.sanders@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7369",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_sanders_clarke_1/",
         "social": {}
       }
@@ -510,8 +510,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "courtney.sappington@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-6287",
+        "address": "State Capitol Room 167-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_sappington_courtney_1/",
         "social": {}
       }
@@ -524,8 +524,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "cyndi.howerton@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7468",
+        "address": "State Capitol Room 151-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_howerton_cyndi_1/",
         "social": {}
       }
@@ -538,23 +538,9 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "dale.helwig@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-4749",
+        "address": "State Capitol Room 561-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://kslegislature.gov/legislators/rep_helwig_dale_1/",
-        "social": {}
-      }
-    ],
-    "KS:state-house:007": [
-      {
-        "id": "ocd-person/2d7cf122-fd6c-406c-a158-de6c61ff0afa",
-        "name": "Dan Goddard",
-        "office": "state-house",
-        "districtCode": "007",
-        "contactUrl": null,
-        "email": "dan.goddard@house.ks.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.kslegislature.gov/legislators/rep_goddard_dan_1/",
         "social": {}
       }
     ],
@@ -566,8 +552,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "dan.osman@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7680",
+        "address": "State Capitol Room 451-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_osman_dan_1/",
         "social": {}
       }
@@ -580,8 +566,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "dan.hawkins@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-2302",
+        "address": "Room 368-W, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_hawkins_daniel_1/",
         "social": {}
       }
@@ -594,8 +580,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "david.buehler@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7653",
+        "address": "State Capitol Room 352-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_buehler_david_1/",
         "social": {}
       }
@@ -608,8 +594,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "dawn.wolf@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7644",
+        "address": "State Capitol Room 165-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_wolf_dawn_1/",
         "social": {}
       }
@@ -622,8 +608,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "doug.blex@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-5863",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_blex_doug_1/",
         "social": {}
       }
@@ -636,8 +622,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "duane.droge@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7380",
+        "address": "State Capitol Room 519-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_droge_duane_1/",
         "social": {}
       }
@@ -650,8 +636,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "emil.bergquist@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7681",
+        "address": "State Capitol Room 149-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_bergquist_emil_1/",
         "social": {}
       }
@@ -664,8 +650,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "ford.carr@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7649",
+        "address": "State Capitol Room 45-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_carr_ford_1/",
         "social": {}
       }
@@ -678,8 +664,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "francis.awerkamp@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-6989",
+        "address": "State Capitol Room 187-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_awerkamp_francis_1/",
         "social": {}
       }
@@ -692,8 +678,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "fred.gardner@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7451",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_gardner_fred_1/",
         "social": {}
       }
@@ -706,8 +692,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "gary.white@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7392",
+        "address": "State Capitol Room 352-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_white_gary_1/",
         "social": {}
       }
@@ -720,8 +706,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "greg.wilson@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7674",
+        "address": "State Capitol Room 268-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_wilson_greg_1/",
         "social": {}
       }
@@ -734,8 +720,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "heather.meyer@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-5413",
+        "address": "State Capitol Room 54-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_meyer_heather_1/",
         "social": {}
       }
@@ -748,8 +734,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "henry.helgerson@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7668",
+        "address": "State Capitol Room 47-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_helgerson_henry_1/",
         "social": {}
       }
@@ -762,8 +748,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "jarrod.ousley@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7366",
+        "address": "State Capitol Room 452-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_ousley_jarrod_1/",
         "social": {}
       }
@@ -776,8 +762,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "jason.goetz@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7501",
+        "address": "State Capitol Room 286-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_goetz_jason_1/",
         "social": {}
       }
@@ -790,8 +776,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "jerry.stogsdill@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7692",
+        "address": "State Capitol Room 452-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_stogsdill_jerry_1/",
         "social": {}
       }
@@ -804,8 +790,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "jesse.borjon@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7374",
+        "address": "State Capitol Room 559-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_borjon_jesse_1/",
         "social": {}
       }
@@ -818,8 +804,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "jill.ward@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7488",
+        "address": "State Capitol Room 459-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_ward_jill_1/",
         "social": {}
       }
@@ -832,8 +818,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "jim.minnix@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7384",
+        "address": "State Capitol Room 149-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_minnix_jim_1/",
         "social": {}
       }
@@ -846,8 +832,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "joella.hoye@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7331",
+        "address": "State Capitol Room 50-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_hoye_jo_ella_1/",
         "social": {}
       }
@@ -860,8 +846,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "joe.seiwert@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7647",
+        "address": "State Capitol Room 481-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_seiwert_joe_1/",
         "social": {}
       }
@@ -874,8 +860,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "john.alcala@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7371",
+        "address": "State Capitol Room 173-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_alcala_john_1/",
         "social": {}
       }
@@ -888,8 +874,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "john.carmichael@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7650",
+        "address": "State Capitol Room 451-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_carmichael_john_1/",
         "social": {}
       }
@@ -902,8 +888,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "kc.ohaebosim@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7684",
+        "address": "State Capitol Room 173-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_ohaebosim_kc_1/",
         "social": {}
       }
@@ -916,8 +902,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "ken.corbet@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7679",
+        "address": "Room 187-N, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_corbet_ken_1/",
         "social": {}
       }
@@ -930,8 +916,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "ken.rahjes@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7463",
+        "address": "State Capitol Room 186-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_rahjes_ken_1/",
         "social": {}
       }
@@ -944,8 +930,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "ken.collins@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7698",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_collins_kenneth_1/",
         "social": {}
       }
@@ -958,8 +944,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "kevin.schwertfeger@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7105",
+        "address": "State Capitol Room 176-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_schwertfeger_kevin_1/",
         "social": {}
       }
@@ -972,8 +958,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "kirk.haskins@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7673",
+        "address": "State Capitol Room 43-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_haskins_kirk_1/",
         "social": {}
       }
@@ -986,8 +972,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "kristey.williams@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-3971",
+        "address": "State Capitol Room 381-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_williams_kristey_1/",
         "social": {}
       }
@@ -1000,8 +986,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "kyle.hoffman@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7643",
+        "address": "Room 481-W, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_hoffman_kyle_1/",
         "social": {}
       }
@@ -1014,8 +1000,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "kyle.mcnorton@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7460",
+        "address": "State Capitol Room 561-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_mcnorton_kyle_1/",
         "social": {}
       }
@@ -1028,8 +1014,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "kyler.sweely@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7695",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_sweely_kyler_1/",
         "social": {}
       }
@@ -1042,8 +1028,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "lance.neelly@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7683",
+        "address": "State Capitol Room 581-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_neelly_lance_1/",
         "social": {}
       }
@@ -1056,8 +1042,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "laura.williams@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7696",
+        "address": "State Capitol Room 268-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_williams_laura_1/",
         "social": {}
       }
@@ -1070,8 +1056,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "lauren.bohi@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7658",
+        "address": "State Capitol Room 168-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_bohi_lauren_1/",
         "social": {}
       }
@@ -1084,8 +1070,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "leah.howell@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7693",
+        "address": "State Capitol Room 559-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_howell_leah_1/",
         "social": {}
       }
@@ -1098,8 +1084,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "leo.delperdang@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7663",
+        "address": "State Capitol Room 458-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://kslegislature.gov/li/b2025_26/members/rep_delperdang_leo_1/",
         "social": {}
       }
@@ -1112,8 +1098,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "lewis.bloom@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7654",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_bloom_lewis_1/",
         "social": {}
       }
@@ -1126,8 +1112,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "linda.featherston@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7354",
+        "address": "State Capitol Room 452-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_featherston_linda_1/",
         "social": {}
       }
@@ -1140,8 +1126,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "lindsay.vaughn@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-8503",
+        "address": "State Capitol Room 54-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_vaughn_lindsay_1/",
         "social": {}
       }
@@ -1154,8 +1140,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "lisa.moser@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7637",
+        "address": "State Capitol Room 165-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_moser_lisa_1/",
         "social": {}
       }
@@ -1168,8 +1154,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "lon.pishny@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7447",
+        "address": "State Capitol Room 166-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_pishny_lon_1/",
         "social": {}
       }
@@ -1182,8 +1168,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "louis.ruiz@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7885",
+        "address": "Room 47-S, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_ruiz_louis_1/",
         "social": {}
       }
@@ -1196,8 +1182,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "lynn.melton@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-0424",
+        "address": "State Capitol Room 173-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_melton_lynn_1/",
         "social": {}
       }
@@ -1210,8 +1196,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "mari-lynn.poskin@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7436",
+        "address": "State Capitol Room 173-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_poskin_mari_lynn_1/",
         "social": {}
       }
@@ -1224,8 +1210,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "mark.schreiber@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-2721",
+        "address": "State Capitol Room 168-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_schreiber_mark_1/",
         "social": {}
       }
@@ -1238,8 +1224,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "marty.long@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7641",
+        "address": "State Capitol Room 268-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_long_martin_1/",
         "social": {}
       }
@@ -1252,8 +1238,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "megan.steele@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7310",
+        "address": "State Capitol Room 165-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_steele_megan_1/",
         "social": {}
       }
@@ -1266,8 +1252,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "melissa.oropeza@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7300",
+        "address": "State Capitol Room 451-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_oropeza_melissa_1/",
         "social": {}
       }
@@ -1280,8 +1266,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "mike.amyx@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7630",
+        "address": "State Capitol Room 359-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_amyx_mike_1/",
         "social": {}
       }
@@ -1294,8 +1280,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "mike.king@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7500",
+        "address": "State Capitol Room 167-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_king_mike_1/",
         "social": {}
       }
@@ -1308,8 +1294,8 @@
         "districtCode": "121",
         "contactUrl": null,
         "email": "mike.storm@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7636",
+        "address": "State Capitol Room 519-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_storm_mike_1/",
         "social": {}
       }
@@ -1322,8 +1308,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "nate.butler@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-6997",
+        "address": "State Capitol Room 519-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_butler_nathan_1/",
         "social": {}
       }
@@ -1336,8 +1322,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "nick.hoheisel@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7689",
+        "address": "State Capitol Room 276-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_hoheisel_nick_1/",
         "social": {}
       }
@@ -1350,8 +1336,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "nikki.mcdonald@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7655",
+        "address": "State Capitol Room 43-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_mcdonald_nikki_1/",
         "social": {}
       }
@@ -1364,8 +1350,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "pam.curtis@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7430",
+        "address": "Room 452-S, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_curtis_pam_1/",
         "social": {}
       }
@@ -1378,8 +1364,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "pat.proctor@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7357",
+        "address": "State Capitol Room 149-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_proctor_pat_1/",
         "social": {}
       }
@@ -1392,8 +1378,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "paul.waggoner@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7196",
+        "address": "State Capitol Room 187-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_waggoner_paul_1/",
         "social": {}
       }
@@ -1406,8 +1392,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "rebecca.schmoe@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7365",
+        "address": "State Capitol Room 459-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_schmoe_rebecca_1/",
         "social": {}
       }
@@ -1420,8 +1406,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "rick.james@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7616",
+        "address": "State Capitol Room 149-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_james_ricky_1/",
         "social": {}
       }
@@ -1434,8 +1420,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "richard.wilborn@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7640",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_wilborn_rick_1/",
         "social": {}
       }
@@ -1448,8 +1434,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "robyn.essex@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7385",
+        "address": "State Capitol Room 268-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_essex_robyn_1/",
         "social": {}
       }
@@ -1462,8 +1448,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "ron.bryce@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-6014",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_bryce_ron_1/",
         "social": {}
       }
@@ -1476,8 +1462,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "ronald.ellis@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-5623",
+        "address": "State Capitol Room 352-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_ellis_ronald_1/",
         "social": {}
       }
@@ -1490,8 +1476,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "rui.xu@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7686",
+        "address": "State Capitol Room 174-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_xu_rui_1/",
         "social": {}
       }
@@ -1504,8 +1490,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "samantha.poetter@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7748",
+        "address": "State Capitol Room 168-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_poetter_samantha_1/",
         "social": {}
       }
@@ -1518,8 +1504,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "sandy.pickert@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-5016",
+        "address": "State Capitol Room 352-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_pickert_sandy_1/",
         "social": {}
       }
@@ -1532,8 +1518,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sean.tarwater@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7685",
+        "address": "State Capitol Room 274-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_tarwater_sean_1/",
         "social": {}
       }
@@ -1546,8 +1532,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "sean.willcott@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7665",
+        "address": "State Capitol Room 167-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_willcott_sean_1/",
         "social": {}
       }
@@ -1560,8 +1546,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "shannon.francis@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7466",
+        "address": "State Capitol Room 274-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_francis_shannon_1/",
         "social": {}
       }
@@ -1574,8 +1560,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "shawn.chauncey@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7483",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_chauncey_shawn_1/",
         "social": {}
       }
@@ -1588,8 +1574,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "sherri.brantley@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7363",
+        "address": "State Capitol Room 167-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_brantley_sherri_1/",
         "social": {}
       }
@@ -1602,8 +1588,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "stephanie.clayton@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7548",
+        "address": "State Capitol Room 451-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_clayton_stephanie_1/",
         "social": {}
       }
@@ -1616,8 +1602,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "steve.brunk@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7473",
+        "address": "State Capitol Room 352-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_brunk_steve_1/",
         "social": {}
       }
@@ -1630,8 +1616,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "steve.huebert@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-1754",
+        "address": "State Capitol Room 512-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_huebert_steve_1/",
         "social": {}
       }
@@ -1644,8 +1630,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "steven.howe@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7642",
+        "address": "State Capitol Room 167-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_howe_steven_1/",
         "social": {}
       }
@@ -1658,8 +1644,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "susan.estes@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7388",
+        "address": "State Capitol Room 286-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_estes_susan_2/",
         "social": {}
       }
@@ -1672,8 +1658,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "susan.humphries@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7699",
+        "address": "State Capitol Room 519-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_humphries_susan_1/",
         "social": {}
       }
@@ -1686,8 +1672,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "susan.ruiz@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7482",
+        "address": "State Capitol Room 174-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_ruiz_susan_1/",
         "social": {}
       }
@@ -1700,8 +1686,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "suzanne.wikle@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7652",
+        "address": "State Capitol Room 451-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_wikle_suzanne_1/",
         "social": {}
       }
@@ -1714,8 +1700,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "sydney.carlin@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7657",
+        "address": "Room 451-S, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_carlin_sydney_1/",
         "social": {}
       }
@@ -1728,8 +1714,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "timothy.johnson@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7677",
+        "address": "State Capitol Room 581-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_johnson_timothy_1/",
         "social": {}
       }
@@ -1742,8 +1728,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "tobias.schlingensiepen@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7669",
+        "address": "State Capitol Room 174-W, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_schlingensiepen_tobias_1/",
         "social": {}
       }
@@ -1756,8 +1742,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "tom.kessler@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-8610",
+        "address": "State Capitol Room 285-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_kessler_tom_1/",
         "social": {}
       }
@@ -1770,8 +1756,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "tom.sawyer@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7567",
+        "address": "State Capitol Room 50-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_sawyer_tom_1/",
         "social": {}
       }
@@ -1784,8 +1770,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "troy.waymaster@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7672",
+        "address": "Room 111-N, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_waymaster_troy_1/",
         "social": {}
       }
@@ -1798,8 +1784,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "valdenia.winn@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-5593",
+        "address": "State Capitol Room 54-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_winn_valdenia_1/",
         "social": {}
       }
@@ -1812,8 +1798,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "virgil.weigel@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7104",
+        "address": "State Capitol Room 451-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_weigel_virgil_1/",
         "social": {}
       }
@@ -1826,8 +1812,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "wanda.paige@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-8763",
+        "address": "State Capitol Room 54-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_paige_wanda_1/",
         "social": {}
       }
@@ -1840,8 +1826,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "webster.roth@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7691",
+        "address": "State Capitol Room 179-N, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_roth_webster_1/",
         "social": {}
       }
@@ -1854,8 +1840,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "will.carpenter@house.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7660",
+        "address": "State Capitol Room 352-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/legislators/rep_carpenter_will_1/",
         "social": {}
       }
@@ -1868,8 +1854,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "adam.thomas@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7358",
+        "address": "State Capitol Room 225-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_thomas_adam_1/",
         "social": {}
       }
@@ -1882,8 +1868,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "beverly.gossage@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7382",
+        "address": "State Capitol Room 445-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_gossage_beverly_1/",
         "social": {}
       }
@@ -1896,8 +1882,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "william.clifford@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7694",
+        "address": "State Capitol Room 236-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_clifford_william_1/",
         "social": {}
       }
@@ -1910,8 +1896,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "brad.starnes@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7360",
+        "address": "State Capitol Room 124-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://starnes4senate.com/",
         "social": {}
       }
@@ -1924,8 +1910,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "brenda.dietrich@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7648",
+        "address": "State Capitol Room 223-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_dietrich_brenda_1/",
         "social": {}
       }
@@ -1938,8 +1924,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "caryn.tyson@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-6838",
+        "address": "State Capitol Room 123-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_tyson_caryn_1/",
         "social": {}
       }
@@ -1952,8 +1938,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "chase.blasi@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-2497",
+        "address": "State Capitol Room 330-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_blasi_chase_1/",
         "social": {}
       }
@@ -1966,8 +1952,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "cindy.holscher@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7659",
+        "address": "State Capitol Room 134-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_holscher_cindy_1/",
         "social": {}
       }
@@ -1980,8 +1966,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "craig.bowser@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7379",
+        "address": "State Capitol Room 235-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_bowser_craig_1/",
         "social": {}
       }
@@ -1994,8 +1980,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "david.haley@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7376",
+        "address": "State Capitol Room 134-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_haley_david_1/",
         "social": {}
       }
@@ -2008,8 +1994,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "dinah.sykes@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-3245",
+        "address": "State Capitol Room 318-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_sykes_dinah_1/",
         "social": {}
       }
@@ -2022,8 +2008,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "doug.shane@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7368",
+        "address": "State Capitol Room 237-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_shane_doug_1/",
         "social": {}
       }
@@ -2036,8 +2022,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "elaine.bowers@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7389",
+        "address": "Room 223-E, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_bowers_elaine_1/",
         "social": {}
       }
@@ -2050,8 +2036,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "ethan.corson@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7390",
+        "address": "State Capitol Room 125-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_corson_ethan_1/",
         "social": {}
       }
@@ -2064,8 +2050,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "jeff.klemp@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7522",
+        "address": "State Capitol Room 225-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_klemp_jeff_1/",
         "social": {}
       }
@@ -2078,8 +2064,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "joseph.claeys@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7353",
+        "address": "State Capitol Room 237-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_claeys_joseph_1/",
         "social": {}
       }
@@ -2092,8 +2078,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "kellie.warren@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7646",
+        "address": "State Capitol Room 419-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_warren_kellie_1/",
         "social": {}
       }
@@ -2106,8 +2092,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "kenny.titus@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7656",
+        "address": "State Capitol Room 124-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_titus_kenny_1/",
         "social": {}
       }
@@ -2120,8 +2106,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "larry.alley@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7370",
+        "address": "State Capitol Room 441-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_alley_larry_1/",
         "social": {}
       }
@@ -2134,8 +2120,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "marci.francisco@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7364",
+        "address": "State Capitol Room 134-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_francisco_marci_1/",
         "social": {}
       }
@@ -2148,8 +2134,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "michael.fagg@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7678",
+        "address": "State Capitol Room 234-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_fagg_michael_1/",
         "social": {}
       }
@@ -2162,8 +2148,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "michael.murphy@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-6981",
+        "address": "State Capitol Room 237-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_murphy_michael_1/",
         "social": {}
       }
@@ -2176,8 +2162,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "mike.argabright@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7367",
+        "address": "State Capitol Room 235-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_argabright_mike_1/",
         "social": {}
       }
@@ -2190,8 +2176,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "mike.petersen@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7355",
+        "address": "Room 345-S, Kansas State Capitol, 300 SW 10th Ave, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_petersen_mike_1/",
         "social": {}
       }
@@ -2204,8 +2190,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "mike.thompson@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7362",
+        "address": "State Capitol Room 136-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_thompson_mike_1/",
         "social": {}
       }
@@ -2218,8 +2204,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "oletha.faust-goudeau@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7387",
+        "address": "State Capitol Room 135-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_faust_goudeau_oletha_1/",
         "social": {}
       }
@@ -2232,8 +2218,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "pat.pettey@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7375",
+        "address": "State Capitol Room 125-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_pettey_pat_1/",
         "social": {}
       }
@@ -2246,8 +2232,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "patrick.schmidt@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7372",
+        "address": "State Capitol Room 135-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_schmidt_patrick_1/",
         "social": {}
       }
@@ -2260,8 +2246,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "renee.erickson@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7476",
+        "address": "State Capitol Room 445-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_erickson_renee_1/",
         "social": {}
       }
@@ -2274,8 +2260,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rick.billinger@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7399",
+        "address": "State Capitol Room 545-S, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_billinger_rick_1/",
         "social": {}
       }
@@ -2288,8 +2274,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rick.kloos@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7645",
+        "address": "State Capitol Room 418-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_kloos_rick_1/",
         "social": {}
       }
@@ -2302,8 +2288,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "ron.ryckman@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7359",
+        "address": "State Capitol Room 236-E, Kansas Building 300 SW 10th St, Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_ryckman_ronald_1/",
         "social": {}
       }
@@ -2316,8 +2302,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "scott.hill@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7670",
+        "address": "State Capitol Room 224-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_hill_scott_1/",
         "social": {}
       }
@@ -2330,8 +2316,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "silas.miller@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7391",
+        "address": "State Capitol Room 135-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/rep_miller_silas_1/",
         "social": {}
       }
@@ -2344,8 +2330,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "stephen.owens@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7377",
+        "address": "State Capitol Room 441-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_owens_stephen_1/",
         "social": {}
       }
@@ -2358,8 +2344,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "tj.rose@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7394",
+        "address": "State Capitol Room 418-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_rose_tj_1/",
         "social": {}
       }
@@ -2372,8 +2358,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "tim.shallenburger@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7361",
+        "address": "State Capitol Room 341-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_shallenburger_tim_1/",
         "social": {}
       }
@@ -2386,8 +2372,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "torymarie.blew@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7682",
+        "address": "State Capitol Room 224-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_blew_marie_1/",
         "social": {}
       }
@@ -2400,8 +2386,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "ty.masterson@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-2419",
+        "address": "State Capitol Room 332-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_masterson_ty_1/",
         "social": {}
       }
@@ -2414,8 +2400,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "virgil.peck@senate.ks.gov",
-        "phone": null,
-        "address": null,
+        "phone": "785-296-7742",
+        "address": "State Capitol Room 234-E, Kansas Building 300 SW 10th St., Topeka, KS 66612",
         "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_peck_virgil_1/",
         "social": {}
       }

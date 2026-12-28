@@ -1,9 +1,9 @@
 {
   "state": "MD",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "md.csv": "1a47162efb5b6fb868febac1fb6fc2e3f4477ff273946c07eb9d03aa89c0b7e4"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "md.csv": "b1ba5f241a8fde35d3be033f596d40564edf13420e243c341c32db06073a7ddd"
   },
   "byKey": {
     "MD:us-house:01": [
@@ -189,8 +189,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "aaron.kaufman@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3314",
+        "address": "Room 363, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kaufman01",
         "social": {}
       },
@@ -201,8 +201,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "emily.shetty@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3181",
+        "address": "Room 350, Taylor House Office Building 6 Baden St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/shetty01",
         "social": {}
       },
@@ -213,8 +213,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "jared.solomon@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3130",
+        "address": "Room 312, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/solomon01",
         "social": {}
       }
@@ -227,8 +227,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "adrian.boafo@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3047",
+        "address": "Room 225, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boafo01",
         "social": {}
       },
@@ -239,8 +239,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "marvin.holmes@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3310",
+        "address": "Room 364, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/holmes",
         "social": {}
       },
@@ -251,8 +251,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "kym.taylor@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3331",
+        "address": "Room 203, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/taylor03",
         "social": {}
       }
@@ -265,8 +265,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "adrienne.jones@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3237",
+        "address": "Room 350, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jones",
         "social": {}
       },
@@ -277,8 +277,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "jennifer.white@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3744",
+        "address": "Room 319, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/white01",
         "social": {}
       },
@@ -289,8 +289,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "n.scott.phillips@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3358",
+        "address": "Room 319, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/phillips02",
         "social": {}
       }
@@ -303,8 +303,8 @@
         "districtCode": "44B",
         "contactUrl": null,
         "email": "aletheia.mccaskill@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3692",
+        "address": "Room 326, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccaskill01",
         "social": {}
       },
@@ -315,8 +315,8 @@
         "districtCode": "44B",
         "contactUrl": null,
         "email": "sheila.ruth@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3802",
+        "address": "Room 326, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ruth01",
         "social": {}
       }
@@ -329,8 +329,8 @@
         "districtCode": "42A",
         "contactUrl": null,
         "email": "alexander.harlan@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3258",
+        "address": "Room 320, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harlan01",
         "social": {}
       }
@@ -343,8 +343,8 @@
         "districtCode": "34A",
         "contactUrl": null,
         "email": "andre.johnson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3801",
+        "address": "Room 311, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/johnson02",
         "social": {}
       },
@@ -355,8 +355,8 @@
         "districtCode": "34A",
         "contactUrl": null,
         "email": "steve.johnson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3280",
+        "address": "Room 311, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/johnson01",
         "social": {}
       }
@@ -369,8 +369,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "andreafletcher.harrison@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3919",
+        "address": "Room 207, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harrison01",
         "social": {}
       },
@@ -381,8 +381,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "derrick.coley@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3691",
+        "address": "Room 317, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/coley01",
         "social": {}
       },
@@ -393,8 +393,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "tiffany.alston@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3139",
+        "address": "Room 219, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/alston01",
         "social": {}
       }
@@ -407,8 +407,8 @@
         "districtCode": "33A",
         "contactUrl": null,
         "email": "andrew.pruski@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3340",
+        "address": "Room 164, Lowe House Office Bldg. 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pruski01",
         "social": {}
       }
@@ -421,8 +421,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "anne.healey@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3961",
+        "address": "Room 361, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/healey",
         "social": {}
       },
@@ -433,8 +433,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "ashanti.martinez@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3652",
+        "address": "Room 151, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/martinez01",
         "social": {}
       },
@@ -445,8 +445,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "nicole.williams@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3058",
+        "address": "Room 207, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/williams01",
         "social": {}
       }
@@ -459,8 +459,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "anne.kaiser@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3036",
+        "address": "Room 121, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kaiser",
         "social": {}
       },
@@ -471,8 +471,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "bernice.mireku-north@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3539",
+        "address": "Room 222, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mireku01",
         "social": {}
       },
@@ -483,8 +483,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "pam.queen@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3380",
+        "address": "Room 427, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/queen01",
         "social": {}
       }
@@ -497,8 +497,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "april.miller@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3288",
+        "address": "Room 226, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/miller03",
         "social": {}
       },
@@ -509,8 +509,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "barrie.ciliberti@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3080",
+        "address": "Room 226, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ciliberti01",
         "social": {}
       },
@@ -521,8 +521,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "jesse.pippy@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3118",
+        "address": "Room 212, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pippy01",
         "social": {}
       }
@@ -535,8 +535,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "april.rose@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3070",
+        "address": "Room 213, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rose01",
         "social": {}
       },
@@ -547,8 +547,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "chris.tomlinson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3359",
+        "address": "Room 321, Lowe House Office Bldg. 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/tomlinson01",
         "social": {}
       },
@@ -559,8 +559,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "christopher.bouchat@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3200",
+        "address": "Room 321, Lowe House Office Bldg. 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bouchat01",
         "social": {}
       }
@@ -573,8 +573,8 @@
         "districtCode": "38B",
         "contactUrl": null,
         "email": "barry.beauchamp@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3431",
+        "address": "Room 310, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/beauchamp01",
         "social": {}
       }
@@ -587,8 +587,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "ben.barnes@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3046",
+        "address": "Room 121, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/barnes",
         "social": {}
       },
@@ -599,8 +599,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "joseline.pena.melnyk@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3800",
+        "address": "Room H-101, State House 100 State Circle, Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pena",
         "social": {}
       },
@@ -611,8 +611,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "mary.lehman@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3114",
+        "address": "Room 163, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lehman01",
         "social": {}
       }
@@ -625,8 +625,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "bonnie.cullison@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3883",
+        "address": "Room 241, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/cullison",
         "social": {}
       },
@@ -637,8 +637,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "charlotte.crutchfield@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3485",
+        "address": "Room 403, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/crutchfield01",
         "social": {}
       },
@@ -649,8 +649,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "vaughn.stewart@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3528",
+        "address": "Room 151, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stewart01",
         "social": {}
       }
@@ -663,8 +663,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "brian.chisholm@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3206",
+        "address": "Room 412, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/chisholm01",
         "social": {}
       },
@@ -675,8 +675,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "latoya.nkongolo@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3510",
+        "address": "Room 156, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/nkongolo01",
         "social": {}
       },
@@ -687,8 +687,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "nicholaus.kipke@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3421",
+        "address": "Room 165, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kipke",
         "social": {}
       }
@@ -701,8 +701,8 @@
         "districtCode": "29B",
         "contactUrl": null,
         "email": "brian.crosby@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3227",
+        "address": "Room 220, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/crosby01",
         "social": {}
       }
@@ -715,8 +715,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "ct.wilson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3325",
+        "address": "Room 425, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilson",
         "social": {}
       },
@@ -727,8 +727,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "debra.davis@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3337",
+        "address": "Room 101, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/davis02",
         "social": {}
       },
@@ -739,8 +739,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "edith.patterson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3247",
+        "address": "Room 429, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/patterson02",
         "social": {}
       }
@@ -753,8 +753,8 @@
         "districtCode": "43B",
         "contactUrl": null,
         "email": "catherine.forbes@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3487",
+        "address": "Room 304, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/forbes01",
         "social": {}
       }
@@ -767,8 +767,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "caylin.young@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3429",
+        "address": "Room 317, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/young05",
         "social": {}
       },
@@ -779,8 +779,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "jackie.addison@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3551",
+        "address": "Room 216, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/addison01",
         "social": {}
       },
@@ -791,8 +791,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "stephanie.smith@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3486",
+        "address": "Room 307, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/smith03",
         "social": {}
       }
@@ -805,8 +805,8 @@
         "districtCode": "09A",
         "contactUrl": null,
         "email": "chao.wu@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3556",
+        "address": "Room 217, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wu01",
         "social": {}
       },
@@ -817,8 +817,8 @@
         "districtCode": "09A",
         "contactUrl": null,
         "email": "natalie.ziegler@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3352",
+        "address": "Room 214, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ziegler01",
         "social": {}
       }
@@ -831,8 +831,8 @@
         "districtCode": "11A",
         "contactUrl": null,
         "email": "cheryl.pasteur@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3448",
+        "address": "Room 306, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pasteur01",
         "social": {}
       }
@@ -845,8 +845,8 @@
         "districtCode": "37B",
         "contactUrl": null,
         "email": "christopher.adams@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3343",
+        "address": "Room 405, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/adams01",
         "social": {}
       },
@@ -857,8 +857,8 @@
         "districtCode": "37B",
         "contactUrl": null,
         "email": "tom.hutchinson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3582",
+        "address": "Room 308, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hutchinson01",
         "social": {}
       }
@@ -871,8 +871,8 @@
         "districtCode": "09B",
         "contactUrl": null,
         "email": "courtney.watson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3077",
+        "address": "Room 214, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/watson02",
         "social": {}
       }
@@ -885,8 +885,8 @@
         "districtCode": "30A",
         "contactUrl": null,
         "email": "dana.jones@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3211",
+        "address": "Room 161, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jones01",
         "social": {}
       },
@@ -897,8 +897,8 @@
         "districtCode": "30A",
         "contactUrl": null,
         "email": "dylan.behler@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3045",
+        "address": "Room 154, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/behler01",
         "social": {}
       }
@@ -911,8 +911,8 @@
         "districtCode": "11B",
         "contactUrl": null,
         "email": "dana.stein@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3527",
+        "address": "Room 301, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stein",
         "social": {}
       },
@@ -923,8 +923,8 @@
         "districtCode": "11B",
         "contactUrl": null,
         "email": "jon.cardin@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3054",
+        "address": "Room 426, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/cardin01",
         "social": {}
       }
@@ -937,8 +937,8 @@
         "districtCode": "27A",
         "contactUrl": null,
         "email": "darrell.odom@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3257",
+        "address": "Room 206, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/odom01",
         "social": {}
       }
@@ -951,8 +951,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "david.fraser.hidalgo@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3186",
+        "address": "Room 350, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fraser01",
         "social": {}
       },
@@ -963,8 +963,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "lily.qi@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3090",
+        "address": "Room 223, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/qi01",
         "social": {}
       },
@@ -975,8 +975,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "linda.foley@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3052",
+        "address": "Room 220, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/foley01",
         "social": {}
       }
@@ -989,8 +989,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "david.moon@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3474",
+        "address": "Room 350, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/moon01",
         "social": {}
       },
@@ -1001,8 +1001,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "jheanelle.wilkins@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3493",
+        "address": "Room 131, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilkins01",
         "social": {}
       },
@@ -1013,8 +1013,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "lorig.charkoudian@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3423",
+        "address": "Room 231, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/charkoudian01",
         "social": {}
       }
@@ -1027,8 +1027,8 @@
         "districtCode": "47B",
         "contactUrl": null,
         "email": "deni.taveras@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3101",
+        "address": "Room 206, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/taveras01",
         "social": {}
       }
@@ -1041,8 +1041,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "denise.roberts@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3707",
+        "address": "Room 204, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/roberts01",
         "social": {}
       },
@@ -1053,8 +1053,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "karen.toles@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "301-858-3524",
+        "address": "Room 203, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/toles01",
         "social": {}
       },
@@ -1065,8 +1065,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "kent.roberson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3557",
+        "address": "Room 219, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/roberson01",
         "social": {}
       }
@@ -1079,8 +1079,8 @@
         "districtCode": "47A",
         "contactUrl": null,
         "email": "diana.fennell@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3478",
+        "address": "Room 410, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fennell01",
         "social": {}
       },
@@ -1091,8 +1091,8 @@
         "districtCode": "47A",
         "contactUrl": null,
         "email": "julian.ivey@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3326",
+        "address": "Room 205, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ivey01",
         "social": {}
       }
@@ -1105,8 +1105,8 @@
         "districtCode": "43A",
         "contactUrl": null,
         "email": "elizabeth.embry@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3638",
+        "address": "Room 316, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/embry01",
         "social": {}
       },
@@ -1117,8 +1117,8 @@
         "districtCode": "43A",
         "contactUrl": null,
         "email": "regina.boyce@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3476",
+        "address": "Room 251, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boyce01",
         "social": {}
       }
@@ -1131,8 +1131,8 @@
         "districtCode": "44A",
         "contactUrl": null,
         "email": "eric.ebersole@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3328",
+        "address": "Room 305, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ebersole01",
         "social": {}
       }
@@ -1145,8 +1145,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "gabriel.acevero@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3001",
+        "address": "Room 415, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/acevero01",
         "social": {}
       },
@@ -1157,8 +1157,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "greg.wims@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3039",
+        "address": "Room 224, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wims01",
         "social": {}
       },
@@ -1169,8 +1169,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "lesley.lopez@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3021",
+        "address": "Room 210, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lopez01",
         "social": {}
       }
@@ -1183,8 +1183,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "gabriel.moreno@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3471",
+        "address": "Room 225, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/moreno01",
         "social": {}
       },
@@ -1195,8 +1195,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jen.terrasa@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3246",
+        "address": "Room 217, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/terrasa01",
         "social": {}
       },
@@ -1207,8 +1207,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "pam.guzzone@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3083",
+        "address": "Room 216, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guzzone01",
         "social": {}
       }
@@ -1221,8 +1221,8 @@
         "districtCode": "12B",
         "contactUrl": null,
         "email": "gary.simmons@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3581",
+        "address": "Room 152, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simmons01",
         "social": {}
       }
@@ -1235,8 +1235,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "harry.bhandari@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3526",
+        "address": "Room 303, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bhandari01",
         "social": {}
       },
@@ -1247,8 +1247,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "kim.ross@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3766",
+        "address": "Room 303, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ross01",
         "social": {}
       },
@@ -1259,8 +1259,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "nick.allen@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3365",
+        "address": "Room 305, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/allen01",
         "social": {}
       }
@@ -1273,8 +1273,8 @@
         "districtCode": "33C",
         "contactUrl": null,
         "email": "heather.bagnall@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3406",
+        "address": "Room 241, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bagnall01",
         "social": {}
       }
@@ -1287,8 +1287,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "sandy.bartlett@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3370",
+        "address": "Room 101, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bartlett02",
         "social": {}
       },
@@ -1299,8 +1299,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "mark.chang@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3511",
+        "address": "Room 160, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/chang01",
         "social": {}
       },
@@ -1311,8 +1311,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "mike.rogers@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3372",
+        "address": "Room 162, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rogers01",
         "social": {}
       }
@@ -1325,8 +1325,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "jamila.woods@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3544",
+        "address": "Room 206, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/woods01",
         "social": {}
       },
@@ -1337,8 +1337,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "kris.valderrama@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3210",
+        "address": "Room 231, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/valderrama",
         "social": {}
       },
@@ -1349,8 +1349,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "veronica.turner@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3212",
+        "address": "Room 205, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/turner01",
         "social": {}
       }
@@ -1363,8 +1363,8 @@
         "districtCode": "01B",
         "contactUrl": null,
         "email": "jason.buckel@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3404",
+        "address": "Room 201, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/buckel01",
         "social": {}
       }
@@ -1377,8 +1377,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "jay.jacobs@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3449",
+        "address": "Room 309, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jacobs%20j",
         "social": {}
       },
@@ -1389,8 +1389,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "jeff.ghrist@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3555",
+        "address": "Room 430, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ghrist01",
         "social": {}
       },
@@ -1401,8 +1401,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "steven.arentz@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3543",
+        "address": "Room 308, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/arentz01",
         "social": {}
       }
@@ -1415,8 +1415,8 @@
         "districtCode": "27B",
         "contactUrl": null,
         "email": "jeffrie.long@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3398",
+        "address": "Room 209, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/long02",
         "social": {}
       }
@@ -1429,8 +1429,8 @@
         "districtCode": "12A",
         "contactUrl": null,
         "email": "jessica.feldmark@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3205",
+        "address": "Room 131, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/feldmark01",
         "social": {}
       },
@@ -1441,8 +1441,8 @@
         "districtCode": "12A",
         "contactUrl": null,
         "email": "terri.hill@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3378",
+        "address": "Room 404, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hill02",
         "social": {}
       }
@@ -1455,8 +1455,8 @@
         "districtCode": "01A",
         "contactUrl": null,
         "email": "jim.hinebaugh@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3435",
+        "address": "Room 323, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hinebaugh01",
         "social": {}
       }
@@ -1469,8 +1469,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "joe.vogel@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3103",
+        "address": "Room 224, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/vogel01",
         "social": {}
       },
@@ -1481,8 +1481,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "julie.palakovichcarr@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3037",
+        "address": "Room 202, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/palakovich01",
         "social": {}
       },
@@ -1493,8 +1493,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "ryan.spiegel@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3792",
+        "address": "Room 223, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/spiegel01",
         "social": {}
       }
@@ -1507,8 +1507,8 @@
         "districtCode": "42C",
         "contactUrl": null,
         "email": "joshua.stonko@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3833",
+        "address": "Room 215, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stonko01",
         "social": {}
       }
@@ -1521,8 +1521,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "frank.conaway@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3189",
+        "address": "Room 315, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/conaway",
         "social": {}
       },
@@ -1533,8 +1533,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "marlon.amprey@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3520",
+        "address": "Room 314, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/amprey01",
         "social": {}
       },
@@ -1545,8 +1545,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "melissa.wells@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3545",
+        "address": "Room 142, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wells02",
         "social": {}
       }
@@ -1559,8 +1559,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "robin.grammer@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3298",
+        "address": "Room 416, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/grammer01",
         "social": {}
       },
@@ -1571,8 +1571,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "ric.metzgar@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3332",
+        "address": "Room 413, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/metzgar01",
         "social": {}
       },
@@ -1583,8 +1583,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "bob.long@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3458",
+        "address": "Room 320, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/long01",
         "social": {}
       }
@@ -1597,8 +1597,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "karen.simpson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3436",
+        "address": "Room 221, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simpson01",
         "social": {}
       },
@@ -1609,8 +1609,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "ken.kerr@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3240",
+        "address": "Room 209, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kerr01",
         "social": {}
       },
@@ -1621,8 +1621,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "kris.fair@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3472",
+        "address": "Room 306, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fair01",
         "social": {}
       }
@@ -1635,8 +1635,8 @@
         "districtCode": "07A",
         "contactUrl": null,
         "email": "kathy.szeliga@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3698",
+        "address": "Room 322, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/szeliga",
         "social": {}
       },
@@ -1647,8 +1647,8 @@
         "districtCode": "07A",
         "contactUrl": null,
         "email": "ryan.nawrocki@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3289",
+        "address": "Room 322, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/nawrocki01",
         "social": {}
       }
@@ -1661,8 +1661,8 @@
         "districtCode": "38A",
         "contactUrl": null,
         "email": "h.kevin.anderson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3433",
+        "address": "Room 309, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/anderson01",
         "social": {}
       }
@@ -1675,8 +1675,8 @@
         "districtCode": "35B",
         "contactUrl": null,
         "email": "kevin.hornberger@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3284",
+        "address": "Room 325, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hornberger01",
         "social": {}
       }
@@ -1689,8 +1689,8 @@
         "districtCode": "07B",
         "contactUrl": null,
         "email": "lauren.arikan@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3334",
+        "address": "Room 414, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/arikan01",
         "social": {}
       }
@@ -1703,8 +1703,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "luke.clippinger@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3303",
+        "address": "Room 362, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/clippinger",
         "social": {}
       },
@@ -1715,8 +1715,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "mark.edelson@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3291",
+        "address": "Room 316, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/edelson01",
         "social": {}
       },
@@ -1727,8 +1727,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "robbyn.lewis@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3772",
+        "address": "Room 424, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lewis01",
         "social": {}
       }
@@ -1741,8 +1741,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "malcolm.ruff@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3283",
+        "address": "Room 314, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ruff01",
         "social": {}
       },
@@ -1753,8 +1753,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "samuel.rosenberg@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3297",
+        "address": "Room 365, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosenberg",
         "social": {}
       },
@@ -1765,8 +1765,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "sean.stinnett@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3268",
+        "address": "Room 350, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stinnett01",
         "social": {}
       }
@@ -1779,8 +1779,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "marc.korman@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3649",
+        "address": "Room 251, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/korman01",
         "social": {}
       },
@@ -1791,8 +1791,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sarah.wolek@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3642",
+        "address": "Room 222, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wolek01",
         "social": {}
       },
@@ -1803,8 +1803,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "teresa.woorman@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3454",
+        "address": "Room 210, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/woorman01",
         "social": {}
       }
@@ -1817,8 +1817,8 @@
         "districtCode": "27C",
         "contactUrl": null,
         "email": "mark.fisher@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3231",
+        "address": "Room 422, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fisher",
         "social": {}
       }
@@ -1831,8 +1831,8 @@
         "districtCode": "29A",
         "contactUrl": null,
         "email": "matt.morgan@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3170",
+        "address": "Room 310, House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/morgan02",
         "social": {}
       }
@@ -1845,8 +1845,8 @@
         "districtCode": "02B",
         "contactUrl": null,
         "email": "matthew.schindler@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3125",
+        "address": "Room 221, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/schindler01",
         "social": {}
       }
@@ -1859,8 +1859,8 @@
         "districtCode": "42B",
         "contactUrl": null,
         "email": "michele.guyton@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3793",
+        "address": "Room 251, Taylor House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guyton01",
         "social": {}
       }
@@ -1873,8 +1873,8 @@
         "districtCode": "35A",
         "contactUrl": null,
         "email": "mike.griffith@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3444",
+        "address": "Room 423, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith02",
         "social": {}
       },
@@ -1885,8 +1885,8 @@
         "districtCode": "35A",
         "contactUrl": null,
         "email": "teresa.reilly@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3278",
+        "address": "Room 325, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/reilly01",
         "social": {}
       }
@@ -1899,8 +1899,8 @@
         "districtCode": "30B",
         "contactUrl": null,
         "email": "seth.howard@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3439",
+        "address": "Room 159, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/howard01",
         "social": {}
       }
@@ -1913,8 +1913,8 @@
         "districtCode": "37A",
         "contactUrl": null,
         "email": "sheree.sample.hughes@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3427",
+        "address": "Room 313, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/sample01",
         "social": {}
       }
@@ -1927,8 +1927,8 @@
         "districtCode": "33B",
         "contactUrl": null,
         "email": "stuart.schmidt@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3110",
+        "address": "Room 157, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/schmidt01",
         "social": {}
       }
@@ -1941,8 +1941,8 @@
         "districtCode": "34B",
         "contactUrl": null,
         "email": "susan.mccomas@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3272",
+        "address": "Room 411, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccomas",
         "social": {}
       }
@@ -1955,8 +1955,8 @@
         "districtCode": "01C",
         "contactUrl": null,
         "email": "terry.baker@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3321",
+        "address": "Room 323, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/baker04",
         "social": {}
       }
@@ -1969,8 +1969,8 @@
         "districtCode": "29C",
         "contactUrl": null,
         "email": "todd.morgan@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3319",
+        "address": "Room 215, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/morgan03",
         "social": {}
       }
@@ -1983,8 +1983,8 @@
         "districtCode": "38C",
         "contactUrl": null,
         "email": "wayne.hartman@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3356",
+        "address": "Room 213, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hartman01",
         "social": {}
       }
@@ -1997,8 +1997,8 @@
         "districtCode": "02A",
         "contactUrl": null,
         "email": "william.wivell@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3447",
+        "address": "Room 324, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wivell01",
         "social": {}
       },
@@ -2009,8 +2009,8 @@
         "districtCode": "02A",
         "contactUrl": null,
         "email": "william.valentine@house.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3636",
+        "address": "Room 324, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/valentine01",
         "social": {}
       }
@@ -2023,8 +2023,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "alonzo.washington@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3155",
+        "address": "Room 314, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/washington%20a",
         "social": {}
       }
@@ -2037,8 +2037,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "antonio.hayes@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3656",
+        "address": "Room 223, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hayes02",
         "social": {}
       }
@@ -2051,8 +2051,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "arthur.ellis@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3616",
+        "address": "Room 301, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ellis01",
         "social": {}
       }
@@ -2065,8 +2065,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "benjamin.brooks@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3606",
+        "address": "Room 303, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/brooks01",
         "social": {}
       }
@@ -2079,8 +2079,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "ben.kramer@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3151",
+        "address": "Room 401, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kramer02",
         "social": {}
       }
@@ -2093,8 +2093,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "bill.ferguson@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3600",
+        "address": "Room H-107, State House 100 State Circle, Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ferguson",
         "social": {}
       }
@@ -2107,8 +2107,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "brian.feldman@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3169",
+        "address": "Room 2 West, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/feldman",
         "social": {}
       }
@@ -2121,8 +2121,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "bryan.simonaire@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3658",
+        "address": "Room 320, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simonaire",
         "social": {}
       }
@@ -2135,8 +2135,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "anthony.muse@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3092",
+        "address": "Room 422, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/muse01",
         "social": {}
       }
@@ -2149,8 +2149,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "carl.jackson@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3620",
+        "address": "Room 102, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jackson02",
         "social": {}
       }
@@ -2163,8 +2163,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "chris.west@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3648",
+        "address": "Room 322, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/west02",
         "social": {}
       }
@@ -2177,8 +2177,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "clarence.lam@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3653",
+        "address": "Room 420, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lam02",
         "social": {}
       }
@@ -2191,8 +2191,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "cory.mccray@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3165",
+        "address": "Room 221, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccray02",
         "social": {}
       }
@@ -2205,8 +2205,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "craig.zucker@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3625",
+        "address": "Room 122, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/zucker01",
         "social": {}
       }
@@ -2219,8 +2219,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "dalya.attar@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3697",
+        "address": "Room 122, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/attar01",
         "social": {}
       }
@@ -2233,8 +2233,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "dawn.gile@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3568",
+        "address": "Room 3 East, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/gile01",
         "social": {}
       }
@@ -2247,8 +2247,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "guy.guzzone@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3572",
+        "address": "Room 3 West, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guzzone",
         "social": {}
       }
@@ -2261,8 +2261,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "charles.sydnor@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3612",
+        "address": "Room 216, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/sydnor02",
         "social": {}
       }
@@ -2275,8 +2275,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "jb.jennings@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3706",
+        "address": "Room 323, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jennings",
         "social": {}
       }
@@ -2289,8 +2289,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jack.bailey@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3673",
+        "address": "Room 401, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bailey01",
         "social": {}
       }
@@ -2303,8 +2303,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "jason.gallion@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3603",
+        "address": "Room 420, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/gallion01",
         "social": {}
       }
@@ -2317,8 +2317,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "jeff.waldstreicher@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3137",
+        "address": "Room 2 East, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/waldstreicher1",
         "social": {}
       }
@@ -2331,8 +2331,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "jim.rosapepe@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3141",
+        "address": "Room 101, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosapepe",
         "social": {}
       }
@@ -2345,8 +2345,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "joanne.benson@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3148",
+        "address": "Room 201, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/benson",
         "social": {}
       }
@@ -2359,8 +2359,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "johnny.mautz@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3590",
+        "address": "Room 402, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mautz01",
         "social": {}
       }
@@ -2373,8 +2373,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "johnnyray.salling@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3587",
+        "address": "Room 321, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/salling01",
         "social": {}
       }
@@ -2387,8 +2387,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "steve.hershey@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3639",
+        "address": "Room 423, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hershey",
         "social": {}
       }
@@ -2401,8 +2401,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "will.smith@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3634",
+        "address": "Room 2 East, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/smith02",
         "social": {}
       }
@@ -2415,8 +2415,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "justin.ready@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3683",
+        "address": "Room 315, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ready01",
         "social": {}
       }
@@ -2429,8 +2429,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "karen.lewisyoung@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3575",
+        "address": "Room 3 West, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/young02",
         "social": {}
       }
@@ -2443,8 +2443,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "katiefry.hester@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3671",
+        "address": "Room 304, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hester01",
         "social": {}
       }
@@ -2457,8 +2457,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "kevin.harris@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3700",
+        "address": "Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harris02",
         "social": {}
       }
@@ -2471,8 +2471,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "malcolm.augustine@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3745",
+        "address": "Room 214, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/augustine01",
         "social": {}
       }
@@ -2485,8 +2485,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "marybeth.carozza@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3645",
+        "address": "Room 316, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/carozza02",
         "social": {}
       }
@@ -2499,8 +2499,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "marydulany.james@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3158",
+        "address": "Room 103, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/james01",
         "social": {}
       }
@@ -2513,8 +2513,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "mary.washington@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3145",
+        "address": "Room 104, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/washington01",
         "social": {}
       }
@@ -2527,8 +2527,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "mike.mckay@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3565",
+        "address": "Room 416, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mckay01",
         "social": {}
       }
@@ -2541,8 +2541,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "nancy.king@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3686",
+        "address": "Room 123, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/king",
         "social": {}
       }
@@ -2555,8 +2555,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "nick.charles@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3127",
+        "address": "Room 202, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/charles02",
         "social": {}
       }
@@ -2569,8 +2569,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "pamela.beidle@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3593",
+        "address": "Room 3 East, Miller Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/beidle01",
         "social": {}
       }
@@ -2583,8 +2583,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "paul.corderman@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3903",
+        "address": "Room 403, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/corderman01",
         "social": {}
       }
@@ -2597,8 +2597,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "ron.watson@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3631",
+        "address": "Room 121, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/watson03",
         "social": {}
       }
@@ -2611,8 +2611,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sara.love@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3124",
+        "address": "Room 222, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/love01",
         "social": {}
       }
@@ -2625,8 +2625,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "shaneka.henson@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3578",
+        "address": "Room 203, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/henson01",
         "social": {}
       }
@@ -2639,8 +2639,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "shelly.hettleman@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3131",
+        "address": "Room 220, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hettleman02",
         "social": {}
       }
@@ -2653,8 +2653,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "william.folden@senate.maryland.gov",
-        "phone": null,
-        "address": null,
+        "phone": "410-841-3704",
+        "address": "Room 414, James Senate Office Building 11 Bladen St., Annapolis, MD 21401",
         "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/folden02",
         "social": {}
       }

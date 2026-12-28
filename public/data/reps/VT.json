@@ -1,9 +1,9 @@
 {
   "state": "VT",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "vt.csv": "783923e7de1d37d8f1d41240adf54d7043c2f6ed823dce699fe5c9dc3469a59b"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "vt.csv": "177467277069ece644ca9a363848fb08a8e91fa3ab6e4c45b54a1d81fc796e1b"
   },
   "byKey": {
     "VT:us-senate:state": [
@@ -65,8 +65,8 @@
         "districtCode": "C17",
         "contactUrl": null,
         "email": "aduke@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2024/40324",
         "social": {}
       }
@@ -79,8 +79,8 @@
         "districtCode": "Y-3",
         "contactUrl": null,
         "email": "aemmons@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-3.pdf",
         "social": {}
       },
@@ -91,8 +91,8 @@
         "districtCode": "Y-3",
         "contactUrl": null,
         "email": "kmorris2@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/33012",
         "social": {}
       }
@@ -105,8 +105,8 @@
         "districtCode": "R-8",
         "contactUrl": null,
         "email": "amalay@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40427",
         "social": {}
       }
@@ -119,8 +119,8 @@
         "districtCode": "C24",
         "contactUrl": null,
         "email": "ablack@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-24.pdf",
         "social": {}
       }
@@ -133,8 +133,8 @@
         "districtCode": "A-1",
         "contactUrl": null,
         "email": "asheldon@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/24022",
         "social": {}
       },
@@ -145,8 +145,8 @@
         "districtCode": "A-1",
         "contactUrl": null,
         "email": "rscheu@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/27154",
         "social": {}
       }
@@ -159,8 +159,8 @@
         "districtCode": "C-2",
         "contactUrl": null,
         "email": "aarsenault@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-19.pdf",
         "social": {}
       },
@@ -171,8 +171,8 @@
         "districtCode": "C-2",
         "contactUrl": null,
         "email": "ebrady@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-2.pdf",
         "social": {}
       }
@@ -185,8 +185,8 @@
         "districtCode": "WA1",
         "contactUrl": null,
         "email": "adonahue@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-1.pdf",
         "social": {}
       },
@@ -197,8 +197,8 @@
         "districtCode": "WA1",
         "contactUrl": null,
         "email": "kgoslant@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/30968",
         "social": {}
       }
@@ -211,8 +211,8 @@
         "districtCode": "C-F",
         "contactUrl": null,
         "email": "amicklus@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40415",
         "social": {}
       },
@@ -223,8 +223,8 @@
         "districtCode": "C-F",
         "contactUrl": null,
         "email": "Kumulia.Long@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/43336",
         "social": {}
       }
@@ -237,8 +237,8 @@
         "districtCode": "F-1",
         "contactUrl": null,
         "email": "abartley@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-1.pdf",
         "social": {}
       },
@@ -249,8 +249,8 @@
         "districtCode": "F-1",
         "contactUrl": null,
         "email": "cbranagan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2018.1/27151",
         "social": {}
       }
@@ -263,8 +263,8 @@
         "districtCode": "C14",
         "contactUrl": null,
         "email": "brachelson@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-14.pdf",
         "social": {}
       },
@@ -275,8 +275,8 @@
         "districtCode": "C14",
         "contactUrl": null,
         "email": "mstone@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-14.pdf",
         "social": {}
       }
@@ -289,8 +289,8 @@
         "districtCode": "CA3",
         "contactUrl": null,
         "email": "bquimby@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2024/39966",
         "social": {}
       },
@@ -301,8 +301,8 @@
         "districtCode": "CA3",
         "contactUrl": null,
         "email": "mfeltus@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/20375",
         "social": {}
       }
@@ -315,8 +315,8 @@
         "districtCode": "C13",
         "contactUrl": null,
         "email": "bkleppner@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40409",
         "social": {}
       },
@@ -327,8 +327,8 @@
         "districtCode": "C13",
         "contactUrl": null,
         "email": "tbluemle@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-13.pdf",
         "social": {}
       }
@@ -341,8 +341,8 @@
         "districtCode": "C25",
         "contactUrl": null,
         "email": "bsteady@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40414",
         "social": {}
       }
@@ -355,8 +355,8 @@
         "districtCode": "C15",
         "contactUrl": null,
         "email": "bcina@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/27162",
         "social": {}
       },
@@ -367,8 +367,8 @@
         "districtCode": "C15",
         "contactUrl": null,
         "email": "theadrick@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-15.pdf",
         "social": {}
       }
@@ -381,8 +381,8 @@
         "districtCode": "C11",
         "contactUrl": null,
         "email": "bminier@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-11.pdf",
         "social": {}
       }
@@ -395,8 +395,8 @@
         "districtCode": "C-8",
         "contactUrl": null,
         "email": "bburkhardt@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40408",
         "social": {}
       }
@@ -409,8 +409,8 @@
         "districtCode": "WA2",
         "contactUrl": null,
         "email": "cwhite@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40431",
         "social": {}
       },
@@ -421,8 +421,8 @@
         "districtCode": "WA2",
         "contactUrl": null,
         "email": "dtorre@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-2.pdf",
         "social": {}
       }
@@ -435,8 +435,8 @@
         "districtCode": "C18",
         "contactUrl": null,
         "email": "code@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-18.pdf",
         "social": {}
       },
@@ -446,9 +446,9 @@
         "office": "state-house",
         "districtCode": "C18",
         "contactUrl": null,
-        "email": "Kevin.Scully@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "email": "kevin.scully@vtleg.gov",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/43533",
         "social": {}
       }
@@ -461,8 +461,8 @@
         "districtCode": "Y-5",
         "contactUrl": null,
         "email": "ckimbell@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/27184",
         "social": {}
       }
@@ -475,8 +475,8 @@
         "districtCode": "C-5",
         "contactUrl": null,
         "email": "cevans@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-5.pdf",
         "social": {}
       }
@@ -489,8 +489,8 @@
         "districtCode": "C21",
         "contactUrl": null,
         "email": "ctomlinson@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40413",
         "social": {}
       },
@@ -501,8 +501,8 @@
         "districtCode": "C21",
         "contactUrl": null,
         "email": "dberbeco@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-21.pdf",
         "social": {}
       }
@@ -515,8 +515,8 @@
         "districtCode": "R-7",
         "contactUrl": null,
         "email": "ckeyser@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40426",
         "social": {}
       }
@@ -529,8 +529,8 @@
         "districtCode": "R-B",
         "contactUrl": null,
         "email": "cpritchard@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40429",
         "social": {}
       }
@@ -543,8 +543,8 @@
         "districtCode": "R-4",
         "contactUrl": null,
         "email": "chowland@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40425",
         "social": {}
       }
@@ -557,8 +557,8 @@
         "districtCode": "WWB",
         "contactUrl": null,
         "email": "cmorrow@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40437",
         "social": {}
       }
@@ -571,8 +571,8 @@
         "districtCode": "WA4",
         "contactUrl": null,
         "email": "ccasey@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-4.pdf",
         "social": {}
       },
@@ -583,8 +583,8 @@
         "districtCode": "WA4",
         "contactUrl": null,
         "email": "kmccann@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-4.pdf",
         "social": {}
       }
@@ -597,8 +597,8 @@
         "districtCode": "L-2",
         "contactUrl": null,
         "email": "dnoyes@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/27171",
         "social": {}
       },
@@ -609,8 +609,8 @@
         "districtCode": "L-2",
         "contactUrl": null,
         "email": "rbailey@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40417",
         "social": {}
       }
@@ -623,8 +623,8 @@
         "districtCode": "L-W",
         "contactUrl": null,
         "email": "dyacovone@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/27172",
         "social": {}
       },
@@ -635,8 +635,8 @@
         "districtCode": "L-W",
         "contactUrl": null,
         "email": "slamont@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-Washington.pdf",
         "social": {}
       }
@@ -649,8 +649,8 @@
         "districtCode": "R-2",
         "contactUrl": null,
         "email": "dbosch@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40423",
         "social": {}
       },
@@ -661,8 +661,8 @@
         "districtCode": "R-2",
         "contactUrl": null,
         "email": "tburditt@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/15771",
         "social": {}
       }
@@ -675,8 +675,8 @@
         "districtCode": "B-3",
         "contactUrl": null,
         "email": "ddurfee@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-3.pdf",
         "social": {}
       }
@@ -689,9 +689,9 @@
         "districtCode": "WAO",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
-        "website": "http://legislature.vermont.gov/people/single/2018.1/29008",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
+        "website": "https://legislature.vermont.gov/people/single/2018.1/29008",
         "social": {}
       },
       {
@@ -701,8 +701,8 @@
         "districtCode": "WAO",
         "contactUrl": null,
         "email": "ggalfetti@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-Orange.pdf",
         "social": {}
       }
@@ -715,8 +715,8 @@
         "districtCode": "CAE",
         "contactUrl": null,
         "email": "ddolgin@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40405",
         "social": {}
       },
@@ -727,8 +727,8 @@
         "districtCode": "CAE",
         "contactUrl": null,
         "email": "scampbell@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Caledonia-Essex.pdf",
         "social": {}
       }
@@ -741,8 +741,8 @@
         "districtCode": "CA1",
         "contactUrl": null,
         "email": "dpowers@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40403",
         "social": {}
       }
@@ -755,8 +755,8 @@
         "districtCode": "C20",
         "contactUrl": null,
         "email": "dbishop@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40411",
         "social": {}
       },
@@ -767,8 +767,8 @@
         "districtCode": "C20",
         "contactUrl": null,
         "email": "gpezzo@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40412",
         "social": {}
       }
@@ -781,8 +781,8 @@
         "districtCode": "C-3",
         "contactUrl": null,
         "email": "egraning@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-3.pdf",
         "social": {}
       },
@@ -793,8 +793,8 @@
         "districtCode": "C-3",
         "contactUrl": null,
         "email": "tsquirrell@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/27159",
         "social": {}
       }
@@ -807,8 +807,8 @@
         "districtCode": "F-2",
         "contactUrl": null,
         "email": "edickinson@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-2.pdf",
         "social": {}
       }
@@ -821,8 +821,8 @@
         "districtCode": "WA5",
         "contactUrl": null,
         "email": "echapin@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-5.pdf",
         "social": {}
       }
@@ -835,8 +835,8 @@
         "districtCode": "Y-1",
         "contactUrl": null,
         "email": "eburrows@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-1.pdf",
         "social": {}
       },
@@ -847,8 +847,8 @@
         "districtCode": "Y-1",
         "contactUrl": null,
         "email": "jbartholomew@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-1.pdf",
         "social": {}
       }
@@ -861,8 +861,8 @@
         "districtCode": "W-7",
         "contactUrl": null,
         "email": "ekornheiser@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-7.pdf",
         "social": {}
       }
@@ -875,8 +875,8 @@
         "districtCode": "C-9",
         "contactUrl": null,
         "email": "ekrasnow@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-9.pdf",
         "social": {}
       }
@@ -884,13 +884,13 @@
     "VT:state-house:W-6": [
       {
         "id": "ocd-person/f5c660c9-81e8-4038-9cf2-a7ad838ef980",
-        "name": "Emily Carris-Duncan",
+        "name": "Emily Carris Duncan",
         "office": "state-house",
         "districtCode": "W-6",
         "contactUrl": null,
         "email": "ecarris-duncan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40435",
         "social": {}
       }
@@ -903,8 +903,8 @@
         "districtCode": "W-5",
         "contactUrl": null,
         "email": "elong@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-5.pdf",
         "social": {}
       }
@@ -917,8 +917,8 @@
         "districtCode": "R-5",
         "contactUrl": null,
         "email": "emaguire@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-5.pdf",
         "social": {}
       }
@@ -931,8 +931,8 @@
         "districtCode": "Y-6",
         "contactUrl": null,
         "email": "ecole@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-6.pdf",
         "social": {}
       },
@@ -943,8 +943,8 @@
         "districtCode": "Y-6",
         "contactUrl": null,
         "email": "kchristie@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/15774",
         "social": {}
       }
@@ -957,8 +957,8 @@
         "districtCode": "CAW",
         "contactUrl": null,
         "email": "gburtt@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40406",
         "social": {}
       }
@@ -971,8 +971,8 @@
         "districtCode": "A-4",
         "contactUrl": null,
         "email": "holson@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40397",
         "social": {}
       },
@@ -982,9 +982,9 @@
         "office": "state-house",
         "districtCode": "A-4",
         "contactUrl": null,
-        "email": "Karen.Lueders@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "email": "karen.lueders@vtleg.gov",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/41827",
         "social": {}
       }
@@ -997,8 +997,8 @@
         "districtCode": "W-9",
         "contactUrl": null,
         "email": "igoodnow@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40436",
         "social": {}
       }
@@ -1010,9 +1010,9 @@
         "office": "state-house",
         "districtCode": "F-8",
         "contactUrl": null,
-        "email": "John.Brigham@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "email": "john.brigham@vtleg.gov",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/43013",
         "social": {}
       }
@@ -1025,8 +1025,8 @@
         "districtCode": "F-6",
         "contactUrl": null,
         "email": "jgregoire@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-6.pdf",
         "social": {}
       }
@@ -1039,8 +1039,8 @@
         "districtCode": "YO2",
         "contactUrl": null,
         "email": "jmasland@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/14523",
         "social": {}
       },
@@ -1051,8 +1051,8 @@
         "districtCode": "YO2",
         "contactUrl": null,
         "email": "rholcombe@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Orange-2.pdf",
         "social": {}
       }
@@ -1065,8 +1065,8 @@
         "districtCode": "C-1",
         "contactUrl": null,
         "email": "jbrown@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-1.pdf",
         "social": {}
       }
@@ -1079,8 +1079,8 @@
         "districtCode": "L-1",
         "contactUrl": null,
         "email": "jlipsky@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-1.pdf",
         "social": {}
       }
@@ -1093,8 +1093,8 @@
         "districtCode": "C16",
         "contactUrl": null,
         "email": "jkrowinski@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/19342",
         "social": {}
       },
@@ -1105,8 +1105,8 @@
         "districtCode": "C16",
         "contactUrl": null,
         "email": "klogan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-16.pdf",
         "social": {}
       }
@@ -1119,8 +1119,8 @@
         "districtCode": "A-R",
         "contactUrl": null,
         "email": "jcasey@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40398",
         "social": {}
       }
@@ -1133,8 +1133,8 @@
         "districtCode": "F-3",
         "contactUrl": null,
         "email": "jluneau@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40416",
         "social": {}
       }
@@ -1147,8 +1147,8 @@
         "districtCode": "E-C",
         "contactUrl": null,
         "email": "jkascenska@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/36986",
         "social": {}
       }
@@ -1161,8 +1161,8 @@
         "districtCode": "YO1",
         "contactUrl": null,
         "email": "jobrien@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Orange-1.pdf",
         "social": {}
       }
@@ -1175,8 +1175,8 @@
         "districtCode": "B-1",
         "contactUrl": null,
         "email": "jcooper@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40399",
         "social": {}
       }
@@ -1189,8 +1189,8 @@
         "districtCode": "ORC",
         "contactUrl": null,
         "email": "jparsons@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-Caledonia.pdf",
         "social": {}
       }
@@ -1203,8 +1203,8 @@
         "districtCode": "OR3",
         "contactUrl": null,
         "email": "jdobrovich@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40419",
         "social": {}
       }
@@ -1217,8 +1217,8 @@
         "districtCode": "A-5",
         "contactUrl": null,
         "email": "jmcgill@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-5.pdf",
         "social": {}
       }
@@ -1231,8 +1231,8 @@
         "districtCode": "C22",
         "contactUrl": null,
         "email": "kndolan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-22.pdf",
         "social": {}
       },
@@ -1243,8 +1243,8 @@
         "districtCode": "C22",
         "contactUrl": null,
         "email": "lhoughton@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-22.pdf",
         "social": {}
       }
@@ -1257,8 +1257,8 @@
         "districtCode": "C-6",
         "contactUrl": null,
         "email": "klalley@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-6.pdf",
         "social": {}
       }
@@ -1271,8 +1271,8 @@
         "districtCode": "C10",
         "contactUrl": null,
         "email": "knugent@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-10.pdf",
         "social": {}
       }
@@ -1285,9 +1285,9 @@
         "districtCode": "B-4",
         "contactUrl": null,
         "email": "kjames@leg.state.vt.us",
-        "phone": null,
-        "address": null,
-        "website": "https://legislature.vermont.gov/people/single/2020/30945",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
+        "website": "https://kathjamesforstaterep.com/",
         "social": {}
       },
       {
@@ -1297,8 +1297,8 @@
         "districtCode": "B-4",
         "contactUrl": null,
         "email": "rhunter@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40401",
         "social": {}
       }
@@ -1311,8 +1311,8 @@
         "districtCode": "O-3",
         "contactUrl": null,
         "email": "kwells@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40421",
         "social": {}
       }
@@ -1325,8 +1325,8 @@
         "districtCode": "R-W",
         "contactUrl": null,
         "email": "kwinter@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40430",
         "social": {}
       }
@@ -1339,8 +1339,8 @@
         "districtCode": "Y-A",
         "contactUrl": null,
         "email": "kwhite@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windsor-Addison.pdf",
         "social": {}
       }
@@ -1353,8 +1353,8 @@
         "districtCode": "E-O",
         "contactUrl": null,
         "email": "llabor@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Essex-Orleans.pdf",
         "social": {}
       }
@@ -1367,8 +1367,8 @@
         "districtCode": "OWA",
         "contactUrl": null,
         "email": "lsatcowitz@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-Washington-Addison.pdf",
         "social": {}
       },
@@ -1379,8 +1379,8 @@
         "districtCode": "OWA",
         "contactUrl": null,
         "email": "jhooper@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-Washington-Addison.pdf",
         "social": {}
       }
@@ -1393,8 +1393,8 @@
         "districtCode": "W-2",
         "contactUrl": null,
         "email": "lsibilia@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-2.pdf",
         "social": {}
       }
@@ -1407,8 +1407,8 @@
         "districtCode": "O-4",
         "contactUrl": null,
         "email": "lharple@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40422",
         "social": {}
       }
@@ -1421,8 +1421,8 @@
         "districtCode": "GIC",
         "contactUrl": null,
         "email": "lmorgan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/30960",
         "social": {}
       },
@@ -1433,8 +1433,8 @@
         "districtCode": "GIC",
         "contactUrl": null,
         "email": "mmorgan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2024/34693",
         "social": {}
       }
@@ -1447,8 +1447,8 @@
         "districtCode": "C23",
         "contactUrl": null,
         "email": "ldodge@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-23.pdf",
         "social": {}
       },
@@ -1459,8 +1459,8 @@
         "districtCode": "C23",
         "contactUrl": null,
         "email": "rgarofano@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-23.pdf",
         "social": {}
       }
@@ -1473,8 +1473,8 @@
         "districtCode": "W-3",
         "contactUrl": null,
         "email": "lgoldman@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-3.pdf",
         "social": {}
       },
@@ -1485,8 +1485,8 @@
         "districtCode": "W-3",
         "contactUrl": null,
         "email": "mboslun@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-3.pdf",
         "social": {}
       }
@@ -1499,8 +1499,8 @@
         "districtCode": "F-5",
         "contactUrl": null,
         "email": "lhango@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/31854",
         "social": {}
       },
@@ -1511,8 +1511,8 @@
         "districtCode": "F-5",
         "contactUrl": null,
         "email": "wlaroche@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-5.pdf",
         "social": {}
       }
@@ -1525,8 +1525,8 @@
         "districtCode": "L-3",
         "contactUrl": null,
         "email": "lboyden@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Lamoille-3.pdf",
         "social": {}
       }
@@ -1539,8 +1539,8 @@
         "districtCode": "WA6",
         "contactUrl": null,
         "email": "mmihaly@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-6.pdf",
         "social": {}
       }
@@ -1553,8 +1553,8 @@
         "districtCode": "O-L",
         "contactUrl": null,
         "email": "mhigley@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-Lamoille.pdf",
         "social": {}
       },
@@ -1565,8 +1565,8 @@
         "districtCode": "O-L",
         "contactUrl": null,
         "email": "mmarcotte@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/14568",
         "social": {}
       }
@@ -1579,8 +1579,8 @@
         "districtCode": "C12",
         "contactUrl": null,
         "email": "mlalonde@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-12.pdf",
         "social": {}
       }
@@ -1593,8 +1593,8 @@
         "districtCode": "B-5",
         "contactUrl": null,
         "email": "mmorrissey@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-5.pdf",
         "social": {}
       },
@@ -1605,8 +1605,8 @@
         "districtCode": "B-5",
         "contactUrl": null,
         "email": "mnigro@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/34714",
         "social": {}
       }
@@ -1619,8 +1619,8 @@
         "districtCode": "R-6",
         "contactUrl": null,
         "email": "mhoward@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-6.pdf",
         "social": {}
       }
@@ -1633,8 +1633,8 @@
         "districtCode": "F-4",
         "contactUrl": null,
         "email": "mwalker@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-4.pdf",
         "social": {}
       },
@@ -1645,8 +1645,8 @@
         "districtCode": "F-4",
         "contactUrl": null,
         "email": "toliver@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-4.pdf",
         "social": {}
       }
@@ -1659,8 +1659,8 @@
         "districtCode": "A-3",
         "contactUrl": null,
         "email": "mbirong@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/30938",
         "social": {}
       },
@@ -1671,8 +1671,8 @@
         "districtCode": "A-3",
         "contactUrl": null,
         "email": "rnorth@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40396",
         "social": {}
       }
@@ -1685,8 +1685,8 @@
         "districtCode": "WA3",
         "contactUrl": null,
         "email": "mboutin@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40432",
         "social": {}
       },
@@ -1697,8 +1697,8 @@
         "districtCode": "WA3",
         "contactUrl": null,
         "email": "ewaszazak@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40433",
         "social": {}
       }
@@ -1711,8 +1711,8 @@
         "districtCode": "Y-4",
         "contactUrl": null,
         "email": "Michael.Hoyt@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/41882",
         "social": {}
       }
@@ -1724,9 +1724,9 @@
         "office": "state-house",
         "districtCode": "W-4",
         "contactUrl": null,
-        "email": "mmrowicki@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "email": "mike.mrowicki@vtleg.gov",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-4.pdf",
         "social": {}
       }
@@ -1739,8 +1739,8 @@
         "districtCode": "CA2",
         "contactUrl": null,
         "email": "msouthworth@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40404",
         "social": {}
       }
@@ -1753,8 +1753,8 @@
         "districtCode": "OR1",
         "contactUrl": null,
         "email": "mtagliavia@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40418",
         "social": {}
       }
@@ -1767,8 +1767,8 @@
         "districtCode": "W-8",
         "contactUrl": null,
         "email": "mburke@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-8.pdf",
         "social": {}
       }
@@ -1781,8 +1781,8 @@
         "districtCode": "OR2",
         "contactUrl": null,
         "email": "mpriestley@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orange-2.pdf",
         "social": {}
       }
@@ -1795,8 +1795,8 @@
         "districtCode": "R-1",
         "contactUrl": null,
         "email": "pmccoy@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-1.pdf",
         "social": {}
       }
@@ -1809,8 +1809,8 @@
         "districtCode": "F-7",
         "contactUrl": null,
         "email": "ademar@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Franklin-7.pdf",
         "social": {}
       }
@@ -1823,8 +1823,8 @@
         "districtCode": "A-2",
         "contactUrl": null,
         "email": "pconlon@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Addison-2.pdf",
         "social": {}
       }
@@ -1837,8 +1837,8 @@
         "districtCode": "C-4",
         "contactUrl": null,
         "email": "ppouech@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-4.pdf",
         "social": {}
       }
@@ -1851,8 +1851,8 @@
         "districtCode": "O-1",
         "contactUrl": null,
         "email": "rnelson@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40420",
         "social": {}
       }
@@ -1865,8 +1865,8 @@
         "districtCode": "B-R",
         "contactUrl": null,
         "email": "spinsonault@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40402",
         "social": {}
       }
@@ -1879,8 +1879,8 @@
         "districtCode": "C19",
         "contactUrl": null,
         "email": "saustin@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-19.pdf",
         "social": {}
       },
@@ -1891,8 +1891,8 @@
         "districtCode": "C19",
         "contactUrl": null,
         "email": "wcritchlow@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40410",
         "social": {}
       }
@@ -1905,8 +1905,8 @@
         "districtCode": "C-7",
         "contactUrl": null,
         "email": "ssweeney@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40407",
         "social": {}
       }
@@ -1919,8 +1919,8 @@
         "districtCode": "WAC",
         "contactUrl": null,
         "email": "twood@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/25699",
         "social": {}
       },
@@ -1931,8 +1931,8 @@
         "districtCode": "WAC",
         "contactUrl": null,
         "email": "tstevens@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/14689",
         "social": {}
       }
@@ -1945,8 +1945,8 @@
         "districtCode": "Y-W",
         "contactUrl": null,
         "email": "tcharlton@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40439",
         "social": {}
       }
@@ -1959,8 +1959,8 @@
         "districtCode": "B-2",
         "contactUrl": null,
         "email": "tcorcoran@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-2.pdf",
         "social": {}
       },
@@ -1971,8 +1971,8 @@
         "districtCode": "B-2",
         "contactUrl": null,
         "email": "wgreer@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40400",
         "social": {}
       }
@@ -1985,8 +1985,8 @@
         "districtCode": "R-9",
         "contactUrl": null,
         "email": "tnielsen@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40428",
         "social": {}
       }
@@ -1999,8 +1999,8 @@
         "districtCode": "Y-2",
         "contactUrl": null,
         "email": "vlcoffin@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40438",
         "social": {}
       }
@@ -2013,8 +2013,8 @@
         "districtCode": "R11",
         "contactUrl": null,
         "email": "valorie.taylor@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/41956",
         "social": {}
       }
@@ -2027,8 +2027,8 @@
         "districtCode": "R10",
         "contactUrl": null,
         "email": "wcanfield@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Rutland-10.pdf",
         "social": {}
       }
@@ -2041,8 +2041,8 @@
         "districtCode": "O-2",
         "contactUrl": null,
         "email": "wpage@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Orleans-2.pdf",
         "social": {}
       }
@@ -2055,8 +2055,8 @@
         "districtCode": "R-3",
         "contactUrl": null,
         "email": "zharvey@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40459",
         "social": {}
       }
@@ -2069,8 +2069,8 @@
         "districtCode": "W-1",
         "contactUrl": null,
         "email": "zeastes@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40434",
         "social": {}
       }
@@ -2083,8 +2083,8 @@
         "districtCode": "WSR",
         "contactUrl": null,
         "email": "aclarkson@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windsor.pdf",
         "social": {}
       },
@@ -2095,8 +2095,8 @@
         "districtCode": "WSR",
         "contactUrl": null,
         "email": "jmajor@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40395",
         "social": {}
       },
@@ -2107,8 +2107,8 @@
         "districtCode": "WSR",
         "contactUrl": null,
         "email": "rwhite@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/30976",
         "social": {}
       }
@@ -2121,8 +2121,8 @@
         "districtCode": "WAS",
         "contactUrl": null,
         "email": "aperchlik@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/30982",
         "social": {}
       },
@@ -2133,8 +2133,8 @@
         "districtCode": "WAS",
         "contactUrl": null,
         "email": "acummings@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/14604",
         "social": {}
       },
@@ -2145,8 +2145,8 @@
         "districtCode": "WAS",
         "contactUrl": null,
         "email": "awatson@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Washington.pdf",
         "social": {}
       }
@@ -2159,8 +2159,8 @@
         "districtCode": "RUT",
         "contactUrl": null,
         "email": "bcollamore@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/24031",
         "social": {}
       },
@@ -2171,8 +2171,8 @@
         "districtCode": "RUT",
         "contactUrl": null,
         "email": "dweeks@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Rutland.pdf",
         "social": {}
       },
@@ -2183,8 +2183,8 @@
         "districtCode": "RUT",
         "contactUrl": null,
         "email": "tkwilliams@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Rutland.pdf",
         "social": {}
       }
@@ -2197,8 +2197,8 @@
         "districtCode": "CHN",
         "contactUrl": null,
         "email": "cmattos@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/29153",
         "social": {}
       }
@@ -2210,9 +2210,9 @@
         "office": "state-senate",
         "districtCode": "ORA",
         "contactUrl": null,
-        "email": "John.Benson@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "email": "john.benson@vtleg.gov",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/41940",
         "social": {}
       }
@@ -2220,13 +2220,13 @@
     "VT:state-senate:ORL": [
       {
         "id": "ocd-person/3925fa66-5990-42d3-b3d0-5ee83143d931",
-        "name": "John S Morley",
+        "name": "John Morley",
         "office": "state-senate",
         "districtCode": "ORL",
         "contactUrl": null,
-        "email": "John.Morley@vtleg.gov",
-        "phone": null,
-        "address": null,
+        "email": "john.morley@vtleg.gov",
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/41884",
         "social": {}
       }
@@ -2239,8 +2239,8 @@
         "districtCode": "CHS",
         "contactUrl": null,
         "email": "kramhinsdale@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2024/34727",
         "social": {}
       },
@@ -2251,8 +2251,8 @@
         "districtCode": "CHS",
         "contactUrl": null,
         "email": "tchittenden@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/34724",
         "social": {}
       },
@@ -2263,8 +2263,8 @@
         "districtCode": "CHS",
         "contactUrl": null,
         "email": "vlyons@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/14616",
         "social": {}
       }
@@ -2277,8 +2277,8 @@
         "districtCode": "CHC",
         "contactUrl": null,
         "email": "mgulick@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2024/37408",
         "social": {}
       },
@@ -2289,8 +2289,8 @@
         "districtCode": "CHC",
         "contactUrl": null,
         "email": "pbaruth@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2024/15791",
         "social": {}
       },
@@ -2301,8 +2301,8 @@
         "districtCode": "CHC",
         "contactUrl": null,
         "email": "tvyhovsky@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/34715",
         "social": {}
       }
@@ -2315,8 +2315,8 @@
         "districtCode": "WDH",
         "contactUrl": null,
         "email": "nhashim@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/30973",
         "social": {}
       },
@@ -2327,8 +2327,8 @@
         "districtCode": "WDH",
         "contactUrl": null,
         "email": "wharrison@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Windham.pdf",
         "social": {}
       }
@@ -2341,8 +2341,8 @@
         "districtCode": "GRI",
         "contactUrl": null,
         "email": "pbrennan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/14549",
         "social": {}
       }
@@ -2355,8 +2355,8 @@
         "districtCode": "FRA",
         "contactUrl": null,
         "email": "rbrock@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/29338",
         "social": {}
       },
@@ -2367,8 +2367,8 @@
         "districtCode": "FRA",
         "contactUrl": null,
         "email": "rnorris@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2022/34702",
         "social": {}
       }
@@ -2381,8 +2381,8 @@
         "districtCode": "LAM",
         "contactUrl": null,
         "email": "rawestman@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Lamoille.pdf",
         "social": {}
       }
@@ -2395,8 +2395,8 @@
         "districtCode": "BEN",
         "contactUrl": null,
         "email": "rplunkett@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40389",
         "social": {}
       },
@@ -2407,8 +2407,8 @@
         "districtCode": "BEN",
         "contactUrl": null,
         "email": "sbongartz@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Bennington-4.pdf",
         "social": {}
       }
@@ -2421,8 +2421,8 @@
         "districtCode": "ESX",
         "contactUrl": null,
         "email": "ringalls@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/Documents/SmallMaps/2022/Senate/Essex.pdf",
         "social": {}
       }
@@ -2435,8 +2435,8 @@
         "districtCode": "ADD",
         "contactUrl": null,
         "email": "rhardy@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/30978",
         "social": {}
       },
@@ -2447,8 +2447,8 @@
         "districtCode": "ADD",
         "contactUrl": null,
         "email": "sheffernan@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2026/40387",
         "social": {}
       }
@@ -2461,8 +2461,8 @@
         "districtCode": "CAL",
         "contactUrl": null,
         "email": "sbeck@leg.state.vt.us",
-        "phone": null,
-        "address": null,
+        "phone": "802-828-2228",
+        "address": "Vermont State House 115 State St., Montpelier, VT 05633",
         "website": "https://legislature.vermont.gov/people/single/2020/23996",
         "social": {}
       }

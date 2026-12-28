@@ -1,9 +1,9 @@
 {
   "state": "OR",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "or.csv": "14688bc973f8405d63fd4083d721d54195244a6114fb2a632fcf57493be5ce46"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "or.csv": "53a2cef3af3aa58f2d42ed21863e919c650f8b3aab0684d8cc0deab5acdea7e6"
   },
   "byKey": {
     "OR:us-senate:state": [
@@ -156,8 +156,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "rep.alekskarlatos@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1404",
+        "address": "Room H-390, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/skarlatos",
         "social": {
           "x": "alekskarlatos",
@@ -173,8 +173,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "rep.andreavalderrama@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1447",
+        "address": "Room H-286, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/valderrama",
         "social": {
           "facebook": "RepValderrama",
@@ -190,8 +190,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "rep.annascharf@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1423",
+        "address": "Room H-381, 900 Court St., Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/scharf",
         "social": {
           "facebook": "voteannascharf"
@@ -206,8 +206,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rep.annessahartman@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1440",
+        "address": "Room H-487, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/hartman",
         "social": {
           "x": "annessaforhd40",
@@ -224,8 +224,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rep.aprildobson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1439",
+        "address": "Room H-488, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/dobson",
         "social": {
           "facebook": "VoteAprilDobson"
@@ -240,8 +240,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "rep.benbowman@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1425",
+        "address": "Room H-271, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/bowman",
         "social": {
           "x": "BenBowman",
@@ -258,8 +258,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "rep.bobbylevy@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1458",
+        "address": "Room H-385, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/levy",
         "social": {
           "facebook": "BobbyLevyforOregon"
@@ -274,8 +274,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "rep.boomerwright@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1409",
+        "address": "Room H-372, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/wright",
         "social": {
           "facebook": "boomerfororegon"
@@ -290,8 +290,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "rep.courtboice@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1401",
+        "address": "Room H-476, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/boice",
         "social": {
           "facebook": "RepBoice"
@@ -306,8 +306,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "rep.cyrusjavadi@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1432",
+        "address": "Room H-373, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/javadi",
         "social": {
           "facebook": "cyrusfororegon",
@@ -323,8 +323,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rep.daciagrayber@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1428",
+        "address": "Room H-492, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/grayber",
         "social": {
           "x": "djgrayber",
@@ -341,8 +341,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rep.danielnguyen@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1438",
+        "address": "Room H-283, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/nguyend",
         "social": {
           "facebook": "OrRepDanielNguyen",
@@ -358,8 +358,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "rep.darceyedwards@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1431",
+        "address": "Room H-380, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/edwards",
         "social": {
           "facebook": "repdarceyedwards"
@@ -374,8 +374,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "rep.darinharbick@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1412",
+        "address": "Room H-389, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/harbick",
         "social": {
           "x": "DarinHarbickOre",
@@ -392,8 +392,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "rep.davidgomberg@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1410",
+        "address": "Room H-480, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/gomberg",
         "social": {
           "facebook": "repgomberg"
@@ -408,8 +408,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rep.dwayneyunker@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1403",
+        "address": "Room H-377, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/yunker",
         "social": {
           "x": "RepYunker"
@@ -424,8 +424,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "rep.ewernerreschke@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1455",
+        "address": "Room H-383, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/reschke",
         "social": {
           "x": "EWReschke",
@@ -442,8 +442,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "rep.eddiehl@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1417",
+        "address": "Room H-378, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/diehl",
         "social": {
           "facebook": "eddiehlfororegon",
@@ -459,8 +459,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "rep.emersonlevy@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1453",
+        "address": "Room H-486, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/levye",
         "social": {
           "x": "Emerson4OR",
@@ -477,8 +477,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "rep.emilymcintire@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1456",
+        "address": "Room H-387, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/mcintire",
         "social": {}
       }
@@ -491,8 +491,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "rep.farrahchaichi@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1435",
+        "address": "Room H-478, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/chaichi",
         "social": {
           "x": "FarrahChaichi",
@@ -509,8 +509,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "rep.gregsmith@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1457",
+        "address": "Room H-482, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/smithg",
         "social": {
           "instagram": "repgregsmith"
@@ -525,8 +525,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "rep.haipham@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1436",
+        "address": "Room H-282, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/phamh",
         "social": {
           "x": "HaiforOregon",
@@ -543,8 +543,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "rep.jamicate@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1411",
+        "address": "Room H-381, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/cate",
         "social": {
           "facebook": "repjamicate"
@@ -559,8 +559,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "rep.jasonkropf@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1454",
+        "address": "Room H-491, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/kropf",
         "social": {
           "x": "JasonForBend",
@@ -576,8 +576,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "rep.jeffhelfrich@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1452",
+        "address": "Room H-371, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/helfrich",
         "social": {
           "facebook": "JeffHelfrichfororegon",
@@ -593,8 +593,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "rep.johnlively@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1407",
+        "address": "Room H-481, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/lively",
         "social": {
           "facebook": "RepJohnLively"
@@ -609,8 +609,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "rep.juleswalters@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1437",
+        "address": "Room H-489, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/walters",
         "social": {
           "facebook": "repjules",
@@ -626,8 +626,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "rep.juliefahey@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1414",
+        "address": "Room H-490, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/fahey",
         "social": {
           "x": "juliefahey",
@@ -644,8 +644,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "rep.kenhelm@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1427",
+        "address": "Room H-490, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/helm",
         "social": {
           "x": "RepKenHelm",
@@ -661,8 +661,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "rep.kevinmannix@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1421",
+        "address": "Room H-384, 900 Court St., Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/mannix",
         "social": {
           "facebook": "MannixforOregon"
@@ -677,8 +677,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rep.kimwallan@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1406",
+        "address": "Room H-388, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/wallan",
         "social": {
           "facebook": "RepKimWallan"
@@ -693,8 +693,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "rep.lamarwise@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1448",
+        "address": "Room H-473, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/wise",
         "social": {
           "x": "lamarwise3",
@@ -711,8 +711,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "rep.leslymunoz@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1422",
+        "address": "Room H-472, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/munoz",
         "social": {
           "facebook": "LeslyMunozOregon",
@@ -728,8 +728,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "rep.lisafragala@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1408",
+        "address": "Room H-484, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/fragala",
         "social": {
           "x": "LisaFragala24",
@@ -746,8 +746,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "rep.lucettaelmer@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1424",
+        "address": "Room H-395, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/elmer",
         "social": {
           "facebook": "RepElmer"
@@ -762,8 +762,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "rep.mariwatanabe@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1434",
+        "address": "Room H-483, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/watanabe",
         "social": {
           "instagram": "marifororegon"
@@ -778,8 +778,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "rep.markgamba@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1441",
+        "address": "Room H-274, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/gamba",
         "social": {
           "x": "mark_gamba",
@@ -796,8 +796,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "rep.markowens@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1460",
+        "address": "Room H-475, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/owens",
         "social": {
           "facebook": "MarkOwensforOregon"
@@ -812,8 +812,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "rep.mattbunch@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1451",
+        "address": "Room H-384, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/bunch",
         "social": {
           "facebook": "mattbunch51",
@@ -829,8 +829,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "rep.nancynathanson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1413",
+        "address": "Room H-279, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/nathanson",
         "social": {
           "x": "Rep_NN",
@@ -846,8 +846,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "rep.nathansosa@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1430",
+        "address": "Room H-280, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/sosa",
         "social": {
           "facebook": "RepresentativeSosa"
@@ -862,8 +862,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rep.pammarsh@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1405",
+        "address": "Room H-474, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/marsh",
         "social": {
           "facebook": "representativepammarsh"
@@ -878,8 +878,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "rep.paulevans@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1420",
+        "address": "Room H-481, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/evans",
         "social": {
           "x": "paulevansoregon",
@@ -895,8 +895,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "rep.ricklewis@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1418",
+        "address": "Room H-382, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/lewis",
         "social": {
           "facebook": "representativericklewis"
@@ -911,8 +911,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "rep.rickiruiz@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1450",
+        "address": "Room H-272, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/ruiz",
         "social": {
           "x": "rickiruizor",
@@ -929,8 +929,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "rep.robnosse@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1442",
+        "address": "Room H-277, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/nosse",
         "social": {
           "x": "RobNosse",
@@ -946,8 +946,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "rep.sarahfingermcdonald@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1416",
+        "address": "Room H-477, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/mcdonald",
         "social": {
           "facebook": "Sarah4ORHouse",
@@ -963,8 +963,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "rep.shannonisadore@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1433",
+        "address": "Room H-276, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/isadore",
         "social": {
           "facebook": "Rep-Shannon-Jones-Isadore",
@@ -980,8 +980,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "rep.shellyboshartdavis@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1415",
+        "address": "Room H-382, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/boshartdavis",
         "social": {
           "x": "BoshartDavisAg",
@@ -997,8 +997,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "rep.sueriekesmith@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1426",
+        "address": "Room H-281, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/riekesmith",
         "social": {}
       }
@@ -1011,8 +1011,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "rep.susanmclain@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1429",
+        "address": "Room H-493, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/mclain",
         "social": {
           "facebook": "SusanMcLainforOregon",
@@ -1028,8 +1028,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "rep.tawnasanchez@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1443",
+        "address": "Room H-273, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/sanchez",
         "social": {
           "x": "RepTawnaSanchez",
@@ -1046,8 +1046,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "rep.thuytran@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1445",
+        "address": "Room H-285, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/tran",
         "social": {
           "x": "RepThuyTran",
@@ -1064,8 +1064,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rep.tomandersen@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1419",
+        "address": "Room H-479, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/andersen",
         "social": {
           "facebook": "RepAndersen",
@@ -1081,8 +1081,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "rep.travisnelson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1444",
+        "address": "Room H-275, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/nelson",
         "social": {
           "x": "IamTravisNelson",
@@ -1099,8 +1099,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "rep.vikkibreeseiverson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1459",
+        "address": "Room H-386, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/breese-iverson",
         "social": {}
       }
@@ -1113,8 +1113,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "rep.virgleosborne@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1402",
+        "address": "Room H-375, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/osborne",
         "social": {
           "facebook": "StateRepVirgleOsborne"
@@ -1129,8 +1129,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "rep.willychotzen@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1446",
+        "address": "Room H-295, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/chotzen",
         "social": {
           "facebook": "chotzen4oregon",
@@ -1146,8 +1146,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "rep.zachhudson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1449",
+        "address": "Room H-284, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/hudson",
         "social": {
           "x": "RepZachHudson",
@@ -1164,8 +1164,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sen.anthonybroadman@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1727",
+        "address": "Room S-423, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/broadman",
         "social": {
           "x": "TheBroadman",
@@ -1182,8 +1182,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "sen.brucestarr@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1712",
+        "address": "Room S-323, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/starr",
         "social": {}
       }
@@ -1196,8 +1196,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sen.cedrichayden@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1706",
+        "address": "Room S-315, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/hayden",
         "social": {
           "x": "CedricHaydenOR",
@@ -1213,8 +1213,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "sen.chrisgorsek@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1725",
+        "address": "Room S-415, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/gorsek",
         "social": {
           "x": "cgorsek",
@@ -1231,8 +1231,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "sen.christinedrazan@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1726",
+        "address": "Room S-303, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/drazan",
         "social": {
           "x": "ChristineDrazan",
@@ -1249,8 +1249,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sen.courtneyneronmisslin@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1713",
+        "address": "Room S-405, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/neron",
         "social": {
           "facebook": "SenNeronMisslinSD13",
@@ -1266,8 +1266,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sen.davidbrocksmith@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1701",
+        "address": "Room S-315, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/smithd",
         "social": {
           "facebook": "SenatorDavidBrockSmith",
@@ -1283,8 +1283,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sen.debpatterson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1710",
+        "address": "Room S-411, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/patterson",
         "social": {
           "x": "DebPattersonOR",
@@ -1301,8 +1301,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sen.dianelinthicum@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1728",
+        "address": "Room S-305, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/linthicumd",
         "social": {}
       }
@@ -1315,8 +1315,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sen.dickanderson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1705",
+        "address": "Room S-311, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/anderson",
         "social": {
           "facebook": "DickAndersonforOregon"
@@ -1331,8 +1331,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "sen.floydprozanski@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1704",
+        "address": "Room S-413, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/prozanski",
         "social": {
           "x": "SenProzanski",
@@ -1348,8 +1348,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "sen.fredgirod@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1709",
+        "address": "Room S-323, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/girod",
         "social": {
           "x": "FredGirod",
@@ -1365,8 +1365,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sen.jamesmanning@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1707",
+        "address": "Room S-213, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/Manning",
         "social": {
           "x": "manningstl",
@@ -1382,8 +1382,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "sen.janeensollman@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1715",
+        "address": "Room S-207​, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/sollman",
         "social": {
           "x": "SollmanJaneen",
@@ -1400,8 +1400,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "sen.jeffgolden@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1703",
+        "address": "Room S-421, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/golden",
         "social": {
           "x": "SenatorGolden",
@@ -1418,8 +1418,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sen.katelieber@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1714",
+        "address": "Room S-205, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/lieber",
         "social": {
           "x": "KateForOregon",
@@ -1436,8 +1436,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sen.kathleentaylor@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1721",
+        "address": "Room S-209, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/taylor",
         "social": {
           "x": "Kathleen4Oregon",
@@ -1453,8 +1453,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sen.kaysejama@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1724",
+        "address": "Room S-423, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/jama",
         "social": {
           "x": "SenatorJama",
@@ -1471,8 +1471,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sen.khanhpham@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1723",
+        "address": "Room S-407, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/pham",
         "social": {
           "x": "KhanhPhamForOR",
@@ -1489,8 +1489,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sen.kimthatcher@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1711",
+        "address": "Room S-307, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/thatcher",
         "social": {
           "x": "KimThatcherGOP",
@@ -1506,8 +1506,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sen.lewfrederick@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1722",
+        "address": "Room S-419, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/frederick",
         "social": {
           "x": "LewFrederick",
@@ -1523,8 +1523,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sen.lisareynolds@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1717",
+        "address": "Room S-207, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/reynolds",
         "social": {
           "x": "LisaForOregon",
@@ -1541,8 +1541,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sen.markmeek@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1720",
+        "address": "Room S-417, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/meek",
         "social": {
           "x": "MarkMeekOR",
@@ -1559,8 +1559,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sen.mikemclane@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1730",
+        "address": "Room S-301, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/mclane",
         "social": {
           "x": "mikemclaneor"
@@ -1575,8 +1575,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sen.noahrobinson@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1702",
+        "address": "Room S-309, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/robinsonn",
         "social": {}
       }
@@ -1589,8 +1589,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sen.robwagner@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1600",
+        "address": "Room S-201, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/wagner",
         "social": {
           "x": "RobForOregon",
@@ -1607,8 +1607,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "sen.saragelser@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1708",
+        "address": "Room S-211, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/gelser",
         "social": {
           "x": "SenSaraGelser",
@@ -1624,8 +1624,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sen.suzanneweber@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1716",
+        "address": "Room S-405, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/weber",
         "social": {
           "facebook": "weberfororegon"
@@ -1640,8 +1640,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sen.toddnash@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1729",
+        "address": "Room S-409, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/nash",
         "social": {
           "facebook": "senatortoddnash",
@@ -1657,8 +1657,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sen.wlnsveycampos@oregonlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "503-986-1718",
+        "address": "Room S-215, 900 Court St. NE, Salem, OR 97301",
         "website": "https://www.oregonlegislature.gov/campos",
         "social": {
           "x": "wlnsvey",

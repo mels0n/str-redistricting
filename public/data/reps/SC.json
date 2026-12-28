@@ -1,9 +1,9 @@
 {
   "state": "SC",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "sc.csv": "48ae4261cf94fd3d3693cbabceddc9ea4003aec887a24a41cbc726c5ad414869"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "sc.csv": "94a2b6d84e905c9d21ab8e13607e8c1c38b780858f72427f6c820e8727f55d3f"
   },
   "byKey": {
     "SC:us-house:06": [
@@ -170,8 +170,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "adamduncan@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-4472",
+        "address": "Room 530A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0502272667",
         "social": {}
       }
@@ -184,8 +184,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "anniemcdaniel@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6789",
+        "address": "Room 330C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1221590763",
         "social": {}
       }
@@ -198,8 +198,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "aprilcromer@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6887",
+        "address": "Room 434B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0434090857",
         "social": {}
       }
@@ -212,23 +212,9 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "bethbernstein@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6940",
+        "address": "Room 532C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0141477256",
-        "social": {}
-      }
-    ],
-    "SC:state-house:086": [
-      {
-        "id": "ocd-person/010940bd-8041-4f17-b425-5f42c8c07526",
-        "name": "Bill Taylor",
-        "office": "state-house",
-        "districtCode": "086",
-        "contactUrl": null,
-        "email": "billtaylor@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=1811363419",
         "social": {}
       }
     ],
@@ -240,8 +226,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "blakesanders@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6889",
+        "address": "Room 436A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=1624999805",
         "social": {}
       }
@@ -254,23 +240,9 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "brandonguffey@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6888",
+        "address": "Room 306A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0730681731",
-        "social": {}
-      }
-    ],
-    "SC:state-house:092": [
-      {
-        "id": "ocd-person/d09020dc-87bc-49b4-a039-2a2809ab88cc",
-        "name": "Brandon Cox",
-        "office": "state-house",
-        "districtCode": "092",
-        "contactUrl": null,
-        "email": "brandoncox@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0428124949",
         "social": {}
       }
     ],
@@ -282,8 +254,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "brandonnewton@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6874",
+        "address": "Room 518B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1418607785",
         "social": {}
       }
@@ -296,9 +268,23 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "brucebannister@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3144",
+        "address": "Room 525, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0103409079",
+        "social": {}
+      }
+    ],
+    "SC:state-house:092": [
+      {
+        "id": "ocd-person/a46ab12d-fe2e-4e7a-9339-07a090c81848",
+        "name": "Byron Walters",
+        "office": "state-house",
+        "districtCode": "092",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1893181592",
         "social": {}
       }
     ],
@@ -310,8 +296,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "calforrest@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6938",
+        "address": "Room 323C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0608238564",
         "social": {}
       }
@@ -324,8 +310,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "carlanderson@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-2933",
+        "address": "Room 304C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0021590907",
         "social": {}
       }
@@ -338,8 +324,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "carlaschuessler@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6926",
+        "address": "Room 422A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1635227077",
         "social": {}
       }
@@ -352,8 +338,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "chandra@chandradillard.com",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6791",
+        "address": "Room 414B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0479545397",
         "social": {}
       }
@@ -366,8 +352,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "charleshartz@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6884",
+        "address": "Room 416D, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0776136271",
         "social": {}
       }
@@ -380,8 +366,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "chrishuff@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6966",
+        "address": "Room 414D, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0893181711",
         "social": {}
       }
@@ -394,8 +380,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "chriswooten@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6897",
+        "address": "Room 323B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1978408854",
         "social": {}
       }
@@ -408,9 +394,37 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "chrishart@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3061",
+        "address": "Room 432B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0770454453",
+        "social": {}
+      }
+    ],
+    "SC:state-house:004": [
+      {
+        "id": "ocd-person/fbc980f0-7002-4796-98f8-14b42e9b305b",
+        "name": "Clay Counts",
+        "office": "state-house",
+        "districtCode": "004",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29201",
+        "website": "https://www.scstatehouse.gov/member?code=0415056768",
+        "social": {}
+      }
+    ],
+    "SC:state-house:116": [
+      {
+        "id": "ocd-person/2a9715f8-ca1f-4198-92fe-03d49de55357",
+        "name": "Clay Middleton",
+        "office": "state-house",
+        "districtCode": "116",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member.php?code=0811789675",
         "social": {}
       }
     ],
@@ -422,8 +436,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "codymitchell@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6964",
+        "address": "Room 422B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1344033930",
         "social": {}
       }
@@ -436,8 +450,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6716",
+        "address": "Room 328A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1896590682",
         "social": {}
       }
@@ -450,23 +464,23 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "craiggagnon@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6934",
+        "address": "Room 436B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0632954470",
         "social": {}
       }
     ],
-    "SC:state-house:012": [
+    "SC:state-house:057": [
       {
-        "id": "ocd-person/fd827c3d-df23-4497-b39e-7c7ab43138fd",
-        "name": "Daniel Gibson",
+        "id": "ocd-person/d7c38e0c-d699-4f14-9806-dd3a9774ff77",
+        "name": "Cynthia Ford",
         "office": "state-house",
-        "districtCode": "012",
+        "districtCode": "057",
         "contactUrl": null,
-        "email": "danielgibson@schouse.gov",
+        "email": null,
         "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0667045375",
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0590340838",
         "social": {}
       }
     ],
@@ -478,23 +492,9 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "davidmartin@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6892",
+        "address": "Room 306D, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=1157954407",
-        "social": {}
-      }
-    ],
-    "SC:state-house:004": [
-      {
-        "id": "ocd-person/14b0abeb-70fd-404b-9f55-ff2e75e2c7ef",
-        "name": "Davey Hiott",
-        "office": "state-house",
-        "districtCode": "004",
-        "contactUrl": null,
-        "email": "daveyhiott@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0848863535",
         "social": {}
       }
     ],
@@ -506,8 +506,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "davidvaughan@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6779",
+        "address": "Room 326B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1865908867",
         "social": {}
       }
@@ -520,8 +520,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "dennismoss@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3073",
+        "address": "Room 503A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1379545289",
         "social": {}
       }
@@ -534,8 +534,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "diannemitchell@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6883",
+        "address": "Room 312D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1344175976",
         "social": {}
       }
@@ -548,51 +548,9 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "donchapman@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6919",
+        "address": "Room 436D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0347727231",
-        "social": {}
-      }
-    ],
-    "SC:state-house:096": [
-      {
-        "id": "ocd-person/68934441-84b3-48c7-b8a5-a694744f9e3b",
-        "name": "Ryan McCabe",
-        "office": "state-house",
-        "districtCode": "096",
-        "contactUrl": null,
-        "email": "ryanmccabe@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=1206818037",
-        "social": {}
-      }
-    ],
-    "SC:state-house:115": [
-      {
-        "id": "ocd-person/a0512457-cf73-4c3a-8190-d381a90af2d8",
-        "name": "Spencer Wetmore",
-        "office": "state-house",
-        "districtCode": "115",
-        "contactUrl": null,
-        "email": "spencerwetmore@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=1905681590",
-        "social": {}
-      }
-    ],
-    "SC:state-house:064": [
-      {
-        "id": "ocd-person/5861846a-d293-416f-b5ab-227f8fd12b94",
-        "name": "Fawn Pedalino",
-        "office": "state-house",
-        "districtCode": "064",
-        "contactUrl": null,
-        "email": "fawnpedalino@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=1453408917",
         "social": {}
       }
     ],
@@ -604,8 +562,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "murrellsmith@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3125",
+        "address": "Room 506, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1703408887",
         "social": {}
       }
@@ -618,8 +576,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "garybrewer@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6948",
+        "address": "Room 310D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0192045432",
         "social": {}
       }
@@ -632,8 +590,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "gilgatch@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6871",
+        "address": "Room 310C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0658522648",
         "social": {}
       }
@@ -646,23 +604,9 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "gildacobbhunter@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-2809",
+        "address": "Room 309C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0372727228",
-        "social": {}
-      }
-    ],
-    "SC:state-house:098": [
-      {
-        "id": "ocd-person/ef3c638d-4ad1-4d9d-abbb-1a87b5513a66",
-        "name": "Greg Ford",
-        "office": "state-house",
-        "districtCode": "098",
-        "contactUrl": null,
-        "email": "gregford@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0605681746",
         "social": {}
       }
     ],
@@ -674,23 +618,9 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "hamiltongrant@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6794",
+        "address": "Room 333A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0705681734",
-        "social": {}
-      }
-    ],
-    "SC:state-house:102": [
-      {
-        "id": "ocd-person/7f424e9d-ce81-4413-9438-c5aeee1ec079",
-        "name": "Harriet Holman",
-        "office": "state-house",
-        "districtCode": "102",
-        "contactUrl": null,
-        "email": "harrietholman@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.scstatehouse.gov/member.php?code=0867045351",
         "social": {}
       }
     ],
@@ -702,8 +632,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "heathsessions@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6780",
+        "address": "Room 306B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1649715712",
         "social": {}
       }
@@ -716,8 +646,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "heathercrawford@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6933",
+        "address": "Room 522B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0428977222",
         "social": {}
       }
@@ -730,9 +660,37 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "heatherbauer@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6943",
+        "address": "Room 330A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://scstatehouse.gov/member.php?code=0125568167",
+        "social": {}
+      }
+    ],
+    "SC:state-house:066": [
+      {
+        "id": "ocd-person/1a858ac5-3efd-4d30-ad23-80ac32cc4f63",
+        "name": "Heather Hart",
+        "office": "state-house",
+        "districtCode": "066",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0772727181",
+        "social": {}
+      }
+    ],
+    "SC:state-house:096": [
+      {
+        "id": "ocd-person/cc6fba39-f147-4f67-86fa-08c83045b013",
+        "name": "Hunter Hackett",
+        "office": "state-house",
+        "districtCode": "096",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0733735708",
         "social": {}
       }
     ],
@@ -744,8 +702,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "davidweeks@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3102",
+        "address": "Room 308C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1898863409",
         "social": {}
       }
@@ -758,8 +716,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "toddrutherford@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-9441",
+        "address": "Room 335B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1614772534",
         "social": {}
       }
@@ -772,8 +730,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "jamoore@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6890",
+        "address": "Room 432A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1356818019",
         "social": {}
       }
@@ -786,23 +744,9 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "jackiehayes@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3099",
+        "address": "Room 333C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0802272631",
-        "social": {}
-      }
-    ],
-    "SC:state-house:066": [
-      {
-        "id": "ocd-person/d5713eed-0ae5-4bf4-9dc8-7c3efdfae317",
-        "name": "Jackie Terribile",
-        "office": "state-house",
-        "districtCode": "066",
-        "contactUrl": null,
-        "email": "jackieterribile@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.scstatehouse.gov/member.php?code=1812357738",
         "social": {}
       }
     ],
@@ -814,8 +758,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "mikeneese@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6937",
+        "address": "Room 404A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1403977105",
         "social": {}
       }
@@ -828,23 +772,23 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "mikeburns@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6891",
+        "address": "Room 326D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0257954515",
         "social": {}
       }
     ],
-    "SC:state-house:116": [
+    "SC:state-house:099": [
       {
-        "id": "ocd-person/4b8dd070-0114-4788-9d4c-21eab54496c0",
-        "name": "James Teeple",
+        "id": "ocd-person/dc6da40b-b349-461c-b78b-9a600d3503b9",
+        "name": "Jarrod Brooks",
         "office": "state-house",
-        "districtCode": "116",
+        "districtCode": "099",
         "contactUrl": null,
-        "email": "jamesteeple@schouse.gov",
+        "email": null,
         "phone": null,
-        "address": null,
-        "website": "https://www.scstatehouse.gov/member.php?code=1812215692",
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0230113609",
         "social": {}
       }
     ],
@@ -856,8 +800,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "jasonluck@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6896",
+        "address": "Room 333D, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=1126420320",
         "social": {}
       }
@@ -870,8 +814,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "jeffbradley@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6815",
+        "address": "Room 202, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0171590889",
         "social": {}
       }
@@ -884,23 +828,9 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "jeffjohnson@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6810",
+        "address": "Room 228, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0938636251",
-        "social": {}
-      }
-    ],
-    "SC:state-house:052": [
-      {
-        "id": "ocd-person/4ae40a76-8a57-40b1-b4cd-0218170e3ff8",
-        "name": "Jermaine Johnson",
-        "office": "state-house",
-        "districtCode": "052",
-        "contactUrl": null,
-        "email": "jermainejohnson@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0943181705",
         "social": {}
       }
     ],
@@ -912,9 +842,23 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "jerrygovan@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6945",
+        "address": "Room 304D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0702272643",
+        "social": {}
+      }
+    ],
+    "SC:state-house:089": [
+      {
+        "id": "ocd-person/6cbb74b0-05c3-46b4-aec2-430accfc6566",
+        "name": "Joe Madge",
+        "office": "state-house",
+        "districtCode": "089",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1128693047",
         "social": {}
       }
     ],
@@ -926,8 +870,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "jaykilmartin@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6963",
+        "address": "Room 320A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0993323745",
         "social": {}
       }
@@ -940,8 +884,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "johnlastinger@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6726",
+        "address": "Room 323A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1066761236",
         "social": {}
       }
@@ -954,8 +898,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "johnmccravy@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6939",
+        "address": "Room 420B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1217045309",
         "social": {}
       }
@@ -968,8 +912,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "johnking@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6873",
+        "address": "Room 309B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1002272607",
         "social": {}
       }
@@ -982,8 +926,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "jordanpace@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6879",
+        "address": "Room 434A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1433984204",
         "social": {}
       }
@@ -996,8 +940,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "joebustos@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6880",
+        "address": "Room 308D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0278409057",
         "social": {}
       }
@@ -1010,8 +954,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "joewhite@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6951",
+        "address": "Room 320D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1912499771",
         "social": {}
       }
@@ -1024,9 +968,23 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "josiahmagnuson@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6876",
+        "address": "Room 434C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1130965774",
+        "social": {}
+      }
+    ],
+    "SC:state-house:012": [
+      {
+        "id": "ocd-person/ad4f270e-655b-4347-86fc-d92d91e577c0",
+        "name": "Jumelle Brooks",
+        "office": "state-house",
+        "districtCode": "012",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0244034062",
         "social": {}
       }
     ],
@@ -1038,8 +996,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "justinbamberg@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6907",
+        "address": "Room 335C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0102840897",
         "social": {}
       }
@@ -1052,8 +1010,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "kambrellgarvin@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6875",
+        "address": "Room 335D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0657954467",
         "social": {}
       }
@@ -1066,8 +1024,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "kathylanding@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6975",
+        "address": "Room 418A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1066477145",
         "social": {}
       }
@@ -1080,8 +1038,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6958",
+        "address": "Room 422D, Blatt Building 1105 Pendleton St., Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1645738439",
         "social": {}
       }
@@ -1094,9 +1052,23 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "kevinhardee@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6796",
+        "address": "Room 404C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://kevinhardee.com/",
+        "social": {}
+      }
+    ],
+    "SC:state-house:122": [
+      {
+        "id": "ocd-person/333e3653-2435-4937-884d-ce8c00f6d0ac",
+        "name": "Korey Williams",
+        "office": "state-house",
+        "districtCode": "122",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1940340676",
         "social": {}
       }
     ],
@@ -1108,8 +1080,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "leegilreath@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6954",
+        "address": "Room 414A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0675852192",
         "social": {}
       }
@@ -1122,8 +1094,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "leehewitt@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6927",
+        "address": "Room 327D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0834658991",
         "social": {}
       }
@@ -1136,8 +1108,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "douggilliam@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6968",
+        "address": "Room 420C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0675426055",
         "social": {}
       }
@@ -1150,8 +1122,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "leonhoward@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3049",
+        "address": "Room 530B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0879545349",
         "social": {}
       }
@@ -1164,8 +1136,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "leonstavrinakis@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3039",
+        "address": "Room 532A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1747727063",
         "social": {}
       }
@@ -1178,37 +1150,9 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "onniehosey@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6949",
+        "address": "Room 327C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0874999895",
-        "social": {}
-      }
-    ],
-    "SC:state-house:057": [
-      {
-        "id": "ocd-person/e3d0a679-af6a-4861-aac2-be366fda3210",
-        "name": "Lucas Atkinson",
-        "office": "state-house",
-        "districtCode": "057",
-        "contactUrl": null,
-        "email": "lucasatkinson@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0066477265",
-        "social": {}
-      }
-    ],
-    "SC:state-house:014": [
-      {
-        "id": "ocd-person/94b1b04a-1be7-4128-b7ac-0c3b299b7d53",
-        "name": "Luke Rankin",
-        "office": "state-house",
-        "districtCode": "014",
-        "contactUrl": null,
-        "email": "lukerankin@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.scstatehouse.gov/member.php?code=1510227092",
         "social": {}
       }
     ],
@@ -1220,9 +1164,23 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "brianlawson@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6885",
+        "address": "Room 402D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1067613508",
+        "social": {}
+      }
+    ],
+    "SC:state-house:052": [
+      {
+        "id": "ocd-person/67b71e2a-c3c7-47b5-bcae-6bab2894ee2b",
+        "name": "Malcolm Taylor",
+        "office": "state-house",
+        "districtCode": "052",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1811647510",
         "social": {}
       }
     ],
@@ -1234,23 +1192,9 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "markwillis@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6882",
+        "address": "Room 326C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1942613404",
-        "social": {}
-      }
-    ],
-    "SC:state-house:099": [
-      {
-        "id": "ocd-person/9d1ecabb-7f76-4f2e-9951-03599223ca4c",
-        "name": "Mark Smith",
-        "office": "state-house",
-        "districtCode": "099",
-        "contactUrl": null,
-        "email": "marksmith@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=1724999793",
         "social": {}
       }
     ],
@@ -1262,37 +1206,37 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "melissaoremus@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6917",
+        "address": "Room 418B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1432386192",
         "social": {}
       }
     ],
-    "SC:state-house:089": [
+    "SC:state-house:064": [
       {
-        "id": "ocd-person/32c6ccd9-4b56-4075-a99b-1882f4dd176d",
-        "name": "Micah Caskey",
+        "id": "ocd-person/32c23157-88f1-4506-85e5-0521fb872bc7",
+        "name": "Michele Demery",
         "office": "state-house",
-        "districtCode": "089",
+        "districtCode": "064",
         "contactUrl": null,
-        "email": "micahcaskey@schouse.gov",
+        "email": null,
         "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0329545415",
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0472585170",
         "social": {}
       }
     ],
-    "SC:state-house:121": [
+    "SC:state-house:102": [
       {
-        "id": "ocd-person/ebf046cf-233e-4c98-b78e-4cefbb07615b",
-        "name": "Michael Rivers",
+        "id": "ocd-person/894a7434-3da5-49f4-a300-bdd024dad3f8",
+        "name": "Montez Aiken",
         "office": "state-house",
-        "districtCode": "121",
+        "districtCode": "102",
         "contactUrl": null,
-        "email": "michaelrivers@schouse.gov",
+        "email": null,
         "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=1564346404",
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0006818182",
         "social": {}
       }
     ],
@@ -1304,8 +1248,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "nathanballentine@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-2969",
+        "address": "Room 320B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0102272715",
         "social": {}
       }
@@ -1318,9 +1262,23 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "nealcollins@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6913",
+        "address": "Room 418C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0388636317",
+        "social": {}
+      }
+    ],
+    "SC:state-house:115": [
+      {
+        "id": "ocd-person/f43b5f77-3072-4fac-882d-0e21374e0a40",
+        "name": "Nick Uricchio",
+        "office": "state-house",
+        "districtCode": "115",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1856817960",
         "social": {}
       }
     ],
@@ -1332,8 +1290,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "patrick@patrickhaddon.com",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3141",
+        "address": "Room 534, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0733806731",
         "social": {}
       }
@@ -1346,8 +1304,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "paulwickensimer@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6877",
+        "address": "Room 312B, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=1914630453",
         "social": {}
       }
@@ -1360,8 +1318,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "paulacalhoon@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6924",
+        "address": "Room 308B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0293181783",
         "social": {}
       }
@@ -1374,8 +1332,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "phillipbowers@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6908",
+        "address": "Room 404D, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0169318162",
         "social": {}
       }
@@ -1388,8 +1346,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "philliplowe@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-2975",
+        "address": "Room 327B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1125568047",
         "social": {}
       }
@@ -1402,9 +1360,23 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "richieyow@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6949",
+        "address": "Room 327C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1998863577",
+        "social": {}
+      }
+    ],
+    "SC:state-house:014": [
+      {
+        "id": "ocd-person/7413347e-658c-418c-94f3-d1c538837e10",
+        "name": "Rick Shealy",
+        "office": "state-house",
+        "districtCode": "014",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1680113435",
         "social": {}
       }
     ],
@@ -1416,8 +1388,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "robertrobbins@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6973",
+        "address": "Room 310B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1565340722",
         "social": {}
       }
@@ -1430,8 +1402,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "robharris@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6788",
+        "address": "Room 434D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0764772636",
         "social": {}
       }
@@ -1444,8 +1416,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "robertwilliams@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3142",
+        "address": "Room 328C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1942045222",
         "social": {}
       }
@@ -1458,8 +1430,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "robertreese@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-4473",
+        "address": "Room 314A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=1527840726",
         "social": {}
       }
@@ -1472,8 +1444,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "rogerkirby@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6947",
+        "address": "Room 314B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1006818061",
         "social": {}
       }
@@ -1486,8 +1458,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "rosalynhenderson-myers@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6965",
+        "address": "Room 530C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0824999901",
         "social": {}
       }
@@ -1500,8 +1472,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "saritaedgerton@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6792",
+        "address": "Room 420D, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0522159029",
         "social": {}
       }
@@ -1514,8 +1486,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "scottmontgomery@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6790",
+        "address": "Room 402A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=1351704384",
         "social": {}
       }
@@ -1528,9 +1500,23 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "sethrose@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6971",
+        "address": "Room 532D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1584090719",
+        "social": {}
+      }
+    ],
+    "SC:state-house:121": [
+      {
+        "id": "ocd-person/ef63abe0-bb99-47a4-af6b-1a85ed502c4e",
+        "name": "Shannon DeLoach",
+        "office": "state-house",
+        "districtCode": "121",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=0467329489",
         "social": {}
       }
     ],
@@ -1542,9 +1528,23 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "shannonerickson@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3053",
+        "address": "Room 429, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0539772663",
+        "social": {}
+      }
+    ],
+    "SC:state-house:098": [
+      {
+        "id": "ocd-person/fd25ac94-d4a0-44d4-8217-56fc5f23eeab",
+        "name": "Sonja Ogletree Satani",
+        "office": "state-house",
+        "districtCode": "098",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1427272557",
         "social": {}
       }
     ],
@@ -1556,8 +1556,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "stephenfrank@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6795",
+        "address": "Room 312A, Blatt Building P.O. Box 11867, Columbia, SC 29211",
         "website": "https://www.scstatehouse.gov/member.php?code=0614772654",
         "social": {}
       }
@@ -1570,8 +1570,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "stevenlong@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6878",
+        "address": "Room 402B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1120454411",
         "social": {}
       }
@@ -1584,8 +1584,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "syllestedavis@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3046",
+        "address": "Room 425, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0456249946",
         "social": {}
       }
@@ -1598,8 +1598,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "alanmorgan@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6881",
+        "address": "Room 312C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1374999835",
         "social": {}
       }
@@ -1612,8 +1612,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "terryalexander@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3004",
+        "address": "Room 314C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0011363635",
         "social": {}
       }
@@ -1626,8 +1626,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "thomasbeach@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6931",
+        "address": "Room 304B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0129545439",
         "social": {}
       }
@@ -1640,8 +1640,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "casebrittain@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6727",
+        "address": "Room 522D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0202272703",
         "social": {}
       }
@@ -1654,8 +1654,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "valguest@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6781",
+        "address": "Room 522A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0730113549",
         "social": {}
       }
@@ -1668,8 +1668,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "tommypope@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-2701",
+        "address": "Room 505, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1484090731",
         "social": {}
       }
@@ -1682,8 +1682,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "tomhartnett@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6950",
+        "address": "Room 416A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0774999907",
         "social": {}
       }
@@ -1696,8 +1696,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "randyligon@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6972",
+        "address": "Room 306C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1087499870",
         "social": {}
       }
@@ -1710,8 +1710,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "tiffanyspannwilder@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6721",
+        "address": "Room 328B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1742897519",
         "social": {}
       }
@@ -1724,9 +1724,23 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "timmcginnis@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6935",
+        "address": "Room 522C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1256818031",
+        "social": {}
+      }
+    ],
+    "SC:state-house:086": [
+      {
+        "id": "ocd-person/9e0c26f9-db25-4f0f-a584-fa8d4d032320",
+        "name": "Tommy Paradise",
+        "office": "state-house",
+        "districtCode": "086",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": "Blatt Building P.O. Box 11867, Columbia, SC 29211",
+        "website": "https://www.scstatehouse.gov/member?code=1443696560",
         "social": {}
       }
     ],
@@ -1738,8 +1752,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "travismoore@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6893",
+        "address": "Room 402C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1365908927",
         "social": {}
       }
@@ -1752,8 +1766,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "jayjordan@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3114",
+        "address": "Room 519B, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0957954431",
         "social": {}
       }
@@ -1766,8 +1780,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "wendellgilliard@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6793",
+        "address": "Room 328D, Blatt Bldg. P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0675568101",
         "social": {}
       }
@@ -1780,8 +1794,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "wendelljones@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6941",
+        "address": "Room 414C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0953408977",
         "social": {}
       }
@@ -1794,8 +1808,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "billclyburn@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3033",
+        "address": "Room 416C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0363636320",
         "social": {}
       }
@@ -1808,8 +1822,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "billherbkerman@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3015",
+        "address": "Room 407, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://repbillherbkersman.com/",
         "social": {}
       }
@@ -1822,8 +1836,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "williambailey@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6918",
+        "address": "Room 530D, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0088636353",
         "social": {}
       }
@@ -1836,8 +1850,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "billchumley@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6894",
+        "address": "Room 326A, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0351704504",
         "social": {}
       }
@@ -1850,8 +1864,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "billhixon@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3022",
+        "address": "Room 411, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://billhixon.com/",
         "social": {}
       }
@@ -1864,23 +1878,9 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "billwhitmire@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3068",
+        "address": "Room 436C, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1914204316",
-        "social": {}
-      }
-    ],
-    "SC:state-house:122": [
-      {
-        "id": "ocd-person/066a2879-ab95-4082-803d-9c4dd582f04e",
-        "name": "Bill Hager",
-        "office": "state-house",
-        "districtCode": "122",
-        "contactUrl": null,
-        "email": "billhager@schouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0733948776",
         "social": {}
       }
     ],
@@ -1892,8 +1892,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "westonnewton@schouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-734-3120",
+        "address": "Room 512, Blatt Building P.O. Box 11867, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1418749830",
         "social": {}
       }
@@ -1906,8 +1906,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "shanemassey@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6330",
+        "address": "Room 311, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1185227131",
         "social": {}
       }
@@ -1920,8 +1920,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "allenblackmon@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6172",
+        "address": "Room 510, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0143749983",
         "social": {}
       }
@@ -1934,8 +1934,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "billygarrett@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6016",
+        "address": "Room 604, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0638636287",
         "social": {}
       }
@@ -1948,8 +1948,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "bradhutto@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6140",
+        "address": "Room 513, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0912499891",
         "social": {}
       }
@@ -1962,8 +1962,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "brianadams@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6024",
+        "address": "Room 606, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0002272727",
         "social": {}
       }
@@ -1976,8 +1976,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "carlislekennedy@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6116",
+        "address": "Room 601, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0984090791",
         "social": {}
       }
@@ -1990,8 +1990,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "dannyverdin@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6250",
+        "address": "Room 412, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1874999775",
         "social": {}
       }
@@ -2004,8 +2004,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "darrelljackson@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6048",
+        "address": "Room 612, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0920454435",
         "social": {}
       }
@@ -2018,8 +2018,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "deontedder@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6132",
+        "address": "Room 508, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1811931601",
         "social": {}
       }
@@ -2032,8 +2032,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "edsutton@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6056",
+        "address": "Room 613, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1782954332",
         "social": {}
       }
@@ -2046,8 +2046,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "everettstubbs@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6124",
+        "address": "Room 506, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1780681605",
         "social": {}
       }
@@ -2060,8 +2060,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "chipcampsen@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6340",
+        "address": "Room 305, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0302272691",
         "social": {}
       }
@@ -2074,8 +2074,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "greghembree@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6350",
+        "address": "Room 402, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0819318084",
         "social": {}
       }
@@ -2088,8 +2088,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "harveypeeler@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6430",
+        "address": "Room 111, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1454545280",
         "social": {}
       }
@@ -2102,9 +2102,23 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jdchaplin@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6148",
+        "address": "Room 512, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0346590868",
+        "social": {}
+      }
+    ],
+    "SC:state-senate:015": [
+      {
+        "id": "ocd-person/5b482b54-1310-4e38-b499-d3b92644a31c",
+        "name": "James Burns",
+        "office": "state-senate",
+        "districtCode": "015",
+        "contactUrl": null,
+        "email": null,
+        "phone": "803-212-6132",
+        "address": "Room 508, Gressette Building P.O. Box 142, Columbia, SC 29202",
+        "website": "https://www.scstatehouse.gov/member?code=0230113610",
         "social": {}
       }
     ],
@@ -2116,8 +2130,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "jasonelliott@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6108",
+        "address": "Room 502, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0529545391",
         "social": {}
       }
@@ -2130,8 +2144,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "jeffzell@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6040",
+        "address": "Room 610, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1999431789",
         "social": {}
       }
@@ -2144,8 +2158,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "jeffreygraham@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6008",
+        "address": "Room 602, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0703124916",
         "social": {}
       }
@@ -2158,8 +2172,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "joshkimbrell@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6108",
+        "address": "Room 502, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0993465790",
         "social": {}
       }
@@ -2172,8 +2186,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "karlallen@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6040",
+        "address": "Room 610, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0015340908",
         "social": {}
       }
@@ -2186,8 +2200,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "kentwilliams@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6000",
+        "address": "Room 608, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1938636131",
         "social": {}
       }
@@ -2200,8 +2214,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "stranscomm@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6400",
+        "address": "Room 313, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0729545367",
         "social": {}
       }
@@ -2214,8 +2228,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "leebright@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6000",
+        "address": "Room 608, Gressette Building, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0193181795",
         "social": {}
       }
@@ -2228,8 +2242,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "lukerankin@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6610",
+        "address": "Room 101, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1511363455",
         "social": {}
       }
@@ -2242,8 +2256,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "margiebrightmatthews@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6132",
+        "address": "Room 508, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0194318159",
         "social": {}
       }
@@ -2256,8 +2270,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "matthewleber@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6032",
+        "address": "Room 504, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1074431690",
         "social": {}
       }
@@ -2270,8 +2284,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "michaeljohnson@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6172",
+        "address": "Room 510, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0949431704",
         "social": {}
       }
@@ -2284,8 +2298,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "mwgambrell@bellsouth.net",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6032",
+        "address": "Room 504, Gressette Building P.O. Box 142, Columbia, SC 29202",
         "website": "https://scstatehouse.gov/member.php?code=0635227197",
         "social": {}
       }
@@ -2298,8 +2312,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "mikereichenbach@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6016",
+        "address": "Room 604, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1528408908",
         "social": {}
       }
@@ -2312,8 +2326,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "overturewalker@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6100",
+        "address": "Room 501, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=1889772501",
         "social": {}
       }
@@ -2326,8 +2340,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "rexrice@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6116",
+        "address": "Room 601, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1547727087",
         "social": {}
       }
@@ -2340,8 +2354,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "richardcash@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6124",
+        "address": "Room 506, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0328409052",
         "social": {}
       }
@@ -2354,8 +2368,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "ronniesabb@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6056",
+        "address": "Room 613, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1617045261",
         "social": {}
       }
@@ -2368,8 +2382,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "ronniecromer@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6240",
+        "address": "Room 410, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0438636311",
         "social": {}
       }
@@ -2382,8 +2396,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "rossturner@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6148",
+        "address": "Room 512, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1847727051",
         "social": {}
       }
@@ -2396,8 +2410,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "russellott@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6140",
+        "address": "Room 513, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1433096420",
         "social": {}
       }
@@ -2410,8 +2424,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "seanbennett@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6410",
+        "address": "Room 205, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0141193165",
         "social": {}
       }
@@ -2424,8 +2438,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "shanemartin@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6420",
+        "address": "Room 211, Gressette Building, Columbia, SC 29202",
         "website": "https://scstatehouse.gov/member.php?code=1179545313",
         "social": {}
       }
@@ -2438,8 +2452,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "stephen@stephengoldfinch.com",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6008",
+        "address": "Room 602, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0682386282",
         "social": {}
       }
@@ -2452,8 +2466,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "tameikaisaacdevine@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6048",
+        "address": "Room 612, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0477840852",
         "social": {}
       }
@@ -2466,8 +2480,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "thomasalexander@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6220",
+        "address": "Room 213, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0013636362",
         "social": {}
       }
@@ -2480,8 +2494,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "tomcorbin@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6100",
+        "address": "Room 501, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0402272679",
         "social": {}
       }
@@ -2494,8 +2508,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "tomdavis@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6080",
+        "address": "Room 203, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=0456818127",
         "social": {}
       }
@@ -2508,8 +2522,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "tomfernandez@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6024",
+        "address": "Room 606, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://www.scstatehouse.gov/member.php?code=0574999931",
         "social": {}
       }
@@ -2522,23 +2536,9 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "tomyoung@scsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "803-212-6320",
+        "address": "Room 303, Gressette Building P.O. Box 142, Columbia, SC 29201",
         "website": "https://scstatehouse.gov/member.php?code=1996590730",
-        "social": {}
-      }
-    ],
-    "SC:state-senate:015": [
-      {
-        "id": "ocd-person/cccdb27c-0ed3-4d26-b2e1-5dd7c94e79ab",
-        "name": "Wes Climer",
-        "office": "state-senate",
-        "districtCode": "015",
-        "contactUrl": null,
-        "email": "wesclimer@scsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://scstatehouse.gov/member.php?code=0356818139",
         "social": {}
       }
     ]

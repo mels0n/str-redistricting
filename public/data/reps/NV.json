@@ -1,9 +1,9 @@
 {
   "state": "NV",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "nv.csv": "4cf94feb44d2c5cfac021bd106584459ab7a1c8b0caf631ca5bbc5e3f1235f91"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "nv.csv": "1da5ba1af7016686864fcbd9f7c76050ac698335628187d37f6c6bfb3b290159"
   },
   "byKey": {
     "NV:us-house:02": [
@@ -118,9 +118,9 @@
         "office": "state-house",
         "districtCode": "029",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "alex.pereszlenyi@asm.state.nv.us",
+        "phone": "775-684-8855",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/29",
         "social": {}
       }
@@ -132,9 +132,9 @@
         "office": "state-house",
         "districtCode": "001",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "alexis.esparza@asm.state.nv.us",
+        "phone": "775-684-8509",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/1",
         "social": {}
       }
@@ -147,8 +147,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "alexis.hansen@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8851",
+        "address": "Room 3129, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=366",
         "social": {
           "x": "alexishansenNV",
@@ -164,8 +164,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "bert.gurr@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8831",
+        "address": "Room 4123, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/33",
         "social": {
           "x": "Gurr4Nevada",
@@ -182,8 +182,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "blayne.osborn@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8843",
+        "address": "Room 4118A, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/36th2025Special/39",
         "social": {
           "x": "BlayneOsborn",
@@ -199,8 +199,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "brittney.miller@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8833",
+        "address": "Room 3127, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=304",
         "social": {
           "x": "BrittMiller4AD5",
@@ -211,14 +211,14 @@
     ],
     "NV:state-house:007": [
       {
-        "id": "ocd-person/53cb6c67-5f07-4a64-9571-4fb1de35a601",
+        "id": "ocd-person/d268d408-a5c3-410e-8ca7-d292de1ac2c5",
         "name": "C.H. Miller",
         "office": "state-house",
         "districtCode": "007",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "ch.miller@asm.state.nv.us",
+        "phone": "775-684-8587",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/7",
         "social": {}
       }
@@ -231,8 +231,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "cecelia.gonzalez@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8595",
+        "address": "Room 3160, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=378",
         "social": {
           "x": "CeceliaGNV",
@@ -249,8 +249,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "cinthia.moore@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8553",
+        "address": "Room 3131, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/11",
         "social": {
           "x": "cinthiamoorenv",
@@ -266,9 +266,9 @@
         "office": "state-house",
         "districtCode": "013",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "daniel.andrews@asm.state.nv.us",
+        "phone": "775-684-8853",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/13",
         "social": {}
       }
@@ -281,8 +281,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "david.orentlicher@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8577",
+        "address": "Room 3156, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=377",
         "social": {
           "x": "DavidOforNevada"
@@ -296,9 +296,9 @@
         "office": "state-house",
         "districtCode": "023",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "denise.fanning@asm.state.nv.us",
+        "phone": "775-684-8503",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/23",
         "social": {}
       }
@@ -311,8 +311,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "duy.nguyen@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8537",
+        "address": "Room 3123, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/8",
         "social": {
           "x": "Duyfornv",
@@ -328,9 +328,9 @@
         "office": "state-house",
         "districtCode": "004",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "eileen.eady@asm.state.nv.us",
+        "phone": "775-684-8829",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/4",
         "social": {}
       }
@@ -343,8 +343,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "elaine.marzola@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8839",
+        "address": "Room 4108, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=376",
         "social": {
           "x": "elainemarzola",
@@ -361,8 +361,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "erica.mosca@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8597",
+        "address": "Room 3128, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/14",
         "social": {
           "x": "EricaMosca14",
@@ -379,8 +379,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "erica.roth@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8559",
+        "address": "Room 3125, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/24",
         "social": {
           "x": "VoteEricaRoth",
@@ -397,8 +397,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "gregory.koenig@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8507",
+        "address": "Room 3105E, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/38",
         "social": {
           "x": "GregKoenigAD38",
@@ -414,8 +414,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "gregory.hafen@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8805",
+        "address": "Room 3105C, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=371",
         "social": {
           "x": "GHafenII",
@@ -432,8 +432,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "hanadi.nadeem@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8847",
+        "address": "Room 4104, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/34",
         "social": {
           "x": "HanadiD34",
@@ -449,8 +449,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "heather.goulding@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8845",
+        "address": "Room 4105, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/27",
         "social": {
           "facebook": "voteheatherg",
@@ -466,8 +466,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "jason.patchett@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8857",
+        "address": "Room 4112A, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/19",
         "social": {
           "x": "doit4rex"
@@ -482,8 +482,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "jill.dickman@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8563",
+        "address": "Room 3124, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=277",
         "social": {
           "x": "jilldickmannv",
@@ -498,9 +498,9 @@
         "office": "state-house",
         "districtCode": "035",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "joe.spica@asm.state.nv.us",
+        "phone": "775-684-8573",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/35",
         "social": {}
       }
@@ -513,8 +513,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "jovan.jackson@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8545",
+        "address": "Room 4111, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/6",
         "social": {
           "x": "electjovan"
@@ -528,9 +528,9 @@
         "office": "state-house",
         "districtCode": "040",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "julie.butler@asm.state.nv.us",
+        "phone": "775-684-8825",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/40",
         "social": {}
       }
@@ -542,9 +542,9 @@
         "office": "state-house",
         "districtCode": "002",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "kamilah.bywaters@asm.state.nv.us",
+        "phone": "775-684-8827",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/2",
         "social": {}
       }
@@ -557,8 +557,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "linda.hunt@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8569",
+        "address": "Room 4122, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/17",
         "social": {
           "x": "LindaForNevada",
@@ -575,8 +575,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "max.carter@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8819",
+        "address": "Room 3140, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/12",
         "social": {
           "x": "Carter4nv",
@@ -592,10 +592,24 @@
         "office": "state-house",
         "districtCode": "015",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "miguel.davila@asm.state.nv.us",
+        "phone": "775-684-8835",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/15",
+        "social": {}
+      }
+    ],
+    "NV:state-house:003": [
+      {
+        "id": "ocd-person/500c178e-cbc0-4486-bf61-4624a069f456",
+        "name": "Natalia Jordan",
+        "office": "state-house",
+        "districtCode": "003",
+        "contactUrl": null,
+        "email": "natalia.jordan@asm.state.nv.us",
+        "phone": "775-684-8599",
+        "address": "Room 4114, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
+        "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/3",
         "social": {}
       }
     ],
@@ -607,8 +621,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "natha.anderson@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8841",
+        "address": "Room 3158, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=375",
         "social": {
           "x": "voteNatha",
@@ -624,8 +638,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "reuben.dsilva@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8583",
+        "address": "Room 4117, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/28",
         "social": {
           "x": "ReubenDSilvaNV",
@@ -641,14 +655,28 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "rich.delong@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8848",
+        "address": "Room 4107, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/26",
         "social": {
           "x": "Delong4NV",
           "facebook": "Delong4NV",
           "instagram": "delong4nv"
         }
+      }
+    ],
+    "NV:state-house:037": [
+      {
+        "id": "ocd-person/82e7116d-c6f5-4ea4-87aa-d8dafb80f390",
+        "name": "Richmond Warnke",
+        "office": "state-house",
+        "districtCode": "037",
+        "contactUrl": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "website": "https://thenevadaindependent.com/article/nevadas-newest-lawmaker-found-his-purpose-and-passion-in-fighting-for-victims",
+        "social": {}
       }
     ],
     "NV:state-house:009": [
@@ -658,9 +686,9 @@
         "office": "state-house",
         "districtCode": "009",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "ryan.hampton@asm.state.nv.us",
+        "phone": "775-684-8549",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/9",
         "social": {}
       }
@@ -673,49 +701,13 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "selena.la.rue.hatch@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8837",
+        "address": "Room 3159, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/25",
         "social": {
           "x": "La_Rue_Hatch",
           "facebook": "SelenaforNevada",
           "instagram": "selenafornv"
-        }
-      }
-    ],
-    "NV:state-house:003": [
-      {
-        "id": "ocd-person/59a3b5f2-a135-48e5-9baa-98585f8ff35e",
-        "name": "Selena Torres-Fossett",
-        "office": "state-house",
-        "districtCode": "003",
-        "contactUrl": null,
-        "email": "selena.torres@asm.state.nv.us",
-        "phone": null,
-        "address": null,
-        "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=359",
-        "social": {
-          "x": "SelenaTorresNV",
-          "facebook": "selenatorresnv",
-          "instagram": "selenatorresnv"
-        }
-      }
-    ],
-    "NV:state-house:037": [
-      {
-        "id": "ocd-person/1fa69460-c910-4cf1-acfb-1d44c342e658",
-        "name": "Shea Backus",
-        "office": "state-house",
-        "districtCode": "037",
-        "contactUrl": null,
-        "email": "shea.backus@asm.state.nv.us",
-        "phone": null,
-        "address": null,
-        "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/37",
-        "social": {
-          "x": "SheaBackusEsq",
-          "facebook": "BackusforNevada",
-          "instagram": "backusfornevada"
         }
       }
     ],
@@ -726,9 +718,9 @@
         "office": "state-house",
         "districtCode": "022",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "shenea.booth@asm.state.nv.us",
+        "phone": "775-684-8823",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/22",
         "social": {}
       }
@@ -741,8 +733,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "tracy.brownmay@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8803",
+        "address": "Room 3132, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/42",
         "social": {
           "facebook": "tracybrownmay",
@@ -758,8 +750,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "venicia.considine@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8801",
+        "address": "Room 4115, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=380",
         "social": {
           "facebook": "VeniciaForNevada",
@@ -775,8 +767,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "venise.karris@asm.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-8541",
+        "address": "Room 4121, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/10",
         "social": {
           "x": "venisekarris",
@@ -791,9 +783,9 @@
         "office": "state-house",
         "districtCode": "041",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "vinny.spotleson@asm.state.nv.us",
+        "phone": "775-684-8821",
+        "address": "Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/41",
         "social": {}
       }
@@ -806,8 +798,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "angela.taylor@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1419",
+        "address": "Room 2112, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/27",
         "social": {}
       }
@@ -820,8 +812,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "carrie.buck@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1457",
+        "address": "Room 2103, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=387",
         "social": {
           "x": "CarrieBuck4NV",
@@ -838,8 +830,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1420",
+        "address": "Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/23",
         "social": {
           "x": "Danielle4nv1",
@@ -856,8 +848,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "dina.neal@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1429",
+        "address": "Room 2126, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=129",
         "social": {}
       }
@@ -870,8 +862,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "edgar.flores@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1431",
+        "address": "Room 2127, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=273",
         "social": {
           "x": "EdgarFloresNV"
@@ -886,8 +878,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "fabian.donate@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1427",
+        "address": "Room 2124, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/10",
         "social": {
           "x": "fabiandonate",
@@ -904,8 +896,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "ira.hansen@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1480",
+        "address": "Room 2100, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=157",
         "social": {}
       }
@@ -918,8 +910,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "james.ohrenschall@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-6503",
+        "address": "Room 2125, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=67",
         "social": {}
       }
@@ -932,8 +924,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "john.ellison@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1447",
+        "address": "Room 2102, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=159",
         "social": {}
       }
@@ -946,8 +938,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "john.steinbeck@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1442",
+        "address": "Room 2101, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/18",
         "social": {
           "x": "JohnSteinbeckNV",
@@ -964,8 +956,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "julie.pazina@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1462",
+        "address": "Room 2121, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/12",
         "social": {
           "x": "pazina_julie",
@@ -981,8 +973,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "lisa.krasner@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1450",
+        "address": "Room 2156, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=327",
         "social": {}
       }
@@ -995,8 +987,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "lori.rogich@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-6502",
+        "address": "Room 2104, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/11",
         "social": {
           "x": "lorirogich4nv",
@@ -1013,8 +1005,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "marilyn.donderoloop@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1445",
+        "address": "Room 2129, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=92",
         "social": {}
       }
@@ -1027,30 +1019,13 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "melanie.scheible@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1421",
+        "address": "Room 2128, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=358",
         "social": {
           "x": "MelanieScheible",
           "facebook": "MelanieScheibleNV",
           "instagram": "melaniescheible"
-        }
-      }
-    ],
-    "NV:state-senate:006": [
-      {
-        "id": "ocd-person/d2ca0a59-3bf1-4e1c-b4d7-9da33a4c5152",
-        "name": "Nicole Cannizzaro",
-        "office": "state-senate",
-        "districtCode": "006",
-        "contactUrl": null,
-        "email": "nicole.cannizzaro@sen.state.nv.us",
-        "phone": null,
-        "address": null,
-        "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=347",
-        "social": {
-          "x": "nicole4nevada",
-          "facebook": "nicole4nevada"
         }
       }
     ],
@@ -1062,8 +1037,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "roberta.lange@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-6504",
+        "address": "Room 1224, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=383",
         "social": {
           "x": "rlange9",
@@ -1079,8 +1054,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "robin.titus@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1470",
+        "address": "Room 2160, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=281",
         "social": {}
       }
@@ -1093,10 +1068,28 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rochelle.nguyen@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1422",
+        "address": "Room 2132, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=372",
         "social": {}
+      }
+    ],
+    "NV:state-senate:006": [
+      {
+        "id": "ocd-person/1fa69460-c910-4cf1-acfb-1d44c342e658",
+        "name": "Shea Backus",
+        "office": "state-senate",
+        "districtCode": "006",
+        "contactUrl": null,
+        "email": "shea.backus@asm.state.nv.us",
+        "phone": "775-684-8505",
+        "address": "Room 4109, Nevada Assembly 401 S. Carson St., Carson City, NV 89701",
+        "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/37",
+        "social": {
+          "x": "SheaBackusEsq",
+          "facebook": "BackusforNevada",
+          "instagram": "backusfornevada"
+        }
       }
     ],
     "NV:state-senate:001": [
@@ -1107,8 +1100,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "shelly.cruzcrawford@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1424",
+        "address": "Room 2107, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/1",
         "social": {}
       }
@@ -1121,8 +1114,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "skip.daly@sen.state.nv.us",
-        "phone": null,
-        "address": null,
+        "phone": "775-684-1433",
+        "address": "Room 2143, Nevada Senate 401 S. Carson St., Carson City, NV 89701",
         "website": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/13",
         "social": {
           "x": "SkipDaly",

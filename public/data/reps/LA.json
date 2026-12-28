@@ -1,9 +1,9 @@
 {
   "state": "LA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "la.csv": "54a8da999d8047986695996d5f57731e9f050b3fefcb1817acaccb8f863b9cb6"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "la.csv": "4eed7bbeeb977e8486d9af4519b661174c21b06debfa1b9f41ad96e35aa267bd"
   },
   "byKey": {
     "LA:us-senate:state": [
@@ -154,8 +154,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "hse016@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=16",
         "social": {}
       }
@@ -182,8 +182,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "hse093@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=93",
         "social": {}
       }
@@ -210,8 +210,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "hse070@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=70",
         "social": {}
       }
@@ -224,8 +224,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "carpenterb@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=63",
         "social": {}
       }
@@ -238,8 +238,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "amedeeb@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=51",
         "social": {}
       }
@@ -252,8 +252,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "hse056@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=56",
         "social": {}
       }
@@ -266,8 +266,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "hse035@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=35",
         "social": {}
       }
@@ -280,8 +280,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "hse090@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=90",
         "social": {}
       }
@@ -294,8 +294,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "hse055@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=55",
         "social": {}
       }
@@ -308,8 +308,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "marcelled@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=61",
         "social": {}
       }
@@ -322,8 +322,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "hse021@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=21",
         "social": {}
       }
@@ -336,8 +336,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "hse099@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=99",
         "social": {}
       }
@@ -392,8 +392,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "hse060@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=60",
         "social": {}
       }
@@ -406,8 +406,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "hse012@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=12",
         "social": {}
       }
@@ -420,8 +420,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "hse100@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=100",
         "social": {}
       }
@@ -434,8 +434,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "hse001@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=1",
         "social": {}
       }
@@ -448,8 +448,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "hse028@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=28",
         "social": {}
       }
@@ -462,8 +462,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "hse079@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=79",
         "social": {}
       }
@@ -476,8 +476,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "hse102@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=102",
         "social": {}
       }
@@ -490,8 +490,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "hse005@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=5",
         "social": {}
       }
@@ -504,8 +504,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "hse068@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=68",
         "social": {}
       }
@@ -518,8 +518,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "hortond@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=9",
         "social": {}
       }
@@ -546,8 +546,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "millerd@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=40",
         "social": {}
       }
@@ -560,8 +560,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "hse026@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=26",
         "social": {}
       }
@@ -574,8 +574,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "hse097@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=97",
         "social": {}
       }
@@ -588,8 +588,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jordane@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=29",
         "social": {}
       }
@@ -602,8 +602,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "hse066@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=66",
         "social": {}
       }
@@ -616,8 +616,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "hse015@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=15",
         "social": {}
       }
@@ -630,8 +630,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "thompsof@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=19",
         "social": {}
       }
@@ -644,8 +644,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "hse048@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=48",
         "social": {}
       }
@@ -658,8 +658,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "hse092@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=92",
         "social": {}
       }
@@ -672,8 +672,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "mcfarlandj@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=13",
         "social": {}
       }
@@ -686,8 +686,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "hse105@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=105",
         "social": {}
       }
@@ -700,8 +700,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "hse049@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=49",
         "social": {}
       }
@@ -714,8 +714,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "hse025@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=25",
         "social": {}
       }
@@ -728,8 +728,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "hse104@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=104",
         "social": {}
       }
@@ -742,8 +742,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "hse081@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=81",
         "social": {}
       }
@@ -756,8 +756,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "hse018@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=18",
         "social": {}
       }
@@ -770,8 +770,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "zeringuej@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=52",
         "social": {}
       }
@@ -798,8 +798,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "hse078@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=78",
         "social": {}
       }
@@ -812,8 +812,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "hse075@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=75",
         "social": {}
       }
@@ -854,8 +854,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "waltersj@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=4",
         "social": {}
       }
@@ -868,8 +868,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "hse088@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=88",
         "social": {}
       }
@@ -882,8 +882,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "hse064@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=64",
         "social": {}
       }
@@ -896,8 +896,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "brassk@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=58",
         "social": {}
       }
@@ -910,8 +910,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "hse089@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=89",
         "social": {}
       }
@@ -924,8 +924,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "hse073@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=73",
         "social": {}
       }
@@ -938,8 +938,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "hse083@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=83",
         "social": {}
       }
@@ -952,8 +952,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "hse065@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=65",
         "social": {}
       }
@@ -966,8 +966,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "hse082@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=82",
         "social": {}
       }
@@ -980,8 +980,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "bagleyl@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=7",
         "social": {}
       }
@@ -994,8 +994,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "hse033@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=33",
         "social": {}
       }
@@ -1008,8 +1008,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "hse091@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=91",
         "social": {}
       }
@@ -1022,8 +1022,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "hse096@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=96",
         "social": {}
       }
@@ -1036,8 +1036,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "hse014@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=14",
         "social": {}
       }
@@ -1064,8 +1064,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "hse006@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=6",
         "social": {}
       }
@@ -1078,8 +1078,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "hse027@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=27",
         "social": {}
       }
@@ -1092,8 +1092,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "risern@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=20",
         "social": {}
       }
@@ -1106,8 +1106,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "muscarellon@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=86",
         "social": {}
       }
@@ -1120,8 +1120,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "hse017@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=17",
         "social": {}
       }
@@ -1134,8 +1134,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "hse069@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=69",
         "social": {}
       }
@@ -1148,8 +1148,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "hse074@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=74",
         "social": {}
       }
@@ -1162,8 +1162,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "hse036@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=36",
         "social": {}
       }
@@ -1176,8 +1176,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "devillierp@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=41",
         "social": {}
       }
@@ -1190,8 +1190,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "thomaspj@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=80",
         "social": {}
       }
@@ -1204,8 +1204,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "hse032@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=32",
         "social": {}
       }
@@ -1218,8 +1218,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "hse011@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=11",
         "social": {}
       }
@@ -1232,8 +1232,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "crewsr@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=8",
         "social": {}
       }
@@ -1246,8 +1246,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "hse038@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=38",
         "social": {}
       }
@@ -1260,8 +1260,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "carterr@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=72",
         "social": {}
       }
@@ -1274,8 +1274,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "lyonsr@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=87",
         "social": {}
       }
@@ -1288,8 +1288,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "hse024@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=24",
         "social": {}
       }
@@ -1302,8 +1302,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "hse071@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=71",
         "social": {}
       }
@@ -1316,8 +1316,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "hse062@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=62",
         "social": {}
       }
@@ -1330,8 +1330,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "hse047@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=47",
         "social": {}
       }
@@ -1344,8 +1344,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "hse023@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=23",
         "social": {}
       }
@@ -1358,8 +1358,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "hse095@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=95",
         "social": {}
       }
@@ -1372,8 +1372,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "hse037@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=37",
         "social": {}
       }
@@ -1386,8 +1386,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "hse076@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=76",
         "social": {}
       }
@@ -1400,8 +1400,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "hilfertys@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=94",
         "social": {}
       }
@@ -1442,8 +1442,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "hse003@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=3",
         "social": {}
       }
@@ -1456,8 +1456,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "hse044@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=44",
         "social": {}
       }
@@ -1470,8 +1470,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "hse067@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=67",
         "social": {}
       }
@@ -1484,8 +1484,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "hse084@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=84",
         "social": {}
       }
@@ -1498,8 +1498,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "bacalat@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=59",
         "social": {}
       }
@@ -1512,8 +1512,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "hse031@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=31",
         "social": {}
       }
@@ -1526,8 +1526,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "hse101@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=101",
         "social": {}
       }
@@ -1540,8 +1540,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "hse085@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members?ID=85",
         "social": {}
       }
@@ -1554,8 +1554,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "hse050@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=50",
         "social": {}
       }
@@ -1568,8 +1568,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "mcmahenw@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=10",
         "social": {}
       }
@@ -1582,8 +1582,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "hse034@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-6945",
+        "address": "P.O. Box 94062 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=34",
         "social": {}
       }
@@ -1596,8 +1596,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "sen36@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers?ID=36",
         "social": {}
       }
@@ -1610,8 +1610,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "sen31@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=5",
         "social": {}
       }
@@ -1624,8 +1624,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "mizellb@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=12",
         "social": {}
       }
@@ -1638,8 +1638,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "sen37@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers?ID=37",
         "social": {}
       }
@@ -1652,8 +1652,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sen22@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=49",
         "social": {}
       }
@@ -1666,8 +1666,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "sen26@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=26",
         "social": {}
       }
@@ -1680,8 +1680,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sen01@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers?ID=1",
         "social": {}
       }
@@ -1708,8 +1708,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sen17@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=17",
         "social": {}
       }
@@ -1722,8 +1722,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "lamberte@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=18",
         "social": {}
       }
@@ -1736,8 +1736,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "pricee@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=2",
         "social": {}
       }
@@ -1750,8 +1750,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "foilf@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=70",
         "social": {}
       }
@@ -1764,8 +1764,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "carterg@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=102",
         "social": {}
       }
@@ -1778,8 +1778,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "boudreauxg@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=24",
         "social": {}
       }
@@ -1806,8 +1806,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sen19@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers?ID=19",
         "social": {}
       }
@@ -1834,8 +1834,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "henryc@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=9",
         "social": {}
       }
@@ -1848,8 +1848,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "morrisjc@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=14",
         "social": {}
       }
@@ -1862,8 +1862,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sen27@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=27",
         "social": {}
       }
@@ -1876,8 +1876,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "harrisj@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=99",
         "social": {}
       }
@@ -1890,8 +1890,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "jacksonk@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=34",
         "social": {}
       }
@@ -1904,8 +1904,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "talbotk@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=78",
         "social": {}
       }
@@ -1918,8 +1918,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "abrahamm@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=36",
         "social": {}
       }
@@ -1932,8 +1932,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sen20@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=20",
         "social": {}
       }
@@ -1946,8 +1946,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sen30@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=30",
         "social": {}
       }
@@ -1960,8 +1960,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "connickp@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=84",
         "social": {}
       }
@@ -1974,8 +1974,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sen11@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=11",
         "social": {}
       }
@@ -1988,8 +1988,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sen21@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=21",
         "social": {}
       }
@@ -2002,8 +2002,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "barrowr@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=15",
         "social": {}
       }
@@ -2016,8 +2016,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sen06@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=66",
         "social": {}
       }
@@ -2030,8 +2030,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "duplessisr@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=93",
         "social": {}
       }
@@ -2044,8 +2044,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "sen39@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers?ID=39",
         "social": {}
       }
@@ -2058,8 +2058,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "sen03@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers?ID=3",
         "social": {}
       }
@@ -2072,8 +2072,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "sen33@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=33",
         "social": {}
       }
@@ -2086,8 +2086,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "sen38@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers?ID=38",
         "social": {}
       }
@@ -2100,8 +2100,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sen13@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://house.louisiana.gov/H_Reps/members.aspx?ID=64",
         "social": {}
       }
@@ -2114,8 +2114,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "luneauj@legis.la.gov",
-        "phone": null,
-        "address": null,
+        "phone": "225-342-2024",
+        "address": "P.O. Box 94183 900 N. 3rd St., Baton Rouge, LA 70804",
         "website": "https://senate.la.gov/smembers.aspx?ID=29",
         "social": {}
       }

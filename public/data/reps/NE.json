@@ -1,9 +1,9 @@
 {
   "state": "NE",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ne.csv": "b2689b6cf60f692fab7c4916192c9a14671b51e6cf0430fd188967f3953f9f9f"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ne.csv": "3ba4a71efbd3dd208b82cfb8f87930b82176121a1f823ea01c4dcc2885c7dfed"
   },
   "byKey": {
     "NE:us-house:03": [
@@ -101,8 +101,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "aspivey@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2727",
+        "address": "State Capitol Room 1120, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=13",
         "social": {
           "instagram": "ashleiforne"
@@ -117,8 +117,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "barry.dekay@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2801",
+        "address": "State Capitol Room 1022, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=40",
         "social": {}
       }
@@ -131,8 +131,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "beau.ballard@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2673",
+        "address": "State Capitol Room 1101, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=21",
         "social": {}
       }
@@ -145,8 +145,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "ben.hansen@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2728",
+        "address": "State Capitol Room 2108, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=16",
         "social": {
           "x": "BenWHansen",
@@ -162,8 +162,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "bob.andersen@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2725",
+        "address": "State Capitol Room 2012, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=49",
         "social": {
           "facebook": "Bob4NE"
@@ -178,8 +178,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "bhallstrom@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2733",
+        "address": "State Capitol Room 1404, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=1",
         "social": {
           "facebook": "bobhallstromforlegislature"
@@ -194,8 +194,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "bhardin@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2802",
+        "address": "State Capitol Room 1021, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=48",
         "social": {
           "facebook": "brianhardin2022"
@@ -210,8 +210,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "cbosn@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2731",
+        "address": "State Capitol Room 1103, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=25",
         "social": {
           "x": "SenCarolynBosn",
@@ -227,8 +227,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "christy.armendariz@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2618",
+        "address": "State Capitol Room 1423, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=18",
         "social": {
           "facebook": "ChristyforNE"
@@ -243,8 +243,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "dan.lonowski@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2712",
+        "address": "State Capitol Room 1017, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=33",
         "social": {}
       }
@@ -257,8 +257,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "dan.quick@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2617",
+        "address": "State Capitol Room 2004, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=35",
         "social": {
           "facebook": "votedanquick"
@@ -273,8 +273,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "danielle.conrad@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2720",
+        "address": "State Capitol Room 2028, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=46",
         "social": {
           "x": "SenConrad",
@@ -290,8 +290,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "dave.murman@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2732",
+        "address": "State Capitol Room 1107, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=38",
         "social": {
           "facebook": "senatormurman"
@@ -306,8 +306,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "dguereca@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2721",
+        "address": "State Capitol Room 1523, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=7",
         "social": {
           "facebook": "DunixiGuerecaNE",
@@ -323,8 +323,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "eliot.bostar@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2734",
+        "address": "State Capitol Room 1012, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=29",
         "social": {
           "x": "BostarEliot",
@@ -340,8 +340,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "fmeyer@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2631",
+        "address": "State Capitol Room 1529, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=41",
         "social": {}
       }
@@ -354,8 +354,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "george.dungan@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2610",
+        "address": "State Capitol Room 1016, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=26",
         "social": {
           "x": "George4NE",
@@ -372,8 +372,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "glen.meyer@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2716",
+        "address": "State Capitol Room 1202, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=17",
         "social": {
           "facebook": "MeyerForLegislature"
@@ -388,8 +388,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "jhughes@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2756",
+        "address": "State Capitol Room 1212, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=24",
         "social": {}
       }
@@ -402,8 +402,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "jane.raybould@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2633",
+        "address": "State Capitol Room 1309, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=28",
         "social": {
           "x": "JaneRaybould",
@@ -419,8 +419,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "jstorm@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2719",
+        "address": "State Capitol Room 1124, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=23",
         "social": {
           "facebook": "StormForLegislature"
@@ -435,8 +435,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "jprokop@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2632",
+        "address": "State Capitol Room 1118, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://jasonprokop.com",
         "social": {
           "facebook": "prokopforleg"
@@ -451,8 +451,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "john.arch@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2730",
+        "address": "State Capitol Room 2103, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=14",
         "social": {
           "facebook": "JohnArchLD14"
@@ -467,8 +467,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "john.cavanaugh@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2723",
+        "address": "State Capitol Room 1008, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=9",
         "social": {
           "x": "Cavanaugh4NE",
@@ -485,8 +485,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "john.fredrickson@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2622",
+        "address": "State Capitol Room 2015, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=20",
         "social": {
           "x": "JohnforNE",
@@ -503,8 +503,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "kathleen.kauth@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2327",
+        "address": "State Capitol Room 1317, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=31",
         "social": {
           "facebook": "electkathleenkauth"
@@ -519,8 +519,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "loren.lippincott@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2630",
+        "address": "State Capitol Room 1018, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=34",
         "social": {
           "facebook": "LorenLippincottNE"
@@ -535,8 +535,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "machaela.cavanaugh@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2714",
+        "address": "State Capitol Room 2010, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=6",
         "social": {
           "x": "senatormachaela",
@@ -553,8 +553,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "mjuarez@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2710",
+        "address": "State Capitol Room 1528, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=5",
         "social": {}
       }
@@ -567,8 +567,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "megan.hunt@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2722",
+        "address": "State Capitol Room 2107, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=8",
         "social": {
           "x": "NebraskaMegan",
@@ -585,8 +585,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "merv.riepe@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2623",
+        "address": "State Capitol Room 1015, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=12",
         "social": {
           "x": "voteriepe"
@@ -601,8 +601,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "mike.jacobson@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2729",
+        "address": "State Capitol Room 1117, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=42",
         "social": {
           "facebook": "SenJacobson"
@@ -617,8 +617,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "mmoser@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2715",
+        "address": "State Capitol Room 1116, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=22",
         "social": {
           "facebook": "senatormoser"
@@ -633,8 +633,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "myron.dorn@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2620",
+        "address": "State Capitol Room 1208, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=30",
         "social": {}
       }
@@ -647,8 +647,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "paul.strommen@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2616",
+        "address": "State Capitol Room 1321, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=47",
         "social": {}
       }
@@ -661,8 +661,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "brad.vongillern@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2621",
+        "address": "State Capitol Room 1315, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=4",
         "social": {}
       }
@@ -675,8 +675,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "rick.holdcroft@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2642",
+        "address": "State Capitol Room 1406, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=36",
         "social": {}
       }
@@ -689,8 +689,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "rita.sanders@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2615",
+        "address": "State Capitol Room 1315, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=45",
         "social": {
           "facebook": "SenatorRitaSanders"
@@ -705,8 +705,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "robert.clements@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2613",
+        "address": "State Capitol Room 1004, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=2",
         "social": {
           "facebook": "Senator.Clements"
@@ -721,8 +721,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "robert.dover@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2929",
+        "address": "State Capitol Room 2011, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=19",
         "social": {}
       }
@@ -735,8 +735,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "stan.clouse@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2726",
+        "address": "State Capitol Room 1206, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=37",
         "social": {
           "facebook": "StanClouseNE"
@@ -751,8 +751,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "tanya.storer@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2628",
+        "address": "State Capitol Room 1529, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=43",
         "social": {
           "x": "ForLegislature",
@@ -769,8 +769,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "teresa.ibach@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2805",
+        "address": "State Capitol Room 2000, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=44",
         "social": {
           "facebook": "teresaibachforlegislature",
@@ -786,8 +786,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "terrell.mckinney@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2612",
+        "address": "State Capitol Room 1115, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=11",
         "social": {
           "x": "SenMcKinneyLD11",
@@ -804,8 +804,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "tom.brandt@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2711",
+        "address": "State Capitol Room 1210, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=32",
         "social": {
           "facebook": "tombrandt32"
@@ -820,8 +820,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "tony.sorrentino@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2885",
+        "address": "State Capitol Room 1522, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=39",
         "social": {
           "facebook": "SorrentinoforNebraska"
@@ -836,8 +836,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "victor.rountree@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2627",
+        "address": "State Capitol Room 1000, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=3",
         "social": {
           "facebook": "rountreeforleg"
@@ -852,8 +852,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "wendy.deboer@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2718",
+        "address": "State Capitol Room 1114, P.O. Box 94604, Lincoln, NE 68509",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=10",
         "social": {
           "facebook": "WendyDeBoerNE"
@@ -868,8 +868,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "dave.wordekemper@leg.ne.gov",
-        "phone": null,
-        "address": null,
+        "phone": "402-471-2625",
+        "address": "State Capitol Room 1110, P.O. Box 94604, Lincoln, NE 94604",
         "website": "https://nebraskalegislature.gov/senators/landing-pages/index.php?District=15",
         "social": {}
       }

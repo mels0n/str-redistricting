@@ -1,9 +1,9 @@
 {
   "state": "MT",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "mt.csv": "b92f4d48b263e36a2a45e1dd9f7f220fabc34253194cb544f084e62b7a7a1437"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "mt.csv": "22ebb208957f0ca35d7719dc550d1cc93ac1c5caf2ba69364cb3f0f784fdb2b9"
   },
   "byKey": {
     "MT:us-senate:state": [
@@ -80,8 +80,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "alanah.griffith@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/234",
         "social": {}
       }
@@ -94,8 +94,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "amy.regier@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6891",
         "social": {}
       }
@@ -108,8 +108,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "anthony.nicastro@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/200",
         "social": {}
       }
@@ -122,8 +122,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "becky.edwards@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/177",
         "social": {}
       }
@@ -136,8 +136,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "bob.carter@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7622",
         "social": {}
       }
@@ -150,8 +150,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "brad.barker@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7618",
         "social": {}
       }
@@ -164,8 +164,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "brandon.ler@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6842",
         "social": {}
       }
@@ -178,8 +178,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "braxton.mitchell@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6890",
         "social": {}
       }
@@ -192,8 +192,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "brian.close@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/201",
         "social": {}
       }
@@ -206,8 +206,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "caleb.hinkle@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7530",
         "social": {}
       }
@@ -220,8 +220,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "sidney.fitzpatrick@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/237",
         "social": {}
       }
@@ -234,8 +234,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "connie.keogh@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5150",
         "social": {}
       }
@@ -248,8 +248,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "courtenay.sprunger@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7646",
         "social": {}
       }
@@ -262,8 +262,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "curtis.cochran@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/159",
         "social": {}
       }
@@ -276,8 +276,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "curtis.schomer@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/232",
         "social": {}
       }
@@ -290,8 +290,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "david.bedey@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5145",
         "social": {}
       }
@@ -304,8 +304,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "debo.powers@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6334",
         "social": {}
       }
@@ -318,8 +318,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "denise.baum@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7619",
         "social": {}
       }
@@ -332,8 +332,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "denise.joy@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/304",
         "social": {}
       }
@@ -346,8 +346,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "donavon.hawk@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6867",
         "social": {}
       }
@@ -360,8 +360,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "ed.byrne@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/226",
         "social": {}
       }
@@ -374,8 +374,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "ed.buttrey@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5079",
         "social": {}
       }
@@ -388,8 +388,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "eric.albus@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/186",
         "social": {}
       }
@@ -402,8 +402,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "eric.matthews@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7636",
         "social": {}
       }
@@ -416,8 +416,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "eric.tilleman@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7819",
         "social": {}
       }
@@ -430,8 +430,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "fiona.nave@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6850",
         "social": {}
       }
@@ -444,8 +444,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "frank.smith@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7591",
         "social": {}
       }
@@ -458,8 +458,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "gary.parry@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7641",
         "social": {}
       }
@@ -472,8 +472,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "george.nikolakakos@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7639",
         "social": {}
       }
@@ -486,8 +486,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "greg.kmetz@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7633",
         "social": {}
       }
@@ -500,8 +500,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "greg.oblander@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7640",
         "social": {}
       }
@@ -514,8 +514,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "greg.overstreet@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/202",
         "social": {}
       }
@@ -528,8 +528,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "jade.sooktis@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/233",
         "social": {}
       }
@@ -542,8 +542,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "james.reavis@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/175",
         "social": {}
       }
@@ -556,8 +556,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "jamie.isaly@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/178",
         "social": {}
       }
@@ -570,8 +570,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "jane.gillette@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6918",
         "social": {}
       }
@@ -584,8 +584,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "jane.weber@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/231",
         "social": {}
       }
@@ -598,8 +598,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "jedediah.hinkle@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4706",
         "social": {}
       }
@@ -612,8 +612,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "jennifer.lynch@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7634",
         "social": {}
       }
@@ -626,8 +626,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "jerry.schillinger@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6907",
         "social": {}
       }
@@ -640,8 +640,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "jill.cohenour@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4703",
         "social": {}
       }
@@ -654,8 +654,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "jodee.etchart@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7625",
         "social": {}
       }
@@ -668,8 +668,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "john.fitzpatrick@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7627",
         "social": {}
       }
@@ -682,8 +682,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "jonathan.karlen@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7631",
         "social": {}
       }
@@ -696,8 +696,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "joshua.seckinger@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/197",
         "social": {}
       }
@@ -710,8 +710,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "julie.darling@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5129",
         "social": {}
       }
@@ -724,8 +724,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "kathy.love@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/199",
         "social": {}
       }
@@ -738,8 +738,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "katie.firethunder@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Montana House of Representatives P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/1841",
         "social": {}
       }
@@ -752,8 +752,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "katie.sullivan@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5148",
         "social": {}
       }
@@ -766,8 +766,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "katie.zolnikov@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6337",
         "social": {}
       }
@@ -780,8 +780,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "kelly.kortum@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6864",
         "social": {}
       }
@@ -794,8 +794,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "kenneth.walsh@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6921",
         "social": {}
       }
@@ -808,8 +808,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "kerri.seekins-crowe@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6909",
         "social": {}
       }
@@ -822,8 +822,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "larry.brewster@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6336",
         "social": {}
       }
@@ -836,8 +836,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "lee.deming@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7623",
         "social": {}
       }
@@ -850,8 +850,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "linda.reksten@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6894",
         "social": {}
       }
@@ -864,8 +864,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "llew.jones@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5076",
         "social": {}
       }
@@ -878,8 +878,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "lukas.schubert@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/174",
         "social": {}
       }
@@ -892,8 +892,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "luke.muszkiewicz@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/176",
         "social": {}
       }
@@ -906,8 +906,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "lyn.bennett@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/230",
         "social": {}
       }
@@ -920,8 +920,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "marc.lee@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/179",
         "social": {}
       }
@@ -934,8 +934,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "marilyn.marler@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5149",
         "social": {}
       }
@@ -948,8 +948,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "mark.reinschmidt@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/1829",
         "social": {}
       }
@@ -962,8 +962,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "mark.thane@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6880",
         "social": {}
       }
@@ -976,8 +976,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "mary.caferro@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5140",
         "social": {}
       }
@@ -990,8 +990,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "melissa.nikolakakos@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/180",
         "social": {}
       }
@@ -1004,8 +1004,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "melissa.romano@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7642",
         "social": {}
       }
@@ -1018,8 +1018,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "melody.cunningham@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/240",
         "social": {}
       }
@@ -1032,8 +1032,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "michael.fox@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6817",
         "social": {}
       }
@@ -1046,8 +1046,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "mike.vinton@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/181",
         "social": {}
       }
@@ -1060,8 +1060,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "morgan.thiel@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/157",
         "social": {}
       }
@@ -1074,8 +1074,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "neil.duram@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5060",
         "social": {}
       }
@@ -1088,8 +1088,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "nelly.nicol@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7638",
         "social": {}
       }
@@ -1102,8 +1102,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "paul.fielder@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6895",
         "social": {}
       }
@@ -1116,8 +1116,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "paul.tuss@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7647",
         "social": {}
       }
@@ -1130,8 +1130,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "pete.elverum@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/223",
         "social": {}
       }
@@ -1144,8 +1144,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "peter.strand@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/184",
         "social": {}
       }
@@ -1158,8 +1158,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "randyn.gregg@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/227",
         "social": {}
       }
@@ -1172,8 +1172,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "russel.miner@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7637",
         "social": {}
       }
@@ -1186,8 +1186,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "scott.demarois@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/163",
         "social": {}
       }
@@ -1200,8 +1200,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "scott.rosenzweig@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/293",
         "social": {}
       }
@@ -1214,8 +1214,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "shane.klakken@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/183",
         "social": {}
       }
@@ -1228,8 +1228,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "shannon.maness@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/158",
         "social": {}
       }
@@ -1242,8 +1242,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "shelly.fyant@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/228",
         "social": {}
       }
@@ -1256,8 +1256,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "sherry.essmann@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7499",
         "social": {}
       }
@@ -1270,8 +1270,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "sj.howell@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7630",
         "social": {}
       }
@@ -1284,8 +1284,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "stacy.zinn@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Montana House of Representatives P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/1840",
         "social": {}
       }
@@ -1298,8 +1298,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "steve.fitzpatrick@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4723",
         "social": {}
       }
@@ -1312,8 +1312,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "steven.gist@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7518",
         "social": {}
       }
@@ -1326,8 +1326,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "steven.kelly@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/182",
         "social": {}
       }
@@ -1340,8 +1340,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "terry.falk@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7626",
         "social": {}
       }
@@ -1354,8 +1354,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "terry.nelson@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/307",
         "social": {}
       }
@@ -1368,8 +1368,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "thedis.crowe@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/185",
         "social": {}
       }
@@ -1382,8 +1382,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "tom.france@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6877",
         "social": {}
       }
@@ -1396,8 +1396,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "tom.millett@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/241",
         "social": {}
       }
@@ -1410,8 +1410,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "tracy.sharp@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/225",
         "social": {}
       }
@@ -1424,8 +1424,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "tyson.runningwolf@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7583",
         "social": {}
       }
@@ -1438,8 +1438,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "valerie.moore@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/156",
         "social": {}
       }
@@ -1452,8 +1452,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "zack.wirth@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7654",
         "social": {}
       }
@@ -1466,8 +1466,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "zooey.zephyr@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7651",
         "social": {}
       }
@@ -1480,8 +1480,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "andrea.olsen@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4842",
         "social": {}
       }
@@ -1494,8 +1494,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "barry.usher@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4782",
         "social": {}
       }
@@ -1508,8 +1508,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "becky.beard@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7472",
         "social": {}
       }
@@ -1522,8 +1522,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "bobby.phalen@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6843",
         "social": {}
       }
@@ -1536,8 +1536,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "bruce.gillespie@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7516",
         "social": {}
       }
@@ -1550,8 +1550,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "carl.glimm@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4749",
         "social": {}
       }
@@ -1564,8 +1564,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "christopher.pope@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/css/Sessions/64th/leg_info.asp?HouseID=0&SessionID=109&LAWSID=16520",
         "social": {}
       }
@@ -1578,8 +1578,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "cora.neumann@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/229",
         "social": {}
       }
@@ -1592,8 +1592,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "daniel.emrich@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7624",
         "social": {}
       }
@@ -1606,8 +1606,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "daniel.zolnikov@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7652",
         "social": {}
       }
@@ -1620,8 +1620,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "dave.fern@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4748",
         "social": {}
       }
@@ -1634,8 +1634,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "denise.hayman@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4808",
         "social": {}
       }
@@ -1648,8 +1648,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "denley.loge@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4757",
         "social": {}
       }
@@ -1662,8 +1662,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "dennis.lenz@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4795",
         "social": {}
       }
@@ -1676,8 +1676,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "derek.harvey@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5133",
         "social": {}
       }
@@ -1690,8 +1690,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "ellie.boldman@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6886",
         "social": {}
       }
@@ -1704,8 +1704,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "emma.kc@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5108",
         "social": {}
       }
@@ -1718,8 +1718,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "forrest.mandeville@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4799",
         "social": {}
       }
@@ -1732,8 +1732,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "gayle.lammers@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7810",
         "social": {}
       }
@@ -1746,8 +1746,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "greg.hertz@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4755",
         "social": {}
       }
@@ -1760,8 +1760,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "gregg.hunter@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/154",
         "social": {}
       }
@@ -1774,8 +1774,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "jacinda.morigeau@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/239",
         "social": {}
       }
@@ -1788,8 +1788,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "janet.ellis@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7495",
         "social": {}
       }
@@ -1802,8 +1802,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "jason.ellsworth@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5055",
         "social": {}
       }
@@ -1816,8 +1816,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "jeremy.trebas@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4847",
         "social": {}
       }
@@ -1830,8 +1830,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "john.esp@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5049",
         "social": {}
       }
@@ -1844,8 +1844,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "john.fuller@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7513",
         "social": {}
       }
@@ -1858,8 +1858,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "jonathan.windyboy@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4774",
         "social": {}
       }
@@ -1872,8 +1872,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "josh.kassmier@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5086",
         "social": {}
       }
@@ -1886,8 +1886,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "kenneth.bogner@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5043",
         "social": {}
       }
@@ -1900,8 +1900,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "laura.smith@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7644",
         "social": {}
       }
@@ -1914,8 +1914,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "mark.noland@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4753",
         "social": {}
       }
@@ -1928,8 +1928,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "maryann.dunwell@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4826",
         "social": {}
       }
@@ -1942,8 +1942,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "matt.regier@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4747",
         "social": {}
       }
@@ -1956,8 +1956,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "mike.cuffe@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5034",
         "social": {}
       }
@@ -1970,8 +1970,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "mike.yakawich@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/7650",
         "social": {}
       }
@@ -1984,8 +1984,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "pat.flowers@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5050",
         "social": {}
       }
@@ -1998,8 +1998,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "russ.tempel@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4848",
         "social": {}
       }
@@ -2012,8 +2012,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "sara.novak@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/6868",
         "social": {}
       }
@@ -2026,8 +2026,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "shane.morigeau@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4837",
         "social": {}
       }
@@ -2040,8 +2040,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "shelley.vance@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://archive.legmt.gov/legislator-information/roster/individual/7648",
         "social": {}
       }
@@ -2054,8 +2054,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sue.vinton@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4798",
         "social": {}
       }
@@ -2068,8 +2068,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "susan.webber@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/5037",
         "social": {}
       }
@@ -2082,8 +2082,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "theresa.manzella@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4827",
         "social": {}
       }
@@ -2096,8 +2096,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "tom.mcgillvray@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/css/Sessions/62nd/leg_info.asp?HouseID=0&SessionID=105&LAWSID=3851",
         "social": {}
       }
@@ -2110,8 +2110,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "tony.tezak@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://legislators.legmt.gov/#/legislator/155",
         "social": {}
       }
@@ -2124,8 +2124,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "vince.ricci@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4797",
         "social": {}
       }
@@ -2138,8 +2138,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "wendy.mckamey@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4762",
         "social": {}
       }
@@ -2152,8 +2152,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "willis.curdy@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4840",
         "social": {}
       }
@@ -2166,8 +2166,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "wylie.galt@legmt.gov",
-        "phone": null,
-        "address": null,
+        "phone": "406-444-4800",
+        "address": "Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620",
         "website": "https://leg.mt.gov/legislator-information/roster/individual/4772",
         "social": {}
       }

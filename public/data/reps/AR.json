@@ -1,9 +1,9 @@
 {
   "state": "AR",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ar.csv": "89ef1cc53aa6bf0463578c33e3e995dcdfcc224fbced3ab8e80311a1a551d2e5"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ar.csv": "94b3edcec549da8e5d4a61bedcaf52758017274c34a3be9976eb4d0f9aba04c1"
   },
   "byKey": {
     "AR:us-senate:state": [
@@ -118,8 +118,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "aaron.pilkington@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Pilkington",
         "social": {
           "x": "pilkingtonforar",
@@ -136,8 +136,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "alex.holladay@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Holladay",
         "social": {}
       }
@@ -150,8 +150,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "alyssa.brown@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkelect.com/officials/501",
         "social": {}
       }
@@ -164,8 +164,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "andrew.collins@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=A.+Collins",
         "social": {
           "x": "andrewcollinsAR",
@@ -182,8 +182,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "ashley.hudson@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Hudson",
         "social": {}
       }
@@ -196,8 +196,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "bart.schulz@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Schulz",
         "social": {}
       }
@@ -210,8 +210,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "bill.teeter@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Teeter",
         "social": {}
       }
@@ -224,8 +224,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "brad.hall@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/24",
         "social": {}
       }
@@ -238,8 +238,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "brandon.achor@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Achor",
         "social": {}
       }
@@ -252,8 +252,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "brian.evans@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Evans",
         "social": {}
       }
@@ -266,8 +266,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "brit.mckenzie@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=B.+McKenzie",
         "social": {}
       }
@@ -280,8 +280,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "bruce.cozart@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Cozart",
         "social": {
           "x": "repbrucecozart",
@@ -297,8 +297,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "cameron.cooper@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=C.+Cooper",
         "social": {
           "facebook": "cameron.cooper.5477"
@@ -313,8 +313,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "carol.dalby@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Dalby",
         "social": {}
       }
@@ -327,8 +327,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "chad.puryear@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Puryear",
         "social": {}
       }
@@ -341,8 +341,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "cindy.crawford@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Crawford",
         "social": {
           "x": "cindycrawford_",
@@ -358,8 +358,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "david.ray@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Ray",
         "social": {
           "x": "DavidARay",
@@ -375,8 +375,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "david.whitaker@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=D.+Whitaker",
         "social": {
           "x": "repwhitaker85",
@@ -393,8 +393,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "deann.vaught@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Vaught",
         "social": {
           "facebook": "DeAnnVaughtHD4"
@@ -409,8 +409,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "denise.ennett@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Ennett",
         "social": {
           "x": "denisefor36",
@@ -427,8 +427,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "denise.garner@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=D.+Garner",
         "social": {
           "x": "DeniseforAR",
@@ -445,8 +445,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "diana.gonzalesworthen@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/9",
         "social": {}
       }
@@ -459,8 +459,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "dolly.henley@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/88",
         "social": {}
       }
@@ -473,8 +473,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "dwight.tosh@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Tosh",
         "social": {
           "facebook": "State Representative Dwight Tosh"
@@ -489,8 +489,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "frances.cavenaugh@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Cavenaugh",
         "social": {
           "x": "francavenaugh",
@@ -506,8 +506,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "allenfred@me.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=F.+Allen",
         "social": {
           "facebook": "fredallendist30"
@@ -522,8 +522,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "pinehillmbc111@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/65",
         "social": {}
       }
@@ -536,8 +536,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "harlan.breaux@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Breaux",
         "social": {
           "facebook": "Harlan Breaux for State Representative"
@@ -552,8 +552,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "hope.duke@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Duke",
         "social": {}
       }
@@ -566,8 +566,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "howard.beaty@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Beaty+Jr.",
         "social": {
           "x": "HBEATYJR",
@@ -583,8 +583,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "jackladyman@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Ladyman",
         "social": {
           "x": "JackLadyman",
@@ -600,8 +600,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "james.eaton@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/26",
         "social": {}
       }
@@ -614,8 +614,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "jason.nazarenko@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/4",
         "social": {}
       }
@@ -628,8 +628,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "jay.richardson@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Richardson",
         "social": {}
       }
@@ -642,8 +642,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "jeff@jeffwardlaw.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Wardlaw",
         "social": {
           "x": "jeff_wardlaw",
@@ -660,8 +660,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "jeremiah.moore@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Moore",
         "social": {}
       }
@@ -674,8 +674,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "jeremy.wooldridge@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Wooldridge",
         "social": {}
       }
@@ -688,8 +688,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "mcgruder4arkansashouse@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/35",
         "social": {}
       }
@@ -702,8 +702,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "wjewooten@aol.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Wooten",
         "social": {}
       }
@@ -716,8 +716,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "jimmy.gazaway@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Gazaway",
         "social": {
           "x": "jimmygazaway",
@@ -733,8 +733,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "joey.carr@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Joey+Carr",
         "social": {}
       }
@@ -747,8 +747,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "john.maddox@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Maddox",
         "social": {
           "x": "johnmaddoxjohn",
@@ -764,8 +764,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "john.carr@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Carr",
         "social": {
           "facebook": "StateRepJohnPCarr"
@@ -780,8 +780,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "johnny.rye@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Rye",
         "social": {
           "facebook": "100058104337901"
@@ -796,8 +796,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "jonmilligan@ymail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Milligan",
         "social": {
           "facebook": "jon.milligan.545"
@@ -812,8 +812,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "jon.eubanks@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Eubanks",
         "social": {}
       }
@@ -826,8 +826,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "joy.springer@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Springer",
         "social": {
           "facebook": "electjoycspringer"
@@ -842,8 +842,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "julie.mayberry@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Mayberry",
         "social": {
           "facebook": "juliemayberrypolitical",
@@ -859,8 +859,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "justinrory@yahoo.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Gonzales",
         "social": {}
       }
@@ -873,8 +873,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Armas",
         "social": {}
       }
@@ -887,8 +887,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "karilyn.brown@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Brown",
         "social": {
           "x": "karilynbrown1",
@@ -904,8 +904,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "keith.brooks@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Brooks",
         "social": {}
       }
@@ -918,8 +918,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "kendon.underwood@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Underwood",
         "social": {
           "x": "KendonReese",
@@ -936,8 +936,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "kendra.moore@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Moore",
         "social": {}
       }
@@ -950,8 +950,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "kenneth.ferguson@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Ferguson",
         "social": {}
       }
@@ -964,8 +964,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "l_jean@sbcglobal.net",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Jean",
         "social": {}
       }
@@ -978,8 +978,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "lee.johnson@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson",
         "social": {}
       }
@@ -992,8 +992,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "les.eaves@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Eaves",
         "social": {}
       }
@@ -1006,8 +1006,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "les.warren@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Warren",
         "social": {
           "facebook": "les.warren.902"
@@ -1022,8 +1022,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "lincoln.barnett@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/63",
         "social": {}
       }
@@ -1036,8 +1036,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "richmond4staterep@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Richmond",
         "social": {
           "facebook": "Richmond4StateRep"
@@ -1052,8 +1052,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "mdmcelroy1@yahoo.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=M.+McElroy",
         "social": {
           "facebook": "MarkMcElroyARStateRep"
@@ -1068,8 +1068,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "mark.perry@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Perry",
         "social": {
           "facebook": "MakingOurMarkTogether"
@@ -1084,8 +1084,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "mary.bentley@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Bentley",
         "social": {
           "x": "MaryBentleyAR",
@@ -1101,8 +1101,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "brownmk@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=M.+Brown",
         "social": {}
       }
@@ -1115,8 +1115,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "matt.duffield@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Duffield",
         "social": {}
       }
@@ -1129,8 +1129,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "matthew.shepherd@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=M.+Shepherd",
         "social": {
           "x": "Matt_J_Shepherd",
@@ -1146,8 +1146,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "mike.holcomb@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Holcomb",
         "social": {}
       }
@@ -1160,8 +1160,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "mindy.mcalindon@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=McAlindon",
         "social": {}
       }
@@ -1174,8 +1174,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "nick.burkes@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/14",
         "social": {}
       }
@@ -1188,8 +1188,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "nicole.clowney@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Clowney",
         "social": {
           "x": "NicoleClowneyAR",
@@ -1206,8 +1206,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "paul.childress@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/83",
         "social": {}
       }
@@ -1220,8 +1220,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "rj.hawk@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Hawk",
         "social": {}
       }
@@ -1234,8 +1234,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "randy.torres@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/17",
         "social": {}
       }
@@ -1248,8 +1248,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "rebecca.burkes@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Burkes",
         "social": {}
       }
@@ -1262,8 +1262,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "mcgrewrep22@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=McGrew",
         "social": {
           "facebook": "richard.mcgrew.94"
@@ -1278,8 +1278,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "richard.womack@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Womack",
         "social": {
           "facebook": "richard.womack.731"
@@ -1294,8 +1294,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "rick.beck@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Beck",
         "social": {
           "facebook": "100064776606249"
@@ -1310,8 +1310,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "rick.mcclure@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=McClure",
         "social": {}
       }
@@ -1324,8 +1324,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "robin.lundstrum@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Lundstrum",
         "social": {
           "x": "RobinLundstrum",
@@ -1341,8 +1341,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "roger.lynch@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Lynch",
         "social": {
           "x": "rogerdlynch",
@@ -1358,8 +1358,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rmcnair1950@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=McNair",
         "social": {}
       }
@@ -1372,8 +1372,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "ryan.rose@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Rose",
         "social": {}
       }
@@ -1386,8 +1386,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "scott.richardson@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=R.+Scott+Richardson",
         "social": {}
       }
@@ -1400,8 +1400,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "shad.pearce@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Pearce",
         "social": {}
       }
@@ -1414,8 +1414,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "sonia.barker@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Barker",
         "social": {}
       }
@@ -1428,8 +1428,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "stephen.magie@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Magie",
         "social": {
           "x": "stevemagie",
@@ -1445,8 +1445,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "stephen.meeks@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=S.+Meeks",
         "social": {
           "x": "repstephenmeeks",
@@ -1462,8 +1462,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "stetson.painter@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Painter",
         "social": {}
       }
@@ -1476,8 +1476,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "steve.hollowell@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Hollowell",
         "social": {
           "x": "SteveHollowell4",
@@ -1493,8 +1493,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "steve.unger@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Unger",
         "social": {}
       }
@@ -1507,8 +1507,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "steven.walker@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Walker",
         "social": {}
       }
@@ -1521,8 +1521,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "tara.shephard@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=T.+Shephard",
         "social": {}
       }
@@ -1535,8 +1535,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "tippi.mccullough@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=McCullough",
         "social": {
           "x": "tippi31",
@@ -1552,8 +1552,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "tony.furman@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Furman",
         "social": {}
       }
@@ -1566,8 +1566,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "sensteele@yahoo.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkansashouse.org/district/72",
         "social": {}
       }
@@ -1580,8 +1580,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "trey.steimel@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Steimel",
         "social": {}
       }
@@ -1594,8 +1594,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "wade.andrews@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Andrews",
         "social": {}
       }
@@ -1608,8 +1608,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "wayne.long@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Long",
         "social": {}
       }
@@ -1622,8 +1622,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "zack.gramlich@arkansashouse.org",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-6211",
+        "address": "State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Gramlich",
         "social": {}
       }
@@ -1636,8 +1636,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "alan.clark@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=A.+Clark",
         "social": {
           "x": "AlanClark4AR",
@@ -1653,8 +1653,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "bart.hester@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Hester",
         "social": {
           "x": "barthester",
@@ -1671,8 +1671,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "blake.johnson@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=B.+Johnson",
         "social": {
           "x": "farmerblake20",
@@ -1688,8 +1688,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "brad.simon@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Simon",
         "social": {}
       }
@@ -1702,8 +1702,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "breanne.davis@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=B.+Davis",
         "social": {
           "x": "BreanneDavis",
@@ -1720,8 +1720,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "bryan.king@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=B.+King",
         "social": {}
       }
@@ -1734,8 +1734,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "clarke.tucker@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=C.+Tucker",
         "social": {
           "x": "clarketucker",
@@ -1752,8 +1752,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "clint.penzo@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=C.+Penzo",
         "social": {}
       }
@@ -1766,8 +1766,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "dan.sullivan@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=D.+Sullivan",
         "social": {
           "x": "SullivanforAR",
@@ -1783,8 +1783,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "dave.wallace@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=D.+Wallace",
         "social": {
           "x": "SenDaveWallace",
@@ -1801,8 +1801,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "fred.love@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=F.+Love",
         "social": {}
       }
@@ -1815,8 +1815,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "greg.leding@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=G.+Leding",
         "social": {
           "x": "GregLeding",
@@ -1833,8 +1833,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://www.arkleg.state.ar.us/Legislators/Detail?member=Wilson",
         "social": {}
       }
@@ -1847,8 +1847,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "jamie.scott@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Scott&dd",
         "social": {
           "x": "Anointed08",
@@ -1865,8 +1865,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jane.english@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+English",
         "social": {
           "facebook": "jane.english.18"
@@ -1881,8 +1881,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "jim.dotson@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Dotson",
         "social": {
           "x": "JimDotson_",
@@ -1899,8 +1899,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jim.petty@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Petty",
         "social": {}
       }
@@ -1913,8 +1913,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "jimmy.hickey@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Hickey",
         "social": {}
       }
@@ -1927,8 +1927,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "john.payton@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Payton",
         "social": {
           "facebook": "JohnPaytonForStateSenate"
@@ -1943,8 +1943,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "joshua.bryant@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Bryant",
         "social": {}
       }
@@ -1957,8 +1957,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "justin.boyd@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=J.+Boyd",
         "social": {
           "x": "JustinBoydAR",
@@ -1974,8 +1974,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "kim.hammer@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=K.+Hammer",
         "social": {
           "facebook": "kimhammerforstatesenate"
@@ -1990,8 +1990,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "mark.johnson@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=M.+Johnson",
         "social": {
           "facebook": "markjohnsonforarkansas"
@@ -2006,8 +2006,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "matt.mckee@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=M.+McKee",
         "social": {}
       }
@@ -2020,8 +2020,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "matt.stone@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Stone",
         "social": {}
       }
@@ -2034,8 +2034,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "missy.irvin@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Irvin",
         "social": {
           "x": "irvin4senate",
@@ -2052,8 +2052,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "rkm_72360@yahoo.com",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=R.+Murdock",
         "social": {
           "facebook": "ReginaldMurdockAR"
@@ -2068,8 +2068,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "ricky.hill@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Hill",
         "social": {}
       }
@@ -2082,8 +2082,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "ronald.caldwell@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Caldwell",
         "social": {
           "facebook": "RonCaldwell23"
@@ -2098,8 +2098,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "scott.flippo@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Flippo",
         "social": {
           "x": "ScottFlippo",
@@ -2115,8 +2115,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "stephanie.flowers@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=S.+Flowers",
         "social": {}
       }
@@ -2129,8 +2129,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "steve.crowell@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Crowell",
         "social": {}
       }
@@ -2143,8 +2143,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "terry.rice@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Rice",
         "social": {
           "x": "TerryRice6",
@@ -2160,8 +2160,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "tyler.dees@senate.ar.gov",
-        "phone": null,
-        "address": null,
+        "phone": "501-682-2902",
+        "address": "State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201",
         "website": "https://arkleg.state.ar.us/Legislators/Detail?member=Dees",
         "social": {}
       }

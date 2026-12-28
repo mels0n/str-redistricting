@@ -1,9 +1,9 @@
 {
   "state": "KY",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ky.csv": "9262427807944c3918fffd494e5e6da4807dab07963854c47c6787130bcf56df"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ky.csv": "a3191e817d79a9b2bbed73d6522e6238047ad5dea9497b9b8c9ae2cbbb75762b"
   },
   "byKey": {
     "KY:us-senate:state": [
@@ -156,8 +156,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "aaron.thompson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 413, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=98",
         "social": {}
       }
@@ -170,8 +170,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "adam.bowling@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 392, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=87",
         "social": {
           "x": "ABowlingKY"
@@ -186,8 +186,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "adam.moore@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 429C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=45",
         "social": {}
       }
@@ -200,8 +200,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "adrielle.camuel@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 429F, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=93",
         "social": {
           "x": "camuelforky"
@@ -216,8 +216,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "al.gentry@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 429, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=46",
         "social": {
           "x": "kyalgentry"
@@ -232,8 +232,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "amy.neighbors@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 395, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=21",
         "social": {
           "x": "aneigh"
@@ -248,8 +248,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "anne.donworth@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 457C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=76",
         "social": {}
       }
@@ -262,8 +262,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "ashley.tackettlaferty@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 460, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=95",
         "social": {}
       }
@@ -276,8 +276,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "beverly.chesterburton@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 467, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=44",
         "social": {}
       }
@@ -290,8 +290,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "bill.wesley@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 402, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=91",
         "social": {}
       }
@@ -304,8 +304,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "bobby.mccool@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 367C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=97",
         "social": {}
       }
@@ -318,8 +318,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "candy.massaroni@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 413H, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=50",
         "social": {}
       }
@@ -332,8 +332,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "chad.aull@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 457E, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=79",
         "social": {
           "x": "chadaull"
@@ -348,8 +348,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "chris.freeland@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 373C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=6",
         "social": {}
       }
@@ -362,8 +362,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "chris.fugate@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 376, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=84",
         "social": {}
       }
@@ -376,8 +376,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "chris.lewis@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=29",
         "social": {}
       }
@@ -390,8 +390,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "dj.johnson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 351C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=13",
         "social": {}
       }
@@ -404,8 +404,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "daniel.elliott@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 313, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=54",
         "social": {}
       }
@@ -418,8 +418,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "daniel.fister@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 432C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=56",
         "social": {}
       }
@@ -432,8 +432,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "daniel.grossberg@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 413C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=30",
         "social": {
           "x": "Grossberg4KY"
@@ -448,8 +448,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "david.hale@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 405E, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=74",
         "social": {}
       }
@@ -462,8 +462,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "david.meade@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-4334",
+        "address": "Room Capitol 307, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=80",
         "social": {
           "x": "DavidMeadeKY"
@@ -478,8 +478,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "david.osborne@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-4334",
+        "address": "Room Capitol 308, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=59",
         "social": {
           "x": "reposborne"
@@ -494,8 +494,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "deanna.gordon@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 367, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=81",
         "social": {
           "x": "deanna_ky"
@@ -510,8 +510,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "derek.lewis@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 416, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=90",
         "social": {}
       }
@@ -524,8 +524,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "emily.callaway@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 316C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=37",
         "social": {
           "x": "Miz_Emc"
@@ -540,8 +540,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "erika.hancock@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 467, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=57",
         "social": {}
       }
@@ -554,8 +554,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "felicia.rabourn@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 405C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=47",
         "social": {}
       }
@@ -568,8 +568,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "george.brown@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 429D, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=77",
         "social": {
           "x": "GeorgeBrownky77"
@@ -584,8 +584,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "jt.payne@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=11",
         "social": {}
       }
@@ -598,8 +598,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "james.tipton@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 313, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=53",
         "social": {
           "x": "JamesATipton"
@@ -614,8 +614,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "jared.bauman@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 316D, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=28",
         "social": {}
       }
@@ -629,7 +629,7 @@
         "contactUrl": null,
         "email": "jason.nemes@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 316A, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=33",
         "social": {
           "x": "jmnemes"
@@ -644,8 +644,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "jason.petrie@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 392, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=16",
         "social": {}
       }
@@ -658,8 +658,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "jennifer.decker@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 357D, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=58",
         "social": {}
       }
@@ -672,8 +672,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "jim.gooch@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 382, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=12",
         "social": {}
       }
@@ -686,8 +686,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "john.blanton@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 307A, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=92",
         "social": {
           "x": "repblanton92"
@@ -702,8 +702,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "john.hodgson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 351D, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=36",
         "social": {}
       }
@@ -716,8 +716,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "josh.branscum@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 357B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=83",
         "social": {
           "x": "BranscumforKY"
@@ -732,8 +732,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "josh.bray@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 392, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=71",
         "social": {
           "x": "BrayforKy"
@@ -748,8 +748,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "josh.calloway@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 413, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=10",
         "social": {}
       }
@@ -762,8 +762,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "joshua.watkins@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 472, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=42",
         "social": {}
       }
@@ -776,8 +776,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "ken.fleming@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 358B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=48",
         "social": {}
       }
@@ -790,8 +790,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "ken.upchurch@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 303, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=52",
         "social": {
           "x": "KenUpchurch"
@@ -806,8 +806,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "kevin.jackson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 351B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=20",
         "social": {}
       }
@@ -820,8 +820,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "kim.banta@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329F, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=63",
         "social": {}
       }
@@ -834,8 +834,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "kim.holloway@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=2",
         "social": {}
       }
@@ -848,8 +848,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "kim.king@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 358C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=55",
         "social": {
           "x": "KimberlyKingGOP"
@@ -864,8 +864,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "kimberly.moser@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 315, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=64",
         "social": {}
       }
@@ -879,7 +879,7 @@
         "contactUrl": null,
         "email": "lindsey.burke@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 305, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=75",
         "social": {}
       }
@@ -892,8 +892,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "lisa.willner@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 457, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=35",
         "social": {
           "x": "lgwillner"
@@ -908,8 +908,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "marianne.proctor@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=60",
         "social": {}
       }
@@ -922,8 +922,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "mark.hart@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 373, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=78",
         "social": {}
       }
@@ -936,8 +936,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "marybeth.imes@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 376, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=5",
         "social": {}
       }
@@ -950,8 +950,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "marylou.marzian@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 457B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=34",
         "social": {}
       }
@@ -964,8 +964,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "matt.lehman@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 429H, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=67",
         "social": {}
       }
@@ -978,8 +978,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "matt.lockett@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329D, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=39",
         "social": {}
       }
@@ -992,8 +992,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "matthew.koch@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 384, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=72",
         "social": {}
       }
@@ -1006,8 +1006,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "michael.meredith@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 416A, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=19",
         "social": {}
       }
@@ -1020,8 +1020,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "sarge.pollock@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 416, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=51",
         "social": {}
       }
@@ -1034,8 +1034,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "mike.clines@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 357C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=68",
         "social": {}
       }
@@ -1048,8 +1048,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "mitchum.whitaker@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=94",
         "social": {}
       }
@@ -1062,8 +1062,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "myron.dossett@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 401, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=9",
         "social": {}
       }
@@ -1076,8 +1076,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "nancy.tate@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 351A, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=27",
         "social": {}
       }
@@ -1090,8 +1090,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "nick.wilson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 316, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=82",
         "social": {}
       }
@@ -1104,8 +1104,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "nima.kulkarni@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 429E, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=40",
         "social": {}
       }
@@ -1119,7 +1119,7 @@
         "contactUrl": null,
         "email": "pamela.stevenson@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 305, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=43",
         "social": {}
       }
@@ -1132,8 +1132,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "patrick.flannery@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 373B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=96",
         "social": {}
       }
@@ -1146,8 +1146,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "peyton.griffee@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424G, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=26",
         "social": {}
       }
@@ -1160,8 +1160,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rachel.roarx@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 451A, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=38",
         "social": {
           "x": "rachelroarx"
@@ -1176,8 +1176,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "randy.bridges@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 395, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=3",
         "social": {}
       }
@@ -1190,8 +1190,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "rebecca.raymer@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329H, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=15",
         "social": {
           "x": "raymerforky"
@@ -1206,8 +1206,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "richard.white@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=99",
         "social": {
           "x": "RichardWhiteKY"
@@ -1222,8 +1222,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "robert.duvall@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 405B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=17",
         "social": {}
       }
@@ -1236,8 +1236,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "ryan.bivens@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=24",
         "social": {}
       }
@@ -1250,8 +1250,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "ryan.dotson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 316, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=73",
         "social": {}
       }
@@ -1264,8 +1264,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "samara.heavrin@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 381, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=18",
         "social": {}
       }
@@ -1278,8 +1278,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "sarah.stalker@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 451C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=34",
         "social": {
           "x": "sarahforky"
@@ -1294,8 +1294,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "savannah.maddox@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 316E, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=61",
         "social": {
           "x": "SavannahLMaddox"
@@ -1310,8 +1310,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "scott.lewis@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 367B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=14",
         "social": {}
       }
@@ -1324,8 +1324,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "scott.sharp@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 432B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=100",
         "social": {}
       }
@@ -1338,8 +1338,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "shane.baker@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 357E, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=85",
         "social": {}
       }
@@ -1352,8 +1352,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "shawn.mcpherson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 405D, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=22",
         "social": {}
       }
@@ -1366,8 +1366,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "stephanie.dietz@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 383, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=65",
         "social": {
           "x": "sdietz2"
@@ -1382,8 +1382,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "steve.bratcher@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424G, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=25",
         "social": {}
       }
@@ -1396,8 +1396,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "steve.riley@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 358, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=23",
         "social": {}
       }
@@ -1410,8 +1410,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "steven.doan@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 432A, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=69",
         "social": {
           "x": "stevedoanlaw"
@@ -1427,7 +1427,7 @@
         "contactUrl": null,
         "email": "steven.rudy@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 314, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=1",
         "social": {
           "x": "kyrudy"
@@ -1442,8 +1442,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "susan.witten@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 395, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=31",
         "social": {
           "x": "catfaninthevill"
@@ -1458,8 +1458,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "suzanne.miles@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-2217",
+        "address": "Room Capitol 309, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=7",
         "social": {
           "x": "MilesForKY"
@@ -1474,8 +1474,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "tj.roberts@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=66",
         "social": {}
       }
@@ -1488,8 +1488,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "thomas.huff@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 358A, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=49",
         "social": {}
       }
@@ -1502,8 +1502,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "timmy.truett@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=89",
         "social": {}
       }
@@ -1516,8 +1516,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "tina.bojanowski@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 451, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=32",
         "social": {
           "x": "tinaforkentucky"
@@ -1532,8 +1532,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "tom.smith@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 413G, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=86",
         "social": {}
       }
@@ -1546,8 +1546,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "tony.hampton@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=62",
         "social": {}
       }
@@ -1560,8 +1560,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "vanessa.grossl@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 413, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=88",
         "social": {}
       }
@@ -1574,8 +1574,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "wade.williams@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 416, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=4",
         "social": {}
       }
@@ -1588,8 +1588,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "walker.thomas@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 329C, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=8",
         "social": {
           "x": "walkerthomas_ky"
@@ -1604,8 +1604,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "william.lawrence@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 424E, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=70",
         "social": {}
       }
@@ -1618,8 +1618,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "aaron.reed@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 209B, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=107",
         "social": {}
       }
@@ -1632,8 +1632,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "amanda.maysbledsoe@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 203, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=112",
         "social": {
           "x": "amandambledsoe"
@@ -1648,8 +1648,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "brandon.smith@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 252, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=130",
         "social": {
           "x": "Smithkysenate"
@@ -1664,8 +1664,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "brandon.storm@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 204, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=121",
         "social": {}
       }
@@ -1678,8 +1678,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "cassie.armstrong@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 255, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=119",
         "social": {
           "x": "cassieforky"
@@ -1694,8 +1694,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "chris.mcdaniel@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 203, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=123",
         "social": {
           "x": "kychrismcdaniel"
@@ -1710,8 +1710,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "craig.richardson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 228, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=103",
         "social": {}
       }
@@ -1724,8 +1724,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "danny.carroll@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 228, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=102",
         "social": {
           "x": "dannycarrollky"
@@ -1740,8 +1740,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "david.givens@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-3120",
+        "address": "Room Capitol 319, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=109",
         "social": {
           "x": "kydavidgivens"
@@ -1756,8 +1756,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "donald.douglas@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 204, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=122",
         "social": {}
       }
@@ -1770,8 +1770,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "gary.boswell@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 209, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=108",
         "social": {}
       }
@@ -1784,8 +1784,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "gary.clemons@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 255, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=137",
         "social": {}
       }
@@ -1799,7 +1799,7 @@
         "contactUrl": null,
         "email": "gerald.neal@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 330, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=133",
         "social": {
           "x": "GeraldNeal33"
@@ -1814,8 +1814,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "gex.williams@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 284, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=120",
         "social": {}
       }
@@ -1828,8 +1828,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "greg.elkins@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 290, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=128",
         "social": {}
       }
@@ -1842,8 +1842,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "jared.carpenter@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 283, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=134",
         "social": {
           "x": "JCarpenterKY"
@@ -1858,8 +1858,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "jason.howell@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 290, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=101",
         "social": {
           "x": "jasonghowell"
@@ -1874,8 +1874,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "jimmy.higdon@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 204, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=114",
         "social": {
           "x": "SenatorJimmy"
@@ -1890,8 +1890,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "julie.adams@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-2450",
+        "address": "Room Annex 283, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=136",
         "social": {
           "x": "jrajra"
@@ -1906,8 +1906,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "karen.berg@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 255, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=126",
         "social": {}
       }
@@ -1920,8 +1920,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "keturah.herron@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 255, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=135",
         "social": {}
       }
@@ -1934,8 +1934,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "lindsey.tichenor@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 290, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=106",
         "social": {
           "x": "tichenor4ky"
@@ -1950,8 +1950,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "matt.nunn@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 290, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=117",
         "social": {}
       }
@@ -1964,8 +1964,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "matthew.deneen@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 209A, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=110",
         "social": {
           "x": "MatthewDeneen1"
@@ -1981,7 +1981,7 @@
         "contactUrl": null,
         "email": "max.wise@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 319, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=116",
         "social": {
           "x": "maxwellwise"
@@ -1996,8 +1996,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "mike.nemes@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 252, 702 Capitol Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=138",
         "social": {}
       }
@@ -2010,8 +2010,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "mike.wilson@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-2450",
+        "address": "Room Capitol 330, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=132",
         "social": {
           "x": "mikewilson2018"
@@ -2026,8 +2026,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "phillip.wheeler@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 215, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=131",
         "social": {}
       }
@@ -2041,7 +2041,7 @@
         "contactUrl": null,
         "email": "reginald.thomas@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 330, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=113",
         "social": {
           "x": "ReggieThomasKY"
@@ -2056,8 +2056,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "rick.girdler@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 252, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=115",
         "social": {}
       }
@@ -2071,7 +2071,7 @@
         "contactUrl": null,
         "email": "robby.mills@kylegislature.gov",
         "phone": null,
-        "address": null,
+        "address": "Room Capitol 319, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=104",
         "social": {
           "x": "robbymillsforky"
@@ -2086,8 +2086,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "robert.stivers@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-3120",
+        "address": "Room Capitol 319, 700 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=125",
         "social": {
           "x": "kysenatepres"
@@ -2102,8 +2102,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "robin.webb@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 253, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=118",
         "social": {}
       }
@@ -2116,8 +2116,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "scott.madon@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 215, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=129",
         "social": {}
       }
@@ -2130,8 +2130,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "shelley.funkefrommeyer@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 290, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=124",
         "social": {
           "x": "FunkeShelley"
@@ -2146,8 +2146,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "stephen.meredith@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 252, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=105",
         "social": {}
       }
@@ -2160,8 +2160,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "steve.west@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 228, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=127",
         "social": {
           "x": "SteveWestKY"
@@ -2176,8 +2176,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "steve.rawlings@kylegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "502-564-8100",
+        "address": "Room Annex 290, 702 Capital Ave., Frankfort, KY 40601",
         "website": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=111",
         "social": {}
       }

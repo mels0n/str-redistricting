@@ -1,9 +1,9 @@
 {
   "state": "HI",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "hi.csv": "acbbf3f641b59f82eba0a7014d297afe71196ef20f730e5cb0290129574bb854"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "hi.csv": "28dcd0c6898e7adaee0725c155ac059f2c00a4f1b490e3a0526c402295a779e4"
   },
   "byKey": {
     "HI:us-senate:state": [
@@ -84,8 +84,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "reptam@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8520",
+        "address": "State Capitol Room 402, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=132",
         "social": {
           "facebook": "repadriantam",
@@ -101,8 +101,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "repperruso@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6700",
+        "address": "State Capitol Room 444, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=perruso&year=2019",
         "social": {
           "facebook": "representativeperruso"
@@ -117,8 +117,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "repgarrett@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8475",
+        "address": "State Capitol Room 404, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=256",
         "social": {
           "facebook": "profile.php?id=100085131802111",
@@ -134,8 +134,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "repmuraoka@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8460",
+        "address": "State Capitol Room 313, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=307",
         "social": {}
       }
@@ -148,8 +148,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "reptodd@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6200",
+        "address": "State Capitol Room 306, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=todd&year=2019",
         "social": {
           "facebook": "staterepchristodd"
@@ -165,7 +165,7 @@
         "contactUrl": null,
         "email": "reprosenlee@capitol.hawaii.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol Room 305, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=317",
         "social": {}
       }
@@ -178,8 +178,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "repchun@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6170",
+        "address": "State Capitol Room 420, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=252",
         "social": {}
       }
@@ -192,8 +192,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "repratcliffe@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6180",
+        "address": "Room 314, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=311",
         "social": {}
       }
@@ -206,8 +206,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "rephartsfield@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6520",
+        "address": "State Capitol Room 331, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=310",
         "social": {}
       }
@@ -220,8 +220,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "repkila@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9480",
+        "address": "State Capitol Room 403, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=266",
         "social": {}
       }
@@ -234,8 +234,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "reptarnas@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8510",
+        "address": "State Capitol Room 442, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=tarnas&year=2019",
         "social": {
           "x": "reptarnas",
@@ -252,8 +252,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "repalcos@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6080",
+        "address": "State Capitol Room 324, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=249",
         "social": {
           "x": "repalcos",
@@ -270,8 +270,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "repmorikawa@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6280",
+        "address": "State Capitol Room 434, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=morikawa&year=2019",
         "social": {}
       }
@@ -285,7 +285,7 @@
         "contactUrl": null,
         "email": "repturbin@capitol.hawaii.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol Room 304, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=315",
         "social": {}
       }
@@ -298,8 +298,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "repgarcia@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8500",
+        "address": "State Capitol Room 303, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=255",
         "social": {
           "facebook": "repdiamondgarcia",
@@ -315,8 +315,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "reptakayama@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6340",
+        "address": "State Capitol Room 443, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=takayama&year=2019",
         "social": {
           "facebook": "reptakayama",
@@ -332,8 +332,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "repilagan@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6530",
+        "address": "State Capitol Room 419, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://repilagan.com/",
         "social": {
           "facebook": "repilagan",
@@ -349,8 +349,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "repross@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9425",
+        "address": "State Capitol Room 318, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=316",
         "social": {}
       }
@@ -363,8 +363,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "rephussey@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6050",
+        "address": "State Capitol Room 320, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=302",
         "social": {}
       }
@@ -377,8 +377,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "repolds@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8515",
+        "address": "State Capitol Room 315, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=300",
         "social": {}
       }
@@ -392,7 +392,7 @@
         "contactUrl": null,
         "email": "repwataru@capitol.hawaii.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol Room 319, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=318",
         "social": {}
       }
@@ -405,8 +405,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "repkapela@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9605",
+        "address": "State Capitol Room 418, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=71",
         "social": {}
       }
@@ -419,8 +419,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "reptakenouchi@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9415",
+        "address": "State Capitol Room 333, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=290",
         "social": {
           "facebook": "reptakenouchi",
@@ -436,8 +436,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "repreyesoda@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9730",
+        "address": "State Capitol Room 310, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=304",
         "social": {}
       }
@@ -450,8 +450,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "repwoodson@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6210",
+        "address": "State Capitol Room 405, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=woodson&year=2019",
         "social": {}
       }
@@ -464,8 +464,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "repsouza@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8465",
+        "address": "State Capitol Room 330, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=288",
         "social": {}
       }
@@ -478,8 +478,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "repiwamoto@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8485",
+        "address": "State Capitol Room 327, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=301",
         "social": {}
       }
@@ -492,8 +492,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "repkahaloa@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8530",
+        "address": "State Capitol Room 438, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=264",
         "social": {}
       }
@@ -506,8 +506,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "repyamashita@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6330",
+        "address": "State Capitol Room 422, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=yamashita&year=2019",
         "social": {
           "facebook": "kyle.yamashita.77"
@@ -522,8 +522,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "repmatsumoto@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9490",
+        "address": "State Capitol Room 302, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=matsumoto&year=2019",
         "social": {}
       }
@@ -536,8 +536,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "repichiyama@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6220",
+        "address": "State Capitol Room 432, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=60",
         "social": {}
       }
@@ -550,8 +550,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "repkitagawa@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8540",
+        "address": "State Capitol Room 435, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=Kitagawa&year=2019",
         "social": {
           "facebook": "representative-lisa-kitagawa-110741641505108",
@@ -567,8 +567,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "repmarten@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9450",
+        "address": "State Capitol Room 426, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=87",
         "social": {}
       }
@@ -581,8 +581,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "repevslin@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6270",
+        "address": "State Capitol Room 427, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=291",
         "social": {}
       }
@@ -595,8 +595,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "reppoepoe@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6790",
+        "address": "State Capitol Room 406, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=284",
         "social": {
           "facebook": "reppoepoe",
@@ -612,8 +612,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rephashem@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6510",
+        "address": "State Capitol Room 424, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=hashem&year=2019",
         "social": {
           "instagram": "repmarkhashem"
@@ -628,8 +628,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "repkusch@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6680",
+        "address": "State Capitol Room 311, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=297",
         "social": {}
       }
@@ -643,7 +643,7 @@
         "contactUrl": null,
         "email": "repaiu@capitol.hawaii.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol Room 326, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=248",
         "social": {
           "facebook": "peoplestate-representative-micah-pk-aiu100089856578805",
@@ -659,8 +659,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "replee@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6480",
+        "address": "State Capitol Room 322, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=305",
         "social": {}
       }
@@ -673,8 +673,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "repnakamura@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6100",
+        "address": "State Capitol Room 431, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=100",
         "social": {
           "facebook": "representativenadinenakamura",
@@ -690,8 +690,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "replowen@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8400",
+        "address": "State Capitol Room 436, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=lowen&year=2019",
         "social": {}
       }
@@ -705,7 +705,7 @@
         "contactUrl": null,
         "email": "repkiakona@capitol.hawaii.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol Room 317, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=319",
         "social": {}
       }
@@ -718,8 +718,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "repkong@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8455",
+        "address": "State Capitol Room 425, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=kong&year=2019",
         "social": {}
       }
@@ -732,8 +732,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "repmatayoshi@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8470",
+        "address": "State Capitol Room 433, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=Matayoshi&year=2019",
         "social": {
           "facebook": "repscotmatayoshi",
@@ -749,8 +749,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "repquinlan@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6380",
+        "address": "State Capitol Room 439, 415 S. Beretania St, Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=quinlan&year=2019",
         "social": {}
       }
@@ -763,8 +763,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "reptemplo@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6010",
+        "address": "State Capitol Room 316, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=303",
         "social": {}
       }
@@ -777,8 +777,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "repleeloy@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6120",
+        "address": "State Capitol Room 332, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=298",
         "social": {}
       }
@@ -791,8 +791,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "repamato@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8525",
+        "address": "State Capitol Room 328, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=250",
         "social": {}
       }
@@ -805,8 +805,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "repgrandinetti@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6310",
+        "address": "State Capitol Room 323, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=299",
         "social": {}
       }
@@ -819,8 +819,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "replachica@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6150",
+        "address": "State Capitol Room 441, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=292",
         "social": {}
       }
@@ -833,8 +833,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "repmiyake@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9444",
+        "address": "State Capitol Room 421, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=294",
         "social": {}
       }
@@ -847,8 +847,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "senmckelvey@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6070",
+        "address": "State Capitol Room 221, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=mckelvey&year=2019",
         "social": {}
       }
@@ -861,8 +861,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "senmcdermott@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6360",
+        "address": "State Capitol Room 217, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=mcdermott&year=2019",
         "social": {}
       }
@@ -875,8 +875,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "senelefante@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6230",
+        "address": "State Capitol Room 217, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=229",
         "social": {
           "instagram": "senelefante"
@@ -891,8 +891,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "senawa@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-7330",
+        "address": "State Capitol Room 203, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=225",
         "social": {}
       }
@@ -905,8 +905,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "senfukunaga@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6460",
+        "address": "State Capitol Room 216, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov//memberpage.aspx?member=fukunaga",
         "social": {}
       }
@@ -919,8 +919,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "senlee@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-587-8388",
+        "address": "State Capitol Room 214, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=clee&year=2019",
         "social": {}
       }
@@ -933,8 +933,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "senbass@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-7100",
+        "address": "State Capitol Room 222, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=313",
         "social": {}
       }
@@ -947,8 +947,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "senkim@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-587-7200",
+        "address": "State Capitol Room 218, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=kim&year=2019",
         "social": {
           "facebook": "senatordonnamercadokim"
@@ -963,8 +963,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sendelacruz@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6090",
+        "address": "State Capitol Room 208, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=delacruz&year=2019",
         "social": {}
       }
@@ -977,8 +977,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "senkanuha@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-9385",
+        "address": "State Capitol Room 206, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=kanuha&year=2019",
         "social": {
           "x": "senatorkanuha",
@@ -995,8 +995,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "senwakai@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8585",
+        "address": "State Capitol Room 407, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=wakai&year=2019",
         "social": {}
       }
@@ -1009,8 +1009,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "senrichards@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6760",
+        "address": "State Capitol Room 202, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=244",
         "social": {}
       }
@@ -1023,8 +1023,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sensayama@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6250",
+        "address": "State Capitol Room 231, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=120",
         "social": {
           "facebook": "repsayama",
@@ -1040,8 +1040,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "senkeohokalole@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-587-7215",
+        "address": "State Capitol Room 228, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=jkeohokalole&year=2019",
         "social": {}
       }
@@ -1054,8 +1054,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sensanbuenaventura@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6890",
+        "address": "State Capitol Room 213, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=Sanbuenaventura&year=2019",
         "social": {
           "x": "senjoydistrict2",
@@ -1072,8 +1072,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "seninouye@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-7335",
+        "address": "State Capitol Room 210, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=181&year=2023",
         "social": {
           "facebook": "senlorraineinouye"
@@ -1088,8 +1088,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sendecoite@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-587-7225",
+        "address": "State Capitol Room 230, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=decoite&year=2019",
         "social": {}
       }
@@ -1102,8 +1102,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sengabbard@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6830",
+        "address": "State Capitol Room 201, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=169",
         "social": {
           "x": "senmikegabbard",
@@ -1120,8 +1120,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "senlamosao@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6970",
+        "address": "State Capitol Room 205, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=270",
         "social": {
           "facebook": "rachelelamosao?mibextid=lqqt4d",
@@ -1137,8 +1137,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "senkouchi@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6030",
+        "address": "State Capitol Room 409, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=kouchi&year=2019",
         "social": {}
       }
@@ -1151,8 +1151,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sendecorte@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-7793",
+        "address": "State Capitol Room 223, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=308",
         "social": {}
       }
@@ -1165,8 +1165,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "senmoriwaki@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6740",
+        "address": "State Capitol Room 215, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=moriwaki&year=2019",
         "social": {
           "facebook": "senatormoriwaki"
@@ -1181,8 +1181,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "senchang@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-8420",
+        "address": "State Capitol Room 226, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=chang&year=2019",
         "social": {}
       }
@@ -1195,8 +1195,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sennakamatsu@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-6130",
+        "address": "State Capitol Room 204, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=320",
         "social": {}
       }
@@ -1209,8 +1209,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "senhashimoto@capitol.hawaii.gov",
-        "phone": null,
-        "address": null,
+        "phone": "808-586-7344",
+        "address": "State Capitol Room 220, 415 S. Beretania St., Honolulu, HI 96813",
         "website": "https://capitol.hawaii.gov/memberpage.aspx?member=hashimoto&year=2019",
         "social": {
           "facebook": "rephashimoto"

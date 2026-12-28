@@ -1,9 +1,9 @@
 {
   "state": "WI",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "wi.csv": "378f66ab906302649559242814f8369e06abd050496570c8fe5b0eaed278964b"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "wi.csv": "2cf15b9788993b1e5b7ab1a8a042f7e21e6b62e35c54a2a5dc51bba252268c29"
   },
   "byKey": {
     "WI:us-senate:state": [
@@ -188,8 +188,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "rep.neylon@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9115",
+        "address": "Room 204 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1592",
         "social": {}
       }
@@ -202,8 +202,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rep.dallman@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9139",
+        "address": "Room 320 East, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://alexdallman.com/",
         "social": {}
       }
@@ -216,8 +216,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "rep.joers@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9181",
+        "address": "State Capitol Room 107 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2553",
         "social": {}
       }
@@ -230,8 +230,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "rep.riverawagner@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9190",
+        "address": "Room 18 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2902",
         "social": {}
       }
@@ -244,8 +244,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "rep.nedweski@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9132",
+        "address": "Room 208 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2551",
         "social": {}
       }
@@ -258,8 +258,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "rep.hysell@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9148",
+        "address": "State Capitol Room 304 West, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2892",
         "social": {}
       }
@@ -272,8 +272,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "rep.stroud@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9173",
+        "address": "State Capitol Room 9 West, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2896",
         "social": {}
       }
@@ -286,8 +286,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "rep.cruz@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9162",
+        "address": "State Capitol Room 111 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2893",
         "social": {}
       }
@@ -300,8 +300,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "rep.tenorio@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9114",
+        "address": "State Capitol Room 11 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2881",
         "social": {}
       }
@@ -314,8 +314,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "rep.roe@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9144",
+        "address": "State Capitol Room 320 West, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2889",
         "social": {}
       }
@@ -328,8 +328,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "rep.dittrich@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9199",
+        "address": "Room 317 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1934",
         "social": {}
       }
@@ -342,8 +342,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "rep.desmidt@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9165",
+        "address": "State Capitol Room 18 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2894",
         "social": {}
       }
@@ -356,8 +356,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "rep.franklin@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9188",
+        "address": "Room 304 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2900",
         "social": {}
       }
@@ -370,8 +370,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "rep.donovan@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9161",
+        "address": "Room 3 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2555",
         "social": {}
       }
@@ -384,8 +384,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "rep.brent.jacobson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9187",
+        "address": "Room 420 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2899",
         "social": {}
       }
@@ -398,8 +398,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "rep.brown@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9143",
+        "address": "Room 9 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2888",
         "social": {}
       }
@@ -412,8 +412,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "rep.callahan@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9135",
+        "address": "Room 127 West, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2260",
         "social": {}
       }
@@ -426,8 +426,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "rep.green@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9174",
+        "address": "Room 125 West, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2558",
         "social": {}
       }
@@ -440,8 +440,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "rep.phelps@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9193",
+        "address": "State Capitol Room 126 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2903",
         "social": {}
       }
@@ -454,8 +454,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "rep.sinicki@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9120",
+        "address": "State Capitol Room 114 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1610",
         "social": {}
       }
@@ -468,8 +468,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "rep.wichgers@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9184",
+        "address": "Room 306 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1640",
         "social": {}
       }
@@ -482,8 +482,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "rep.duchow@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9197",
+        "address": "Room 210 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1552",
         "social": {}
       }
@@ -496,8 +496,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "rep.moses@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9192",
+        "address": "Room 12 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2253",
         "social": {}
       }
@@ -510,8 +510,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "rep.canderson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9145",
+        "address": "State Capitol Room 17 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2559",
         "social": {}
       }
@@ -524,8 +524,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "rep.knodl@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9124",
+        "address": "State Capitol Room 221 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1574",
         "social": {}
       }
@@ -538,8 +538,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "rep.madison@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9110",
+        "address": "State Capitol Room 21 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2536",
         "social": {}
       }
@@ -552,8 +552,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "rep.maxey@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9183",
+        "address": "Room 4 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2537",
         "social": {}
       }
@@ -566,8 +566,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "rep.armstrong@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9167",
+        "address": "Room 220 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2268",
         "social": {}
       }
@@ -580,8 +580,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "rep.murphy@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9156",
+        "address": "Room 318 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1588",
         "social": {}
       }
@@ -594,8 +594,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "rep.steffen@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9104",
+        "address": "Room 323 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1614",
         "social": {}
       }
@@ -608,8 +608,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "rep.kaufert@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9153",
+        "address": "Room 223 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2852",
         "social": {}
       }
@@ -622,8 +622,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "rep.andraca@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9123",
+        "address": "State Capitol Room 109 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2266",
         "social": {}
       }
@@ -636,8 +636,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "rep.tucker@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9175",
+        "address": "Room 418 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2897",
         "social": {}
       }
@@ -650,8 +650,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rep.behnke@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9106",
+        "address": "Room 219 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2396",
         "social": {}
       }
@@ -664,8 +664,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "rep.hong@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9176",
+        "address": "State Capitol Room 122 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2261",
         "social": {}
       }
@@ -678,8 +678,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "rep.neubauer@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9166",
+        "address": "State Capitol Room 201 West, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1782",
         "social": {}
       }
@@ -692,8 +692,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "rep.mursau@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9136",
+        "address": "Room 113 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1589",
         "social": {}
       }
@@ -706,8 +706,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "rep.jacobson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9150",
+        "address": "State Capitol Room 128 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2545",
         "social": {}
       }
@@ -720,8 +720,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "rep.o'connor@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9160",
+        "address": "Room 109 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2549",
         "social": {}
       }
@@ -734,8 +734,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "rep.rodriguez@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9121",
+        "address": "Room 306 East, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1604",
         "social": {}
       }
@@ -748,8 +748,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "rep.billings@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9195",
+        "address": "Room 118 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1540",
         "social": {}
       }
@@ -762,8 +762,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "rep.piwowarczyk@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9198",
+        "address": "Room 412 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2905",
         "social": {}
       }
@@ -776,8 +776,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "rep.fitzgerald@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9146",
+        "address": "State Capitol Room 11 West, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2890",
         "social": {}
       }
@@ -790,8 +790,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "rep.emerson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9191",
+        "address": "Room 322 West, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1939",
         "social": {}
       }
@@ -804,8 +804,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "rep.sheehan@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9126",
+        "address": "State Capitol Room 20 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2883",
         "social": {}
       }
@@ -818,8 +818,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "rep.kitchens@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9101",
+        "address": "Room 314 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1572",
         "social": {}
       }
@@ -832,8 +832,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "rep.spiros@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9186",
+        "address": "Room 212 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1612",
         "social": {}
       }
@@ -846,8 +846,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rep.goeben@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9105",
+        "address": "Room 209 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2542",
         "social": {}
       }
@@ -860,8 +860,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "rep.haywood@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9116",
+        "address": "Room 119 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1929",
         "social": {}
       }
@@ -874,8 +874,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rep.desanto@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9140",
+        "address": "State Capitol Room 7 West, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2886",
         "social": {}
       }
@@ -888,8 +888,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "rep.hurd@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9169",
+        "address": "Room 321 East, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2552",
         "social": {}
       }
@@ -902,8 +902,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "rep.kirsch@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9107",
+        "address": "State Capitol Room 15 West, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2878",
         "social": {}
       }
@@ -916,8 +916,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "rep.petersen@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9157",
+        "address": "Room 309 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1598",
         "social": {}
       }
@@ -930,8 +930,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "rep.snodgrass@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9152",
+        "address": "State Capitol Room 120 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2267",
         "social": {}
       }
@@ -944,8 +944,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "rep.brill@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9127",
+        "address": "Room 409 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2884",
         "social": {}
       }
@@ -958,8 +958,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "rep.subeck@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9179",
+        "address": "Room 113 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1617",
         "social": {}
       }
@@ -972,8 +972,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "rep.palmeri@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9154",
+        "address": "State Capitol Room 15 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2547",
         "social": {}
       }
@@ -986,8 +986,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "rep.arney@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9118",
+        "address": "State Capitol Room 303 West, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2882",
         "social": {}
       }
@@ -1000,8 +1000,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "rep.born@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9137",
+        "address": "Room 308 East, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1541",
         "social": {}
       }
@@ -1014,8 +1014,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "rep.mccarville@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9142",
+        "address": "State Capitol Room 11 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2887",
         "social": {}
       }
@@ -1028,8 +1028,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "rep.bare@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9180",
+        "address": "Room 306 West, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2554",
         "social": {}
       }
@@ -1042,8 +1042,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "rep.vandermeer@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9170",
+        "address": "Room 13 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1624",
         "social": {}
       }
@@ -1056,8 +1056,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "rep.gustafson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9155",
+        "address": "Room 316 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2550",
         "social": {}
       }
@@ -1070,8 +1070,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "rep.snyder@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9185",
+        "address": "Room 307 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1641",
         "social": {}
       }
@@ -1084,8 +1084,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "rep.melotik@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9122",
+        "address": "Room 308 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2690",
         "social": {}
       }
@@ -1098,8 +1098,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "rep.tittl@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9125",
+        "address": "Room 218 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1622",
         "social": {}
       }
@@ -1112,8 +1112,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "rep.prado@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9109",
+        "address": "State Capitol Room 5 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2879",
         "social": {}
       }
@@ -1126,8 +1126,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "rep.udell@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9147",
+        "address": "State Capitol Room 19 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2891",
         "social": {}
       }
@@ -1140,8 +1140,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "rep.mayadev@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9177",
+        "address": "Room 10 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2898",
         "social": {}
       }
@@ -1154,8 +1154,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "rep.gundrum@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9158",
+        "address": "Room 312 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1780",
         "social": {}
       }
@@ -1168,8 +1168,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rep.kreibich@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9128",
+        "address": "Room 107 West, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2885",
         "social": {}
       }
@@ -1182,8 +1182,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "rep.summerfield@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9168",
+        "address": "Room 119 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1639",
         "social": {}
       }
@@ -1196,8 +1196,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "rep.swearingen@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9134",
+        "address": "Room 123 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1618",
         "social": {}
       }
@@ -1210,8 +1210,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "rep.rob.brooks@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9159",
+        "address": "Room 216 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1545",
         "social": {}
       }
@@ -1224,8 +1224,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "rep.wittke@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9163",
+        "address": "Room 129 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1936",
         "social": {}
       }
@@ -1238,8 +1238,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "rep.vos@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9133",
+        "address": "Room 217 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1626",
         "social": {}
       }
@@ -1252,8 +1252,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "rep.vining@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9113",
+        "address": "State Capitol Room 104 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1945",
         "social": {}
       }
@@ -1266,8 +1266,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rep.tusler@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9103",
+        "address": "Room 22 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1632",
         "social": {}
       }
@@ -1280,8 +1280,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "rep.goodwin@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9112",
+        "address": "State Capitol Room 8 North, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2906",
         "social": {}
       }
@@ -1294,8 +1294,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rep.clancy@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9119",
+        "address": "Room 21 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2538",
         "social": {}
       }
@@ -1308,8 +1308,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "rep.spaude@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9189",
+        "address": "Room 17 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2901",
         "social": {}
       }
@@ -1322,8 +1322,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "rep.allen@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9182",
+        "address": "Room 105 West, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1533",
         "social": {}
       }
@@ -1336,8 +1336,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "rep.krug@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9172",
+        "address": "Room 315 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1579",
         "social": {}
       }
@@ -1350,8 +1350,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "rep.taylor@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9111",
+        "address": "State Capitol Room 16 West, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2880",
         "social": {}
       }
@@ -1364,8 +1364,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "rep.sortwell@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9102",
+        "address": "Room 214 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1932",
         "social": {}
       }
@@ -1378,8 +1378,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "rep.zimmerman@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9130",
+        "address": "Room 324 East, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1636",
         "social": {}
       }
@@ -1392,8 +1392,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "rep.stubbs@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9178",
+        "address": "State Capitol Room 7 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1931",
         "social": {}
       }
@@ -1406,8 +1406,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "rep.doyle@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9194",
+        "address": "Room 124 North, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1551",
         "social": {}
       }
@@ -1420,8 +1420,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "rep.mooreomokunde@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9117",
+        "address": "State Capitol Room 6 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2265",
         "social": {}
       }
@@ -1434,8 +1434,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "rep.ortiz-velez@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9108",
+        "address": "State Capitol Room 307 West, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2262",
         "social": {}
       }
@@ -1448,8 +1448,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "rep.johnson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9196",
+        "address": "State Capitol Room 8 West, P.O. Box 8952 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2904",
         "social": {}
       }
@@ -1462,8 +1462,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "rep.mcguire@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9164",
+        "address": "Room 321 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/2075",
         "social": {}
       }
@@ -1476,8 +1476,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "rep.novak@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9151",
+        "address": "Room 310 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1593",
         "social": {}
       }
@@ -1490,8 +1490,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "rep.kurtz@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9141",
+        "address": "Room 304 East, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1935",
         "social": {}
       }
@@ -1504,8 +1504,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "rep.tranel@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9149",
+        "address": "Room 302 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1623",
         "social": {}
       }
@@ -1518,8 +1518,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "rep.pronschinske@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9129",
+        "address": "Room 103 West, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1642",
         "social": {}
       }
@@ -1532,8 +1532,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "rep.august@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9131",
+        "address": "Room 115 West, State Capitol, PO Box 8952, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1534",
         "social": {}
       }
@@ -1546,8 +1546,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "rep.miresse@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9171",
+        "address": "State Capitol Room 112 North, P.O. Box 8953 , 2 E. Main St., Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2895",
         "social": {}
       }
@@ -1560,8 +1560,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rep.penterman@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-237-9138",
+        "address": "Room 207 North, State Capitol, PO Box 8953, Madison, WI 53708",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2398",
         "social": {}
       }
@@ -1574,8 +1574,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sen.jacque@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-3512",
+        "address": "State Capitol Room 5 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/senate/1941",
         "social": {}
       }
@@ -1588,8 +1588,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "sen.pfaff@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-5490",
+        "address": "State Capitol Room 319 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/senate/2247",
         "social": {}
       }
@@ -1602,8 +1602,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "sen.kapenga@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-9174",
+        "address": "State Capitol Room 3 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1510",
         "social": {}
       }
@@ -1616,8 +1616,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sen.larson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-7505",
+        "address": "State Capitol Room 10 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1511",
         "social": {}
       }
@@ -1630,8 +1630,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sen.tomczyk@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-2502",
+        "address": "State Capitol Room 108 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/senate/2567",
         "social": {}
       }
@@ -1644,8 +1644,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sen.feyen@legis.wi.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-5300",
+        "address": "State Capitol Room 18 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1644",
         "social": {}
       }
@@ -1658,8 +1658,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "sen.lemahieu@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-2056",
+        "address": "State Capitol Room 126 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://devinforsenate.com/",
         "social": {}
       }
@@ -1672,8 +1672,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sen.hesselbein@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-6670",
+        "address": "State Capitol Room 220 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1559",
         "social": {}
       }
@@ -1686,8 +1686,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "sen.drake@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-5810",
+        "address": "State Capitol Room 15 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2263",
         "social": {}
       }
@@ -1700,8 +1700,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sen.wimberger@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-5670",
+        "address": "State Capitol Room 109 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/senate/2246",
         "social": {}
       }
@@ -1714,8 +1714,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sen.marklein@legis.wi.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-0703",
+        "address": "State Capitol Room 123 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1516",
         "social": {}
       }
@@ -1728,8 +1728,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sen.wall@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-0484",
+        "address": "State Capitol Room 323 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/senate/2842",
         "social": {}
       }
@@ -1742,8 +1742,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "sen.smith@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-8546",
+        "address": "State Capitol Room 316 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/senate/1944",
         "social": {}
       }
@@ -1756,8 +1756,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sen.james@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-7511",
+        "address": "State Capitol Room 106 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2019/legislators/assembly/1937",
         "social": {}
       }
@@ -1770,8 +1770,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "sen.habushsinykin@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-5830",
+        "address": "State Capitol Room 104 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/senate/2839",
         "social": {}
       }
@@ -1784,8 +1784,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sen.jagler@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-5660",
+        "address": "State Capitol Room 415 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1564",
         "social": {}
       }
@@ -1798,8 +1798,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sen.bradley@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-5400",
+        "address": "State Capitol Room 206 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/senate/2245",
         "social": {}
       }
@@ -1812,8 +1812,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "sen.roys@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-1627",
+        "address": "State Capitol Room 313 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/senate/2252",
         "social": {}
       }
@@ -1826,8 +1826,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sen.dassler-alfheim@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-7513",
+        "address": "State Capitol Room 310 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/senate/2841",
         "social": {}
       }
@@ -1840,8 +1840,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sen.johnson@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-2500",
+        "address": "State Capitol Room 316 East, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1643",
         "social": {}
       }
@@ -1854,8 +1854,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "sen.spreitzer@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-2253",
+        "address": "State Capitol Room 211 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1613",
         "social": {}
       }
@@ -1868,8 +1868,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "rep.felzkowski@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-2509",
+        "address": "State Capitol Room 131 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1549",
         "social": {}
       }
@@ -1882,8 +1882,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sen.ratcliff@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-9170",
+        "address": "State Capitol Room 409 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2546",
         "social": {}
       }
@@ -1896,8 +1896,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sen.testin@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-3123",
+        "address": "State Capitol Room 8 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1645",
         "social": {}
       }
@@ -1910,8 +1910,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sen.cabral-guevara@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-0718",
+        "address": "State Capitol Room 7 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2254",
         "social": {}
       }
@@ -1924,8 +1924,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sen.hutton@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-2512",
+        "address": "State Capitol Room 130 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1562",
         "social": {}
       }
@@ -1938,8 +1938,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sen.stafsholt@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-7745",
+        "address": "State Capitol Room 19 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1635",
         "social": {}
       }
@@ -1952,8 +1952,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sen.wirch@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-267-8979",
+        "address": "State Capitol Room 118 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1532",
         "social": {}
       }
@@ -1966,8 +1966,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "sen.quinn@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-3510",
+        "address": "State Capitol Room 106 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/assembly/1601",
         "social": {}
       }
@@ -1980,8 +1980,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sen.keyeski@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-0751",
+        "address": "State Capitol Room 415 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2025/legislators/senate/2840",
         "social": {}
       }
@@ -1994,8 +1994,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sen.nass@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-2635",
+        "address": "State Capitol Room 20 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1519",
         "social": {}
       }
@@ -2008,8 +2008,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "sen.carpenter@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-282-3543",
+        "address": "State Capitol Room 121 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1501",
         "social": {}
       }
@@ -2022,8 +2022,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sen.wanggaard@legis.wisconsin.gov",
-        "phone": null,
-        "address": null,
+        "phone": "608-266-1832",
+        "address": "State Capitol Room 306 South, P.O. Box 7882 , 2 E. Main St., Madison, WI 53707",
         "website": "https://docs.legis.wisconsin.gov/2017/legislators/senate/1531",
         "social": {}
       }

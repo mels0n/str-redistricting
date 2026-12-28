@@ -1,9 +1,9 @@
 {
   "state": "AZ",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "az.csv": "d015256896f9510c98c1ded55fb13483e169912398257ae130e535b8dcb09f5b"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "az.csv": "e28a46fe1cd005d2aa73091df4748da401d4dc2d0b23c05dfc9772f1d34e7a89"
   },
   "byKey": {
     "AZ:us-house:09": [
@@ -209,8 +209,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "amarquez@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3179",
+        "address": "Room 123, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2355",
         "social": {}
       },
@@ -221,8 +221,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sliguori@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3264",
+        "address": "Room 115, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=128&legislator=2279",
         "social": {}
       }
@@ -235,8 +235,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "akolodin@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3560",
+        "address": "Room 323, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2174",
         "social": {}
       },
@@ -247,8 +247,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "creim@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3436",
+        "address": "Room 318, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2417",
         "social": {}
       }
@@ -277,8 +277,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "bvillegas@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3027",
+        "address": "Room 324, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2274",
         "social": {}
       }
@@ -291,8 +291,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "aabeytia@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3501",
+        "address": "Room 121, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2366",
         "social": {}
       },
@@ -303,8 +303,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "lhernandez@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3553",
+        "address": "Room 334, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2170",
         "social": {}
       }
@@ -317,8 +317,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "bpingerelli@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3396",
+        "address": "Room 131, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&legislator=2071",
         "social": {}
       },
@@ -329,8 +329,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "dlivingston@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4178",
+        "address": "Room 222, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&legislator=2175&session=128",
         "social": {
           "x": "livingstonld22",
@@ -346,8 +346,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "bgarcia@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3329",
+        "address": "Room 335, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2358",
         "social": {}
       },
@@ -358,8 +358,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "jconnolly@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3300",
+        "address": "Room 118, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2357",
         "social": {}
       }
@@ -372,8 +372,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "caguilar@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3953",
+        "address": "Room 122, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2146",
         "social": {}
       },
@@ -384,8 +384,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "qcrews@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3256",
+        "address": "Room 321, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2272",
         "social": {}
       }
@@ -398,8 +398,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "clopez@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3445",
+        "address": "Room 310, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2364",
         "social": {}
       },
@@ -410,8 +410,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "tmartinez@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3158",
+        "address": "Room 129, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&session=123&legislator=2096",
         "social": {}
       }
@@ -424,8 +424,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "cmathis@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3138",
+        "address": "Room 337, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&session=123&legislator=2103",
         "social": {}
       },
@@ -436,8 +436,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "ngutierrez@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4134",
+        "address": "Room 330, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2165",
         "social": {}
       }
@@ -450,8 +450,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "chernandez@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3523",
+        "address": "Room 117, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2169",
         "social": {}
       },
@@ -476,8 +476,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "eluna-najera@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3881",
+        "address": "Room 332, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2281",
         "social": {}
       },
@@ -488,8 +488,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "lcontreras@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-5284",
+        "address": "Room 331, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2156",
         "social": {
           "x": "sencontreras",
@@ -519,8 +519,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "ldiaz@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4852",
+        "address": "Room 313, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&session=123&legislator=2100",
         "social": {}
       }
@@ -533,8 +533,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jtaylor@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3564",
+        "address": "Room 344, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2370",
         "social": {}
       },
@@ -545,8 +545,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "smontenegro@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3635",
+        "address": "Room 223, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2183",
         "social": {}
       }
@@ -559,8 +559,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jweninger@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3392",
+        "address": "Room 316, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2361",
         "social": {
           "x": "jeffweninger",
@@ -574,8 +574,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jwilloughby@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4153",
+        "address": "Room 207, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2270",
         "social": {}
       }
@@ -588,8 +588,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "jgillette@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4100",
+        "address": "Room 130, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2161",
         "social": {}
       },
@@ -617,8 +617,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "jcavero@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3285",
+        "address": "Room 325, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=128&legislator=2287",
         "social": {}
       },
@@ -629,8 +629,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "odelossantos@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4098",
+        "address": "Room 320, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2158",
         "social": {}
       }
@@ -643,8 +643,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "jolson@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3376",
+        "address": "Room 113, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&legislator=2359",
         "social": {}
       },
@@ -655,8 +655,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "rheap@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3381",
+        "address": "Room 309, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2360",
         "social": {}
       }
@@ -669,8 +669,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "jwilmeth@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-5044",
+        "address": "Room 111, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&legislator=2068",
         "social": {}
       },
@@ -681,8 +681,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "ssimacek@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3083",
+        "address": "Room 120, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2353",
         "social": {}
       }
@@ -695,8 +695,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "kvolk@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3498",
+        "address": "Room 119, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2365",
         "social": {}
       },
@@ -707,8 +707,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "rkeshel@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3558",
+        "address": "Room 303, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2173",
         "social": {}
       }
@@ -721,8 +721,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "kpowell@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3415",
+        "address": "Room 342, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2362",
         "social": {}
       },
@@ -733,8 +733,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "lhendrix@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4209",
+        "address": "Room 114, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2172",
         "social": {}
       }
@@ -747,8 +747,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "lfink@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3516",
+        "address": "Room 345, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2369",
         "social": {}
       },
@@ -759,8 +759,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "trivero@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3528",
+        "address": "Room 112, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1870",
         "social": {
           "x": "reptonyrivero",
@@ -776,8 +776,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "laustin@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3968",
+        "address": "Room 124, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2206",
         "social": {}
       },
@@ -788,8 +788,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "sblattman@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3996",
+        "address": "Room 125, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2148",
         "social": {}
       }
@@ -802,8 +802,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "mpeshlakai@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3708",
+        "address": "Room 116, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2190",
         "social": {}
       },
@@ -814,8 +814,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "mtsosie@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3157",
+        "address": "Room 339, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&legislator=2037",
         "social": {
           "x": "myrontsosield7"
@@ -830,8 +830,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "msandoval@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3740",
+        "address": "Room 326, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2194",
         "social": {}
       },
@@ -842,8 +842,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "mpena@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3696",
+        "address": "Room 341, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2189",
         "social": {}
       }
@@ -856,8 +856,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "mgress@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4105",
+        "address": "Room 205, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2163",
         "social": {}
       },
@@ -868,8 +868,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "pcarter@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3153",
+        "address": "Room 304, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2354",
         "social": {}
       }
@@ -882,8 +882,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "mcarbone@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4038",
+        "address": "Room 208, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2153",
         "social": {}
       },
@@ -894,8 +894,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "nkupper@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3512",
+        "address": "Room 318, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2367",
         "social": {}
       }
@@ -908,8 +908,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "mway@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3433",
+        "address": "Room 308, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2363",
         "social": {}
       },
@@ -920,8 +920,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "ncarter@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-5761",
+        "address": "Room 204, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&session=123&legislator=2098",
         "social": {}
       }
@@ -946,8 +946,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "stravers@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3917",
+        "address": "Room 322, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2203",
         "social": {}
       }
@@ -960,8 +960,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "qnguyen@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3258",
+        "address": "Room 226, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&legislator=2063",
         "social": {}
       },
@@ -972,8 +972,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sbliss@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4018",
+        "address": "Room 306, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2149",
         "social": {}
       }
@@ -986,8 +986,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sallen@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3579",
+        "address": "Room 302, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&legislator=2419",
         "social": {
           "x": "SylviaAllenAZ",
@@ -1001,8 +1001,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "wblackman@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3244",
+        "address": "Room 224, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2356",
         "social": {}
       }
@@ -1015,8 +1015,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "analise.ortiz@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3633",
+        "address": "Room 308, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2178",
         "social": {}
       }
@@ -1029,8 +1029,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "bfernandez@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3098",
+        "address": "Room 312, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&session=123&legislator=2101",
         "social": {}
       }
@@ -1043,8 +1043,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "cwerner@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3673",
+        "address": "Room 301, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=57&legislator=2389",
         "social": {}
       }
@@ -1057,8 +1057,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "cmiranda@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3413",
+        "address": "Room 313, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2138",
         "social": {}
       }
@@ -1071,8 +1071,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "dfarnsworth@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3387",
+        "address": "Room 303, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2123",
         "social": {}
       }
@@ -1102,8 +1102,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "mepstein@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4870",
+        "address": "Room 315, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1881",
         "social": {
           "x": "MitziEpstein",
@@ -1119,8 +1119,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "eva.diaz@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3473",
+        "address": "Room 313, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2121",
         "social": {}
       }
@@ -1133,8 +1133,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "fbravo@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4033",
+        "address": "Room 213, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=56&session=127&legislator=2150",
         "social": {}
       }
@@ -1147,8 +1147,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "fcarroll@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3249",
+        "address": "Room 212, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1906",
         "social": {
           "x": "repfrankcarroll",
@@ -1164,8 +1164,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "hangius@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-5051",
+        "address": "Room 302, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=57&legislator=2373",
         "social": {}
       }
@@ -1178,8 +1178,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "jake.hoffman@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3292",
+        "address": "Room 306, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=55&session=123&legislator=2066",
         "social": {}
       }
@@ -1192,8 +1192,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jshamp@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3499",
+        "address": "Room 212, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2141",
         "social": {}
       }
@@ -1206,8 +1206,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jmesnard@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4481",
+        "address": "Room 309, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2137",
         "social": {
           "x": "jdmesnard",
@@ -1223,8 +1223,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "jkavanagh@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-5170",
+        "address": "Room 200, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&legislator=2056",
         "social": {
           "x": "johnkavanagh_az",
@@ -1240,8 +1240,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "kpayne@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4854",
+        "address": "Room 302, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&legislator=2023",
         "social": {
           "x": "kevinpayneld21",
@@ -1257,8 +1257,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "ksears@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3374",
+        "address": "Room 314, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=57&legislator=2415",
         "social": {}
       }
@@ -1271,8 +1271,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "lkuby@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4124",
+        "address": "Room 311, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=57&legislator=2390",
         "social": {}
       }
@@ -1285,8 +1285,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "lalston@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-5829",
+        "address": "Room 315, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=55&legislator=1978",
         "social": {
           "x": "LelaAlstonAz",
@@ -1302,8 +1302,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "mfinchem@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3631",
+        "address": "Room 304, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1865",
         "social": {
           "x": "markfinchem",
@@ -1319,8 +1319,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "psundareshan@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3437",
+        "address": "Room 213, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2143",
         "social": {}
       }
@@ -1333,8 +1333,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "rgabaldon@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3424",
+        "address": "Room 305, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1867",
         "social": {
           "x": "RosannaGabaldon",
@@ -1367,8 +1367,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sbolick@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3314",
+        "address": "Room 307, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1905",
         "social": {
           "x": "Bolick4AZ",
@@ -1385,8 +1385,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "thatathlie@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-5160",
+        "address": "Room 311, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2128",
         "social": {}
       }
@@ -1399,8 +1399,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "tshope@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3012",
+        "address": "Room 212, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1871",
         "social": {
           "x": "tjshopeforaz",
@@ -1416,8 +1416,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "tdunn@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4139",
+        "address": "Room 310, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/house-member/?legislature=55&legislator=2031",
         "social": {
           "x": "ElectDunn",
@@ -1433,8 +1433,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "vleach@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3694",
+        "address": "Room 303, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=55&legislator=1965",
         "social": {
           "x": "VinceLeach",
@@ -1450,8 +1450,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "wpetersen@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-4136",
+        "address": "Room 205, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/House/House-member/?legislature=54&session=122&legislator=1914",
         "social": {
           "x": "votewarren"
@@ -1466,8 +1466,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "wrogers@azleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "602-926-3042",
+        "address": "Room 304, 1700 W. Washington St., Phoenix, AZ 85007",
         "website": "https://www.azleg.gov/senate-member/?legislature=55&legislator=1960",
         "social": {}
       }

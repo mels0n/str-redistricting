@@ -1,9 +1,9 @@
 {
   "state": "RI",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ri.csv": "3e768d56fa270452f71b459e0dfa2ada1542fb9a145573f32c699e7baa87382b"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ri.csv": "f3c4babca7ae5cc1fbd10ff1f6828683a58bb40c0cd20c8d6c3d8d84f94025b6"
   },
   "byKey": {
     "RI:us-senate:state": [
@@ -82,8 +82,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "rep-marszalkowski@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -96,8 +96,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "rep-finkelman@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/finkelman/Pages/biography.aspx",
         "social": {}
       }
@@ -110,8 +110,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rep-desimone@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/desimone/Pages/Biography.aspx",
         "social": {}
       }
@@ -124,8 +124,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "rep-handy@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -138,8 +138,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "rep-corvese@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -152,8 +152,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "rep-potter@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -166,8 +166,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "rep-voas@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/voas/pages/biography.aspx",
         "social": {}
       }
@@ -180,8 +180,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "rep-newberry@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -194,8 +194,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rep-kennedy@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -208,8 +208,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "rep-mcentee@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -222,8 +222,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "rep-lima@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-2466",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -236,8 +236,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "rep-cruz@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/cruz/Pages/Biography.aspx",
         "social": {}
       }
@@ -250,8 +250,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "rep-paplauskas@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/representatives/Paplauskas/Pages/Biography.aspx",
         "social": {}
       }
@@ -264,8 +264,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "rep-blazejewski@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-2466",
+        "address": "Room 323, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/blazejewski/default.aspx",
         "social": {}
       }
@@ -278,8 +278,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "rep-bennett@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/bennett/default.aspx",
         "social": {}
       }
@@ -292,8 +292,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "rep-place@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -306,8 +306,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "rep-morales@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -320,8 +320,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "rep-fellela@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-1723",
+        "address": "Room B7, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -334,8 +334,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "rep-fascia@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://fasciarep42.com/",
         "social": {}
       }
@@ -348,8 +348,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "rep-read@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/representatives/Read/Pages/Biography.aspx",
         "social": {}
       }
@@ -362,8 +362,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "rep-ajello@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/ajello/default.aspx",
         "social": {}
       }
@@ -376,8 +376,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "rep-sanchez@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-1162",
+        "address": "Room 07A, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/sanchez/Pages/biography.aspx",
         "social": {}
       }
@@ -390,8 +390,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "rep-shanley@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -404,8 +404,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rep-nardone@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -418,8 +418,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "rep-diaz@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -432,8 +432,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "rep-costantino@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -446,8 +446,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "rep-baginski@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/baginski/default.aspx",
         "social": {}
       }
@@ -460,8 +460,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "rep-knight@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-4435",
+        "address": "Room B-5, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -474,8 +474,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "rep-furtado@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/representatives/Furtado/Pages/Biography.aspx",
         "social": {}
       }
@@ -488,8 +488,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "rep-stewart@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-1721",
+        "address": "Room 07, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/stewart/pages/biography.aspx",
         "social": {}
       }
@@ -502,8 +502,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "rep-boylan@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-4263",
+        "address": "Room 205, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/boylan/Pages/Biography.aspx",
         "social": {}
       }
@@ -516,8 +516,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "rep-edwards@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-8028",
+        "address": "Room 306, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -530,8 +530,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "rep-lombardi@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -544,8 +544,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "rep-brien@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/brien/Pages/biography.aspx",
         "social": {}
       }
@@ -558,8 +558,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "rep-batista@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/batista/default.aspx",
         "social": {}
       }
@@ -572,8 +572,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "rep-solomon@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -586,8 +586,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rep-mcnamara@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -600,8 +600,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "rep-giraldo@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -614,8 +614,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "rep-speakman@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -628,8 +628,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "rep-caldwell@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/caldwell/default.aspx",
         "social": {}
       }
@@ -642,8 +642,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "rep-shekarchi@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-2447",
+        "address": "Room 323, 82 Smith St., Providence, RI 02903",
         "website": "https://joeshekarchi.com/",
         "social": {}
       }
@@ -656,8 +656,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "rep-alzate@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/alzate/default.aspx",
         "social": {}
       }
@@ -670,8 +670,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "rep-kazarian@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-2466",
+        "address": "Room 323, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -684,8 +684,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "rep-fogarty@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -698,8 +698,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "rep-carson@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-1162",
+        "address": "Room B-07A, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -712,8 +712,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "rep-felix@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -726,8 +726,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "rep-hopkins@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/representatives/Hopkins/Pages/Biography.aspx",
         "social": {}
       }
@@ -740,8 +740,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "rep-abney@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/abney/default.aspx",
         "social": {}
       }
@@ -754,8 +754,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "rep-shallcross-smith@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -768,8 +768,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "rep-messier@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -782,8 +782,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "rep-dawson@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/dawson/Pages/Biography.aspx",
         "social": {}
       }
@@ -796,8 +796,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rep-cotter@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/cotter/Pages/Biography.aspx",
         "social": {}
       }
@@ -810,8 +810,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "rep-ackerman@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/ackerman/default.aspx",
         "social": {}
       }
@@ -824,8 +824,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rep-chippendale@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-2259",
+        "address": "Room 106, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -838,8 +838,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "rep-mcgaw@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -852,8 +852,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rep-biah@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/biah/default.aspx",
         "social": {}
       }
@@ -866,8 +866,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "rep-serpa@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -880,8 +880,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "rep-santucci@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/representatives/Santucci/Pages/Biography.aspx",
         "social": {}
       }
@@ -894,8 +894,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "rep-perez@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -908,8 +908,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rep-hull@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rayhull.com/",
         "social": {}
       }
@@ -922,8 +922,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "rep-kislak@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -936,8 +936,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "rep-phillips@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -950,8 +950,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "rep-craven@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -964,8 +964,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "rep-quattrocchi@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -978,8 +978,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "rep-azzinaro@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/azzinaro/default.aspx",
         "social": {}
       }
@@ -992,8 +992,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "rep-slater@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1006,8 +1006,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "rep-roberts@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1020,8 +1020,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "rep-casey@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-8028",
+        "address": "Room 306, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1034,8 +1034,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "rep-donovan@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1048,8 +1048,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "rep-tanzi@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1062,8 +1062,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "rep-cortvriend@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1076,8 +1076,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "rep-noret@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1090,8 +1090,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "rep-spears@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-1162",
+        "address": "Room 07A, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/spears/pages/biography.aspx",
         "social": {}
       }
@@ -1104,8 +1104,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "rep-obrien@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/representatives/carson/default.aspx",
         "social": {}
       }
@@ -1118,8 +1118,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "sen-dimario@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1132,8 +1132,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sen-quezada@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1146,8 +1146,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "sen-dimitri@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/senators/Dimitri/Pages/Biography.aspx",
         "social": {}
       }
@@ -1160,8 +1160,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sen-thompson@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/senators/Thompson/Pages/Biography.aspx",
         "social": {}
       }
@@ -1174,8 +1174,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "sen-valverde@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1188,8 +1188,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sen-tikoian@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/Senators/tikoian/pages/biography.aspx",
         "social": {}
       }
@@ -1202,8 +1202,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sen-euer@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-276-5561",
+        "address": "Room 308, 82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1216,8 +1216,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "sen-morgan@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1230,8 +1230,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sen-ciccone@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1244,8 +1244,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sen-rogers@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1258,8 +1258,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sen-gallo@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1272,8 +1272,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sen-bissaillon@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/bissaillon/Pages/Biography.aspx",
         "social": {}
       }
@@ -1286,8 +1286,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sen-delacruz@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1300,8 +1300,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "sen-burke@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1314,8 +1314,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sen-acosta@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/acosta/default.aspx",
         "social": {}
       }
@@ -1328,8 +1328,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sen-vargas@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/senators/Vargas/Pages/Biography.aspx",
         "social": {}
       }
@@ -1342,8 +1342,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "sen-raptakis@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1356,8 +1356,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sen-ujifusa@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/Senators/ujifusa/pages/biography.aspx",
         "social": {}
       }
@@ -1370,8 +1370,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "sen-urso@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/senators/Urso/Pages/Biography.aspx",
         "social": {}
       }
@@ -1384,8 +1384,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "sen-dipalma@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1398,8 +1398,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sen-mckenney@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/mckenney/Pages/Biography.aspx",
         "social": {}
       }
@@ -1412,8 +1412,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "sen-lamountain@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/Senators/lamountain/pages/biography.aspx",
         "social": {}
       }
@@ -1426,8 +1426,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "sen-kallman@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/kallman/default.aspx",
         "social": {}
       }
@@ -1440,8 +1440,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sen-murray@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1454,8 +1454,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "sen-lauria@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/Senators/lauria/pages/biography.aspx",
         "social": {}
       }
@@ -1468,8 +1468,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sen-appollonio@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/Appollonio/Pages/Biography.aspx",
         "social": {}
       }
@@ -1482,8 +1482,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sen-britto@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/britto/Pages/Biography.aspx",
         "social": {}
       }
@@ -1496,8 +1496,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sen-pearson@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1510,8 +1510,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "sen-zurier@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/zurier/Pages/Biography.aspx",
         "social": {}
       }
@@ -1524,8 +1524,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sen-bell@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1538,8 +1538,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "sen-famiglietti@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/famiglietti/Pages/Biography.aspx",
         "social": {}
       }
@@ -1552,8 +1552,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sen-paolino@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1566,8 +1566,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sen-mack@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-288-1288",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1580,8 +1580,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "sen-patalano@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-276-5592",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://rilegislature.gov/senators/Patalano/Pages/Biography.aspx",
         "social": {}
       }
@@ -1594,8 +1594,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "sen-sosnowski@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1608,8 +1608,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sen-lawson@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-4901",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }
@@ -1622,8 +1622,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "sen-gu@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/Senators/gu/Pages/biography.aspx",
         "social": {}
       }
@@ -1636,8 +1636,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sen-felag@rilegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "401-222-3580",
+        "address": "82 Smith St., Providence, RI 02903",
         "website": "https://www.rilegislature.gov/senators/algiere/default.aspx",
         "social": {}
       }

@@ -1,9 +1,9 @@
 {
   "state": "MO",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "mo.csv": "e8c39ac863c68c71377d457bb8ef8875231bf0dd15ce9f1ffa45d26965669114"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "mo.csv": "3dafc6eee35b215a1905b571467c67669241aea10af2dd814aaf54e01fcdaee5"
   },
   "byKey": {
     "MO:us-house:05": [
@@ -190,8 +190,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "adrian.plank@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1501",
+        "address": "Room 101-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=047",
         "social": {}
       }
@@ -204,8 +204,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "alex.riley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2210",
+        "address": "Room 302-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=134",
         "social": {}
       }
@@ -218,8 +218,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "ann.kelley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2165",
+        "address": "Room 401-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/memberdetails.aspx?district=127",
         "social": {}
       }
@@ -232,8 +232,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "anthony.ealy@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9469",
+        "address": "Room 130-DC, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=36",
         "social": {}
       }
@@ -246,8 +246,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "ashley.aune@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3618",
+        "address": "Room 204, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=014",
         "social": {}
       }
@@ -260,8 +260,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "barry.hovis@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6662",
+        "address": "Room 304-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=146",
         "social": {}
       }
@@ -274,8 +274,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "becky.laubinger@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2317",
+        "address": "Room 407-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=117",
         "social": {}
       }
@@ -288,8 +288,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "ben.keathley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1247",
+        "address": "Room 112, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=101",
         "social": {}
       }
@@ -302,8 +302,8 @@
         "districtCode": "143",
         "contactUrl": null,
         "email": "bennie.cook@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2264",
+        "address": "Room 316, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=143",
         "social": {}
       }
@@ -316,8 +316,8 @@
         "districtCode": "135",
         "contactUrl": null,
         "email": "betsy.fogle@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9809",
+        "address": "Room 109-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/memberdetails.aspx?district=135",
         "social": {}
       }
@@ -330,8 +330,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "bill.allen@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1218",
+        "address": "Room 235-BA, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/memberdetails.aspx?district=017",
         "social": {}
       }
@@ -344,8 +344,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "bill.falkner@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9755",
+        "address": "Room 206-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/memberdetails.aspx?district=010",
         "social": {}
       }
@@ -358,8 +358,8 @@
         "districtCode": "121",
         "contactUrl": null,
         "email": "bill.hardwick@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3834",
+        "address": "Room 205, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=121",
         "social": {}
       }
@@ -372,8 +372,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "bill.irwin@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3783",
+        "address": "Room 118-CB, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=055",
         "social": {}
       }
@@ -386,8 +386,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "william.lucas@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-7735",
+        "address": "Room 409-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=115",
         "social": {}
       }
@@ -400,8 +400,8 @@
         "districtCode": "131",
         "contactUrl": null,
         "email": "bill.owen@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2948",
+        "address": "Room 309, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=131",
         "social": {}
       }
@@ -414,8 +414,8 @@
         "districtCode": "130",
         "contactUrl": null,
         "email": "bishop.davidson@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2381",
+        "address": "Room 306-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=130",
         "social": {}
       }
@@ -428,8 +428,8 @@
         "districtCode": "162",
         "contactUrl": null,
         "email": "bob.bromley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-7082",
+        "address": "Room 401-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=162",
         "social": {}
       }
@@ -442,8 +442,8 @@
         "districtCode": "139",
         "contactUrl": null,
         "email": "bob.titus@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3833",
+        "address": "Room 306-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=139",
         "social": {}
       }
@@ -456,8 +456,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "brad.banderman@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0549",
+        "address": "Room 401-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=119",
         "social": {}
       }
@@ -470,8 +470,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "brad.christ@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2150",
+        "address": "201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=096",
         "social": {}
       }
@@ -484,8 +484,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "bradley.pollitt@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9774",
+        "address": "Room 413-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=052",
         "social": {}
       }
@@ -498,8 +498,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "brandon.phelps@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3850",
+        "address": "Room 405-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=054",
         "social": {}
       }
@@ -512,8 +512,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "brenda.shields@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3643",
+        "address": "Room 407-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=011",
         "social": {}
       }
@@ -526,8 +526,8 @@
         "districtCode": "156",
         "contactUrl": null,
         "email": "brian.seitz@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1309",
+        "address": "201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=156",
         "social": {}
       }
@@ -540,8 +540,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "bridget.walshmoore@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0211",
+        "address": "Room 105-D, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=093",
         "social": {}
       }
@@ -554,8 +554,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "bruce.sassmann@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6668",
+        "address": "Room 207-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=061",
         "social": {}
       }
@@ -568,8 +568,8 @@
         "districtCode": "145",
         "contactUrl": null,
         "email": "bryant.wolfin@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5912",
+        "address": "Room 111, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=145",
         "social": {}
       }
@@ -582,8 +582,8 @@
         "districtCode": "138",
         "contactUrl": null,
         "email": "burt.whaley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3851",
+        "address": "Room 201-CA, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=138",
         "social": {}
       }
@@ -596,8 +596,8 @@
         "districtCode": "150",
         "contactUrl": null,
         "email": "cameron.parker@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3629",
+        "address": "Room 305-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=150",
         "social": {}
       }
@@ -610,8 +610,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "carolyn.caton@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9766",
+        "address": "Room 115-D, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=033",
         "social": {}
       }
@@ -624,8 +624,8 @@
         "districtCode": "163",
         "contactUrl": null,
         "email": "cathyjo.loy@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5458",
+        "address": "Room 201-F, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=163",
         "social": {}
       }
@@ -638,8 +638,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "cecelie.williams@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4567",
+        "address": "Room 236-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=111",
         "social": {}
       }
@@ -652,8 +652,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "chad.perkins@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4028",
+        "address": "Room 301, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=40",
         "social": {}
       }
@@ -666,8 +666,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "chanel.mosley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5538",
+        "address": "Room 105-I, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=075",
         "social": {}
       }
@@ -680,8 +680,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "chris.brown@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9458",
+        "address": "Room 302-1, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=016",
         "social": {}
       }
@@ -694,8 +694,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "christopher.warwick@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1347",
+        "address": "Room 201-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/memberdetails.aspx?district=128",
         "social": {}
       }
@@ -708,8 +708,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "colin.wellenkamp@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2949",
+        "address": "Room 115-F, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=105",
         "social": {}
       }
@@ -722,8 +722,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "connie.steinmetz@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0100",
+        "address": "Room 135-BC, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=087",
         "social": {}
       }
@@ -736,8 +736,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "dale.wright@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3455",
+        "address": "Room 115-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=116",
         "social": {}
       }
@@ -750,8 +750,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "dane.diehl@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4065",
+        "address": "Room 114-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=125",
         "social": {}
       }
@@ -764,8 +764,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "danny.busick@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3647",
+        "address": "Room 412-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=003",
         "social": {}
       }
@@ -778,8 +778,8 @@
         "districtCode": "137",
         "contactUrl": null,
         "email": "darin.chappell@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3819",
+        "address": "Room 302, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=137",
         "social": {}
       }
@@ -792,8 +792,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "dave.griffith@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2412",
+        "address": "Room 414, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=060",
         "social": {}
       }
@@ -806,8 +806,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "dave.hinman@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2176",
+        "address": "Room 317-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?\\district=103",
         "social": {}
       }
@@ -820,8 +820,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "david.casteel@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3751",
+        "address": "Room 236-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=097",
         "social": {}
       }
@@ -834,8 +834,8 @@
         "districtCode": "148",
         "contactUrl": null,
         "email": "david.dolan@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5471",
+        "address": "Room 116-2, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=148",
         "social": {}
       }
@@ -848,8 +848,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "david.smith@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9753",
+        "address": "Room 105-H, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=046",
         "social": {}
       }
@@ -862,8 +862,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "dean.vanschoiack@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3666",
+        "address": "Room 317-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=9",
         "social": {}
       }
@@ -876,8 +876,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "deanna.self@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1484",
+        "address": "Room 406-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=064",
         "social": {}
       }
@@ -890,8 +890,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "del.taylor@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2198",
+        "address": "Room 130-DA, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=084",
         "social": {}
       }
@@ -904,8 +904,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "don.mayhew@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3604",
+        "address": "Room 412-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=124",
         "social": {}
       }
@@ -918,8 +918,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "donna.barnes@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9851",
+        "address": "Room 130-DB, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=028",
         "social": {}
       }
@@ -932,8 +932,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "doug.clemens@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1832",
+        "address": "201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=072",
         "social": {}
       }
@@ -946,8 +946,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "doyle.justus@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9459",
+        "address": "Room 114-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=41",
         "social": {}
       }
@@ -960,8 +960,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "ed.lewis@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6566",
+        "address": "Room 312, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=006",
         "social": {}
       }
@@ -974,8 +974,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "emily.weber@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4485",
+        "address": "Room 101-D, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=024",
         "social": {}
       }
@@ -988,8 +988,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "eric.woods@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2199",
+        "address": "Room 107, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=018",
         "social": {}
       }
@@ -1002,8 +1002,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "george.hruza@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1544",
+        "address": "Room 201-G, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=089",
         "social": {}
       }
@@ -1016,8 +1016,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "greg.sharpe@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3644",
+        "address": "Room 206-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=004",
         "social": {}
       }
@@ -1030,8 +1030,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "gregg.bush@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2134",
+        "address": "Room 109-E, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=050",
         "social": {}
       }
@@ -1044,8 +1044,8 @@
         "districtCode": "152",
         "contactUrl": null,
         "email": "hardy.billington@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4039",
+        "address": "Room 303-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=152",
         "social": {}
       }
@@ -1058,8 +1058,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "holly.jones@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-7535",
+        "address": "Room 203-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=088",
         "social": {}
       }
@@ -1072,8 +1072,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "jaclyn.zimmermann@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4392",
+        "address": "Room 101-I, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=098",
         "social": {}
       }
@@ -1086,8 +1086,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "jamieray.gragg@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2565",
+        "address": "Room 412-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=140",
         "social": {}
       }
@@ -1100,8 +1100,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "jeff.coleman@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1487",
+        "address": "201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=32",
         "social": {}
       }
@@ -1114,8 +1114,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "jeff.farnan@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9465",
+        "address": "Room 410-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=1",
         "social": {}
       }
@@ -1128,8 +1128,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "jeffrey.hales@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4265",
+        "address": "Room 105-E, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=086",
         "social": {}
       }
@@ -1142,8 +1142,8 @@
         "districtCode": "142",
         "contactUrl": null,
         "email": "jeff.knight@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1167",
+        "address": "Room 413-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=142",
         "social": {}
       }
@@ -1156,8 +1156,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "jeff.myers@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2689",
+        "address": "Room 405-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=42",
         "social": {}
       }
@@ -1170,8 +1170,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "jeff.vernetti@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1119",
+        "address": "Room 415-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/memberdetails.aspx?district=123",
         "social": {}
       }
@@ -1184,8 +1184,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "jeremy.dean@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3795",
+        "address": "Room 103-BB, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=132",
         "social": {}
       }
@@ -1198,8 +1198,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "jim.kalberloh@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5388",
+        "address": "Room 314, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=126",
         "social": {}
       }
@@ -1212,8 +1212,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "jim.murphy@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3719",
+        "address": "Room 407-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=094",
         "social": {}
       }
@@ -1226,8 +1226,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "jim.schulte@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5226",
+        "address": "Room 302-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=049",
         "social": {}
       }
@@ -1240,8 +1240,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "jo.doll@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1285",
+        "address": "Room 101-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=091",
         "social": {}
       }
@@ -1254,8 +1254,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "john.black@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1167",
+        "address": "Room 403-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=129",
         "social": {}
       }
@@ -1268,8 +1268,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "john.hewkin@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1688",
+        "address": "Room 415-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=120",
         "social": {}
       }
@@ -1282,8 +1282,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "john.martin@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1169",
+        "address": "Room 201-D, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=044",
         "social": {}
       }
@@ -1296,8 +1296,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "john.simmons@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3776",
+        "address": "Room 408-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=109",
         "social": {}
       }
@@ -1310,8 +1310,8 @@
         "districtCode": "147",
         "contactUrl": null,
         "email": "john.voss@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1443",
+        "address": "Room 110-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=147",
         "social": {}
       }
@@ -1324,8 +1324,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "jonathan.patterson@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0907",
+        "address": "Room 308, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=030",
         "social": {}
       }
@@ -1338,8 +1338,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "josh.hurlbert@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0246",
+        "address": "Room 233-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=008",
         "social": {}
       }
@@ -1352,8 +1352,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "kathy.steinhoff@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4189",
+        "address": "201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=045",
         "social": {}
       }
@@ -1366,8 +1366,8 @@
         "districtCode": "153",
         "contactUrl": null,
         "email": "keith.elliot@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1066",
+        "address": "Room 115-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=153",
         "social": {}
       }
@@ -1380,8 +1380,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "kem.smith@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9628",
+        "address": "Room 135-BB, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=068",
         "social": {}
       }
@@ -1394,8 +1394,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "kemp.strickler@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1456",
+        "address": "Room 101-I, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=034",
         "social": {}
       }
@@ -1408,8 +1408,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "ken.jamison@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4787",
+        "address": "Room 116-4, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=015",
         "social": {}
       }
@@ -1422,8 +1422,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "kent.haden@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3649",
+        "address": "Room 311, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=43",
         "social": {}
       }
@@ -1436,8 +1436,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "keri.ingle@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1459",
+        "address": "Room 109-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=35",
         "social": {}
       }
@@ -1450,8 +1450,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "kimberlyann.collins@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1400",
+        "address": "Room 201-BA, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=077",
         "social": {}
       }
@@ -1464,8 +1464,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "ladonna.appelbaum@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4183",
+        "address": "Room 101-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=071",
         "social": {}
       }
@@ -1478,8 +1478,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "lakeysha.bosley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6800",
+        "address": "Room 200-BC, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=079",
         "social": {}
       }
@@ -1492,8 +1492,8 @@
         "districtCode": "161",
         "contactUrl": null,
         "email": "lane.roberts@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3791",
+        "address": "Room 302-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=161",
         "social": {}
       }
@@ -1506,8 +1506,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "elizabeth.fuchs@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6736",
+        "address": "Room 109-H, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=080",
         "social": {}
       }
@@ -1520,8 +1520,8 @@
         "districtCode": "154",
         "contactUrl": null,
         "email": "lisa.durnell@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1455",
+        "address": "Room 115-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=154",
         "social": {}
       }
@@ -1534,8 +1534,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "louis.riggs@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3613",
+        "address": "Room 313-2, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=005",
         "social": {}
       }
@@ -1548,8 +1548,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "mark.boyko@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4069",
+        "address": "Room 101-K, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=090",
         "social": {}
       }
@@ -1562,8 +1562,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "mark.matthiesen@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1470",
+        "address": "Room 207-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=107",
         "social": {}
       }
@@ -1576,8 +1576,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "mark.meirath@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1468",
+        "address": "Room 116-5, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=039",
         "social": {}
       }
@@ -1590,8 +1590,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "mark.nolte@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2204",
+        "address": "Room 115-I, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=051",
         "social": {}
       }
@@ -1604,8 +1604,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "mark.sharp@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9469",
+        "address": "Room 102-BA, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=37",
         "social": {}
       }
@@ -1618,8 +1618,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "marla.smith@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4726",
+        "address": "Room 103-BC, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=074",
         "social": {}
       }
@@ -1632,8 +1632,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "marlene.terry@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6845",
+        "address": "Room 101-E, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=066",
         "social": {}
       }
@@ -1646,8 +1646,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "marlon.anderson@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-7605",
+        "address": "Room 134, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=076",
         "social": {}
       }
@@ -1660,8 +1660,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "martin.jacobs@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2238",
+        "address": "Room 116-5, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=038",
         "social": {}
       }
@@ -1674,8 +1674,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "marty.murray@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2383",
+        "address": "Room 135-AB, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=078",
         "social": {}
       }
@@ -1688,8 +1688,8 @@
         "districtCode": "155",
         "contactUrl": null,
         "email": "matthew.overcast@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2042",
+        "address": "Room 115-H, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=155",
         "social": {}
       }
@@ -1702,8 +1702,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "mazzie.christensen@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4285",
+        "address": "Room 404-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=002",
         "social": {}
       }
@@ -1716,8 +1716,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "melanie.stinnett@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0136",
+        "address": "Room 203-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=133",
         "social": {}
       }
@@ -1730,8 +1730,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "melissa.douglas@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-7639",
+        "address": "Room 135-AC, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=027",
         "social": {}
       }
@@ -1744,8 +1744,8 @@
         "districtCode": "141",
         "contactUrl": null,
         "email": "melissa.schmidt@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2205",
+        "address": "Room 406-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=141",
         "social": {}
       }
@@ -1758,8 +1758,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "michael.burton@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9472",
+        "address": "Room 105-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=092",
         "social": {}
       }
@@ -1772,8 +1772,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "michael.davis@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2175",
+        "address": "Room 110-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=056",
         "social": {}
       }
@@ -1786,8 +1786,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "michael.johnson@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0538",
+        "address": "Room 105-F, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=023",
         "social": {}
       }
@@ -1800,8 +1800,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "mike.costlow@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3572",
+        "address": "Room 200-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=108",
         "social": {}
       }
@@ -1814,8 +1814,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "michael.jones@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9760",
+        "address": "Room 116-4, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=012",
         "social": {}
       }
@@ -1828,8 +1828,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "mike.mcgirl@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2398",
+        "address": "Room 303, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=118",
         "social": {}
       }
@@ -1842,8 +1842,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "mike.steinmeyer@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3674",
+        "address": "Room 116-A2, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=020",
         "social": {}
       }
@@ -1856,8 +1856,8 @@
         "districtCode": "157",
         "contactUrl": null,
         "email": "mitch.boggs@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4077",
+        "address": "Room 113, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=157",
         "social": {}
       }
@@ -1870,8 +1870,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "nick.kimble@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4220",
+        "address": "Room 106-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=082",
         "social": {}
       }
@@ -1884,8 +1884,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "pattie.mansur@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2437",
+        "address": "Room 102-BB, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=025",
         "social": {}
       }
@@ -1898,8 +1898,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "peggy.mcgaugh@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1468",
+        "address": "Room 402, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=007",
         "social": {}
       }
@@ -1912,8 +1912,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "phil.amato@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2504",
+        "address": "Room 201-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=113",
         "social": {}
       }
@@ -1926,8 +1926,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "philip.oehlerking@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9765",
+        "address": "Room 314, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=100",
         "social": {}
       }
@@ -1940,8 +1940,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "ray.reed@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2883",
+        "address": "Room 103-BA, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=083",
         "social": {}
       }
@@ -1954,8 +1954,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "raychel.proudie@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0855",
+        "address": "Room 135, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=073",
         "social": {}
       }
@@ -1968,8 +1968,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "renee.reuter@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3607",
+        "address": "Room 235-BB, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=112",
         "social": {}
       }
@@ -1982,8 +1982,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "richard.west@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9768",
+        "address": "Room 200-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=102",
         "social": {}
       }
@@ -1996,8 +1996,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "rodger.reedy@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3971",
+        "address": "Room 411-2, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=057",
         "social": {}
       }
@@ -2010,8 +2010,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "william.fowler@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-8636",
+        "address": "Room 116-A1, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=031",
         "social": {}
       }
@@ -2024,8 +2024,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "rudy.veit@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0665",
+        "address": "Room 206-C, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=059",
         "social": {}
       }
@@ -2038,8 +2038,8 @@
         "districtCode": "158",
         "contactUrl": null,
         "email": "scott.cupps@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1488",
+        "address": "Room 404-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=158",
         "social": {}
       }
@@ -2052,8 +2052,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "scott.miller@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5365",
+        "address": "Room 115-E, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=069",
         "social": {}
       }
@@ -2066,8 +2066,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sean.pouche@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6593",
+        "address": "Room 233-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=013",
         "social": {}
       }
@@ -2080,8 +2080,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "sherri.gallick@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1344",
+        "address": "Room 300, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=062",
         "social": {}
       }
@@ -2094,8 +2094,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "stephanie.boykin@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4163",
+        "address": "Room 105-J, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=070",
         "social": {}
       }
@@ -2108,8 +2108,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "stephanie.hein@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0232",
+        "address": "Room 109-F, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=136",
         "social": {}
       }
@@ -2122,8 +2122,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "steve.butz@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0438",
+        "address": "Room 106-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=081",
         "social": {}
       }
@@ -2136,8 +2136,8 @@
         "districtCode": "151",
         "contactUrl": null,
         "email": "steve.jordan@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1494",
+        "address": "Room 115-G, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=151",
         "social": {}
       }
@@ -2150,8 +2150,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "tara.peters@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1446",
+        "address": "Room 315, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=122",
         "social": {}
       }
@@ -2164,8 +2164,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "terri.violet@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2250",
+        "address": "Room 118-CC, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=104",
         "social": {}
       }
@@ -2178,8 +2178,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "terry.thompson@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1462",
+        "address": "Room 411-B, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=053",
         "social": {}
       }
@@ -2192,8 +2192,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "tiffany.price@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2124",
+        "address": "Room 101-J, 201 W.Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=026",
         "social": {}
       }
@@ -2206,8 +2206,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "tim.taylor@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0169",
+        "address": "Room 304-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=048",
         "social": {}
       }
@@ -2220,8 +2220,8 @@
         "districtCode": "144",
         "contactUrl": null,
         "email": "tony.harbison@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2112",
+        "address": "Room 411-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=144",
         "social": {}
       }
@@ -2234,8 +2234,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "latondra.rush@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2135",
+        "address": "Room 109-D, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?&district=067",
         "social": {}
       }
@@ -2248,8 +2248,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "travis.wilson@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1452",
+        "address": "Room 201-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=106",
         "social": {}
       }
@@ -2262,8 +2262,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "tricia.byrnes@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1460",
+        "address": "Room 313-3, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=063",
         "social": {}
       }
@@ -2276,8 +2276,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "wendy.hausman@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3717",
+        "address": "Room 408-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=065",
         "social": {}
       }
@@ -2290,8 +2290,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "wick.thomas@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3310",
+        "address": "Room 135-AA, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=019",
         "social": {}
       }
@@ -2304,8 +2304,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "will.jobe@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5701",
+        "address": "Room 101-F, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=021",
         "social": {}
       }
@@ -2318,8 +2318,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "willard.haley@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2077",
+        "address": "Room 234, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=058",
         "social": {}
       }
@@ -2332,8 +2332,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "yolanda.young@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3129",
+        "address": "Room 105-A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=022",
         "social": {}
       }
@@ -2346,8 +2346,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "yolonda.fountainhend@house.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4468",
+        "address": "Room 105-G, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=085",
         "social": {}
       }
@@ -2360,8 +2360,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "adam.schnelting@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1141",
+        "address": "Room 219, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=069",
         "social": {}
       }
@@ -2374,8 +2374,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "angela.mosley@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2420",
+        "address": "Room 421, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=20",
         "social": {}
       }
@@ -2388,8 +2388,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "barbara.washington@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3158",
+        "address": "Room 328, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.house.mo.gov/MemberDetails.aspx?district=23",
         "social": {}
       }
@@ -2402,8 +2402,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "ben.brown@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3678",
+        "address": "Room 430, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=271",
         "social": {}
       }
@@ -2416,8 +2416,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "brad.hudson@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1882",
+        "address": "Room 426, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/memberdetails.aspx?district=138",
         "social": {}
       }
@@ -2430,8 +2430,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "brian.williams@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4106",
+        "address": "Room 428A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=34",
         "social": {}
       }
@@ -2444,8 +2444,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "cindy.olaughlin@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-7985",
+        "address": "Room 326, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=21",
         "social": {}
       }
@@ -2458,8 +2458,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "curtis.trent@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1503",
+        "address": "Room 323, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member/20",
         "social": {}
       }
@@ -2472,8 +2472,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "david.gregory@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5568",
+        "address": "Room 331, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=096",
         "social": {}
       }
@@ -2486,8 +2486,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "doug.beck@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-0220",
+        "address": "Room 333, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.house.mo.gov/MemberDetails.aspx?district=92",
         "social": {}
       }
@@ -2500,8 +2500,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "jamie.burger@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2459",
+        "address": "Room 334, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=148",
         "social": {}
       }
@@ -2514,8 +2514,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "jason.bean@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4843",
+        "address": "Room 321, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=2",
         "social": {}
       }
@@ -2528,8 +2528,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "jill.carter@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2173",
+        "address": "Room 320, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=273",
         "social": {}
       }
@@ -2542,8 +2542,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "joe.nicola@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3074",
+        "address": "Room 226, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://senatorjoenicola.com/",
         "social": {}
       }
@@ -2556,8 +2556,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "justin.brown@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5713",
+        "address": "Room 423, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=6",
         "social": {}
       }
@@ -2570,8 +2570,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "karla.may@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3599",
+        "address": "Room 225, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=18",
         "social": {}
       }
@@ -2584,8 +2584,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "kurtis.gregory@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4302",
+        "address": "Room 433A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?year=2021&code=R&district=051",
         "social": {}
       }
@@ -2598,8 +2598,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "lincoln.hough@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1311",
+        "address": "Room 419, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=15",
         "social": {}
       }
@@ -2612,8 +2612,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "maggie.nurrenbern@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-5282",
+        "address": "Room 330, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=015",
         "social": {}
       }
@@ -2626,8 +2626,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "maryelizabeth.coleman@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1492",
+        "address": "Room 331A, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=272",
         "social": {}
       }
@@ -2640,8 +2640,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "mike.bernskoetter@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2076",
+        "address": "Room 416, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=4",
         "social": {}
       }
@@ -2654,8 +2654,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "mike.cierpiot@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1464",
+        "address": "Room 422, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=8",
         "social": {}
       }
@@ -2668,8 +2668,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "mike.henderson@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4008",
+        "address": "Room 431, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=117",
         "social": {}
       }
@@ -2682,8 +2682,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "mike.moon@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1480",
+        "address": "Room 220, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.house.mo.gov/MemberDetails.aspx?district=157",
         "social": {}
       }
@@ -2696,8 +2696,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "nick.schroer@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1282",
+        "address": "Room 227, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=276",
         "social": {}
       }
@@ -2710,8 +2710,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "patty.lewis@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-6607",
+        "address": "Room 425, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://house.mo.gov/MemberDetails.aspx?district=025",
         "social": {}
       }
@@ -2724,8 +2724,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "rick.brattin@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2108",
+        "address": "Room 221, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.house.mo.gov/MemberDetails.aspx?district=55",
         "social": {}
       }
@@ -2738,8 +2738,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "rusty.black@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-1415",
+        "address": "Room 420, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=270",
         "social": {}
       }
@@ -2752,8 +2752,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sandy.crawford@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-8793",
+        "address": "Room 319, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=9",
         "social": {}
       }
@@ -2766,8 +2766,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "stephen.webber@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-3931",
+        "address": "Room 329, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=6373",
         "social": {}
       }
@@ -2780,8 +2780,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "steven.roberts@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-4415",
+        "address": "Room 434, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=26",
         "social": {}
       }
@@ -2794,8 +2794,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "tony.luetkemeyer@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-2183",
+        "address": "Room 332, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=17",
         "social": {}
       }
@@ -2808,8 +2808,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "tracy.mccreery@senate.mo.gov",
-        "phone": null,
-        "address": null,
+        "phone": "573-751-9762",
+        "address": "Room 427, 201 W. Capitol Ave., Jefferson City, MO 65101",
         "website": "https://www.senate.mo.gov/Senators/Member?id=277",
         "social": {}
       }

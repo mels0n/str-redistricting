@@ -1,9 +1,9 @@
 {
   "state": "AK",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ak.csv": "01a76c575f549db617b62bc5203f59d6632057c5364ce6a678178e6253d6c665"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ak.csv": "24e518c79f2803ba386d20d874888fd9976dbe01ea1ee4a4364e0f9deb6b7062"
   },
   "byKey": {
     "AK:us-senate:state": [
@@ -66,8 +66,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "representative.alyse.galvin@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3875",
+        "address": "State Capitol Room 502, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-galvin/",
         "social": {
           "x": "AlyseGalvin",
@@ -84,8 +84,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "representative.andi.story@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3744",
+        "address": "State Capitol Room 403, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-story/",
         "social": {
           "facebook": "RepAndiStory"
@@ -100,8 +100,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "representative.andrew.gray@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4940",
+        "address": "State Capitol Room 118, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-gray/",
         "social": {
           "x": "rep_gray",
@@ -117,8 +117,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "representative.andy.josephson@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4939",
+        "address": "State Capitol Room 505, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep_josephson/",
         "social": {
           "x": "RepAndyJ",
@@ -135,8 +135,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "representative.ashley.carrick@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4976",
+        "address": "State Capitol Room 406, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-carrick/",
         "social": {
           "x": "RepCarrick",
@@ -153,8 +153,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "representative.rebecca.schwanke@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2327",
+        "address": "State Capitol Room 409, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=scw",
         "social": {
           "instagram": "schwankeforstatehouse"
@@ -169,8 +169,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "representative.bill.elam@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3779",
+        "address": "State Capitol Room 422, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=ela",
         "social": {}
       }
@@ -183,8 +183,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "representative.bryce.edgmon@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4451",
+        "address": "State Capitol Room 208, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-edgmon/",
         "social": {
           "x": "BryceEdgmon",
@@ -200,8 +200,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "representative.calvin.schrage@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4931",
+        "address": "State Capitol Room 410, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-schrage/",
         "social": {
           "facebook": "repcalvinschrage",
@@ -217,8 +217,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "representative.carolyn.hall@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4968",
+        "address": "State Capitol Room 434, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=hll",
         "social": {
           "x": "CHall_AK",
@@ -235,8 +235,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "representative.chuck.kopp@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3892",
+        "address": "State Capitol Room 204, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/30?code=kop",
         "social": {
           "facebook": "RepChuckKopp",
@@ -252,8 +252,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "representative.dan.saddler@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3783",
+        "address": "State Capitol Room 104, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-saddler/",
         "social": {
           "facebook": "dansaddleralaska"
@@ -268,8 +268,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "representative.david.nelson@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4998",
+        "address": "State Capitol Room 426, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/32?code=ned",
         "social": {
           "facebook": "NelsonforAlaska"
@@ -284,8 +284,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "representative.delena.johnson@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4958",
+        "address": "State Capitol Room 404, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-d-johnson/",
         "social": {
           "x": "RepDeLena",
@@ -302,8 +302,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "representative.donna.mears@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3438",
+        "address": "State Capitol Room 102, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-mears/",
         "social": {
           "x": "DonnaMears",
@@ -319,8 +319,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "representative.elexie.moore@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4833",
+        "address": "State Capitol Room 430, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=moo",
         "social": {}
       }
@@ -333,8 +333,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "representative.frank.tomaszewski@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4457",
+        "address": "State Capitol Room 405, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/33?code=tmz",
         "social": {
           "facebook": "RepTomaszewski"
@@ -349,8 +349,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "representative.garret.nelson@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-6600",
+        "address": "State Capitol Room 430, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=neg",
         "social": {}
       }
@@ -363,8 +363,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "representative.genevieve.mina@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3424",
+        "address": "State Capitol Room 416, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-mina/",
         "social": {
           "instagram": "repmina"
@@ -379,8 +379,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "representative.jamie.allard@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2995",
+        "address": "State Capitol Room 415, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-allard/",
         "social": {
           "instagram": "allardforak"
@@ -395,8 +395,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "representative.jeremy.bynum@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3824",
+        "address": "State Capitol Room 400, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=byn",
         "social": {
           "facebook": "votebynum",
@@ -412,8 +412,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "representative.jubilee.underwood@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2186",
+        "address": "State Capitol Room 112, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=und",
         "social": {
           "facebook": "jubileeforstatehouse",
@@ -429,8 +429,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "representative.julie.coulombe@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3879",
+        "address": "State Capitol Room 420, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-coulombe/",
         "social": {
           "x": "RepCoulombe"
@@ -445,8 +445,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "representative.justin.ruffridge@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2693",
+        "address": "State Capitol Room 424, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-ruffridge/",
         "social": {
           "facebook": "repruffridge"
@@ -461,8 +461,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "representative.kevin.mccabe@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2679",
+        "address": "State Capitol Room 13, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-mccabe/",
         "social": {
           "facebook": "RepKevinJMcCabe",
@@ -478,8 +478,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "representative.ky.holland@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4945",
+        "address": "State Capitol Room 418, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=hla",
         "social": {
           "x": "KyHollandAK",
@@ -495,8 +495,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "representative.louise.stutes@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2487",
+        "address": "State Capitol Room 216, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep_stutes",
         "social": {
           "x": "RepLouiseStutes",
@@ -512,8 +512,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "representative.maxine.dibert@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2138",
+        "address": "State Capitol Room 126, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-dibert/",
         "social": {
           "x": "maxine_dibert",
@@ -530,8 +530,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "representative.mia.costello@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4993",
+        "address": "State Capitol Room 421, 120 4th St., Juneau, AK 99801",
         "website": "https://akleg.gov/legislator.php?id=cos",
         "social": {
           "x": "MiaCostelloAK",
@@ -548,8 +548,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "representative.mike.prax@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4797",
+        "address": "State Capitol Room 428, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-prax/",
         "social": {
           "facebook": "rep.mikeprax"
@@ -564,8 +564,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "representative.neal.foster@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3789",
+        "address": "State Capitol Room 511, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-foster/",
         "social": {
           "facebook": "Repnealfoster"
@@ -580,8 +580,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "representative.nellie.unangiq.jimmie@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4942",
+        "address": "State Capitol Room 513, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=jim",
         "social": {
           "instagram": "repnelliejimmie"
@@ -596,8 +596,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "representative.rebecca.himschoot@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3732",
+        "address": "State Capitol Room 411, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-himschoot/",
         "social": {
           "facebook": "rep.himschoot",
@@ -613,8 +613,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "representative.robyn.frier@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3473",
+        "address": "State Capitol Room 108, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=bur",
         "social": {
           "x": "RobynBurkeHD40",
@@ -630,8 +630,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "representative.sara.hannan@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4766",
+        "address": "State Capitol Room 501, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-hannan/",
         "social": {
           "x": "RepSaraHannan",
@@ -647,8 +647,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "representative.sarah.vance@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2689",
+        "address": "State Capitol Room 114, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-vance/",
         "social": {
           "facebook": "repsarahvance",
@@ -664,8 +664,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "representative.steve.st.clair@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3743",
+        "address": "State Capitol Room 110, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=stc",
         "social": {}
       }
@@ -678,8 +678,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "representative.ted.eischeid@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2095",
+        "address": "State Capitol Room 412, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=eis",
         "social": {
           "x": "TedForAlaska",
@@ -695,8 +695,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "representative.will.stapp@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3004",
+        "address": "State Capitol Room 500, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-stapp/",
         "social": {
           "facebook": "willstappforalaska"
@@ -711,8 +711,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "representative.zack.fields@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2647",
+        "address": "State Capitol Room 24, 120 4th St., Juneau, AK 99801",
         "website": "https://akhouse.org/rep-fields/",
         "social": {
           "x": "repzackfields",
@@ -729,8 +729,8 @@
         "districtCode": "00A",
         "contactUrl": null,
         "email": "senator.bert.stedman@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3873",
+        "address": "State Capitol Room 516, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/stedman/",
         "social": {
           "x": "SenStedman"
@@ -745,8 +745,8 @@
         "districtCode": "00K",
         "contactUrl": null,
         "email": "senator.bill.wielechowski@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2435",
+        "address": "State Capitol Room 103, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/wielechowski/",
         "social": {
           "x": "SenWielechowski",
@@ -762,8 +762,8 @@
         "districtCode": "00E",
         "contactUrl": null,
         "email": "senator.cathy.giessel@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4843",
+        "address": "State Capitol Room 121, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/giessel/",
         "social": {
           "facebook": "SenatorCathyGiessel"
@@ -778,8 +778,8 @@
         "districtCode": "00M",
         "contactUrl": null,
         "email": "senator.cathy.tilton@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2199",
+        "address": "State Capitol Room 9, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-tilton/",
         "social": {
           "facebook": "Tilton4Alaska"
@@ -794,8 +794,8 @@
         "districtCode": "00T",
         "contactUrl": null,
         "email": "senator.donald.olson@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3707",
+        "address": "State Capitol Room 508, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/olson/",
         "social": {}
       }
@@ -808,8 +808,8 @@
         "districtCode": "00G",
         "contactUrl": null,
         "email": "senator.elvi.gray-jackson@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4930",
+        "address": "State Capitol Room 30, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/gray-jackson/",
         "social": {
           "facebook": "SenatorElviGrayJackson",
@@ -825,8 +825,8 @@
         "districtCode": "00J",
         "contactUrl": null,
         "email": "senator.forrest.dunbar@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-6944",
+        "address": "State Capitol Room 125, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/dunbar/",
         "social": {
           "x": "ForrestDunbarAK",
@@ -843,8 +843,8 @@
         "districtCode": "00C",
         "contactUrl": null,
         "email": "senator.gary.stevens@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4925",
+        "address": "State Capitol Room 111, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/30?code=stg",
         "social": {}
       }
@@ -857,8 +857,8 @@
         "districtCode": "00O",
         "contactUrl": null,
         "email": "senator.george.rauscher@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4859",
+        "address": "State Capitol Room 419, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-rauscher/",
         "social": {
           "facebook": "Rep.George.Rauscher"
@@ -873,8 +873,8 @@
         "districtCode": "00F",
         "contactUrl": null,
         "email": "senator.james.kaufman@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4949",
+        "address": "State Capitol Room 510, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/kaufman/",
         "social": {
           "facebook": "senatorkaufman",
@@ -890,8 +890,8 @@
         "districtCode": "00D",
         "contactUrl": null,
         "email": "senator.jesse.bjorkman@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-2828",
+        "address": "State Capitol Room 427, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/bjorkman/",
         "social": {
           "x": "JJBinAK",
@@ -908,8 +908,8 @@
         "districtCode": "00B",
         "contactUrl": null,
         "email": "senator.jesse.kiehl@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4947",
+        "address": "State Capitol Room 514, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/kiehl/",
         "social": {
           "x": "JesseKiehl",
@@ -926,8 +926,8 @@
         "districtCode": "00L",
         "contactUrl": null,
         "email": "senator.kelly.merrick@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3777",
+        "address": "State Capitol Room 504, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/merrick/",
         "social": {
           "facebook": "SenKellyMerrick"
@@ -942,8 +942,8 @@
         "districtCode": "00I",
         "contactUrl": null,
         "email": "senator.loki.tobin@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3704",
+        "address": "State Capitol Room 115, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/tobin/",
         "social": {
           "facebook": "senatorloki",
@@ -959,8 +959,8 @@
         "districtCode": "00S",
         "contactUrl": null,
         "email": "senator.lyman.hoffman@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4453",
+        "address": "State Capitol Room 518, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/hoffman/",
         "social": {}
       }
@@ -973,8 +973,8 @@
         "districtCode": "00H",
         "contactUrl": null,
         "email": "senator.matt.claman@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4919",
+        "address": "State Capitol Room 429, 120 4th St., Juneau, AK 99801",
         "website": "https://alaskasenate.org/matt-claman/",
         "social": {
           "x": "mattclaman",
@@ -991,8 +991,8 @@
         "districtCode": "00R",
         "contactUrl": null,
         "email": "senator.mike.cronk@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-4527",
+        "address": "State Capitol Room 11, 120 4th St., Juneau, AK 99801",
         "website": "https://akhousemajority.com/rep-cronk/",
         "social": {
           "facebook": "RepMikeCronk"
@@ -1007,8 +1007,8 @@
         "districtCode": "00N",
         "contactUrl": null,
         "email": "senator.robert.yundt@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3878",
+        "address": "State Capitol Room 417, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/34?code=yun",
         "social": {
           "facebook": "robyundtforalaska"
@@ -1023,8 +1023,8 @@
         "districtCode": "00Q",
         "contactUrl": null,
         "email": "senator.robert.myers@akleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "907-465-3719",
+        "address": "State Capitol Room 7, 120 4th St., Juneau, AK 99801",
         "website": "https://www.akleg.gov/basis/Member/Detail/32?code=mye",
         "social": {
           "facebook": "SenRobertMyers"
@@ -1039,9 +1039,9 @@
         "districtCode": "00P",
         "contactUrl": null,
         "email": "senator.scott.kawasaki@akleg.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
+        "phone": "907-465-3466",
+        "address": "State Capitol Room 119, 120 4th St., Juneau, AK 99801",
+        "website": "https://alaskasenate.org/kawasaki/",
         "social": {
           "x": "alaskascott",
           "facebook": "scottforalaska",

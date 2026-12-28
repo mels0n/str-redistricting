@@ -1,9 +1,9 @@
 {
   "state": "NJ",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "nj.csv": "6096491408b6e19a286d35909109178d8ad4a308eb590341d2264ae594f4d202"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "nj.csv": "8f90dca9456d7ed945f2aa7bf33e51e0c36e4209e3873c9a03702779182dd761"
   },
   "byKey": {
     "NJ:us-house:06": [
@@ -260,8 +260,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "asmabdelaziz@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -272,8 +272,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "asmstewart@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/512/assemblyman-stewart",
         "social": {}
       }
@@ -286,8 +286,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "asmbarlas@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -298,8 +298,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "asmdephillips@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -312,8 +312,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "asmsauickie@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/454/assemblyman-sauickie",
         "social": {}
       },
@@ -324,8 +324,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "asmclifton@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -338,8 +338,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "aswcollazosgill@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -350,8 +350,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "aswbagolie@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -364,8 +364,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "aswkatz@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -376,8 +376,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "asmangelozzi@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/502/assemblyman-angelozzi",
         "social": {}
       }
@@ -390,8 +390,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "asmmacurdy@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/505/assemblyman-macurdy",
         "social": {}
       },
@@ -402,8 +402,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "asmkearney@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/504/assemblyman-kearney",
         "social": {}
       }
@@ -416,8 +416,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "aswquijano@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -428,8 +428,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "asmrodriguez@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/503/assemblyman-rodriguez",
         "social": {}
       }
@@ -442,8 +442,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "asmverrelli@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -454,8 +454,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "aswreynoldsjackson@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -468,8 +468,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "asmmcclellan@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-778-2012",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -480,8 +480,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "asmsimonsen@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-778-2012",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -494,8 +494,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "aswdunn@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -520,8 +520,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "asmschnall@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -532,8 +532,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "asmskean@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -546,8 +546,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "asmsingh@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -558,8 +558,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "aswmurphy@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -572,8 +572,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "asmbergen@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -584,8 +584,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "asmwebber@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -598,8 +598,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "asmrumpf@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -610,8 +610,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "asmmyhre@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -624,8 +624,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "aswmorales@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -636,8 +636,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "asmvenezia@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -650,8 +650,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "asmonyema@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/507/assemblyman-onyema",
         "social": {}
       },
@@ -662,8 +662,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "aswtucker@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -676,8 +676,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "asmcalabrese@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -688,8 +688,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "asmschaer@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -702,8 +702,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "asmmiller@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -714,8 +714,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "asmhutchison@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -728,8 +728,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "asmcoughlin@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -740,8 +740,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "aswlopez@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -754,8 +754,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "asmbailey@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -766,8 +766,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "aswsimmons@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -780,8 +780,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "aswfantasia@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -792,8 +792,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "asminganamort@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -806,8 +806,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "asmguardian@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -818,8 +818,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "aswrowan@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/501/assemblywoman-rowan",
         "social": {}
       }
@@ -832,8 +832,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "aswpintormarin@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -844,8 +844,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "aswspeight@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -858,8 +858,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "aswpark@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -870,8 +870,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "aswhaider@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -884,8 +884,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "asmpeterson@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -896,8 +896,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "asmdimaio@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -910,8 +910,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "asmrodriguez@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -922,8 +922,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "asmwainstein@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/511/assemblyman-wainstein",
         "social": {}
       }
@@ -936,8 +936,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "asmscharfenberger@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -948,8 +948,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "aswflynn@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -962,8 +962,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "asmmcguckin@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -974,8 +974,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "asmkanitra@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -988,8 +988,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "asmkennedy@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1000,8 +1000,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "aswcarter@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1014,8 +1014,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "asmwalker@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/508/assemblyman-walker",
         "social": {}
       },
@@ -1026,8 +1026,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "asmsampson@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1040,8 +1040,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "asmdanielsen@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1052,8 +1052,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "asmegan@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1066,8 +1066,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "asmazzariti@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1078,8 +1078,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "asmauth@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1092,8 +1092,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "aswbrennan@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/510/assemblywoman-brennan",
         "social": {}
       },
@@ -1104,8 +1104,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "asmbhalla@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://njleg.state.nj.us/legislative-roster/509/assemblyman-bhalla",
         "social": {}
       }
@@ -1118,8 +1118,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "aswswain@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1130,8 +1130,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "asmtully@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1144,8 +1144,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "asmgreenwald@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://nj-newjerseylegislativead.civicplus.com/165/Louis-D-Greenwald---District-6",
         "social": {}
       },
@@ -1156,8 +1156,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "aswkane@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1170,8 +1170,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "aswpeterpaul@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1182,8 +1182,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "aswdonlon@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1196,8 +1196,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "aswdrulis@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1208,8 +1208,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "asmfreiman@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1222,8 +1222,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "asmkarabinchak@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1234,8 +1234,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "asmstanley@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1248,8 +1248,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "aswmccoy@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://tennillermccoy.com/",
         "social": {}
       },
@@ -1260,8 +1260,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "asmdeangelo@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1274,8 +1274,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "asmmoen@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       },
@@ -1286,8 +1286,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "asmspearman@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1300,8 +1300,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "senzwicker@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.andrewzwicker.com",
         "social": {}
       }
@@ -1314,8 +1314,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "senmcknight@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/383/assemblywoman-mcknight",
         "social": {}
       }
@@ -1328,8 +1328,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "senbucco@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://bucco.senatenj.com/",
         "social": {}
       }
@@ -1342,8 +1342,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "senwimberly@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1356,8 +1356,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "senbsmith@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/53/senator-smith",
         "social": {}
       }
@@ -1370,8 +1370,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "senstack@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/306/senator-stack",
         "social": {}
       }
@@ -1384,8 +1384,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "sentimberlake@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1398,8 +1398,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "senamato@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/465/senator-amato",
         "social": {}
       }
@@ -1412,8 +1412,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "senoscanlon@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://oscanlon.senatenj.com/",
         "social": {}
       }
@@ -1426,8 +1426,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sensteinhardt@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://steinhardt.senatenj.com/",
         "social": {}
       }
@@ -1440,8 +1440,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "senjohnson@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/434/senator-johnson",
         "social": {}
       }
@@ -1454,8 +1454,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "senschepisi@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://schepisi.senatenj.com/",
         "social": {}
       }
@@ -1468,8 +1468,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "senbeach@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/310/senator-beach",
         "social": {}
       }
@@ -1482,8 +1482,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "senholzapfel@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://holzapfel.senatenj.com/",
         "social": {}
       }
@@ -1496,8 +1496,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "senmckeon@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1510,8 +1510,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "senburzichelli@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/api/legislatorData/legislatorBio/458",
         "social": {}
       }
@@ -1524,8 +1524,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "senbramnick@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://bramnick.senatenj.com/",
         "social": {}
       }
@@ -1538,8 +1538,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "senlagana@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/411/senator-lagana",
         "social": {}
       }
@@ -1552,8 +1552,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "senvitale@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/175/senator-vitale",
         "social": {}
       }
@@ -1566,8 +1566,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sencryan@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/406/senator-cryan",
         "social": {}
       }
@@ -1580,8 +1580,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "senpennacchio@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://pennacchio.senatenj.com/",
         "social": {}
       }
@@ -1594,8 +1594,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "sencorrado@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://corrado.senatenj.com/",
         "social": {}
       }
@@ -1608,8 +1608,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "sentiver@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/464/senator-tiver",
         "social": {}
       }
@@ -1622,8 +1622,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sengreenstein@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/329/senator-greenstein",
         "social": {}
       }
@@ -1636,8 +1636,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "senruiz@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/287/senator-ruiz",
         "social": {}
       }
@@ -1651,7 +1651,7 @@
         "contactUrl": null,
         "email": "sentesta@njleg.org",
         "phone": null,
-        "address": null,
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://testa.senatenj.com/testa.php",
         "social": {}
       }
@@ -1664,8 +1664,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "senscutari@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/237/senator-scutari",
         "social": {}
       }
@@ -1678,8 +1678,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sencruzperez@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/371/senator-cruz-perez",
         "social": {}
       }
@@ -1692,8 +1692,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "senhenry@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/470/senator-henry",
         "social": {}
       }
@@ -1706,8 +1706,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "senspace@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1720,8 +1720,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sendiegnan@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/387/senator-diegnan",
         "social": {}
       }
@@ -1734,8 +1734,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "sensarlo@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/223/senator-sarlo",
         "social": {}
       }
@@ -1748,8 +1748,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "senmoriarty@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1762,8 +1762,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "senmukherji@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": null,
         "social": {}
       }
@@ -1776,8 +1776,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "senburgess@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/455/senator-burgess",
         "social": {}
       }
@@ -1790,8 +1790,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sensinger@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://singer.senatenj.com/",
         "social": {}
       }
@@ -1804,8 +1804,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "senturner@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/47/senator-turner",
         "social": {}
       }
@@ -1818,8 +1818,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sensingleton@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/395/senator-singleton",
         "social": {}
       }
@@ -1832,8 +1832,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sengopal@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://www.njleg.state.nj.us/legislative-roster/405/senator-gopal",
         "social": {}
       }
@@ -1846,8 +1846,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "senpolistina@njleg.org",
-        "phone": null,
-        "address": null,
+        "phone": "609-847-3905",
+        "address": "P.O. Box 068 State House, 145 W. State St., Trenton, NJ 08625",
         "website": "https://polistina.senatenj.com/",
         "social": {}
       }

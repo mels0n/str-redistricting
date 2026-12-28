@@ -1,9 +1,9 @@
 {
   "state": "WY",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "wy.csv": "3b8af9153924d7e898fb5036b2481700d4070daa945a0242efc0768fca1775eb"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "wy.csv": "bf409b351b3e90018474d7254429f781830f67d3da8ee7f2ab41e45d989161ac"
   },
   "byKey": {
     "WY:us-senate:state": [
@@ -64,7 +64,7 @@
         "contactUrl": null,
         "email": "abby.angelos@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://en.wikipedia.org/wiki/Abby_Angelos",
         "social": {
           "facebook": "voteforabby"
@@ -80,7 +80,7 @@
         "contactUrl": null,
         "email": "andrew.byron@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2099",
         "social": {
           "instagram": "abforhd22"
@@ -96,7 +96,7 @@
         "contactUrl": null,
         "email": "ann.lucas@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2025/H/2128",
         "social": {
           "facebook": "annlucas4wyoming"
@@ -112,7 +112,7 @@
         "contactUrl": null,
         "email": "art.washut@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2058",
         "social": {}
       }
@@ -126,7 +126,7 @@
         "contactUrl": null,
         "email": "bill.allemand@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2114",
         "social": {}
       }
@@ -140,7 +140,7 @@
         "contactUrl": null,
         "email": "bob.davis@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2110",
         "social": {
           "facebook": "BobDavisforWY"
@@ -156,7 +156,7 @@
         "contactUrl": null,
         "email": "bob.nicholas@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/1980",
         "social": {}
       }
@@ -170,7 +170,7 @@
         "contactUrl": null,
         "email": "chip.neiman@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2070",
         "social": {
           "facebook": "ChipNeimanWY"
@@ -186,7 +186,7 @@
         "contactUrl": null,
         "email": "chris.knapp@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2086",
         "social": {}
       }
@@ -200,7 +200,7 @@
         "contactUrl": null,
         "email": "clarence.styvar@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2051",
         "social": {
           "facebook": "ClarenceStyvar1"
@@ -216,7 +216,7 @@
         "contactUrl": null,
         "email": "cody.wylie@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2107",
         "social": {}
       }
@@ -230,7 +230,7 @@
         "contactUrl": null,
         "email": "dalton.banks@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2101",
         "social": {}
       }
@@ -244,7 +244,7 @@
         "contactUrl": null,
         "email": "daniel.singh@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2116",
         "social": {}
       }
@@ -258,7 +258,7 @@
         "contactUrl": null,
         "email": "darin.mccann@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2130",
         "social": {}
       }
@@ -272,7 +272,7 @@
         "contactUrl": null,
         "email": "elissa.campbell@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2133",
         "social": {}
       }
@@ -286,7 +286,7 @@
         "contactUrl": null,
         "email": "gary.brown@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2140",
         "social": {}
       }
@@ -300,7 +300,7 @@
         "contactUrl": null,
         "email": "ivan.posey@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.poseyforhd33.com/",
         "social": {}
       }
@@ -314,7 +314,7 @@
         "contactUrl": null,
         "email": "jd.williams@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.jdforstatehouse.com/",
         "social": {}
       }
@@ -328,7 +328,7 @@
         "contactUrl": null,
         "email": "jr.riggins@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2135",
         "social": {}
       }
@@ -342,7 +342,7 @@
         "contactUrl": null,
         "email": "jt.larson@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2096",
         "social": {}
       }
@@ -356,7 +356,7 @@
         "contactUrl": null,
         "email": "jacob.wasserburger@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2139",
         "social": {}
       }
@@ -370,7 +370,7 @@
         "contactUrl": null,
         "email": "jayme.lien@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2126",
         "social": {
           "facebook": "lienforwy"
@@ -386,7 +386,7 @@
         "contactUrl": null,
         "email": "jeremy.haroldson@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2071",
         "social": {}
       }
@@ -400,7 +400,7 @@
         "contactUrl": null,
         "email": "joe.webb@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2120",
         "social": {}
       }
@@ -414,7 +414,7 @@
         "contactUrl": null,
         "email": "joel.guggenmos@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2132",
         "social": {}
       }
@@ -428,7 +428,7 @@
         "contactUrl": null,
         "email": "john.bear@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2075",
         "social": {
           "facebook": "JohnBearforGillette"
@@ -444,7 +444,7 @@
         "contactUrl": null,
         "email": "john.winter@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2056",
         "social": {}
       }
@@ -458,7 +458,7 @@
         "contactUrl": null,
         "email": "julie.jarvis@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2134",
         "social": {}
       }
@@ -472,7 +472,7 @@
         "contactUrl": null,
         "email": "justin.fornstrom@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2025/H/2146",
         "social": {}
       }
@@ -486,7 +486,7 @@
         "contactUrl": null,
         "email": "karlee.provenza@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2080",
         "social": {
           "x": "Provenza4Wyomin",
@@ -503,8 +503,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "ken.chestek@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2095",
         "social": {}
       }
@@ -517,8 +517,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "ken.clouston@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2104",
         "social": {
           "facebook": "reelectkenclouston"
@@ -534,7 +534,7 @@
         "contactUrl": null,
         "email": "ken.pendergraft@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2103",
         "social": {}
       }
@@ -548,7 +548,7 @@
         "contactUrl": null,
         "email": "kevin.campbell@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2136",
         "social": {}
       }
@@ -562,7 +562,7 @@
         "contactUrl": null,
         "email": "landon.brown@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2034",
         "social": {
           "facebook": "lbrownHD09"
@@ -577,8 +577,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "laurie.bratten@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2131",
         "social": {}
       }
@@ -592,7 +592,7 @@
         "contactUrl": null,
         "email": "lee.filer@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://legisweb.state.wy.us/LegislatorSummary/LegDetail.aspx?LegID=1990",
         "social": {
           "x": "RepLeeFiler"
@@ -608,7 +608,7 @@
         "contactUrl": null,
         "email": "liz.storer@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2100",
         "social": {
           "facebook": "replizstorer",
@@ -625,7 +625,7 @@
         "contactUrl": null,
         "email": "lloyd.larsen@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/1988",
         "social": {
           "facebook": "Lloydfor54"
@@ -641,7 +641,7 @@
         "contactUrl": null,
         "email": "marilyn.connolly@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2127",
         "social": {}
       }
@@ -655,7 +655,7 @@
         "contactUrl": null,
         "email": "marlene.brady@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2143",
         "social": {}
       }
@@ -669,7 +669,7 @@
         "contactUrl": null,
         "email": "martha.lawley@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2102",
         "social": {
           "facebook": "RepresentativeMarthaLawley",
@@ -686,7 +686,7 @@
         "contactUrl": null,
         "email": "mckay.erickson@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/R/2122",
         "social": {
           "facebook": "Erickson4Wyoming"
@@ -702,7 +702,7 @@
         "contactUrl": null,
         "email": "mike.schmid@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2121",
         "social": {
           "x": "mikeschmid",
@@ -719,7 +719,7 @@
         "contactUrl": null,
         "email": "mike.yin@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2054",
         "social": {
           "x": "itsmikeyin",
@@ -737,7 +737,7 @@
         "contactUrl": null,
         "email": "nina.webber@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2123",
         "social": {}
       }
@@ -751,7 +751,7 @@
         "contactUrl": null,
         "email": "ocean.andrew@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2081",
         "social": {}
       }
@@ -765,7 +765,7 @@
         "contactUrl": null,
         "email": "pam.thayer@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2025/H/2119",
         "social": {}
       }
@@ -779,7 +779,7 @@
         "contactUrl": null,
         "email": "paul.hoeft@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2124",
         "social": {}
       }
@@ -793,7 +793,7 @@
         "contactUrl": null,
         "email": "pepper.ottman@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2076",
         "social": {}
       }
@@ -807,7 +807,7 @@
         "contactUrl": null,
         "email": "rachel.rodriguez-williams@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2083",
         "social": {
           "x": "RepRachelRW"
@@ -823,7 +823,7 @@
         "contactUrl": null,
         "email": "reuben.tarver@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2112",
         "social": {
           "facebook": "tarverforwyoming"
@@ -838,8 +838,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "rob.geringer@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2142",
         "social": {
           "x": "GeringerForWyo",
@@ -856,7 +856,7 @@
         "contactUrl": null,
         "email": "robert.wharff@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2021/R/2082",
         "social": {
           "facebook": "Robert-Wharff-for-Wyoming"
@@ -872,7 +872,7 @@
         "contactUrl": null,
         "email": "scott.heiner@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2074",
         "social": {}
       }
@@ -886,7 +886,7 @@
         "contactUrl": null,
         "email": "scott.smith@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2093",
         "social": {
           "facebook": "ScottSmithWyo"
@@ -902,7 +902,7 @@
         "contactUrl": null,
         "email": "steve.harshman@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/717",
         "social": {
           "x": "SteveHarshman"
@@ -918,7 +918,7 @@
         "contactUrl": null,
         "email": "steve.johnson@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2118",
         "social": {
           "facebook": "staterepresentativestevejohnson"
@@ -934,7 +934,7 @@
         "contactUrl": null,
         "email": "tom.kelly@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/H/2125",
         "social": {}
       }
@@ -948,7 +948,7 @@
         "contactUrl": null,
         "email": "tomi.strock@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2094",
         "social": {}
       }
@@ -962,7 +962,7 @@
         "contactUrl": null,
         "email": "tony.locke@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2106",
         "social": {}
       }
@@ -975,8 +975,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "trey.sherwood@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2072",
         "social": {
           "x": "LaradiseLady",
@@ -994,7 +994,7 @@
         "contactUrl": null,
         "email": "barry.crago@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/H/2078",
         "social": {}
       }
@@ -1008,7 +1008,7 @@
         "contactUrl": null,
         "email": "bill.landen@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/434",
         "social": {}
       }
@@ -1022,7 +1022,7 @@
         "contactUrl": null,
         "email": "bo.biteman@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2018/H/2044",
         "social": {
           "x": "bobiteman",
@@ -1038,8 +1038,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "bob.ide@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2089",
         "social": {
           "x": "BobIdeWY",
@@ -1056,7 +1056,7 @@
         "contactUrl": null,
         "email": "brian.boner@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2021",
         "social": {
           "x": "BrianBonerWYO",
@@ -1072,8 +1072,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "cale.case@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/945",
         "social": {}
       }
@@ -1086,8 +1086,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "charles.scott@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/294",
         "social": {}
       }
@@ -1101,7 +1101,7 @@
         "contactUrl": null,
         "email": "cheri.steinmetz@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2011",
         "social": {
           "facebook": "SteinmetzSD3"
@@ -1117,7 +1117,7 @@
         "contactUrl": null,
         "email": "chris.rothfuss@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/1971",
         "social": {
           "x": "rothfuss",
@@ -1134,8 +1134,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "dan.dockstader@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/1048",
         "social": {
           "facebook": "danforwyoming"
@@ -1150,8 +1150,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "dan.laursen@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2006",
         "social": {}
       }
@@ -1165,7 +1165,7 @@
         "contactUrl": null,
         "email": "ed.cooper@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2068",
         "social": {
           "facebook": "WYSenatorCooper",
@@ -1181,8 +1181,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "eric.barlow@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/1995",
         "social": {}
       }
@@ -1196,7 +1196,7 @@
         "contactUrl": null,
         "email": "evie.brennan@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2090",
         "social": {
           "facebook": "eviebrennanforwyosenate"
@@ -1212,7 +1212,7 @@
         "contactUrl": null,
         "email": "gary.crum@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/S/2144",
         "social": {}
       }
@@ -1226,7 +1226,7 @@
         "contactUrl": null,
         "email": "jared.olsen@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.olsenforwyoming.com/",
         "social": {
           "x": "JaredSOlsen",
@@ -1243,7 +1243,7 @@
         "contactUrl": null,
         "email": "jim.anderson@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/1985",
         "social": {}
       }
@@ -1257,7 +1257,7 @@
         "contactUrl": null,
         "email": "john.kolb@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2066",
         "social": {
           "facebook": "votekolb"
@@ -1272,8 +1272,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "larry.hicks@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/1963",
         "social": {}
       }
@@ -1281,13 +1281,13 @@
     "WY:state-senate:014": [
       {
         "id": "ocd-person/c6b78357-5a9d-41e9-b947-1d81227b0f15",
-        "name": "Laura Pearson",
+        "name": "Laura Taliaferro",
         "office": "state-senate",
         "districtCode": "014",
         "contactUrl": null,
-        "email": "laura.pearson@wyoleg.gov",
+        "email": "Laura.Taliaferro@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2025/R/2138",
         "social": {}
       }
@@ -1300,8 +1300,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "lynn.hutchings@wyoleg.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-777-7881",
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.hutchingsforsenate.com/",
         "social": {}
       }
@@ -1315,7 +1315,7 @@
         "contactUrl": null,
         "email": "mike.gierau@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2027",
         "social": {
           "facebook": "Mike4Wyolegislature"
@@ -1331,7 +1331,7 @@
         "contactUrl": null,
         "email": "ogden.driskill@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/1972",
         "social": {
           "x": "DriskillOgden",
@@ -1348,7 +1348,7 @@
         "contactUrl": null,
         "email": "stacy.jones@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2088",
         "social": {
           "x": "stacybjones1",
@@ -1365,7 +1365,7 @@
         "contactUrl": null,
         "email": "stephan.pappas@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2008",
         "social": {
           "x": "PappasStephan",
@@ -1382,7 +1382,7 @@
         "contactUrl": null,
         "email": "taft.love@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://wyoleg.gov/Legislators/2026/R/2145",
         "social": {}
       }
@@ -1396,7 +1396,7 @@
         "contactUrl": null,
         "email": "tara.nethercott@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2029",
         "social": {
           "facebook": "wyosenatornethercott"
@@ -1412,7 +1412,7 @@
         "contactUrl": null,
         "email": "tim.french@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2067",
         "social": {}
       }
@@ -1426,7 +1426,7 @@
         "contactUrl": null,
         "email": "tim.salazar@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2028",
         "social": {}
       }
@@ -1440,7 +1440,7 @@
         "contactUrl": null,
         "email": "troy.mckeown@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2069",
         "social": {
           "facebook": "WYStateSenatorTroyMcKeown"
@@ -1456,7 +1456,7 @@
         "contactUrl": null,
         "email": "wendy.schuler@wyoleg.gov",
         "phone": null,
-        "address": null,
+        "address": "State Capitol 200 W. 24th St., Cheyenne, WY 82002",
         "website": "https://www.wyoleg.gov/Legislators/2023/S/2062",
         "social": {}
       }

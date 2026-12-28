@@ -1,9 +1,9 @@
 {
   "state": "VA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "va.csv": "0e1510bc9c85a10d9b72364aae61bb306fbf115f506864b8c38f0fe61cde6f76"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "va.csv": "84d64e784582df25a891071f4fe82b19c4f503f1b00e7061b5a816a034267ee1"
   },
   "byKey": {
     "VA:us-senate:state": [
@@ -244,8 +244,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "delamcclure@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1002",
+        "address": "Room 1102, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0375",
         "social": {}
       }
@@ -258,8 +258,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "delaaskew@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1095",
+        "address": "Room 910, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0311",
         "social": {}
       }
@@ -272,8 +272,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "delalopez@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1003",
+        "address": "Room 1014, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0239",
         "social": {
           "x": "Lopez4VA",
@@ -303,8 +303,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "delarice@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1098",
+        "address": "Room 917, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0407",
         "social": {}
       }
@@ -317,8 +317,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "delaftata@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1099",
+        "address": "Room 719, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0345",
         "social": {}
       }
@@ -331,8 +331,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "delareaser@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1027",
+        "address": "Room 1019, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0380",
         "social": {}
       }
@@ -345,8 +345,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "delbcarr@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1078",
+        "address": "Room 1232, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0212",
         "social": {
           "facebook": "delegatebetsycarr"
@@ -361,8 +361,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "delbanthony@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1092",
+        "address": "Room 1002, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0353",
         "social": {}
       }
@@ -375,8 +375,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "delbsewell@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1025",
+        "address": "Room 905, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0343",
         "social": {}
       }
@@ -389,8 +389,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "delchayes@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1091",
+        "address": "Room 909, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0285",
         "social": {
           "x": "CliffHayesJr",
@@ -406,8 +406,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "delcschmidt@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1077",
+        "address": "P.O. Box 24008, Richmond, VA 23224",
         "website": "https://house.vga.virginia.gov/members/H0402",
         "social": {}
       }
@@ -420,8 +420,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "delcherring@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1004",
+        "address": "Room 1402, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0208",
         "social": {
           "x": "c_herring",
@@ -454,8 +454,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "deldhelmer@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1010",
+        "address": "Room 1013, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0317",
         "social": {
           "x": "helmerVA",
@@ -471,8 +471,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "deldreid@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1028",
+        "address": "Room 1110, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0301",
         "social": {
           "x": "davidreidva",
@@ -488,8 +488,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "deldgardner@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1076",
+        "address": "Room 1105, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0361",
         "social": {}
       }
@@ -502,8 +502,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "deldmcquinn@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1081",
+        "address": "Room 914, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0207",
         "social": {
           "facebook": "mcquinncampaign"
@@ -518,8 +518,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "deldoates@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1031",
+        "address": "Room 703, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0377",
         "social": {}
       }
@@ -532,8 +532,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "deldleverebolling@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1080",
+        "address": "Room 1101, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0372",
         "social": {}
       }
@@ -546,8 +546,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "deldscott@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1088",
+        "address": "Room 1403, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0322",
         "social": {
           "x": "donscott757",
@@ -563,8 +563,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "deleguzman@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1022",
+        "address": "Room 920, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0297",
         "social": {
           "x": "delegateguzman",
@@ -580,8 +580,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "delemclaughlin@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1036",
+        "address": "Room 805, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0350",
         "social": {}
       }
@@ -594,8 +594,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "delephillips@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1048",
+        "address": "Room 702, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0384",
         "social": {}
       }
@@ -608,8 +608,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "delezehr@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1051",
+        "address": "Room 801, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0383",
         "social": {}
       }
@@ -622,8 +622,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "delgmcguire@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1017",
+        "address": "Room 1018, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0405",
         "social": {}
       }
@@ -636,8 +636,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "delgbulova@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1011",
+        "address": "Room 1016, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0403",
         "social": {}
       }
@@ -650,8 +650,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "delowachsmann@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1083",
+        "address": "Room 810, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0347",
         "social": {}
       }
@@ -664,8 +664,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "delhkent@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1067",
+        "address": "Room 718, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0369",
         "social": {}
       }
@@ -678,8 +678,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "delhseibold@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1012",
+        "address": "Room 811, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0351",
         "social": {}
       }
@@ -692,8 +692,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "delbfowler@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1059",
+        "address": "Room 1108, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0259",
         "social": {
           "facebook": "H-Buddy-Fowler-55th-District-of-VA-House-of-Delegates-580739761936432"
@@ -708,8 +708,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "delishin@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1008",
+        "address": "Room 1115, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0344",
         "social": {}
       }
@@ -722,8 +722,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "delioquinn@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1044",
+        "address": "Room 713, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0242",
         "social": {
           "x": "IsraelOQuinn",
@@ -739,8 +739,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "deljsingh@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1026",
+        "address": "Room 1017, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0385",
         "social": {}
       }
@@ -753,8 +753,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "deljglass@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1093",
+        "address": "Room 1011, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0349",
         "social": {}
       }
@@ -767,8 +767,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "deljleftwich@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1090",
+        "address": "Room 809, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0262",
         "social": {
           "facebook": "Delegate-Jay-Leftwich-237237813089964"
@@ -783,8 +783,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "deljmorefield@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1043",
+        "address": "Room 808, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0224",
         "social": {
           "facebook": "DelegateMorefield"
@@ -799,8 +799,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "deljballard@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1042",
+        "address": "Room 710, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0333",
         "social": {}
       }
@@ -813,8 +813,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "deljward@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1087",
+        "address": "Room 1009, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0173",
         "social": {
           "x": "jeionward",
@@ -830,8 +830,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "deljanderson@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1071",
+        "address": "Room 804, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0386",
         "social": {}
       }
@@ -844,8 +844,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "deljmcauliff@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1030",
+        "address": "Room 720, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0395",
         "social": {}
       }
@@ -858,8 +858,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "deljmcnamara@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1040",
+        "address": "Room 813, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0308",
         "social": {
           "x": "JoeforVA",
@@ -875,8 +875,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "deljthomas@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1021",
+        "address": "Room 903, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0382",
         "social": {}
       }
@@ -889,8 +889,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "deljcole@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1065",
+        "address": "Room 913, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0314",
         "social": {
           "x": "jcole4va",
@@ -906,8 +906,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "deljpence@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1033",
+        "address": "Room 701, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0398",
         "social": {}
       }
@@ -920,8 +920,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "delkcarnegie@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1089",
+        "address": "Room 902, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0387",
         "social": {}
       }
@@ -934,8 +934,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "delkhamilton@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1062",
+        "address": "Room 716, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0394",
         "social": {}
       }
@@ -948,8 +948,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "delkkeys-gamarra@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1007",
+        "address": "Room 1001, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0370",
         "social": {}
       }
@@ -962,8 +962,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "delkdelaney@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1009",
+        "address": "Room 1112, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0294",
         "social": {
           "x": "karriekdelaney",
@@ -979,8 +979,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "delktran@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1018",
+        "address": "Room 1113, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0305",
         "social": {
           "x": "kathykltran",
@@ -996,8 +996,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "delkcallsen@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1054",
+        "address": "Room 819, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0354",
         "social": {}
       }
@@ -1010,8 +1010,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "delkconvirs-fowler@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1096",
+        "address": "Room 912, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0295",
         "social": {
           "x": "delegatefowler",
@@ -1027,8 +1027,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "delkpopeadams@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1082",
+        "address": "Room 820, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0399",
         "social": {}
       }
@@ -1041,8 +1041,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "delkmcpike@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1005",
+        "address": "Room 901, 201 N. 9th St. General Assembly Building, Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0406",
         "social": {}
       }
@@ -1055,8 +1055,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "delljcohen@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1015",
+        "address": "Room 1003, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0355",
         "social": {}
       }
@@ -1069,8 +1069,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "dellmehta@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1073",
+        "address": "Room 821, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0396",
         "social": {}
       }
@@ -1083,8 +1083,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "dellfranklin@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1041",
+        "address": "Room 721, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0393",
         "social": {}
       }
@@ -1097,8 +1097,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "delldougherty@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1075",
+        "address": "Room 1004, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0391",
         "social": {}
       }
@@ -1111,8 +1111,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "delltorian@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1024",
+        "address": "Room 1223, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0227",
         "social": {
           "x": "DelegateTorian",
@@ -1128,8 +1128,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "delkhodges@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1068",
+        "address": "Room 1007, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0238",
         "social": {
           "facebook": "FriendsOfKeithHodges"
@@ -1144,8 +1144,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "delmwhittle@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1049",
+        "address": "Room 1021, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0401",
         "social": {}
       }
@@ -1158,8 +1158,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "delmprice@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1085",
+        "address": "Room 911, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0284",
         "social": {
           "x": "PriceForDel95",
@@ -1175,8 +1175,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "delmsimon@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1013",
+        "address": "Room 1114, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0264",
         "social": {
           "x": "marcussimon",
@@ -1192,8 +1192,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "delmfranklin@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1023",
+        "address": "Room 816, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0404",
         "social": {}
       }
@@ -1220,8 +1220,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "delmmartinez@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1029",
+        "address": "Room 904, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0374",
         "social": {}
       }
@@ -1234,8 +1234,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "delmnivar@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1057",
+        "address": "Room 918, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0397",
         "social": {}
       }
@@ -1248,8 +1248,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "delmfeggans@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1097",
+        "address": "Room 1104, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0360",
         "social": {}
       }
@@ -1262,8 +1262,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "delmwebert@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1061",
+        "address": "Room 714, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0247",
         "social": {
           "x": "MichaelWebert",
@@ -1279,8 +1279,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "delmcherry@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1074",
+        "address": "Room 706, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0335",
         "social": {}
       }
@@ -1293,8 +1293,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "delmcornett@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1046",
+        "address": "Room 704, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0390",
         "social": {}
       }
@@ -1307,8 +1307,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "delnclark@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1084",
+        "address": "Room 906, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0336",
         "social": {}
       }
@@ -1321,8 +1321,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "delncole@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1066",
+        "address": "Room 818, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0389",
         "social": {}
       }
@@ -1335,8 +1335,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "delphope@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1001",
+        "address": "Room 709, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0219",
         "social": {
           "x": "HopeforVirginia",
@@ -1352,8 +1352,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "delpkrizek@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1016",
+        "address": "Room 1010, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0281",
         "social": {
           "x": "KrizekForVA",
@@ -1369,8 +1369,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "delphernandez@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1094",
+        "address": "Room 1103, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0366",
         "social": {}
       }
@@ -1383,8 +1383,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "delpscott@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1063",
+        "address": "Room 712, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0342",
         "social": {}
       }
@@ -1397,8 +1397,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "dellware@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1072",
+        "address": "Room 707, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0124",
         "social": {}
       }
@@ -1411,8 +1411,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "delrcousins@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1079",
+        "address": "Room 1111, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0356",
         "social": {}
       }
@@ -1425,8 +1425,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "delrsullivan@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1006",
+        "address": "Room 908, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0269",
         "social": {
           "x": "RipSullivan48",
@@ -1442,8 +1442,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "delrbloxom@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1000",
+        "address": "Room 711, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0267",
         "social": {
           "facebook": "electbloxomfordelegate"
@@ -1458,8 +1458,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "delrwillett@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1058",
+        "address": "Room 1012, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0327",
         "social": {
           "facebook": "RodneyforDelegate"
@@ -1474,8 +1474,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "delrhenson@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1019",
+        "address": "Room 919, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0365",
         "social": {}
       }
@@ -1488,8 +1488,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "delsrasoul@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1038",
+        "address": "Room 1107, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0266",
         "social": {
           "x": "Sam_Rasoul",
@@ -1505,8 +1505,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "delswyatt@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1060",
+        "address": "Room 806, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0328",
         "social": {
           "facebook": "DelSWyatt"
@@ -1521,13 +1521,27 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "delssimonds@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1070",
+        "address": "Room 1106, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0323",
         "social": {
           "x": "shelly_simonds",
           "facebook": "simondsfordelegate"
         }
+      }
+    ],
+    "VA:state-house:020": [
+      {
+        "id": "ocd-person/12af054c-5d48-4ccf-9458-3f7501f1f664",
+        "name": "Sonia Vásquez Luna",
+        "office": "state-house",
+        "districtCode": "020",
+        "contactUrl": null,
+        "email": "delsvasquezluna@house.virginia.gov",
+        "phone": "804-698-1020",
+        "address": "Room 921, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
+        "website": "https://house.vga.virginia.gov/members/H0408",
+        "social": {}
       }
     ],
     "VA:state-house:064": [
@@ -1538,8 +1552,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "delscarroll@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1064",
+        "address": "Room 817, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0388",
         "social": {}
       }
@@ -1552,8 +1566,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "deltkilgore@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1045",
+        "address": "Room 1401, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0056",
         "social": {
           "x": "delterrykilgore",
@@ -1569,8 +1583,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "deltaustin@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1037",
+        "address": "Room 807, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0253",
         "social": {
           "x": "TerryAustin4HOD",
@@ -1586,8 +1600,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "deltwright@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1050",
+        "address": "Room 1109, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0136",
         "social": {}
       }
@@ -1600,8 +1614,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "deltgriffin@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1053",
+        "address": "Room 1020, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0364",
         "social": {}
       }
@@ -1614,8 +1628,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "deltgarrett@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1056",
+        "address": "Room 1005, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0362",
         "social": {}
       }
@@ -1628,8 +1642,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "deltwilt@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1034",
+        "address": "Room 814, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0231",
         "social": {
           "x": "DelTonyWilt",
@@ -1645,8 +1659,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "delvthornton@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1086",
+        "address": "Room 802, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0400",
         "social": {}
       }
@@ -1659,8 +1673,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "delvwatts@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1014",
+        "address": "Room 907, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0108",
         "social": {}
       }
@@ -1673,8 +1687,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "delwwalker@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1052",
+        "address": "Room 812, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0325",
         "social": {
           "facebook": "DelegateWendellWalker"
@@ -1689,8 +1703,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "delwdavis@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1039",
+        "address": "Room 717, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0357",
         "social": {}
       }
@@ -1703,8 +1717,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "delbwiley@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1032",
+        "address": "Room 1006, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0329",
         "social": {}
       }
@@ -1717,8 +1731,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "delwwilliams@house.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-1047",
+        "address": "Room 705, General Assembly Building 201 N. 9th St., Richmond, VA 23219",
         "website": "https://house.vga.virginia.gov/members/H0348",
         "social": {}
       }
@@ -1731,8 +1745,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "district07@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7522",
+        "address": "Room 519, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S113",
         "social": {}
       }
@@ -1745,8 +1759,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "senatorwilliamsgraves@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7521",
+        "address": "Room 507, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S130",
         "social": {
           "x": "AWGNorfolk",
@@ -1762,8 +1776,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "senatorfavola@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7540",
+        "address": "Room 509, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S86",
         "social": {
           "x": "BarbaraFavola",
@@ -1779,8 +1793,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "senatordesteph@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7520",
+        "address": "Room 608, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S96",
         "social": {
           "x": "BillDeSteph",
@@ -1796,8 +1810,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "senatorreeves@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7528",
+        "address": "Room 614, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S88",
         "social": {
           "x": "ReevesVA",
@@ -1813,8 +1827,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "senatorcraig@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7519",
+        "address": "Room 508, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S118",
         "social": {}
       }
@@ -1827,8 +1841,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "senatorhead@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7503",
+        "address": "Room 619, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S122",
         "social": {
           "x": "DelChrisHead",
@@ -1844,8 +1858,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "senatorroem@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7530",
+        "address": "Room 520, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S126",
         "social": {
           "x": "pwcdanica",
@@ -1861,8 +1875,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "senatorsuetterlein@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7504",
+        "address": "Room 606, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S101",
         "social": {
           "x": "DRSuetterlein",
@@ -1878,8 +1892,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "senatormarsden@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7535",
+        "address": "Room 610, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S80",
         "social": {
           "x": "SenDaveMarsden",
@@ -1895,8 +1909,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "senatorbennett-parker@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7539",
+        "address": "Room 616, P.O. Box 396 General Assembly Building, 201 N. 9th St., Richmond, VA 23218",
         "website": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+mbr+H334",
         "social": {}
       }
@@ -1909,8 +1923,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "senatorjordan@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7517",
+        "address": "Room 521, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S116",
         "social": {
           "x": "BrewerForVA",
@@ -1926,8 +1940,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "senatorsturtevant@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7512",
+        "address": "Room 611, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S99",
         "social": {}
       }
@@ -1940,8 +1954,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "senatordiggs@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7524",
+        "address": "Room 503, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S119",
         "social": {}
       }
@@ -1954,8 +1968,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "senatorboysko@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7538",
+        "address": "Room 613, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S106",
         "social": {
           "x": "JenniferBoysko",
@@ -1971,8 +1985,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "senatorcarrollfoy@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7533",
+        "address": "Room 501, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S117",
         "social": {}
       }
@@ -1985,8 +1999,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "senatormcpike@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7529",
+        "address": "Room 607, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S98",
         "social": {
           "x": "jeremymcpike",
@@ -2002,8 +2016,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "senatorsrinivasan@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7532",
+        "address": "Room 504, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S133",
         "social": {}
       }
@@ -2016,8 +2030,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "senatorlucas@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7518",
+        "address": "Room 1404, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S19",
         "social": {
           "x": "SenLouiseLucas",
@@ -2033,8 +2047,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "lbagby@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7514",
+        "address": "Room 601, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S114",
         "social": {
           "x": "delegatebagby",
@@ -2050,8 +2064,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "senatoraird@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7513",
+        "address": "Room 615, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S115",
         "social": {}
       }
@@ -2064,8 +2078,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "senatorcifers@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7510",
+        "address": "Room 620, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S132",
         "social": {}
       }
@@ -2078,8 +2092,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "senatorlocke@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7523",
+        "address": "Room 1407, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S67",
         "social": {
           "x": "SenatorLocke",
@@ -2095,8 +2109,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "senatorobenshain@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7502",
+        "address": "Room 609, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S68",
         "social": {
           "x": "MarkObenshain",
@@ -2112,8 +2126,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "senatorpeake@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7508",
+        "address": "Room 605, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S105",
         "social": {
           "facebook": "peakeforsenate"
@@ -2128,8 +2142,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "senatorjones@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7515",
+        "address": "Room 604, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S134",
         "social": {}
       }
@@ -2142,8 +2156,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "senatordeeds@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7511",
+        "address": "Room 612, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S62",
         "social": {
           "x": "CreighDeeds",
@@ -2159,8 +2173,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "senatorstuart@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7525",
+        "address": "Room 510, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S78",
         "social": {
           "x": "RichardStuartVA",
@@ -2176,8 +2190,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "senatorperry@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7531",
+        "address": "Room 506, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S125",
         "social": {}
       }
@@ -2190,8 +2204,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "senatormcdougle@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7526",
+        "address": "Room 1406, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S69",
         "social": {
           "x": "ryanmcdougle",
@@ -2207,8 +2221,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "senatorsalim@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7537",
+        "address": "Room 618, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S127",
         "social": {}
       }
@@ -2221,8 +2235,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "senatorvanvalkenburg@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7516",
+        "address": "Room 602, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S129",
         "social": {
           "x": "vvfordelegate",
@@ -2238,8 +2252,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "senatorsurovell@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7534",
+        "address": "Room 1405, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S100",
         "social": {
           "x": "ssurovell",
@@ -2255,8 +2269,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "senatorpekarsky@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7536",
+        "address": "Room 621, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S124",
         "social": {}
       }
@@ -2269,8 +2283,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "senatorhackworth@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7505",
+        "address": "Room 512, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S112",
         "social": {}
       }
@@ -2283,8 +2297,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "senatormulchi@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7509",
+        "address": "Room 502, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S131",
         "social": {}
       }
@@ -2297,8 +2311,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "senatordurant@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7527",
+        "address": "Room 505, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S120",
         "social": {}
       }
@@ -2311,8 +2325,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "senatorfrench@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7501",
+        "address": "Room 603, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S121",
         "social": {}
       }
@@ -2325,8 +2339,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "senatorpillion@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7506",
+        "address": "Room 513, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S111",
         "social": {}
       }
@@ -2339,8 +2353,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "senatorstanley@senate.virginia.gov",
-        "phone": null,
-        "address": null,
+        "phone": "804-698-7507",
+        "address": "Room 514, General Assembly Building P.O. Box 396, Richmond, VA 23218",
         "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S82",
         "social": {
           "x": "BillStanley",

@@ -1,9 +1,9 @@
 {
   "state": "OH",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "oh.csv": "bd6eec7bbb39b2607edbe640c26c3bcbf562239d5b93f779d1e4ccc6be0f39c6"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "oh.csv": "0ab5cc69f756feaf33022f59f80343080c0b96bd19dae7f7a4f272bf534955b7"
   },
   "byKey": {
     "OH:us-house:04": [
@@ -309,8 +309,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "rep63@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6034",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/adam-c-bird",
         "social": {}
       }
@@ -323,8 +323,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "rep97@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6014",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/adam-holmes",
         "social": {}
       }
@@ -337,8 +337,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "rep56@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6027",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/adam-mathews",
         "social": {}
       }
@@ -351,8 +351,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "rep36@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6008",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/andrea-white",
         "social": {}
       }
@@ -365,8 +365,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "rep84@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-9624",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/angela-n-king",
         "social": {}
       }
@@ -379,8 +379,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "rep08@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5358",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/anita-somani",
         "social": {}
       }
@@ -393,8 +393,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "rep26@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1308",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/ashley-bryant-bailey",
         "social": {}
       }
@@ -407,8 +407,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "rep74@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2038",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/bernard-willis",
         "social": {}
       }
@@ -421,8 +421,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "rep04@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-4847",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/beryl-brown-piccolantonio",
         "social": {}
       }
@@ -435,8 +435,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "rep61@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1431",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/beth-lear",
         "social": {}
       }
@@ -449,8 +449,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "rep31@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-5085",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/bill-roemer",
         "social": {}
       }
@@ -463,8 +463,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "rep91@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3506",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/bob-peterson",
         "social": {}
       }
@@ -477,8 +477,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "rep70@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6020",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/brian-e-lampton",
         "social": {}
       }
@@ -491,8 +491,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "rep60@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6711",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/brian-lorenz",
         "social": {}
       }
@@ -505,8 +505,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "rep12@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1464",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/brian-stewart",
         "social": {}
       }
@@ -519,8 +519,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "rep16@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3350",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/bride-rose-sweeney",
         "social": {}
       }
@@ -533,9 +533,23 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "rep07@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8012",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/c-allison-russo",
+        "social": {}
+      }
+    ],
+    "OH:state-house:089": [
+      {
+        "id": "ocd-person/9d0528df-5c84-4335-b41e-18fe60d45894",
+        "name": "Caleb Stidham",
+        "office": "state-house",
+        "districtCode": "089",
+        "contactUrl": null,
+        "email": "rep89@ohiohouse.gov",
+        "phone": "614-644-6011",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
+        "website": "https://www.ohiohouse.gov/members/caleb-stidham",
         "social": {}
       }
     ],
@@ -547,8 +561,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "rep25@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1645",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/cecil-thomas",
         "social": {}
       }
@@ -561,8 +575,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "rep15@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3100",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/chris-glassburn",
         "social": {}
       }
@@ -575,8 +589,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rep06@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6005",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/christine-cockley",
         "social": {}
       }
@@ -589,8 +603,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "rep29@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-9091",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/cindy-abrams",
         "social": {}
       }
@@ -603,8 +617,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "rep11@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6030",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/crystal-lett",
         "social": {}
       }
@@ -617,8 +631,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "rep24@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5786",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/dani-isaacsohn",
         "social": {}
       }
@@ -631,8 +645,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "rep23@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-7251",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/daniel-p-troy",
         "social": {}
       }
@@ -645,8 +659,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "rep22@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1414",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/darnell-t-brewer",
         "social": {}
       }
@@ -659,8 +673,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "rep65@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3488",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/david-thomas",
         "social": {}
       }
@@ -673,8 +687,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "rep34@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1177",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/derrick-hall",
         "social": {}
       }
@@ -687,8 +701,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rep38@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1607",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/desiree-tims",
         "social": {}
       }
@@ -701,8 +715,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "rep47@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6721",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/diane-mullins",
         "social": {}
       }
@@ -715,8 +729,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "rep01@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5343",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/dontavius-l-jarrells",
         "social": {}
       }
@@ -729,8 +743,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "rep42@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1401",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/elgin-rogers-jr",
         "social": {}
       }
@@ -743,8 +757,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "rep21@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-5079",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/eric-synenberg",
         "social": {}
       }
@@ -757,8 +771,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "rep41@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1731",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/erika-white",
         "social": {}
       }
@@ -771,8 +785,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "rep88@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1374",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/gary-click",
         "social": {}
       }
@@ -785,8 +799,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "rep52@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-5076",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/gayle-manning",
         "social": {}
       }
@@ -799,8 +813,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "rep75@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8104",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/haraz-n-ghanbari",
         "social": {}
       }
@@ -813,8 +827,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "rep72@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2004",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/heidi-workman",
         "social": {}
       }
@@ -827,8 +841,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rep03@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1896",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/ismail-mohamed",
         "social": {}
       }
@@ -841,8 +855,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "rep32@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1790",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/jack-k-daniels",
         "social": {}
       }
@@ -855,8 +869,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "rep81@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3760",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/james-m-hoops",
         "social": {}
       }
@@ -869,8 +883,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "rep57@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6074",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/jamie-callender",
         "social": {}
       }
@@ -883,8 +897,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "rep93@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1366",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/jason-stephens",
         "social": {}
       }
@@ -897,8 +911,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "rep62@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8134",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/jean-schmidt",
         "social": {}
       }
@@ -911,8 +925,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "rep73@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8100",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/jeff-lare",
         "social": {}
       }
@@ -925,8 +939,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "rep45@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8550",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/jennifer-gross",
         "social": {}
       }
@@ -939,8 +953,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "rep49@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8030",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/jim-thomas",
         "social": {}
       }
@@ -953,8 +967,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "rep51@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8035",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/jodi-salvo",
         "social": {}
       }
@@ -967,8 +981,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "rep80@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8114",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/johnathan-newman",
         "social": {}
       }
@@ -981,8 +995,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "rep53@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5141",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/joseph-a-miller-iii",
         "social": {}
       }
@@ -995,8 +1009,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "rep44@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1418",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/josh-williams",
         "social": {}
       }
@@ -1009,8 +1023,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "rep18@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1408",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/juanita-o-brent",
         "social": {}
       }
@@ -1023,8 +1037,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "rep90@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2124",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/justin-pizzulli",
         "social": {}
       }
@@ -1037,8 +1051,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rep28@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8120",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/karen-brownlee",
         "social": {}
       }
@@ -1051,8 +1065,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "rep54@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-9628",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/kellie-deeter",
         "social": {}
       }
@@ -1065,8 +1079,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "rep69@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2500",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/kevin-d-miller",
         "social": {}
       }
@@ -1079,8 +1093,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "rep94@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2158",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/kevin-ritter",
         "social": {}
       }
@@ -1093,8 +1107,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "rep02@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8010",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/latyna-m-humphrey",
         "social": {}
       }
@@ -1107,8 +1121,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "rep58@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-9435",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/lauren-mcnally",
         "social": {}
       }
@@ -1121,8 +1135,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "rep71@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1470",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/levi-dean",
         "social": {}
       }
@@ -1135,8 +1149,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "rep76@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5802",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/marilyn-john",
         "social": {}
       }
@@ -1149,8 +1163,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "rep98@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2994",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/mark-hiner",
         "social": {}
       }
@@ -1163,8 +1177,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "rep92@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-7928",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/mark-johnson",
         "social": {}
       }
@@ -1177,8 +1191,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "rep10@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-9690",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/mark-sigrist",
         "social": {}
       }
@@ -1191,8 +1205,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "rep78@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-6344",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/matt-huffman",
         "social": {
           "x": "matthuffman1"
@@ -1207,8 +1221,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "rep50@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-9078",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/matthew-kishman",
         "social": {}
       }
@@ -1221,8 +1235,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "rep67@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-0961",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/melanie-miller",
         "social": {}
       }
@@ -1235,8 +1249,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "rep77@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1474",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/meredith-craig",
         "social": {}
       }
@@ -1249,8 +1263,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rep05@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6002",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/meredith-r-lawson-rowe",
         "social": {}
       }
@@ -1263,8 +1277,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "rep43@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6017",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/michele-grim",
         "social": {}
       }
@@ -1277,8 +1291,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "rep55@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6023",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/michelle-teska",
         "social": {}
       }
@@ -1291,8 +1305,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "rep17@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-4895",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/michael-d-dovilla",
         "social": {}
       }
@@ -1305,8 +1319,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "rep30@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8258",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/mike-odioso",
         "social": {}
       }
@@ -1319,8 +1333,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "rep79@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8022",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/monica-robb-blasdel",
         "social": {}
       }
@@ -1333,8 +1347,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "rep09@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2473",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/munira-abdullahi",
         "social": {}
       }
@@ -1347,8 +1361,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "rep64@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5441",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/nick-santucci",
         "social": {}
       }
@@ -1361,8 +1375,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rep39@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-8051",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/phil-plummer",
         "social": {}
       }
@@ -1375,8 +1389,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rep19@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6041",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/phillip-m-robinson-jr",
         "social": {}
       }
@@ -1389,8 +1403,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "rep27@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6886",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/rachel-b-baker",
         "social": {}
       }
@@ -1403,8 +1417,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "rep87@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6265",
+        "address": "77 S. High St. 14th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/riordan-t-mcclain",
         "social": {}
       }
@@ -1417,8 +1431,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rep40@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-2960",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/rodney-creech",
         "social": {}
       }
@@ -1431,8 +1445,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "rep96@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3735",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/ron-ferguson",
         "social": {}
       }
@@ -1445,8 +1459,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "rep82@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-5091",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/roy-klopfenstein",
         "social": {}
       }
@@ -1459,8 +1473,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "rep99@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1405",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/sarah-fowler-arthur",
         "social": {}
       }
@@ -1473,8 +1487,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "rep48@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-752-2438",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/scott-oelslager",
         "social": {}
       }
@@ -1488,7 +1502,7 @@
         "contactUrl": null,
         "email": "rep66@ohiohouse.gov",
         "phone": null,
-        "address": null,
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/sean-hutson",
         "social": {}
       }
@@ -1501,8 +1515,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "rep14@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3485",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/sean-p-brennan",
         "social": {}
       }
@@ -1515,8 +1529,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "rep35@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-5088",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/steve-demetriou",
         "social": {}
       }
@@ -1529,8 +1543,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "rep20@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-7954",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/terrence-upchurch",
         "social": {}
       }
@@ -1543,8 +1557,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "rep59@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-6107",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/tex-fischer",
         "social": {}
       }
@@ -1557,8 +1571,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "rep68@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1482",
+        "address": "77 S. High St. 13th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/thaddeus-j-claggett",
         "social": {}
       }
@@ -1571,8 +1585,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "rep46@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-5094",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/thomas-hall",
         "social": {}
       }
@@ -1585,8 +1599,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "rep85@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-1507",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/tim-barhorst",
         "social": {}
       }
@@ -1599,8 +1613,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "rep37@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-6504",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/tom-young",
         "social": {}
       }
@@ -1613,8 +1627,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "rep86@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8147",
+        "address": "77 S. High St. 11th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/tracy-m-richardson",
         "social": {}
       }
@@ -1627,8 +1641,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "rep13@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5921",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/tristan-rader",
         "social": {}
       }
@@ -1641,8 +1655,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "rep83@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3819",
+        "address": "77 S. High St. 12th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/ty-d-mathews",
         "social": {}
       }
@@ -1655,8 +1669,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "rep95@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-8728",
+        "address": "77 S. High St., Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/ty-moore",
         "social": {}
       }
@@ -1669,8 +1683,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "rep33@ohiohouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-6037",
+        "address": "77 S. High St. 10th Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/veronica-r-sims",
         "social": {}
       }
@@ -1683,8 +1697,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "sd33@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8285",
+        "address": "Room 41, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://www.ohiohouse.gov/members/al-cutrona",
         "social": {}
       }
@@ -1697,8 +1711,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "sd31@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5838",
+        "address": "Room 38, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/al-landis",
         "social": {}
       }
@@ -1711,8 +1725,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sd19@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8086",
+        "address": "Room 140, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/andrew-o-brenner",
         "social": {}
       }
@@ -1725,8 +1739,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sd16@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5981",
+        "address": "Room 51, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/beth-liston",
         "social": {}
       }
@@ -1739,8 +1753,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "sd26@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8049",
+        "address": "Room 220, Statehouse, 1 Capitol Square Second Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/bill-reineke",
         "social": {}
       }
@@ -1753,8 +1767,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sd30@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-6508",
+        "address": "Room 34, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/brian-m-chavez",
         "social": {}
       }
@@ -1767,8 +1781,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sd28@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-7041",
+        "address": "Room 50, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/casey-weinstein",
         "social": {}
       }
@@ -1781,8 +1795,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "sd09@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5980",
+        "address": "Room 56, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/catherine-d-ingram",
         "social": {
           "x": "cingram32"
@@ -1797,8 +1811,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "sd04@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8072",
+        "address": "Room 129, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/george-f-lang",
         "social": {}
       }
@@ -1811,8 +1825,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "sd15@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5131",
+        "address": "Room 228, Statehouse, 1 Capitol Square Second Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/hearcel-f-craig",
         "social": {
           "x": "hearcelcraig",
@@ -1829,8 +1843,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sd29@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-0626",
+        "address": "Room 134, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/jane-m-timken",
         "social": {}
       }
@@ -1843,8 +1857,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sd18@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-644-7718",
+        "address": "Room 127, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/jerry-c-cirino",
         "social": {}
       }
@@ -1857,8 +1871,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sd21@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-4857",
+        "address": "Room 223, Statehouse, 1 Capitol Square Second Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/kent-smith",
         "social": {}
       }
@@ -1871,8 +1885,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sd27@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-4823",
+        "address": "Room 142, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/kristina-d-roegner",
         "social": {}
       }
@@ -1885,8 +1899,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sd10@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-3780",
+        "address": "Room 35, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/kyle-koehler",
         "social": {}
       }
@@ -1899,8 +1913,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "sd08@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8068",
+        "address": "Room 143, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/louis-w-blessing-iii",
         "social": {}
       }
@@ -1913,8 +1927,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sd22@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-7505",
+        "address": "Room 132, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/mark-romanchuk",
         "social": {}
       }
@@ -1927,8 +1941,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "reynolds@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8064",
+        "address": "Room 128, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/michele-reynolds",
         "social": {}
       }
@@ -1941,8 +1955,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sd23@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5123",
+        "address": "Room SH-303, Statehouse, 1 Capitol Square Third Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/nickie-j-antonio",
         "social": {}
       }
@@ -1955,8 +1969,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sd11@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-5204",
+        "address": "Room 57, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/paula-hicks-hudson",
         "social": {
           "x": "paulahickshuds1",
@@ -1972,8 +1986,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sd01@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8150",
+        "address": "Room 201, Statehouse, 1 Capitol Square Second Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/rob-mccolley",
         "social": {
           "x": "rob_mccolley",
@@ -1989,8 +2003,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "sd32@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-7182",
+        "address": "Room 125, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/sandra-obrien",
         "social": {}
       }
@@ -2003,8 +2017,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sd17@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8156",
+        "address": "Room 221, Statehouse, 1 Capitol Square Second Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/shane-wilkin",
         "social": {}
       }
@@ -2017,8 +2031,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sd05@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-6247",
+        "address": "Room 40, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/stephen-a-huffman",
         "social": {}
       }
@@ -2031,8 +2045,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sd07@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-9737",
+        "address": "Room 222, Statehouse, 1 Capitol Square Second Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/steve-wilson",
         "social": {
           "x": "stevewilsonoh",
@@ -2048,8 +2062,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "sd12@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-7584",
+        "address": "Room 48, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/susan-manchester",
         "social": {}
       }
@@ -2062,8 +2076,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sd14@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8082",
+        "address": "Room 226, Statehouse, 1 Capitol Square Second Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/terry-johnson",
         "social": {}
       }
@@ -2076,8 +2090,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sd02@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8060",
+        "address": "Room 138, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/theresa-gavarone",
         "social": {}
       }
@@ -2090,8 +2104,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sd24@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8056",
+        "address": "Room 42, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiosenate.gov/members/thomas-f-patton",
         "social": {}
       }
@@ -2104,8 +2118,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sd20@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-8076",
+        "address": "Room 137, Statehouse, 1 Capitol Square First Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/tim-schaffer",
         "social": {}
       }
@@ -2118,8 +2132,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "sd25@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-4583",
+        "address": "Room 52, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://www.ohiosenate.gov/members/william-p-demora",
         "social": {
           "x": "senbilldemora",
@@ -2135,8 +2149,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sd06@ohiosenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "614-466-4538",
+        "address": "Room 49, Statehouse, 1 Capitol Square Ground Floor, Columbus, OH 43215",
         "website": "https://ohiohouse.gov/members/willis-e-blackshear-jr",
         "social": {}
       }

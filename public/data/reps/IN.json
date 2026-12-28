@@ -1,9 +1,9 @@
 {
   "state": "IN",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "in.csv": "06ba23abc59bd816b7c4b67669f08f8f2edae7ae0ce9f69bb329e968c03da862"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "in.csv": "5760b82c4e5b419bc67ad7e21194c274da0abc303d6ec880c4cdbd3bb2bc4feb"
   },
   "byKey": {
     "IN:us-house:07": [
@@ -205,8 +205,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "h29@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2026/legislators/legislator_alaina_shonkwiler_1",
         "social": {}
       }
@@ -219,8 +219,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "h77@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2026/legislators/legislator_alex_burton_1",
         "social": {}
       }
@@ -233,8 +233,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "h5@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -247,8 +247,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "h67@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-234-9447",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_alex_zimmerman_1",
         "social": {}
       }
@@ -261,8 +261,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "h63@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9717",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -275,8 +275,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "h62@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -289,8 +289,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "h44@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_beau_baird_1/",
         "social": {}
       }
@@ -303,8 +303,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "h52@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-234-9450",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_ben_smaltz_1118",
         "social": {}
       }
@@ -317,8 +317,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "h100@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2020/legislators/legislator_blake_johnson_1/",
         "social": {}
       }
@@ -331,8 +331,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "h87@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_carey_hamilton_1/",
         "social": {}
       }
@@ -345,8 +345,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "h1@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_carolyn_jackson_1/",
         "social": {}
       }
@@ -359,8 +359,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "h10@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_charles_moseley_973",
         "social": {}
       }
@@ -373,8 +373,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "h94@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_cherrish_pryor_990",
         "social": {}
       }
@@ -387,8 +387,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "h26@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_christine_campbell_1/",
         "social": {}
       }
@@ -401,8 +401,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "h83@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9841",
+        "address": "200 W. Washington St. Suite 401, Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_christopher_judy_1",
         "social": {}
       }
@@ -415,8 +415,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "h65@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_chris_may_1/",
         "social": {}
       }
@@ -429,8 +429,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "h75@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_cindy_ledbetter_1",
         "social": {}
       }
@@ -443,8 +443,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "h54@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9850",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_cory_criswell_1",
         "social": {}
       }
@@ -457,8 +457,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "h22@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9841",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_craig_snow_1",
         "social": {}
       }
@@ -471,8 +471,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "h85@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_dave_heine_1/",
         "social": {}
       }
@@ -485,8 +485,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "h18@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9802",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_david_abbott_1",
         "social": {}
       }
@@ -499,8 +499,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "h90@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -513,8 +513,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "h48@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-234-9139",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_doug_miller_1/",
         "social": {}
       }
@@ -527,8 +527,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "h2@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_earl_harris_1",
         "social": {}
       }
@@ -541,8 +541,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "h86@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_edward_delaney_988",
         "social": {}
       }
@@ -555,8 +555,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "h35@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9619",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_elizabeth_rowray_1",
         "social": {}
       }
@@ -569,8 +569,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "h53@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2026/legislators/legislator_ethan_lawson_1",
         "social": {}
       }
@@ -583,8 +583,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "h23@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_ethan_manning_1",
         "social": {}
       }
@@ -597,8 +597,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "h93@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -611,8 +611,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "h68@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2026/legislators/legislator_garrett_bascom_1",
         "social": {}
       }
@@ -625,8 +625,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "h96@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_gregory_porter_115",
         "social": {}
       }
@@ -639,8 +639,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "h15@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-352-9841",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_harold_slager_1111",
         "social": {}
       }
@@ -653,8 +653,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "h38@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_heath_vannatter_956",
         "social": {}
       }
@@ -667,8 +667,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "h33@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9751",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_john_prescott_1/",
         "social": {}
       }
@@ -681,8 +681,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "h17@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_jack_jordan_1/",
         "social": {}
       }
@@ -695,8 +695,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "h7@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jake_teshka_1",
         "social": {}
       }
@@ -709,8 +709,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "h91@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -723,8 +723,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "h28@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jeffrey_thompson_529",
         "social": {}
       }
@@ -737,8 +737,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "h73@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9657",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_jennifer_meltzer_1",
         "social": {}
       }
@@ -751,8 +751,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "h69@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-234-9499",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jim_lucas_1123",
         "social": {}
       }
@@ -765,8 +765,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "h20@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9841",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_jim_pressel_1/",
         "social": {}
       }
@@ -779,8 +779,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "h88@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -793,8 +793,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "h49@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_joanna_king_1",
         "social": {}
       }
@@ -807,8 +807,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "h95@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_john_bartlett_942",
         "social": {}
       }
@@ -821,8 +821,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "h58@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9757",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -835,8 +835,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "h97@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_justin_moed_908",
         "social": {}
       }
@@ -849,8 +849,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "h45@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9722",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -863,8 +863,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "h16@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_kendell_culp_1",
         "social": {}
       }
@@ -877,8 +877,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "h36@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -891,8 +891,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "h82@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9628",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_kyle_miller_1",
         "social": {}
       }
@@ -905,8 +905,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "h37@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -919,8 +919,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "h39@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -933,8 +933,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "h55@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9740",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_lindsay_patterson_1",
         "social": {}
       }
@@ -947,8 +947,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "h31@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9850",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_lori_goss_reaves_1",
         "social": {}
       }
@@ -961,8 +961,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "h50@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -975,8 +975,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "h41@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_mark_genda_1",
         "social": {}
       }
@@ -989,8 +989,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "h81@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9643",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_martin_carbaugh_1125",
         "social": {}
       }
@@ -1003,8 +1003,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "h13@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2026/legislators/legislator_matt_commons_1",
         "social": {}
       }
@@ -1017,8 +1017,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "h64@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9648",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_matthew_hostettler_1/",
         "social": {}
       }
@@ -1031,8 +1031,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "h79@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-234-9380",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_matthew_lehman_987",
         "social": {}
       }
@@ -1045,8 +1045,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "h61@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_matthew_pierce_708",
         "social": {}
       }
@@ -1059,8 +1059,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "h06@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_maureen_bauer_1",
         "social": {}
       }
@@ -1073,8 +1073,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "h12@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_mike_andrade_1",
         "social": {}
       }
@@ -1087,8 +1087,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "h11@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_mike_aylesworth_1",
         "social": {}
       }
@@ -1101,8 +1101,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "h84@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1115,8 +1115,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "h89@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_mitch_gore_1",
         "social": {}
       }
@@ -1129,8 +1129,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "h19@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1143,8 +1143,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "h30@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9779",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1157,8 +1157,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "h60@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9802",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_peggy_mayfield_1121",
         "social": {}
       }
@@ -1171,8 +1171,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "h80@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_philip_giaquinta_879",
         "social": {}
       }
@@ -1185,8 +1185,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "h24@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1199,8 +1199,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "h3@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_ragen_hatcher_1/",
         "social": {}
       }
@@ -1213,8 +1213,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "h9@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2025/legislators/legislator_randy_novak_1",
         "social": {}
       }
@@ -1227,8 +1227,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "h56@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9695",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1241,8 +1241,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "h92@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_renee_pack_1",
         "social": {}
       }
@@ -1255,8 +1255,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "h47@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9651",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_robb_greene_1",
         "social": {}
       }
@@ -1269,8 +1269,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "h46@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9765",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_robert_heaton_1030",
         "social": {}
       }
@@ -1283,8 +1283,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "h98@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_robin_shackleford_1128",
         "social": {}
       }
@@ -1297,8 +1297,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "h8@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_ryan_dvorak_697",
         "social": {}
       }
@@ -1311,8 +1311,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "h4@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1325,8 +1325,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "h59@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9643",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_ryan_lauer_1/",
         "social": {}
       }
@@ -1339,8 +1339,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "h34@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1353,8 +1353,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "h70@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9643",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1367,8 +1367,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "h27@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_sheila_klinker_212",
         "social": {}
       }
@@ -1381,8 +1381,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "h72@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1395,8 +1395,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "h74@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9802",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_stephen_bartels_1/",
         "social": {}
       }
@@ -1409,8 +1409,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "h25@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1423,8 +1423,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "h78@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9815",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_timothy_obrien_1/",
         "social": {}
       }
@@ -1437,8 +1437,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "h42@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9986",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2026/legislators/legislator_tim_yocum_1",
         "social": {}
       }
@@ -1451,8 +1451,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "h21@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_timothy_wesco_1025",
         "social": {}
       }
@@ -1465,8 +1465,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "h51@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9600",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2026/legislators/legislator_tony_isa_1",
         "social": {}
       }
@@ -1479,8 +1479,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "h43@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_tonya_pfaff_1/",
         "social": {}
       }
@@ -1493,8 +1493,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "h99@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_vanessa_summers_231",
         "social": {}
       }
@@ -1507,8 +1507,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "h14@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_vernon_smith_230",
         "social": {}
       }
@@ -1521,8 +1521,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "h32@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9798",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_victoria_garcia_wilburn_1",
         "social": {}
       }
@@ -1535,8 +1535,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "h71@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-234-9048",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_wendy_dant_chesser_1/",
         "social": {}
       }
@@ -1549,8 +1549,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "h76@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9816",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2019/legislators/legislator_wendy_mcnamara_1046/",
         "social": {}
       }
@@ -1563,8 +1563,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "h58@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9597",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1577,8 +1577,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "h40@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9842",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1591,8 +1591,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "h66@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-234-9028",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_zach_payne_1",
         "social": {}
       }
@@ -1605,8 +1605,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "s32@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_aaron_freeman_1",
         "social": {}
       }
@@ -1619,8 +1619,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "s46@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1633,8 +1633,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "s12@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_blake_doriot_1",
         "social": {}
       }
@@ -1647,8 +1647,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "s19@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1661,8 +1661,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "s24@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1675,8 +1675,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "s7@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_brian_buchanan_1",
         "social": {}
       }
@@ -1689,8 +1689,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "s45@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_chris_garten_1",
         "social": {}
       }
@@ -1703,8 +1703,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "s17@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1717,8 +1717,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "s36@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1731,8 +1731,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "s48@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1745,8 +1745,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "s10@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_david_niezgodski_1",
         "social": {}
       }
@@ -1759,8 +1759,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "s5@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_ed_charbonneau_919",
         "social": {}
       }
@@ -1773,8 +1773,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "s44@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_eric_koch_1",
         "social": {}
       }
@@ -1787,8 +1787,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "s30@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_fady_qaddoura_1",
         "social": {
           "x": "SenFadyQaddoura",
@@ -1804,8 +1804,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "s11@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1818,8 +1818,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "s47@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2022/legislators/legislator_gary_byrne_1/",
         "social": {}
       }
@@ -1832,8 +1832,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "s38@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1846,8 +1846,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "s33@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9432",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_greg_taylor_976",
         "social": {
           "x": "sen_gregtaylor",
@@ -1863,8 +1863,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "s49@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_james_tomes_1041",
         "social": {}
       }
@@ -1877,8 +1877,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "s6@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9489",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1891,8 +1891,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "s42@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jean_leising_136",
         "social": {}
       }
@@ -1905,8 +1905,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "s39@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jeff_ellington_1",
         "social": {}
       }
@@ -1919,8 +1919,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "s27@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_jeff_raatz_1",
         "social": {}
       }
@@ -1933,8 +1933,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "s15@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1947,8 +1947,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "s16@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_justin_busch_1",
         "social": {}
       }
@@ -1961,8 +1961,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "s31@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1975,8 +1975,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "s29@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -1989,8 +1989,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "s34@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9847",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2024/legislators/legislator_la_keisha_jackson_1",
         "social": {}
       }
@@ -2003,8 +2003,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "s2@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_lonnie_randolph_160",
         "social": {
           "x": "senatorrandolph",
@@ -2020,8 +2020,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "s3@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2025/legislators/legislator_mark_spencer_1",
         "social": {}
       }
@@ -2034,8 +2034,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "s28@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_michael_crider_1130",
         "social": {}
       }
@@ -2048,8 +2048,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "s35@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_r_michael_young_645",
         "social": {}
       }
@@ -2062,8 +2062,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "s41@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_michelle_davis_1",
         "social": {}
       }
@@ -2076,8 +2076,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "s8@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_mike_bohacek_1",
         "social": {}
       }
@@ -2090,8 +2090,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "s25@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_mike_gaskill_1",
         "social": {}
       }
@@ -2104,8 +2104,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "s22@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -2118,8 +2118,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "s43@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -2132,8 +2132,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "s4@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9404",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {
           "x": "SenRodneyPol",
@@ -2149,8 +2149,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "s37@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_rodric_bray_1106",
         "social": {}
       }
@@ -2163,8 +2163,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "s9@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_ryan_mishler_801",
         "social": {}
       }
@@ -2177,8 +2177,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "s26@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -2191,8 +2191,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "s20@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_scott_baldwin_1",
         "social": {}
       }
@@ -2205,8 +2205,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "s1@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -2219,8 +2219,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "s40@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_shelli_yoder_1",
         "social": {
           "x": "SenatorYoder",
@@ -2236,8 +2236,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "s23@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -2250,8 +2250,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "s18@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_stacey_donato_1",
         "social": {}
       }
@@ -2264,8 +2264,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "s13@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_susan_glick_1048",
         "social": {}
       }
@@ -2278,8 +2278,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "s21@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-382-9467",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -2292,8 +2292,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "s14@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": null,
         "social": {}
       }
@@ -2306,8 +2306,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "s50@iga.in.gov",
-        "phone": null,
-        "address": null,
+        "phone": "317-232-9400",
+        "address": "200 W. Washington St., Indianapolis, IN 46204",
         "website": "https://iga.in.gov/legislative/2021/legislators/legislator_vaneta_becker_228",
         "social": {}
       }

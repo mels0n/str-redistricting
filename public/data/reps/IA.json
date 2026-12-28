@@ -1,9 +1,9 @@
 {
   "state": "IA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ia.csv": "c71ed1d7bbcd3bb8fbad51154b30c4319f4bc4ea5f3073eb7b79a9b81702eaa4"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ia.csv": "816d5d5b3044105710fca67021188cdfe4df9edf7efd53153a4464eb13f7107e"
   },
   "byKey": {
     "IA:us-senate:state": [
@@ -117,8 +117,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "adam.zabner@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihe76H",
         "social": {}
       }
@@ -131,8 +131,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "aime.wichtendahl@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37390",
         "social": {}
       }
@@ -145,8 +145,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "amy.nielsen@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXNTL1",
         "social": {}
       }
@@ -159,8 +159,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "angel.ramirez@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?personID=6145",
         "social": {}
       }
@@ -173,8 +173,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "ann.meyer@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -187,8 +187,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "austin.baeth@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkvT",
         "social": {}
       }
@@ -201,8 +201,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "austin.harris@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33971&ga=90",
         "social": {}
       }
@@ -215,8 +215,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "barb.kniffmcculla@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33977&ga=90",
         "social": {}
       }
@@ -229,8 +229,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "beth.wessel-kroeschell@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXNo2T",
         "social": {}
       }
@@ -243,8 +243,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "bill.gustoff@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/h6jOxr",
         "social": {}
       }
@@ -257,8 +257,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "blaine.watkins@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=28966",
         "social": {}
       }
@@ -271,8 +271,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "bob.kressig@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://iowa.us19.list-manage.com/subscribe?u=9f68e4c04f9646e4baeec6d78&id=77ff2ca7e5",
         "social": {}
       }
@@ -285,8 +285,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "bobby.kaufmann@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -299,8 +299,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "brent.siegrist@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -313,8 +313,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "brett.barker@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37386",
         "social": {}
       }
@@ -327,8 +327,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "brian.lohse@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -341,8 +341,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "brian.meyer@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=6377&ga=89",
         "social": {}
       }
@@ -355,8 +355,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "brooke.boden@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://brookeforiowa.us7.list-manage.com/subscribe?u=2729c18ae239c6270f597da67&id=dbd3dab3ff",
         "social": {}
       }
@@ -369,8 +369,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "carter.nordman@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -383,8 +383,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "chad.behn@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37384",
         "social": {}
       }
@@ -397,8 +397,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "chad.ingels@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://iowa.us7.list-manage.com/subscribe?u=2ab7b475cd3c7661510125056&id=4b2e51f33d",
         "social": {}
       }
@@ -411,8 +411,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "charley.thomson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33983&ga=90",
         "social": {}
       }
@@ -425,8 +425,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "christian.hermanson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37387",
         "social": {}
       }
@@ -439,8 +439,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "cindy.golding@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33990&ga=90",
         "social": {}
       }
@@ -453,8 +453,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "craig.johnson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gSVn0f",
         "social": {}
       }
@@ -467,8 +467,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "craig.williams@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -481,8 +481,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "dan.gehlbach@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33980&ga=90",
         "social": {}
       }
@@ -495,8 +495,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "daniel.gosa@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37391",
         "social": {}
       }
@@ -509,8 +509,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "david.blom@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=25125",
         "social": {}
       }
@@ -523,8 +523,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "david.young@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33972&ga=90",
         "social": {}
       }
@@ -537,8 +537,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "david.jacoby@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXMR_X",
         "social": {}
       }
@@ -551,8 +551,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "david.sieck@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -565,8 +565,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "dean.fisher@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.deanfisher.com",
         "social": {}
       }
@@ -579,8 +579,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "derek.wulf@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33986&ga=90",
         "social": {}
       }
@@ -593,8 +593,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "devon.wood@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33968&ga=90",
         "social": {}
       }
@@ -607,8 +607,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "eddie.andrews@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -621,8 +621,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "elinor.levin@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkwn",
         "social": {}
       }
@@ -635,8 +635,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "elizabeth.wilson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihOgIP",
         "social": {}
       }
@@ -649,8 +649,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "eric.gjerde@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/hn8I8P",
         "social": {}
       }
@@ -663,8 +663,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "gary.mohr@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://facebook.us4.list-manage.com/subscribe?u=4f656da8e0485e1a4a8032e0f&id=f0dd08c637",
         "social": {}
       }
@@ -677,8 +677,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "hans.wilz@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33970&ga=90",
         "social": {}
       }
@@ -691,8 +691,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "heather.hora@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33995&ga=90",
         "social": {}
       }
@@ -705,8 +705,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "heather.matson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkwz",
         "social": {}
       }
@@ -719,8 +719,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "helena.hayes@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33991&ga=90",
         "social": {}
       }
@@ -733,8 +733,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "henry.stone@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://iowa.us7.list-manage.com/subscribe?u=b7d249185b0959748eda3cd67&id=04fa01942f",
         "social": {}
       }
@@ -747,8 +747,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "j.d.scholten@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkwH",
         "social": {}
       }
@@ -761,8 +761,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "jacob.bossman@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -775,8 +775,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "jane.bloomingdale@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -789,8 +789,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "jason.gearhart@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37388",
         "social": {}
       }
@@ -803,8 +803,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "jeff.cooling@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkv5",
         "social": {}
       }
@@ -817,8 +817,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "jeff.shipley@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -831,8 +831,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "jennifer.konfrst@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXUjrH",
         "social": {}
       }
@@ -845,8 +845,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "jennifer.smith@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37389",
         "social": {}
       }
@@ -859,8 +859,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "jerome.amosjr@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkvP",
         "social": {}
       }
@@ -873,8 +873,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "john.wills@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -887,8 +887,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "josh.turek@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihe76n",
         "social": {}
       }
@@ -901,8 +901,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "joshua.meggers@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33981&ga=90",
         "social": {}
       }
@@ -915,8 +915,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "judd.lawler@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37392",
         "social": {}
       }
@@ -929,8 +929,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "ken.croken@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkwb",
         "social": {}
       }
@@ -943,8 +943,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "kenan.judge@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXSavj",
         "social": {}
       }
@@ -957,8 +957,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "larry.mcburney@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37383",
         "social": {}
       }
@@ -971,8 +971,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "lindsay.james@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXSDkT",
         "social": {}
       }
@@ -985,8 +985,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "mark.cisneros@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -999,8 +999,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "mark.thompson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33982&ga=90",
         "social": {}
       }
@@ -1013,8 +1013,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "mary.madison@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihfkwv",
         "social": {}
       }
@@ -1027,8 +1027,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "matt.windschitl@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1041,8 +1041,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "matthew.rinker@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33998&ga=90",
         "social": {}
       }
@@ -1055,8 +1055,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "megan.jones@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.jonesforiowa.com",
         "social": {}
       }
@@ -1069,8 +1069,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "megan.srinivas@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihe76f",
         "social": {}
       }
@@ -1083,8 +1083,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "michael.bergan@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://iowa.us4.list-manage.com/subscribe?u=cda8d4cec739450efbb093a0a&id=09e9bff453",
         "social": {}
       }
@@ -1097,8 +1097,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "mike.vondran@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33996&ga=90",
         "social": {}
       }
@@ -1111,8 +1111,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "monica.kurth@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXNhsX",
         "social": {}
       }
@@ -1125,8 +1125,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "norlin.mommsen@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1139,8 +1139,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "pat.grassley@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1153,8 +1153,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "ray.sorensen@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://iowa.us20.list-manage.com/subscribe?u=bf8ea8a70bdafa528d6feb893&id=cf761d2cb3",
         "social": {}
       }
@@ -1167,8 +1167,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rick.olson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=776&ga=89",
         "social": {}
       }
@@ -1181,8 +1181,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "rob.johnson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37381",
         "social": {}
       }
@@ -1195,8 +1195,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "robert.henderson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33964&ga=90",
         "social": {}
       }
@@ -1209,8 +1209,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "ross.wilburn@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXMQCb",
         "social": {}
       }
@@ -1223,8 +1223,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "ruth.ann.gaines@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXMYEr",
         "social": {}
       }
@@ -1237,8 +1237,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "ryan.weldon@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37382",
         "social": {}
       }
@@ -1251,8 +1251,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sam.wengryn@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37380",
         "social": {}
       }
@@ -1265,8 +1265,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "samantha.fett@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37379",
         "social": {}
       }
@@ -1279,8 +1279,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "sean.bagniewski@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/ihS4LT",
         "social": {}
       }
@@ -1293,8 +1293,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "shannon.latham@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1307,8 +1307,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "shannon.lundgren@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://facebook.us14.list-manage.com/subscribe?u=2aece3f2f1c3b4cc01a0cc692&id=8fc149e435",
         "social": {}
       }
@@ -1321,8 +1321,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "skyler.wheeler@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1335,8 +1335,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "steven.bradley@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1349,8 +1349,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "steven.holt@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1363,8 +1363,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "taylor.collins@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=27618&ga=90",
         "social": {}
       }
@@ -1377,8 +1377,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "thomas.gerhold@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1391,8 +1391,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "timi.brown-powers@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXSzO1",
         "social": {}
       }
@@ -1405,8 +1405,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "tom.determann@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33984&ga=90",
         "social": {}
       }
@@ -1419,8 +1419,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "tom.jeneary@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1433,8 +1433,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "tom.moore@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1447,8 +1447,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "tracy.ehlert@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://eepurl.com/gXOgt9",
         "social": {}
       }
@@ -1461,8 +1461,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "travis.sitzmann@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37378",
         "social": {}
       }
@@ -1475,8 +1475,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "wendy.larson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?personID=39538",
         "social": {}
       }
@@ -1489,8 +1489,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "zachary.dieken@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3221",
+        "address": "State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator/newsletter?id=33965&ga=90",
         "social": {}
       }
@@ -1503,8 +1503,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "adrian.dickey@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1517,8 +1517,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "amy.sinclair@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-725-4122",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1531,8 +1531,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "annette.sweeney@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1545,8 +1545,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "art.staed@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=10743",
         "social": {}
       }
@@ -1559,8 +1559,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "carrie.koelker@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1573,8 +1573,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "catelin.drey@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?personID=39183",
         "social": {}
       }
@@ -1587,8 +1587,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "charlie.mcclintock@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://gmail.us7.list-manage.com/subscribe?u=042fc53ef84961eacea578a65&id=5c8a12c5c7",
         "social": {}
       }
@@ -1601,8 +1601,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "cherielynn.westrich@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1615,8 +1615,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "cindy.winckler@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=44",
         "social": {}
       }
@@ -1629,8 +1629,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "dan.dawson@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1643,8 +1643,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "dan.zumbach@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1657,8 +1657,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "dave.sires@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37464",
         "social": {}
       }
@@ -1671,8 +1671,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "david.rowley@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1685,8 +1685,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "dawn.driscoll@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1699,8 +1699,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "dennis.guth@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1713,8 +1713,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "doug.campbell@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37463",
         "social": {}
       }
@@ -1727,8 +1727,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "herman.quirmbach@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?personID=161",
         "social": {}
       }
@@ -1741,8 +1741,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "izaah.knox@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=34010",
         "social": {}
       }
@@ -1755,8 +1755,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "jack.whitver@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3560",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1769,8 +1769,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "janet.petersen@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://mailchi.mp/legis/petersen",
         "social": {}
       }
@@ -1783,8 +1783,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "janice.weiner@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=34011",
         "social": {}
       }
@@ -1797,8 +1797,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "jason.schultz@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1811,8 +1811,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "jeff.reichman@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1825,8 +1825,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "jeff.taylor@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1839,8 +1839,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "jesse.green@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1853,8 +1853,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "kara.warme@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37462",
         "social": {}
       }
@@ -1867,8 +1867,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "ken.rozenboom@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1881,8 +1881,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "kerry.gruenhagen@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1895,8 +1895,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "kevin.alons@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1909,8 +1909,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "liz.bennett@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=14806",
         "social": {}
       }
@@ -1923,8 +1923,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "lynn.evans@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1937,8 +1937,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "mark.costello@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1951,8 +1951,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "mark.lofgren@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1965,8 +1965,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "matt.blake@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37460",
         "social": {}
       }
@@ -1979,8 +1979,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "mike.bousselot@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -1993,8 +1993,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "mike.klimesh@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -2007,8 +2007,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "mike.pike@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37458",
         "social": {}
       }
@@ -2021,8 +2021,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "mike.zimmer@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?personID=37960",
         "social": {}
       }
@@ -2035,8 +2035,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "molly.donahue@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=88&personID=27031",
         "social": {}
       }
@@ -2049,8 +2049,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "renee.hardman@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?personID=39593",
         "social": {}
       }
@@ -2063,8 +2063,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sandy.salmon@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -2077,8 +2077,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sarah.trone.garriott@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://mailchi.mp/legis/trone-garriott",
         "social": {}
       }
@@ -2091,8 +2091,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "scott.webster@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -2105,8 +2105,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "tim.kraayenbrink@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -2119,8 +2119,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "tom.shipley@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": null,
         "social": {}
       }
@@ -2133,8 +2133,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "thomas.townsend@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://www.legis.iowa.gov/legislators/legislator?ga=91&personID=37465",
         "social": {}
       }
@@ -2147,8 +2147,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "tony.bisignano@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://mailchi.mp/legis/bisignano",
         "social": {}
       }
@@ -2161,8 +2161,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "bill.dotzler@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://mailchi.mp/legis/dotzler",
         "social": {}
       }
@@ -2175,8 +2175,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "zach.wahls@legis.iowa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "515-281-3371",
+        "address": "1007 E. Grand Ave., Des Moines, IA 50319",
         "website": "https://mailchi.mp/legis/wahls",
         "social": {}
       }

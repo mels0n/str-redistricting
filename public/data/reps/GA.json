@@ -1,9 +1,9 @@
 {
   "state": "GA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ga.csv": "3ded374828165af543c8f684440cc61e2b8196907db3a284cb804354aba6a4c6"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ga.csv": "28a0a5e7c8a7cf5158e5dfbf7f0ca060f628fb800048f814f75575e72bbf9426"
   },
   "byKey": {
     "GA:us-house:02": [
@@ -296,8 +296,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "akbar.ali@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0116",
+        "address": "Room 409-E, Coverdell Legislative Office Building, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5089",
         "social": {}
       }
@@ -310,8 +310,8 @@
         "districtCode": "168",
         "contactUrl": null,
         "email": "al.williams@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=230&Session=27",
         "social": {}
       }
@@ -324,8 +324,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "alan.powell@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-3793",
+        "address": "Room 613-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=187&Session=27",
         "social": {}
       }
@@ -338,8 +338,8 @@
         "districtCode": "177",
         "contactUrl": null,
         "email": "alvin.payton@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-E, Coverdell Legislative Office Building, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5096?session=1034",
         "social": {}
       }
@@ -352,8 +352,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "angela.moore@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0126",
+        "address": "Room 411-H, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -366,8 +366,8 @@
         "districtCode": "169",
         "contactUrl": null,
         "email": "angie.osteen@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5084",
         "social": {}
       }
@@ -380,8 +380,8 @@
         "districtCode": "163",
         "contactUrl": null,
         "email": "anneallen.westbrook@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0116",
+        "address": "Room 409-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -394,8 +394,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "arlene.beckles@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0109",
+        "address": "Room 404-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5076",
         "social": {}
       }
@@ -408,8 +408,8 @@
         "districtCode": "135",
         "contactUrl": null,
         "email": "beth.camp@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7153",
+        "address": "State Capitol Room 218-D, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -422,8 +422,8 @@
         "districtCode": "147",
         "contactUrl": null,
         "email": "bethany.ballard@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -436,8 +436,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "betsy.holland@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0116",
+        "address": "Room 409-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4943&Session=27",
         "social": {}
       }
@@ -450,8 +450,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "bill.fincher@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5092",
         "social": {}
       }
@@ -464,8 +464,8 @@
         "districtCode": "161",
         "contactUrl": null,
         "email": "bill.hitchens@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5126",
+        "address": "State Capitol Room 217, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=823&Session=27",
         "social": {}
       }
@@ -478,8 +478,8 @@
         "districtCode": "157",
         "contactUrl": null,
         "email": "bill.werkheiser@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5132",
+        "address": "State Capitol Room 218-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=863&Session=27",
         "social": {}
       }
@@ -492,8 +492,8 @@
         "districtCode": "152",
         "contactUrl": null,
         "email": "bill.yearta@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2248",
+        "address": "State Capitol Room 245-E, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4969&Session=27",
         "social": {}
       }
@@ -506,8 +506,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "billy.mitchell@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=172&Session=27",
         "social": {}
       }
@@ -520,8 +520,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "brad.thomas@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -534,8 +534,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "brent.cox@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -548,8 +548,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "brian.prince@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0298",
+        "address": "Room 608-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=847&Session=27",
         "social": {}
       }
@@ -562,8 +562,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "bruce.williamson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5025",
+        "address": "State Capitol Room 415-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=778&Session=27",
         "social": {}
       }
@@ -576,8 +576,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "bryce.berry@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0220",
+        "address": "Room 509-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5069",
         "social": {}
       }
@@ -590,8 +590,8 @@
         "districtCode": "167",
         "contactUrl": null,
         "email": "buddy.deloach@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7857",
+        "address": "State Capitol Room 401-H, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -604,8 +604,8 @@
         "districtCode": "158",
         "contactUrl": null,
         "email": "butch.parrish@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5141",
+        "address": "State Capitol Room HM-1, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=183&Session=27",
         "social": {}
       }
@@ -618,8 +618,8 @@
         "districtCode": "162",
         "contactUrl": null,
         "email": "carl.gilliard@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4881&Session=27",
         "social": {}
       }
@@ -632,8 +632,8 @@
         "districtCode": "139",
         "contactUrl": null,
         "email": "carmen.rice@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0188",
+        "address": "Room 504-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5064",
         "social": {}
       }
@@ -646,8 +646,8 @@
         "districtCode": "141",
         "contactUrl": null,
         "email": "carolyn.hugley@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5058",
+        "address": "Room 609, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=133&Session=27",
         "social": {}
       }
@@ -660,8 +660,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "carter.barrett@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -674,8 +674,8 @@
         "districtCode": "172",
         "contactUrl": null,
         "email": "chas.cannon@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0177",
+        "address": "Room 501-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -688,8 +688,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "charlice.byrd@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0213",
+        "address": "Room 508-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -702,8 +702,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "chris.erwin@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7850",
+        "address": "State Capitol Room 220-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4965&Session=27",
         "social": {}
       }
@@ -716,8 +716,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "chuck.martin@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5146",
+        "address": "State Capitol Room 417-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=164&Session=27",
         "social": {}
       }
@@ -730,8 +730,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "chuck.efstration@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5052",
+        "address": "State Capitol Room 338, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=846&Session=27",
         "social": {}
       }
@@ -744,8 +744,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "clint.crowe@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -758,8 +758,8 @@
         "districtCode": "144",
         "contactUrl": null,
         "email": "dale.washburn@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-H, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4958&Session=27",
         "social": {}
       }
@@ -772,8 +772,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "danny.mathis@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4959&Session=27",
         "social": {}
       }
@@ -786,8 +786,8 @@
         "districtCode": "173",
         "contactUrl": null,
         "email": "darlene.taylor@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2246",
+        "address": "State Capitol Room 245-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=786&Session=27",
         "social": {}
       }
@@ -800,8 +800,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "darshun.kendrick@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=770&Session=27",
         "social": {}
       }
@@ -814,8 +814,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "david.clark@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0188",
+        "address": "Room 504-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=867&Session=27",
         "social": {}
       }
@@ -828,8 +828,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "david.huddleston@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -842,8 +842,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "david.jenkins@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0188",
+        "address": "Room 504-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -856,8 +856,8 @@
         "districtCode": "153",
         "contactUrl": null,
         "email": "david.sampson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0109",
+        "address": "Room 404-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -870,8 +870,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "david.wilkerson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=760&Session=27",
         "social": {}
       }
@@ -884,8 +884,8 @@
         "districtCode": "137",
         "contactUrl": null,
         "email": "debbie.buckner@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0116",
+        "address": "Room 409-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=71&Session=27",
         "social": {}
       }
@@ -898,8 +898,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "deborah.silcox@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-657-1803",
+        "address": "Room 408-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4887&Session=27",
         "social": {}
       }
@@ -912,8 +912,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "debra.bazemore@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4890&Session=27",
         "social": {}
       }
@@ -926,8 +926,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "demetrius.douglas@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-I, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=817&Session=27",
         "social": {}
       }
@@ -940,8 +940,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "derrick.jackson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -954,8 +954,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "derrick.mccollum@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -968,8 +968,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "devan.seabaugh@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-651-7737",
+        "address": "State Capitol Room 109, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -982,8 +982,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "dewey.mcclain@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0220",
+        "address": "Room 509-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=845&Session=27",
         "social": {}
       }
@@ -996,8 +996,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "don.parsons@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5143",
+        "address": "State Capitol Room 402, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=184&Session=27",
         "social": {}
       }
@@ -1010,8 +1010,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "doreen.carter@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0220",
+        "address": "Room 509-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=3877&Session=27",
         "social": {}
       }
@@ -1024,8 +1024,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "eddie.lumsden@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7850",
+        "address": "State Capitol Room 220-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=826&Session=27",
         "social": {}
       }
@@ -1038,8 +1038,8 @@
         "districtCode": "165",
         "contactUrl": null,
         "email": "edna.jackson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0265",
+        "address": "Room 604-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1052,8 +1052,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "el-mahdi.holly@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4954&Session=27",
         "social": {}
       }
@@ -1066,8 +1066,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "emory.dunahoo@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7857",
+        "address": "State Capitol Room 401-J, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=797&Session=27",
         "social": {}
       }
@@ -1080,8 +1080,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "eric.bell@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0126",
+        "address": "Room 411-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1094,8 +1094,8 @@
         "districtCode": "121",
         "contactUrl": null,
         "email": "eric.gisler@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5091",
         "social": {}
       }
@@ -1108,8 +1108,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "esther.panitch@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1122,8 +1122,8 @@
         "districtCode": "149",
         "contactUrl": null,
         "email": "floyd.griffin@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5083",
         "social": {}
       }
@@ -1136,8 +1136,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "gabe.okoye@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0220",
+        "address": "Room 509-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1150,8 +1150,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "gabriel.sanchez@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0126",
+        "address": "Room 411-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5068",
         "social": {}
       }
@@ -1164,8 +1164,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "gary.richardson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5063",
         "social": {}
       }
@@ -1178,8 +1178,8 @@
         "districtCode": "154",
         "contactUrl": null,
         "email": "gerald.greene@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-9210",
+        "address": "State Capitol Room 416-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=115&Session=27",
         "social": {}
       }
@@ -1192,8 +1192,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "ginny.ehrhart@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5024",
+        "address": "State Capitol Room 415, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4937&Session=27",
         "social": {}
       }
@@ -1206,8 +1206,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "holt.persinger@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0213",
+        "address": "Room 508-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1220,8 +1220,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "houston.gaines@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4955&Session=27",
         "social": {}
       }
@@ -1234,8 +1234,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "imani.barnes@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1248,8 +1248,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "inga.willis@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1262,8 +1262,8 @@
         "districtCode": "170",
         "contactUrl": null,
         "email": "jaclyn.ford@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5085",
         "social": {}
       }
@@ -1276,8 +1276,8 @@
         "districtCode": "176",
         "contactUrl": null,
         "email": "james.burchett@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5024",
+        "address": "State Capitol Room 415, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4967&Session=27",
         "social": {}
       }
@@ -1290,8 +1290,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "jan.jones@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5072",
+        "address": "State Capitol Room 340, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=142&Session=27",
         "social": {}
       }
@@ -1304,8 +1304,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "jasmine.clark@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4953&Session=27",
         "social": {}
       }
@@ -1318,8 +1318,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "jason.ridley@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-3947",
+        "address": "Room 614-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4883&Session=27",
         "social": {}
       }
@@ -1332,8 +1332,8 @@
         "districtCode": "166",
         "contactUrl": null,
         "email": "jesse.petrea@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5115",
+        "address": "State Capitol Room 226-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=862&Session=27",
         "social": {}
       }
@@ -1346,8 +1346,8 @@
         "districtCode": "171",
         "contactUrl": null,
         "email": "joe.campbell@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4970&Session=27",
         "social": {}
       }
@@ -1360,8 +1360,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "john.carson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7855",
+        "address": "State Capitol Room 401-E, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=795&Session=27",
         "social": {}
       }
@@ -1374,8 +1374,8 @@
         "districtCode": "174",
         "contactUrl": null,
         "email": "john.corbett@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5105",
+        "address": "State Capitol Room 131-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=859&Session=27",
         "social": {}
       }
@@ -1388,8 +1388,8 @@
         "districtCode": "175",
         "contactUrl": null,
         "email": "john.lahood@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5105",
+        "address": "State Capitol Room 131-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4923&Session=27",
         "social": {}
       }
@@ -1402,8 +1402,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "johnny.chastain@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1416,8 +1416,8 @@
         "districtCode": "159",
         "contactUrl": null,
         "email": "jon.burns@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5020",
+        "address": "State Capitol Room 332, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=73&Session=27",
         "social": {}
       }
@@ -1430,8 +1430,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "jordan.ridley@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1444,8 +1444,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "joseph.gullett@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2248",
+        "address": "State Capitol Room 245-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4936&Session=27",
         "social": {}
       }
@@ -1458,8 +1458,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "josh.bonner@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-7853",
+        "address": "State Capitol Room 401-F, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4893&Session=27",
         "social": {}
       }
@@ -1472,8 +1472,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "justin.howard@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0177",
+        "address": "Room 501-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5073",
         "social": {}
       }
@@ -1486,8 +1486,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "karen.lupton@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1500,8 +1500,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "karen.mathiak@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0213",
+        "address": "Room 508-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4894&Session=27",
         "social": {}
       }
@@ -1514,8 +1514,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "karla.drenner@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-H, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=95&Session=27",
         "social": {}
       }
@@ -1528,8 +1528,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "karlton.howard@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1542,8 +1542,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "kasey.carpenter@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7857",
+        "address": "State Capitol Room 401-I, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4911&Session=27",
         "social": {}
       }
@@ -1556,8 +1556,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "katie.dempsey@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2248",
+        "address": "State Capitol Room 245-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=92&Session=27",
         "social": {}
       }
@@ -1570,8 +1570,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "kim.schofield@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0298",
+        "address": "Room 608-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4916&Session=27",
         "social": {}
       }
@@ -1584,8 +1584,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "kimberly.alexander@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=806&Session=27",
         "social": {}
       }
@@ -1598,8 +1598,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "kimberly.new@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1612,8 +1612,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "lc.myles@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0265",
+        "address": "Room 604-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5079",
         "social": {}
       }
@@ -1626,8 +1626,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "lauren.mcdonald@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7855",
+        "address": "State Capitol Room 401-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1640,8 +1640,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "lee.hawkins@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7855",
+        "address": "State Capitol Room 401-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=19&Session=27",
         "social": {}
       }
@@ -1654,8 +1654,8 @@
         "districtCode": "156",
         "contactUrl": null,
         "email": "leesa.hagan@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0177",
+        "address": "Room 501-H, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1668,8 +1668,8 @@
         "districtCode": "160",
         "contactUrl": null,
         "email": "lehman.franklin@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0178",
+        "address": "Room 501-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1682,8 +1682,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "lisa.campbell@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1696,8 +1696,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "long.tran@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1710,8 +1710,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "lydia.glaize@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0116",
+        "address": "Room 409-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1724,8 +1724,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "lynn.smith@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7149",
+        "address": "State Capitol Room 228-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=212&Session=27",
         "social": {}
       }
@@ -1738,8 +1738,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "mack.jackson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-H, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=738&Session=27",
         "social": {}
       }
@@ -1752,8 +1752,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "mark.newton@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7855",
+        "address": "State Capitol Room 401-D, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4902&Session=27",
         "social": {}
       }
@@ -1766,8 +1766,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "martin.momtahan@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0178",
+        "address": "Room 501-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4935&Session=27",
         "social": {}
       }
@@ -1780,8 +1780,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "marvin.lim@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1794,8 +1794,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "maryann.santos@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5078",
         "social": {}
       }
@@ -1808,8 +1808,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "maryfrances.williams@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4938&Session=27",
         "social": {}
       }
@@ -1822,8 +1822,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "mary.oliver@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0265",
+        "address": "Room 604-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1836,8 +1836,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "matt.barton@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-3947",
+        "address": "Room 614-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4966&Session=27",
         "social": {}
       }
@@ -1850,8 +1850,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "matt.dubnik@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2246",
+        "address": "State Capitol Room 245-D, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4886&Session=27",
         "social": {}
       }
@@ -1864,8 +1864,8 @@
         "districtCode": "155",
         "contactUrl": null,
         "email": "matt.hatchett@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2247",
+        "address": "State Capitol Room 243, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=781&Session=27",
         "social": {}
       }
@@ -1878,8 +1878,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "matt.reeves@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0152",
+        "address": "Room 401-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1892,8 +1892,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "matthew.gambill@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-651-7737",
+        "address": "State Capitol Room 109, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4934&Session=27",
         "social": {}
       }
@@ -1906,8 +1906,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "mekyah.mcqueen@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0109",
+        "address": "Room 404-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5070",
         "social": {}
       }
@@ -1920,8 +1920,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "michael.smith@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0265",
+        "address": "Room 604-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=832&Session=27",
         "social": {}
       }
@@ -1934,8 +1934,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "michelle.au@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1948,8 +1948,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "mike.cameron@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0188",
+        "address": "Room 504-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -1962,8 +1962,8 @@
         "districtCode": "151",
         "contactUrl": null,
         "email": "mike.cheokas@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-7853",
+        "address": "State Capitol Room 401-G, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=81&Session=27",
         "social": {}
       }
@@ -1976,8 +1976,8 @@
         "districtCode": "142",
         "contactUrl": null,
         "email": "miriam.paris@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0109",
+        "address": "Room 404-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=794&Session=27",
         "social": {}
       }
@@ -1990,8 +1990,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "mitchell.horner@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2004,8 +2004,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "mitchell.scoggins@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4964&Session=27",
         "social": {}
       }
@@ -2018,8 +2018,8 @@
         "districtCode": "143",
         "contactUrl": null,
         "email": "anissa.jones@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5081",
         "social": {}
       }
@@ -2032,8 +2032,8 @@
         "districtCode": "148",
         "contactUrl": null,
         "email": "noel.williams@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5146",
+        "address": "State Capitol Room 417-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4960&Session=27",
         "social": {}
       }
@@ -2046,8 +2046,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "noelle.kahaian@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0177",
+        "address": "Room 501-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5075",
         "social": {}
       }
@@ -2060,8 +2060,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "omari.crawford@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2074,8 +2074,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "park.cannon@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-H, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4880&Session=27",
         "social": {}
       }
@@ -2088,8 +2088,8 @@
         "districtCode": "150",
         "contactUrl": null,
         "email": "patty.stinson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0213",
+        "address": "Room 508-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=811&Session=27",
         "social": {}
       }
@@ -2102,8 +2102,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "phil.olaleye@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0220",
+        "address": "Room 509-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2116,8 +2116,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "regina.lewis-ward@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0287",
+        "address": "Room 607-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2130,8 +2130,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "reynaldo.martinez@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2144,8 +2144,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "rhonda.burnough@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0116",
+        "address": "Room 409-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4895&Session=27",
         "social": {}
       }
@@ -2158,8 +2158,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "rhonda.taylor@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0265",
+        "address": "Room 604-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2172,8 +2172,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "rick.jasperse@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7153",
+        "address": "State Capitol Room 218-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=755&Session=27",
         "social": {}
       }
@@ -2186,8 +2186,8 @@
         "districtCode": "179",
         "contactUrl": null,
         "email": "rick.townsend@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0178",
+        "address": "Room 501-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2200,8 +2200,8 @@
         "districtCode": "131",
         "contactUrl": null,
         "email": "rob.clifton@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-657-1803",
+        "address": "Room 408-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5080",
         "social": {}
       }
@@ -2214,8 +2214,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "rob.leverett@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5132",
+        "address": "State Capitol Room 218-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2228,8 +2228,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "robert.dawson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5072",
         "social": {}
       }
@@ -2242,8 +2242,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "robert.dickey@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5099",
+        "address": "State Capitol Room 228-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=791&Session=27",
         "social": {}
       }
@@ -2256,8 +2256,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "robert.flournoy@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5074",
         "social": {}
       }
@@ -2270,8 +2270,8 @@
         "districtCode": "164",
         "contactUrl": null,
         "email": "ron.stephens@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5115",
+        "address": "State Capitol Room 226-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=219&Session=27",
         "social": {}
       }
@@ -2284,8 +2284,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "ruwa.romman@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0220",
+        "address": "Room 509-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2298,8 +2298,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "saira.draper@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0265",
+        "address": "Room 604-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2312,8 +2312,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "sam.park@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5059",
+        "address": "Room 609, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4901&Session=27",
         "social": {}
       }
@@ -2326,8 +2326,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "sandra.scott@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0314",
+        "address": "Room 611-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=766&Session=27",
         "social": {}
       }
@@ -2340,8 +2340,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "sandy.donatucci@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0177",
+        "address": "Room 501-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5077",
         "social": {}
       }
@@ -2354,8 +2354,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "scott.hilton@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0188",
+        "address": "Room 504-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2368,8 +2368,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "scott.holcomb@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-I, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=769&Session=27",
         "social": {}
       }
@@ -2382,8 +2382,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "segun.adeyina@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2396,8 +2396,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "sharon.cooper@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5069",
+        "address": "State Capitol Room 436, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=86&Session=27",
         "social": {}
       }
@@ -2410,8 +2410,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "sharon.henderson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7859",
+        "address": "Room 512-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2424,8 +2424,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "shaw.blackmon@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5103",
+        "address": "State Capitol Room 133, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=1878&Session=27",
         "social": {}
       }
@@ -2438,8 +2438,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "shea.roberts@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0298",
+        "address": "Room 608-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2452,8 +2452,8 @@
         "districtCode": "130",
         "contactUrl": null,
         "email": "sheila.nelson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0126",
+        "address": "Room 411-A, Coverdell Legislative Office Building, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4903&Session=27",
         "social": {}
       }
@@ -2466,8 +2466,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "sheila.jones@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0308",
+        "address": "Room 404-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=143&Session=27",
         "social": {}
       }
@@ -2480,8 +2480,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "solomon.adesanya@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0220",
+        "address": "Room 509-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2494,8 +2494,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "soo.hong@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5025",
+        "address": "State Capitol Room 415, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2508,8 +2508,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "spencer.frye@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0265",
+        "address": "Room 604-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=819&Session=27",
         "social": {}
       }
@@ -2522,8 +2522,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "stacey.evans@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0116",
+        "address": "Room 409-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=762&Session=25",
         "social": {}
       }
@@ -2536,8 +2536,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "stan.gunter@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5125",
+        "address": "State Capitol Room 132, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2550,8 +2550,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "steve.tarvin@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-3793",
+        "address": "Room 613-C, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=849&Session=27",
         "social": {}
       }
@@ -2564,8 +2564,8 @@
         "districtCode": "178",
         "contactUrl": null,
         "email": "steven.meeks@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2246",
+        "address": "State Capitol Room 245-F, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4961&Session=27",
         "social": {}
       }
@@ -2578,8 +2578,8 @@
         "districtCode": "180",
         "contactUrl": null,
         "email": "steven.sainz@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-657-1803",
+        "address": "Room 408-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4962&Session=27",
         "social": {}
       }
@@ -2592,8 +2592,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "sylvia.baker@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5071",
         "social": {}
       }
@@ -2606,8 +2606,8 @@
         "districtCode": "145",
         "contactUrl": null,
         "email": "tangie.herring@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5082",
         "social": {}
       }
@@ -2620,8 +2620,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "tanya.miller@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0298",
+        "address": "Room 608-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2634,8 +2634,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "terry.cummings@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0202",
+        "address": "Room 507-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2648,8 +2648,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "tim.fleming@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0188",
+        "address": "Room 504-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2662,8 +2662,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "todd.jones@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-9210",
+        "address": "State Capitol Room 416-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4885&Session=27",
         "social": {}
       }
@@ -2676,8 +2676,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "tremaine.reese@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0109",
+        "address": "Room 404-E, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2690,8 +2690,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "trey.kelley@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0188",
+        "address": "Room 504-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=825&Session=27",
         "social": {}
       }
@@ -2704,8 +2704,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "trey.rhodes@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5099",
+        "address": "State Capitol Room 228-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=876&Session=27",
         "social": {}
       }
@@ -2718,8 +2718,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "tyler.smith@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-7853",
+        "address": "State Capitol Room 401-K, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2732,8 +2732,8 @@
         "districtCode": "138",
         "contactUrl": null,
         "email": "vance.smith@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0254",
+        "address": "Room 601-G, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=215&Session=27",
         "social": {}
       }
@@ -2746,8 +2746,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "venola.mason@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0126",
+        "address": "Room 411-B, Coverdell Legislative Office Building, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5095",
         "social": {}
       }
@@ -2760,8 +2760,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "victor.anderson@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0325",
+        "address": "Room 612-H, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2774,8 +2774,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "viola.davis@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0109",
+        "address": "Room 404-D, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4947&Session=27",
         "social": {}
       }
@@ -2788,8 +2788,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "will.wade@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-651-7737",
+        "address": "State Capitol Room 109, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2802,8 +2802,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "yasmin.neal@house.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6372",
+        "address": "Room 511-F, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house",
         "social": {}
       }
@@ -2816,8 +2816,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "adrienne.whitecarden@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-5263",
+        "address": "Room 320-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5097",
         "social": {}
       }
@@ -2830,8 +2830,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "ben.watson@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7880",
+        "address": "Room 325-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2844,8 +2844,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "bill.cowsert@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1366",
+        "address": "State Capitol Room 432, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2858,8 +2858,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "billy.hickman@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1371",
+        "address": "Room 304-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2872,8 +2872,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "blake.tillery@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5038",
+        "address": "State Capitol Room 234, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2886,8 +2886,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "bo.hatchett@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7454",
+        "address": "State Capitol Room 109, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2900,8 +2900,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "brian.strickland@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0508",
+        "address": "Room 324-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2914,8 +2914,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "carden.summers@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-9224",
+        "address": "State Capitol Room 121-J, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2928,8 +2928,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "chuck.hufstetler@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0034",
+        "address": "State Capitol Room 121-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2942,8 +2942,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "chuck.payne@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5080",
+        "address": "State Capitol Room 432, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2956,8 +2956,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "clint.dixon@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2518",
+        "address": "State Capitol Room 421-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2970,8 +2970,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "david.lucas@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0150",
+        "address": "State Capitol Room 110-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -2984,8 +2984,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "derek.mallow@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7586",
+        "address": "State Capitol Room 121-H, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/house/5007?session=1029",
         "social": {}
       }
@@ -2998,8 +2998,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "donzella.james@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1379",
+        "address": "State Capitol Room 121-D, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3012,8 +3012,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "drew.echols@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-3931",
+        "address": "Room 305-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5067",
         "social": {}
       }
@@ -3026,8 +3026,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "ed.harbison@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0074",
+        "address": "State Capitol Room 420-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3040,8 +3040,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "ed.setzler@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0256",
+        "address": "Room 322-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=203&Session=27",
         "social": {}
       }
@@ -3054,8 +3054,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "elena.parent@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5109",
+        "address": "State Capitol Room 121-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3068,8 +3068,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "emanuel.jones@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0502",
+        "address": "State Capitol Room 420-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3082,8 +3082,22 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "frank.ginn@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-9224",
+        "address": "State Capitol Room 121-I, 206 Washington St. SW, Atlanta, GA 30334",
+        "website": "https://www.legis.ga.gov/members/senate",
+        "social": {}
+      }
+    ],
+    "GA:state-senate:012": [
+      {
+        "id": "ocd-person/a0bfdc0d-4110-4cd2-b83c-834bba4300f5",
+        "name": "Freddie Sims",
+        "office": "state-senate",
+        "districtCode": "012",
+        "contactUrl": null,
+        "email": "freddie.sims@senate.ga.gov",
+        "phone": "404-463-5259",
+        "address": "State Capitol Room 121-F, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3096,8 +3110,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "gail.davenport@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-5260",
+        "address": "State Capitol Room 121-G, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3110,8 +3124,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "greg.dolezal@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0040",
+        "address": "Room 324-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3124,8 +3138,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "harold.jones@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0036",
+        "address": "State Capitol Room 121-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3138,8 +3152,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "jaha.howard@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-657-2099",
+        "address": "Room 321-B, Coverdell Legislative Office Building, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5090",
         "social": {}
       }
@@ -3152,8 +3166,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "jason.anavitarte@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0085",
+        "address": "State Capitol Room 236, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3166,8 +3180,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "jason.dickerson@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1378",
+        "address": "State Capitol Room 420-D, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5088",
         "social": {}
       }
@@ -3180,8 +3194,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "john.albers@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-8055",
+        "address": "State Capitol Room 421-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3194,8 +3208,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "josh.mclaurin@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-4228",
+        "address": "Room 323-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4942&Session=27",
         "social": {}
       }
@@ -3208,8 +3222,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "kay.kirkpatrick@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2518",
+        "address": "State Capitol Room 421-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3222,8 +3236,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "kenya.wicks@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1562",
+        "address": "Room 319-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5065",
         "social": {}
       }
@@ -3236,8 +3250,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "kim.jackson@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-6882",
+        "address": "Room 303-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3250,8 +3264,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "lanny.thomas@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-657-7716",
+        "address": "Room 323-B, Coverdell Legislative Office Building, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5094",
         "social": {}
       }
@@ -3264,8 +3278,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "larry.walker@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0095",
+        "address": "State Capitol Room 321, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3278,8 +3292,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "lee.anderson@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-5114",
+        "address": "Room 325-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3292,8 +3306,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "marty.harbin@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0078",
+        "address": "Room 302-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3306,8 +3320,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "matt.brass@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0057",
+        "address": "State Capitol Room 453, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3320,8 +3334,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "max.burns@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1376",
+        "address": "Room 327-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3334,8 +3348,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "michael.rhett@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0054",
+        "address": "Room 321-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3348,8 +3362,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "mike.hodges@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7127",
+        "address": "Room 305-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3362,8 +3376,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "nan.orrock@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-8054",
+        "address": "State Capitol Room 420-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3376,8 +3390,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "nikki.merritt@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1310",
+        "address": "State Capitol Room 319-B, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3390,8 +3404,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "randal.mangham@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-657-4640",
+        "address": "Room 320-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/161",
         "social": {}
       }
@@ -3404,8 +3418,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "randy.robertson@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0045",
+        "address": "State Capitol Room 421-F, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3418,8 +3432,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rashaun.kemp@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0105",
+        "address": "State Capitol Room 121-E, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5066",
         "social": {}
       }
@@ -3432,8 +3446,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "rick.williams@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0082",
+        "address": "Room 327-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4905&Session=27",
         "social": {}
       }
@@ -3446,8 +3460,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "russ.goodman@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-1318",
+        "address": "Room 301-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3460,8 +3474,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "sally.harrell@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7871",
+        "address": "State Capitol Room 110-D, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3474,8 +3488,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sam.watson@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-0065",
+        "address": "Room 302-A, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=837&Session=27",
         "social": {}
       }
@@ -3488,8 +3502,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "shawn.still@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7127",
+        "address": "State Capitol Room 421-D, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3502,8 +3516,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sheikh.rahman@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7871",
+        "address": "State Capitol Room 110-C, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3516,8 +3530,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "sonya.halpern@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-9644",
+        "address": "Room 303-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3530,8 +3544,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "steve.gooch@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-9221",
+        "address": "Room 301-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }
@@ -3544,8 +3558,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "steven.mcneel@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2593",
+        "address": "Room 322-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/5093",
         "social": {}
       }
@@ -3558,8 +3572,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "timothy.bearden@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-656-7872",
+        "address": "Room 304-B, Coverdell Legislative Office Building 18 Capitol Square SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate/62",
         "social": {}
       }
@@ -3572,8 +3586,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "tonya.anderson@senate.ga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "404-463-2598",
+        "address": "State Capitol Room 110-A, 206 Washington St. SW, Atlanta, GA 30334",
         "website": "https://www.legis.ga.gov/members/senate",
         "social": {}
       }

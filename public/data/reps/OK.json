@@ -1,9 +1,9 @@
 {
   "state": "OK",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ok.csv": "0bc86b912f7a9be279c02fcf03690adc61085af78fb60e419d073ceee2a5a3f4"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ok.csv": "32fa5afbc46be67a5dd0344a69ae0fd71dfefa0bcfb4ca78d261df79a3282cda"
   },
   "byKey": {
     "OK:us-house:04": [
@@ -132,8 +132,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "aletia.timmons@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7367",
+        "address": "Room 501, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/aletia-timmons",
         "social": {}
       }
@@ -146,8 +146,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "amanda.clinton@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7361",
+        "address": "Room 544, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/amanda-clinton",
         "social": {}
       }
@@ -160,8 +160,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "andy.fugate@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7370",
+        "address": "Room 545, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/andy-fugate",
         "social": {}
       }
@@ -174,8 +174,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "annie.menz@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7386",
+        "address": "Room 502, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/annie-menz",
         "social": {}
       }
@@ -188,8 +188,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "anthony.moore@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7325",
+        "address": "Room 406, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/anthony-moore",
         "social": {}
       }
@@ -202,8 +202,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "arturo.alonso@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7397",
+        "address": "Room 604, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/arturo-alonsosandoval",
         "social": {}
       }
@@ -216,37 +216,9 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "bob.culver@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7408",
+        "address": "Room 504, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/bob-culver",
-        "social": {}
-      }
-    ],
-    "OK:state-house:051": [
-      {
-        "id": "ocd-person/be4edaae-b522-4ce0-bc1d-98b813424f57",
-        "name": "Brad Boles",
-        "office": "state-house",
-        "districtCode": "051",
-        "contactUrl": null,
-        "email": "brad.boles@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/brad-boles",
-        "social": {}
-      }
-    ],
-    "OK:state-house:047": [
-      {
-        "id": "ocd-person/03af3716-0ac4-49f5-b25a-ff757420d87d",
-        "name": "Brian Hill",
-        "office": "state-house",
-        "districtCode": "047",
-        "contactUrl": null,
-        "email": "brian.hill@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/brian-hill",
         "social": {}
       }
     ],
@@ -258,23 +230,37 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "carl.newton@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7339",
+        "address": "Room 507, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/carl-newton",
         "social": {}
       }
     ],
-    "OK:state-house:040": [
+    "OK:state-house:100": [
       {
-        "id": "ocd-person/c5909558-d02d-438e-9c0c-50eb8c88f862",
-        "name": "Chad Caldwell",
+        "id": "ocd-person/658c5fa0-e440-4d87-8324-f5fdb18c0173",
+        "name": "Chaunté Gilmore",
         "office": "state-house",
-        "districtCode": "040",
+        "districtCode": "100",
         "contactUrl": null,
-        "email": "chad.caldwell@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/chad-caldwell",
+        "email": "chaunte.gilmore@okhouse.gov",
+        "phone": "405-557-7403",
+        "address": "Room 544, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/chaunte-gilmore",
+        "social": {}
+      }
+    ],
+    "OK:state-house:085": [
+      {
+        "id": "ocd-person/5178de3f-caae-4043-949b-12ff3c2e2262",
+        "name": "Chelsey Branham",
+        "office": "state-house",
+        "districtCode": "085",
+        "contactUrl": null,
+        "email": "chelsey.branham@okhouse.gov",
+        "phone": "405-557-7392",
+        "address": "Room 601, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/chelsey-branham",
         "social": {}
       }
     ],
@@ -286,23 +272,9 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "chris.banning@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7306",
+        "address": "Room 304, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/59th-chris-banning",
-        "social": {}
-      }
-    ],
-    "OK:state-house:091": [
-      {
-        "id": "ocd-person/5b2d71b9-21c7-4291-ac09-e2840fee2919",
-        "name": "Chris Kannady",
-        "office": "state-house",
-        "districtCode": "091",
-        "contactUrl": null,
-        "email": "chris.kannady@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/chris-kannady",
         "social": {}
       }
     ],
@@ -314,9 +286,23 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "chris.sneed@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7310",
+        "address": "Room 404, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/chris-sneed",
+        "social": {}
+      }
+    ],
+    "OK:state-house:001": [
+      {
+        "id": "ocd-person/e1dff676-2435-47bf-a53c-92ce9a07cc49",
+        "name": "Chris White",
+        "office": "state-house",
+        "districtCode": "001",
+        "contactUrl": null,
+        "email": "chris.white@okhouse.gov",
+        "phone": "405-557-7363",
+        "address": "Room 336, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/chris-white",
         "social": {}
       }
     ],
@@ -328,8 +314,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "clay.staires@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7390",
+        "address": "Room 336, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/clay-staires",
         "social": {}
       }
@@ -342,9 +328,23 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "cody.maynard@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7366",
+        "address": "Room 246, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/cody-maynard",
+        "social": {}
+      }
+    ],
+    "OK:state-house:051": [
+      {
+        "id": "ocd-person/c9edb09b-5b3e-4329-8381-da7946992e20",
+        "name": "Cole Stevens",
+        "office": "state-house",
+        "districtCode": "051",
+        "contactUrl": null,
+        "email": "cole.stevens@okhouse.gov",
+        "phone": "405-557-7405",
+        "address": "Room 347, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/cole-stevens",
         "social": {}
       }
     ],
@@ -356,23 +356,9 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "collin.duel@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7350",
+        "address": "Room 456, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/collin-duel",
-        "social": {}
-      }
-    ],
-    "OK:state-house:085": [
-      {
-        "id": "ocd-person/f9153735-938a-418b-ac4f-6881904861ac",
-        "name": "Cyndi Munson",
-        "office": "state-house",
-        "districtCode": "085",
-        "contactUrl": null,
-        "email": "cyndi.munson@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/cyndi-munson",
         "social": {}
       }
     ],
@@ -384,9 +370,23 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "cynthia.roe@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7365",
+        "address": "Room 205, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/cynthia-roe",
+        "social": {}
+      }
+    ],
+    "OK:state-house:083": [
+      {
+        "id": "ocd-person/37d258a2-4e5c-4e1d-a6c6-8208d6c3dcf4",
+        "name": "Dalton Gau",
+        "office": "state-house",
+        "districtCode": "083",
+        "contactUrl": null,
+        "email": "dalton.gau@okhouse.gov",
+        "phone": "405-557-7409",
+        "address": "Room 603, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/dalton-gau",
         "social": {}
       }
     ],
@@ -398,8 +398,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "daniel.pae@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7374",
+        "address": "Room 240, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/daniel-pae",
         "social": {}
       }
@@ -412,8 +412,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "danny.sterling@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7349",
+        "address": "Room 247, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/danny-sterling",
         "social": {}
       }
@@ -426,8 +426,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "danny.williams@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7372",
+        "address": "Room 500, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/danny-williams",
         "social": {}
       }
@@ -440,9 +440,23 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "david.hardin@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7394",
+        "address": "Room 250, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/david-hardin",
+        "social": {}
+      }
+    ],
+    "OK:state-house:016": [
+      {
+        "id": "ocd-person/d3521ee3-3073-40ab-bd60-a82e83220404",
+        "name": "David Nelson",
+        "office": "state-house",
+        "districtCode": "016",
+        "contactUrl": null,
+        "email": "david.nelson@okhouse.gov",
+        "phone": "405-557-7373",
+        "address": "Room 300, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/david-nelson",
         "social": {}
       }
     ],
@@ -454,23 +468,9 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "david.smith@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7376",
+        "address": "Room 305, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/david-smith",
-        "social": {}
-      }
-    ],
-    "OK:state-house:026": [
-      {
-        "id": "ocd-person/4d473c48-88f9-495a-a8da-b8e2d0310280",
-        "name": "Dell Kerbs",
-        "office": "state-house",
-        "districtCode": "026",
-        "contactUrl": null,
-        "email": "dell.kerbs@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/dell-kerbs",
         "social": {}
       }
     ],
@@ -482,8 +482,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "denise.crosswhitehader@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7321",
+        "address": "Room 332, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/denise-crosswhitehader",
         "social": {}
       }
@@ -496,8 +496,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "derrick.hildebrant@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7379",
+        "address": "Room 330, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/derrick.hildebrant",
         "social": {}
       }
@@ -510,8 +510,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "dick.lowe@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7401",
+        "address": "Room 547, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/dick-lowe",
         "social": {}
       }
@@ -524,23 +524,9 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "dillon.travis@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7344",
+        "address": "Room 242, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/dillon-travis",
-        "social": {}
-      }
-    ],
-    "OK:state-house:001": [
-      {
-        "id": "ocd-person/d93c695c-f9d6-4f97-b92e-73249f89545a",
-        "name": "Eddy Dempsey",
-        "office": "state-house",
-        "districtCode": "001",
-        "contactUrl": null,
-        "email": "eddy.dempsey@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/eddy-dempsey",
         "social": {}
       }
     ],
@@ -552,8 +538,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "ellen.pogemiller@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7396",
+        "address": "Room 546, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/ellen-pogemiller",
         "social": {}
       }
@@ -566,8 +552,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "ellyn.hefner@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7335",
+        "address": "Room 541, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/ellyn-hefner",
         "social": {}
       }
@@ -580,23 +566,9 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "emily.gise@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7354",
+        "address": "Room 336, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/emily-gise",
-        "social": {}
-      }
-    ],
-    "OK:state-house:083": [
-      {
-        "id": "ocd-person/752b02fd-2ce1-46d3-88a3-337d64df6b1a",
-        "name": "Eric Roberts",
-        "office": "state-house",
-        "districtCode": "083",
-        "contactUrl": null,
-        "email": "eric.roberts@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/eric-roberts",
         "social": {}
       }
     ],
@@ -608,8 +580,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "erick.harris@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7342",
+        "address": "Room 336, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/erick-harris",
         "social": {}
       }
@@ -622,8 +594,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "gabe.woolley@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7362",
+        "address": "Room 243, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/gabe-woolley",
         "social": {}
       }
@@ -636,9 +608,37 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "gerrid.kendrix@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7369",
+        "address": "Room 204, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/gerrid-kendrix",
+        "social": {}
+      }
+    ],
+    "OK:state-house:054": [
+      {
+        "id": "ocd-person/b4721d7e-7f18-48f0-9422-5c3c65bbdea6",
+        "name": "Heath Kufahl",
+        "office": "state-house",
+        "districtCode": "054",
+        "contactUrl": null,
+        "email": "heath.kufahl@okhouse.gov",
+        "phone": "405-557-7343",
+        "address": "Room 346, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/heath-kufahl",
+        "social": {}
+      }
+    ],
+    "OK:state-house:099": [
+      {
+        "id": "ocd-person/15d2156b-847b-4279-a16a-6386881719cd",
+        "name": "Herschel Brown",
+        "office": "state-house",
+        "districtCode": "099",
+        "contactUrl": null,
+        "email": "herschel.brown@okhouse.gov",
+        "phone": "405-557-7393",
+        "address": "Room 543, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/herschel-brown",
         "social": {}
       }
     ],
@@ -650,8 +650,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "jacob.rosecrants@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7329",
+        "address": "Room 503, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jacob-rosecrants",
         "social": {}
       }
@@ -664,8 +664,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "jared.deck@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7323",
+        "address": "Room 502, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jared-deck",
         "social": {}
       }
@@ -678,8 +678,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "jason.blair@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7346",
+        "address": "Room 334, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jason-blair",
         "social": {}
       }
@@ -692,9 +692,23 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "jay.steagall@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7352",
+        "address": "Room 204, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jay-steagall",
+        "social": {}
+      }
+    ],
+    "OK:state-house:084": [
+      {
+        "id": "ocd-person/f9c5b4c4-04f3-4f2a-9c40-d79853e3d4ea",
+        "name": "Jeffrey Perez",
+        "office": "state-house",
+        "districtCode": "084",
+        "contactUrl": null,
+        "email": "jeffrey.perez@okhouse.gov",
+        "phone": "405-557-7348",
+        "address": "Room 511, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/jeffrey-perez",
         "social": {}
       }
     ],
@@ -706,8 +720,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "jim.grego@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7381",
+        "address": "Room 250, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jim-grego",
         "social": {}
       }
@@ -720,8 +734,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "jim.olsen@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7315",
+        "address": "Room 540, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jim-olsen",
         "social": {}
       }
@@ -734,9 +748,23 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "jim.shaw@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7368",
+        "address": "Room 340, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jim-shaw",
+        "social": {}
+      }
+    ],
+    "OK:state-house:075": [
+      {
+        "id": "ocd-person/da5476a2-7f30-4448-bd38-6851eb03f4f0",
+        "name": "Joe Watkins",
+        "office": "state-house",
+        "districtCode": "075",
+        "contactUrl": null,
+        "email": "joe.watkins@okhouse.gov",
+        "phone": "405-557-7356",
+        "address": "Room 604, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/joe-watkins",
         "social": {}
       }
     ],
@@ -748,8 +776,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "john.george@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7322",
+        "address": "Room 504, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/john-george",
         "social": {}
       }
@@ -762,23 +790,9 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "john.kane@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7358",
+        "address": "Room 452, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/john-kane",
-        "social": {}
-      }
-    ],
-    "OK:state-house:038": [
-      {
-        "id": "ocd-person/671bd947-18c8-4b39-906e-675209b80b73",
-        "name": "John Pfeiffer",
-        "office": "state-house",
-        "districtCode": "038",
-        "contactUrl": null,
-        "email": "john.pfeiffer@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/john-pfeiffer",
         "social": {}
       }
     ],
@@ -790,8 +804,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "jonathan.wilk@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7308",
+        "address": "Room 334, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/jonathan-wilk",
         "social": {}
       }
@@ -804,8 +818,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "josh.cantrell@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7383",
+        "address": "Room 303, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/josh-cantrell",
         "social": {}
       }
@@ -818,8 +832,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "josh.west@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7415",
+        "address": "Room 457, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/josh-west",
         "social": {}
       }
@@ -832,37 +846,23 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "judd.strom@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7402",
+        "address": "Room 455, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/judd-strom",
         "social": {}
       }
     ],
-    "OK:state-house:019": [
+    "OK:state-house:064": [
       {
-        "id": "ocd-person/0b9df925-a78c-4ee4-a58c-5d7c2ace10fd",
-        "name": "Justin Humphrey",
+        "id": "ocd-person/dea00d2f-b5df-4234-86ed-8c4450f83d18",
+        "name": "Kathy Suttles",
         "office": "state-house",
-        "districtCode": "019",
+        "districtCode": "064",
         "contactUrl": null,
-        "email": "justin.humphrey@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/justin-humphrey",
-        "social": {}
-      }
-    ],
-    "OK:state-house:037": [
-      {
-        "id": "ocd-person/428ba1b3-23b7-433a-8f18-ca53f6eed9aa",
-        "name": "Ken Luttrell",
-        "office": "state-house",
-        "districtCode": "037",
-        "contactUrl": null,
-        "email": "ken.luttrell@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/ken-luttrell",
+        "email": "kathy.suttles@okhouse.gov",
+        "phone": "405-557-7398",
+        "address": "Room 543, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/kathy-suttles",
         "social": {}
       }
     ],
@@ -874,8 +874,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "kenton.patzkowsky@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7384",
+        "address": "Room 335, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/kenton-patzkowsky",
         "social": {}
       }
@@ -888,23 +888,37 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "kevin.norwood@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7377",
+        "address": "Room 242, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/kevin-norwood",
         "social": {}
       }
     ],
-    "OK:state-house:054": [
+    "OK:state-house:040": [
       {
-        "id": "ocd-person/fa002548-470f-4cf0-8365-f6f5aa0c50c7",
-        "name": "Kevin West",
+        "id": "ocd-person/819e9f8f-81df-46e0-a711-721ae64601ca",
+        "name": "Kinsley Jordan",
         "office": "state-house",
-        "districtCode": "054",
+        "districtCode": "040",
         "contactUrl": null,
-        "email": "kevin.west@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/kevin-west",
+        "email": "kinsley.jordan@okhouse.gov",
+        "phone": "405-557-7317",
+        "address": "Room 243, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/kinsley-jordan",
+        "social": {}
+      }
+    ],
+    "OK:state-house:077": [
+      {
+        "id": "ocd-person/bf21a3e1-7dcb-47c5-9aae-7cd4ec3cabc2",
+        "name": "Kristina Gabriel",
+        "office": "state-house",
+        "districtCode": "077",
+        "contactUrl": null,
+        "email": "kristina.gabriel@okhouse.gov",
+        "phone": "405-557-7410",
+        "address": "Room 500, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://ballotpedia.org/Oklahoma_House_of_Representatives_District_77",
         "social": {}
       }
     ],
@@ -916,23 +930,37 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "kyle.hilbert@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7353",
+        "address": "Room 401, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/kyle-hilbert",
         "social": {}
       }
     ],
-    "OK:state-house:100": [
+    "OK:state-house:026": [
       {
-        "id": "ocd-person/aefe24ff-5a23-48bd-a5df-faa7b3dd0af9",
-        "name": "Marilyn Stark",
+        "id": "ocd-person/270a96ee-4f1b-4e07-8539-f627bd330d26",
+        "name": "Leah Longest",
         "office": "state-house",
-        "districtCode": "100",
+        "districtCode": "026",
         "contactUrl": null,
-        "email": "marilyn.stark@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/marilyn-stark",
+        "email": "leah.longest@okhouse.gov",
+        "phone": "405-557-7345",
+        "address": "Room 341, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/leah-longest",
+        "social": {}
+      }
+    ],
+    "OK:state-house:038": [
+      {
+        "id": "ocd-person/ce8d3f16-a2ba-4e00-a2d3-98c22e15cc4e",
+        "name": "Madison Bolay",
+        "office": "state-house",
+        "districtCode": "038",
+        "contactUrl": null,
+        "email": "madison.bolay@okhouse.gov",
+        "phone": "405-521-2711 ext. 8332",
+        "address": "Room 244, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/madison-bolay",
         "social": {}
       }
     ],
@@ -944,8 +972,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "mark.chapman@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7388",
+        "address": "Room 300, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/mark-chapman",
         "social": {}
       }
@@ -958,51 +986,9 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "mark.lawson@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7414",
+        "address": "Room 200, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/mark-lawson",
-        "social": {}
-      }
-    ],
-    "OK:state-house:009": [
-      {
-        "id": "ocd-person/a1d5d401-d767-4088-b9b6-e03af9d5ed49",
-        "name": "Mark Lepak",
-        "office": "state-house",
-        "districtCode": "009",
-        "contactUrl": null,
-        "email": "mark.lepak@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/mark-lepak",
-        "social": {}
-      }
-    ],
-    "OK:state-house:069": [
-      {
-        "id": "ocd-person/6cac2a71-37ce-41be-8e9a-059f7a8667c5",
-        "name": "Mark Tedford",
-        "office": "state-house",
-        "districtCode": "069",
-        "contactUrl": null,
-        "email": "mark.tedford@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/mark-tedford",
-        "social": {}
-      }
-    ],
-    "OK:state-house:095": [
-      {
-        "id": "ocd-person/190ef3e9-fdd4-4434-80da-06ebb08f2eaf",
-        "name": "Max Wolfley",
-        "office": "state-house",
-        "districtCode": "095",
-        "contactUrl": null,
-        "email": "max.wolfley@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/max-wolfley",
         "social": {}
       }
     ],
@@ -1014,8 +1000,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "melissa.provenzano@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7330",
+        "address": "Room 543, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/melissa-provenzano",
         "social": {}
       }
@@ -1028,8 +1014,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "meloyde.blancett@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7334",
+        "address": "Room 545, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/meloyde-blancett",
         "social": {}
       }
@@ -1042,8 +1028,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "michelle.mccane@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7391",
+        "address": "Room 503, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/michelle-mccane",
         "social": {}
       }
@@ -1056,9 +1042,23 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "mickey.dollens@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7371",
+        "address": "Room 501, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/mickey-dollens",
+        "social": {}
+      }
+    ],
+    "OK:state-house:019": [
+      {
+        "id": "ocd-person/365c5520-271f-40a8-a539-330eda765594",
+        "name": "Mike Brittingham",
+        "office": "state-house",
+        "districtCode": "019",
+        "contactUrl": null,
+        "email": "michael.brittingham@okhouse.gov",
+        "phone": "405-557-7382",
+        "address": "Room 304, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/michael-brittingham",
         "social": {}
       }
     ],
@@ -1070,8 +1070,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "mike.dobrinski@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7407",
+        "address": "Room 407, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/mike-dobrinski",
         "social": {}
       }
@@ -1084,8 +1084,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "mike.kelley@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7311",
+        "address": "Room 248, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/mike-kelley",
         "social": {}
       }
@@ -1098,23 +1098,9 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "mike.lay@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7340",
+        "address": "Room 260, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/mike-lay",
-        "social": {}
-      }
-    ],
-    "OK:state-house:081": [
-      {
-        "id": "ocd-person/95734f94-939c-4774-82a5-c9222201f62f",
-        "name": "Mike Osburn",
-        "office": "state-house",
-        "districtCode": "081",
-        "contactUrl": null,
-        "email": "mike.osburn@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/mike-osburn",
         "social": {}
       }
     ],
@@ -1126,8 +1112,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "molly.jenkins@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7304",
+        "address": "Room 340, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/molly-jenkins",
         "social": {}
       }
@@ -1140,8 +1126,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "neil.hays@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7302",
+        "address": "Room 302, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/neil-hays",
         "social": {}
       }
@@ -1154,8 +1140,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "nick.archer@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7312",
+        "address": "Room 202, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/nick-archer",
         "social": {}
       }
@@ -1168,8 +1154,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "nicole.miller@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7357",
+        "address": "Room 405, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/nicole-miller",
         "social": {}
       }
@@ -1182,23 +1168,9 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "preston.stinson@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7400",
+        "address": "Room 202, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/preston-stinson",
-        "social": {}
-      }
-    ],
-    "OK:state-house:064": [
-      {
-        "id": "ocd-person/cfa7e540-ce4e-4230-9f82-9784d11733cb",
-        "name": "Rande Worthen",
-        "office": "state-house",
-        "districtCode": "064",
-        "contactUrl": null,
-        "email": "rande.worthen@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/rande-worthen",
         "social": {}
       }
     ],
@@ -1210,8 +1182,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rick.west@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7413",
+        "address": "Room 330, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/rick-west",
         "social": {}
       }
@@ -1224,8 +1196,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "rob.hall@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7341",
+        "address": "Room 260, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/rob-hall",
         "social": {}
       }
@@ -1238,9 +1210,23 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "robert.manger@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7395",
+        "address": "Room 464, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/robert-manger",
+        "social": {}
+      }
+    ],
+    "OK:state-house:091": [
+      {
+        "id": "ocd-person/3d227009-81f7-4220-8542-55038bff489e",
+        "name": "Roberto Seda",
+        "office": "state-house",
+        "districtCode": "091",
+        "contactUrl": null,
+        "email": "roberto.seda@okhouse.gov",
+        "phone": "405-557-7337",
+        "address": "Room 246, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/roberto-seda",
         "social": {}
       }
     ],
@@ -1252,8 +1238,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "ronald.stewart@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7406",
+        "address": "Room 546, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/ronald-stewart",
         "social": {}
       }
@@ -1266,8 +1252,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "ronny.johns@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7336",
+        "address": "Room 248, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/ronny-johns",
         "social": {}
       }
@@ -1280,8 +1266,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "ross.ford@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7347",
+        "address": "Room 300, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/ross-ford",
         "social": {}
       }
@@ -1294,8 +1280,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rusty.cornwell@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7319",
+        "address": "Room 453, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/rusty-cornwell",
         "social": {}
       }
@@ -1308,9 +1294,23 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "ryan.eaves@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7412",
+        "address": "Room 404, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/ryan-eaves",
+        "social": {}
+      }
+    ],
+    "OK:state-house:065": [
+      {
+        "id": "ocd-person/c19d23e3-f9f7-4dbf-9091-7db17d3bc42d",
+        "name": "Sam Mitchell",
+        "office": "state-house",
+        "districtCode": "065",
+        "contactUrl": null,
+        "email": "sam.mitchell@okhouse.gov",
+        "phone": "405-557-7305",
+        "address": "Room 346, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/sam-mitchell",
         "social": {}
       }
     ],
@@ -1322,23 +1322,51 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "sam.wargingrimaldo@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7404",
+        "address": "Room 502, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/sam-wargingrimaldo",
         "social": {}
       }
     ],
-    "OK:state-house:016": [
+    "OK:state-house:009": [
       {
-        "id": "ocd-person/a2be8726-7870-43b3-bbac-381824466f9c",
-        "name": "Scott Fetgatter",
+        "id": "ocd-person/ce36ceb7-822f-428d-bd05-b00cbee6c7b1",
+        "name": "Scotty Stokes",
         "office": "state-house",
-        "districtCode": "016",
+        "districtCode": "009",
         "contactUrl": null,
-        "email": "scott.fetgatter@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/scott-fetgatter",
+        "email": "scotty.stokes@okhouse.gov",
+        "phone": "405-557-7380",
+        "address": "Room 336, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/scotty-stokes",
+        "social": {}
+      }
+    ],
+    "OK:state-house:069": [
+      {
+        "id": "ocd-person/1763a358-764f-4d38-8b4b-159ce3827e7e",
+        "name": "Sheila Dills",
+        "office": "state-house",
+        "districtCode": "069",
+        "contactUrl": null,
+        "email": "sheila.dills@okhouse.gov",
+        "phone": "405-557-7331",
+        "address": "Room 405, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/sheila-dills",
+        "social": {}
+      }
+    ],
+    "OK:state-house:037": [
+      {
+        "id": "ocd-person/e50ca543-0fc7-4eba-b349-6cc152eae1eb",
+        "name": "Spencer Grace",
+        "office": "state-house",
+        "districtCode": "037",
+        "contactUrl": null,
+        "email": "spencer.grace@okhouse.gov",
+        "phone": "405-557-7355",
+        "address": "Room 347, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/spencer-grace",
         "social": {}
       }
     ],
@@ -1350,8 +1378,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "stacy.adams@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7327",
+        "address": "Room 332, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/stacy-adams",
         "social": {}
       }
@@ -1364,8 +1392,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "stan.may@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7338",
+        "address": "Room 453, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/stan-may",
         "social": {}
       }
@@ -1378,8 +1406,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "steve.bashore@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7399",
+        "address": "Room 456, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/steve-bashore",
         "social": {}
       }
@@ -1392,23 +1420,9 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "suzanne.schreiber@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7359",
+        "address": "Room 541, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/suzanne-schreiber",
-        "social": {}
-      }
-    ],
-    "OK:state-house:075": [
-      {
-        "id": "ocd-person/71996394-7250-43ab-b69f-8c0afa3b144a",
-        "name": "T.J. Marti",
-        "office": "state-house",
-        "districtCode": "075",
-        "contactUrl": null,
-        "email": "tj.marti@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/tj-marti",
         "social": {}
       }
     ],
@@ -1420,23 +1434,23 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "tammy.townley@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7326",
+        "address": "Room 303, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/tammy-townley",
         "social": {}
       }
     ],
-    "OK:state-house:084": [
+    "OK:state-house:095": [
       {
-        "id": "ocd-person/8a0a65fd-9a33-4f93-a94a-131e0ec39e6b",
-        "name": "Tammy West",
+        "id": "ocd-person/c3250553-be08-4490-9e71-f1934e657807",
+        "name": "Tegan Malone",
         "office": "state-house",
-        "districtCode": "084",
+        "districtCode": "095",
         "contactUrl": null,
-        "email": "tammy.west@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/tammy-west",
+        "email": "tegan.malone@okhouse.gov",
+        "phone": "405-557-7314",
+        "address": "Room 602, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/tegan-malone",
         "social": {}
       }
     ],
@@ -1448,9 +1462,23 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "tim.turner@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7375",
+        "address": "Room 302, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/tim-turner",
+        "social": {}
+      }
+    ],
+    "OK:state-house:047": [
+      {
+        "id": "ocd-person/eb178c69-441a-43b0-9e57-03dd21b037f9",
+        "name": "Toby Thompson",
+        "office": "state-house",
+        "districtCode": "047",
+        "contactUrl": null,
+        "email": "toby.thompson@okhouse.gov",
+        "phone": "405-557-7333",
+        "address": "Room 302, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/toby-thompson",
         "social": {}
       }
     ],
@@ -1462,23 +1490,9 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "tom.gann@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7364",
+        "address": "Room 328, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/tom-gann",
-        "social": {}
-      }
-    ],
-    "OK:state-house:065": [
-      {
-        "id": "ocd-person/25f65ce4-eb63-4beb-92d0-0d07db7f851a",
-        "name": "Toni Hasenbeck",
-        "office": "state-house",
-        "districtCode": "065",
-        "contactUrl": null,
-        "email": "toni.hasenbeck@okhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.okhouse.gov/representatives/toni-hasenbeck",
         "social": {}
       }
     ],
@@ -1490,8 +1504,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "trey.caldwell@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7307",
+        "address": "Room 451, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/trey-caldwell",
         "social": {}
       }
@@ -1504,9 +1518,37 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "trish.ranson@okhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-557-7411",
+        "address": "Room 500, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://www.okhouse.gov/representatives/trish-ranson",
+        "social": {}
+      }
+    ],
+    "OK:state-house:081": [
+      {
+        "id": "ocd-person/f0eccfcb-20d8-4275-84c5-144b69143c48",
+        "name": "Troy Talley",
+        "office": "state-house",
+        "districtCode": "081",
+        "contactUrl": null,
+        "email": "troy.talley@okhouse.gov",
+        "phone": "405-557-7360",
+        "address": "Room 300, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://www.okhouse.gov/representatives/troy-talley",
+        "social": {}
+      }
+    ],
+    "OK:state-senate:034": [
+      {
+        "id": "ocd-person/74dc4200-40df-4847-abe2-77cbd8b93ca3",
+        "name": "Aaron Forst",
+        "office": "state-senate",
+        "districtCode": "034",
+        "contactUrl": null,
+        "email": "aaron.forst@oksenate.gov",
+        "phone": "405-521-5566",
+        "address": "Room 445, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://oksenate.gov/senators/aaron-forst",
         "social": {}
       }
     ],
@@ -1518,8 +1560,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "aaron.reinhardt@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5600",
+        "address": "Room 530, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/aaron-reinhardt",
         "social": {}
       }
@@ -1532,8 +1574,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "pugh@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5622",
+        "address": "Room 425, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1899",
         "social": {}
       }
@@ -1546,8 +1588,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "alexandra.seifried@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5555",
+        "address": "Room 238, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1523279",
         "social": {}
       }
@@ -1560,8 +1602,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "avery.frix@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5533",
+        "address": "Room 413, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/avery-frix",
         "social": {}
       }
@@ -1574,8 +1616,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "bill.coleman@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5581",
+        "address": "Room 426, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1844",
         "social": {}
       }
@@ -1588,23 +1630,9 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "brenda.stanley@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5584",
+        "address": "Room 420, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1900",
-        "social": {}
-      }
-    ],
-    "OK:state-senate:038": [
-      {
-        "id": "ocd-person/bc85e399-f4bc-4690-b34b-685e15242904",
-        "name": "Brent Howard",
-        "office": "state-senate",
-        "districtCode": "038",
-        "contactUrl": null,
-        "email": "brent.howard@oksenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://oksenate.gov/contact-senator?sid=1853",
         "social": {}
       }
     ],
@@ -1616,8 +1644,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "brian.guthrie@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5675",
+        "address": "Room 528.2, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/brian-guthrie",
         "social": {}
       }
@@ -1630,8 +1658,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "bryan.logan@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5588",
+        "address": "Room 430, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/bryan-logan",
         "social": {}
       }
@@ -1644,8 +1672,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "carri.hicks@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5543",
+        "address": "Room 516, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1852",
         "social": {}
       }
@@ -1658,8 +1686,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "murdock@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5626",
+        "address": "Room 431, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1862",
         "social": {}
       }
@@ -1672,8 +1700,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "christi.gillespie@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5551",
+        "address": "Room 235, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/christi-gillespie",
         "social": {}
       }
@@ -1686,37 +1714,23 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "chuck.hall@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5628",
+        "address": "Room 537, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1850",
         "social": {}
       }
     ],
-    "OK:state-senate:034": [
+    "OK:state-senate:032": [
       {
-        "id": "ocd-person/74fd77d2-ffa9-42cd-9849-0b64464bcc6f",
-        "name": "Dana Prieto",
+        "id": "ocd-person/28e9ba49-ad68-44aa-aa80-a1f9ae0099bb",
+        "name": "Curtis Erwin",
         "office": "state-senate",
-        "districtCode": "034",
+        "districtCode": "032",
         "contactUrl": null,
-        "email": "dana.prieto@oksenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://oksenate.gov/contact-senator?sid=1523287",
-        "social": {}
-      }
-    ],
-    "OK:state-senate:026": [
-      {
-        "id": "ocd-person/7143be5e-df9e-40ad-8591-dd4c9ea51261",
-        "name": "Darcy Jech",
-        "office": "state-senate",
-        "districtCode": "026",
-        "contactUrl": null,
-        "email": "darcy.jech@oksenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://oksenate.gov/contact-senator?sid=1855",
+        "email": "curtis.erwin@oksenate.gov",
+        "phone": "405-521-5567",
+        "address": "Room 534, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://oksenate.gov/senators/curtis-erwin",
         "social": {}
       }
     ],
@@ -1728,8 +1742,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rader@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5620",
+        "address": "Room 233, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1898",
         "social": {}
       }
@@ -1742,23 +1756,9 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "david.bullard@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5586",
+        "address": "Room 443, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1843",
-        "social": {}
-      }
-    ],
-    "OK:state-senate:032": [
-      {
-        "id": "ocd-person/56666b37-2788-433a-9c32-19af826613e4",
-        "name": "Dusty Deevers",
-        "office": "state-senate",
-        "districtCode": "032",
-        "contactUrl": null,
-        "email": "dusty.deevers@oksenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://oksenate.gov/contact-senator?sid=1861",
         "social": {}
       }
     ],
@@ -1770,8 +1770,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "george.burns@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5614",
+        "address": "Room 527, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1521373",
         "social": {}
       }
@@ -1784,23 +1784,9 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "grant.green@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5547",
+        "address": "Room 446, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1523286",
-        "social": {}
-      }
-    ],
-    "OK:state-senate:018": [
-      {
-        "id": "ocd-person/8e22d71d-fd9a-4d9d-aa7c-09af3da43118",
-        "name": "Jack Stewart",
-        "office": "state-senate",
-        "districtCode": "018",
-        "contactUrl": null,
-        "email": "jack.stewart@oksenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://oksenate.gov/contact-senator?sid=1523284",
         "social": {}
       }
     ],
@@ -1812,9 +1798,23 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "jerry.alvord@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5607",
+        "address": "Room 415, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1523283",
+        "social": {}
+      }
+    ],
+    "OK:state-senate:026": [
+      {
+        "id": "ocd-person/6b454a09-1dfd-4324-b581-697f0814e176",
+        "name": "Jessica Winegeart",
+        "office": "state-senate",
+        "districtCode": "026",
+        "contactUrl": null,
+        "email": "jessica.winegeart@oksenate.gov",
+        "phone": "405-521-5545",
+        "address": "Room 411, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://oksenate.gov/senators/jessica-winegeart",
         "social": {}
       }
     ],
@@ -1826,8 +1826,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "joanna.dossett@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5624",
+        "address": "Room 514.2, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1521376",
         "social": {}
       }
@@ -1840,9 +1840,23 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "john.haste@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5602",
+        "address": "Room 234, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1851",
+        "social": {}
+      }
+    ],
+    "OK:state-senate:024": [
+      {
+        "id": "ocd-person/8e46b1dd-9f7c-4ac7-9a68-10471879688f",
+        "name": "Jon Painter",
+        "office": "state-senate",
+        "districtCode": "024",
+        "contactUrl": null,
+        "email": "jon.painter@oksenate.gov",
+        "phone": "405-521-5569",
+        "address": "Room 414, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://oksenate.gov/senators/jon-painter",
         "social": {}
       }
     ],
@@ -1854,8 +1868,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jonathan.wingard@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5541",
+        "address": "Room 417, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/jonathan-wingard",
         "social": {}
       }
@@ -1868,8 +1882,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "julia.kirt@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5636",
+        "address": "Room 517, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1857",
         "social": {}
       }
@@ -1882,8 +1896,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "julie.daniels@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5634",
+        "address": "Room 421, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1846",
         "social": {}
       }
@@ -1896,9 +1910,23 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "julie.mcintosh@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5574",
+        "address": "Room 529.2, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/julie-mcintosh",
+        "social": {}
+      }
+    ],
+    "OK:state-senate:017": [
+      {
+        "id": "ocd-person/b7e7fb76-d4a8-429c-b7e1-b054d4dbbb30",
+        "name": "Justin Wood",
+        "office": "state-senate",
+        "districtCode": "017",
+        "contactUrl": null,
+        "email": "justin.wood@oksenate.gov",
+        "phone": "405-521-5539",
+        "address": "Room 416, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://oksenate.gov/senators/justin-wood",
         "social": {}
       }
     ],
@@ -1910,8 +1938,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "kelly.hines@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5632",
+        "address": "Room 429, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/kelly-hines",
         "social": {}
       }
@@ -1924,8 +1952,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "kendal.sacchieri@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5522",
+        "address": "Room 528.1, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/kendal-sacchieri",
         "social": {}
       }
@@ -1938,8 +1966,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "kristen.thompson@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5592",
+        "address": "Room 237, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1523285",
         "social": {}
       }
@@ -1952,8 +1980,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "lisa.standridge@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5535",
+        "address": "Room 529.1, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/lisa-standridge",
         "social": {}
       }
@@ -1966,8 +1994,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "paxton@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5537",
+        "address": "Room 422, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1893",
         "social": {}
       }
@@ -1980,8 +2008,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "mark.mann@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5610",
+        "address": "Room 515.2, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/mark-mann",
         "social": {}
       }
@@ -1994,8 +2022,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "mary.boren@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5553",
+        "address": "Room 514.1, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1841",
         "social": {}
       }
@@ -2008,8 +2036,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "michael.brooks@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5557",
+        "address": "Room 513, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1842",
         "social": {}
       }
@@ -2022,8 +2050,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "bergstrom@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5561",
+        "address": "Room 412, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1838",
         "social": {}
       }
@@ -2036,8 +2064,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "nikki.nice@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5531",
+        "address": "Room 515.1, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/nikki-nice",
         "social": {}
       }
@@ -2050,8 +2078,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "paul.rosino@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5618",
+        "address": "Room 232, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1902",
         "social": {}
       }
@@ -2064,8 +2092,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "randy.grellner@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5572",
+        "address": "Room 531, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/randy-grellner",
         "social": {}
       }
@@ -2078,9 +2106,23 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "regina.goodwin@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5598",
+        "address": "Room 524, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/regina-goodwin",
+        "social": {}
+      }
+    ],
+    "OK:state-senate:038": [
+      {
+        "id": "ocd-person/b772d136-471a-404f-ace9-66975b9e1073",
+        "name": "Rick Vernon",
+        "office": "state-senate",
+        "districtCode": "038",
+        "contactUrl": null,
+        "email": "rick.vernon@oksenate.gov",
+        "phone": "405-521-5612",
+        "address": "Room 432, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://oksenate.gov/senators/rick-vernon",
         "social": {}
       }
     ],
@@ -2092,23 +2134,9 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "roland.pederson@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5630",
+        "address": "Room 418, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1892",
-        "social": {}
-      }
-    ],
-    "OK:state-senate:017": [
-      {
-        "id": "ocd-person/97650810-9219-451e-97d1-e3d3318c5d53",
-        "name": "Shane Jett",
-        "office": "state-senate",
-        "districtCode": "017",
-        "contactUrl": null,
-        "email": "shane.jett@oksenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://oksenate.gov/contact-senator?sid=1521375",
         "social": {}
       }
     ],
@@ -2120,8 +2148,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "spencer.kern@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5563",
+        "address": "Room 428, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/senators/spencer-kern",
         "social": {}
       }
@@ -2134,8 +2162,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "todd.gollihare@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5528",
+        "address": "Room 429, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1523282",
         "social": {}
       }
@@ -2148,9 +2176,23 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "tom.woods@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5576",
+        "address": "Room 526, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1523280",
+        "social": {}
+      }
+    ],
+    "OK:state-senate:018": [
+      {
+        "id": "ocd-person/078a1c11-fba9-4d1c-ad51-10a3019dbe2f",
+        "name": "Tyler Herring",
+        "office": "state-senate",
+        "districtCode": "018",
+        "contactUrl": null,
+        "email": "tyler.herring@oksenate.gov",
+        "phone": "405-521-5590",
+        "address": "Room 533, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
+        "website": "https://oksenate.gov/senators/tyler-herring",
         "social": {}
       }
     ],
@@ -2162,8 +2204,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "warren.hamilton@oksenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "405-521-5604",
+        "address": "Room 419, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105",
         "website": "https://oksenate.gov/contact-senator?sid=1521374",
         "social": {}
       }

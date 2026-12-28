@@ -1,9 +1,9 @@
 {
   "state": "CA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ca.csv": "1c8d6fbe2b9d4aa7db4f8e40dc5e9893bac529f8eb0ef9b5fac8cc625b4bca6c"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ca.csv": "a673e2f75e67bdef39c5f0360f82b1817572b74362279ae0d19dfae79c18ca0a"
   },
   "byKey": {
     "CA:us-house:41": [
@@ -538,24 +538,6 @@
         }
       }
     ],
-    "CA:us-house:34": [
-      {
-        "id": "G000585",
-        "name": "Jimmy Gomez",
-        "office": "us-house",
-        "districtCode": "34",
-        "contactUrl": null,
-        "email": null,
-        "phone": "202-225-6235",
-        "address": "506 Cannon House Office Building Washington DC 20515-0534",
-        "website": "https://gomez.house.gov",
-        "social": {
-          "x": "RepJimmyGomez",
-          "facebook": "RepJimmyGomez",
-          "instagram": "repjimmygomez"
-        }
-      }
-    ],
     "CA:us-house:09": [
       {
         "id": "H001090",
@@ -964,9 +946,9 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "assemblymember.lee@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a24.asmdc.org/",
+        "phone": "916-319-2024",
+        "address": "Room 6330, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://lee.asmdc.org/",
         "social": {}
       }
     ],
@@ -992,8 +974,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "assemblymember.avilafarias@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2015",
+        "address": "Room 6140, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://avilafarias.asmdc.org/",
         "social": {}
       }
@@ -1034,9 +1016,9 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "assemblymember.kalra@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a25.asmdc.org/",
+        "phone": "916-319-2025",
+        "address": "Room 4610, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://kalra.asmdc.org/",
         "social": {}
       }
     ],
@@ -1062,8 +1044,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "assemblymember.rubio@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2048",
+        "address": "Room 5250, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://rubio.asmdc.org/",
         "social": {}
       }
@@ -1076,9 +1058,9 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "assemblymember.pacheco@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a64.asmdc.org/",
+        "phone": "916-319-2064",
+        "address": "Room 4510, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://pacheco.asmdc.org/",
         "social": {}
       }
     ],
@@ -1104,8 +1086,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "assemblymember.wicks@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2014",
+        "address": "Room 8140, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a14.asmdc.org",
         "social": {}
       }
@@ -1118,8 +1100,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "assemblymember.demaio@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2075",
+        "address": "Room 4630, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad75.asmrc.org/",
         "social": {}
       }
@@ -1132,9 +1114,9 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "assemblymember.stefani@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a19.asmdc.org/",
+        "phone": "916-319-2019",
+        "address": "Room 5220, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://sfbos.org/supervisor-stefani-district-2",
         "social": {}
       }
     ],
@@ -1146,8 +1128,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "assemblymember.aguiar-curry@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2004",
+        "address": "Room 8210, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a04.asmdc.org/",
         "social": {}
       }
@@ -1160,8 +1142,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "assemblymember.celesterodriguez@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2043",
+        "address": "Room 4320, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://crodriguez.asmdc.org/",
         "social": {}
       }
@@ -1202,8 +1184,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "assemblymember.rogers@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2002",
+        "address": "Room 5130, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a02.asmdc.org/",
         "social": {}
       }
@@ -1216,8 +1198,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "assemblymember.ward@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2078",
+        "address": "Room 6350, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ward.asmdc.org/",
         "social": {}
       }
@@ -1244,8 +1226,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "assemblymember.jackson@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2060",
+        "address": "Room 6120, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://jackson.asmdc.org/",
         "social": {}
       }
@@ -1258,9 +1240,9 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "assemblymember.petrie-norris@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a73.asmdc.org/",
+        "phone": "916-319-2073",
+        "address": "Room 8120, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://petrie-norris.asmdc.org/",
         "social": {}
       }
     ],
@@ -1272,9 +1254,9 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "assemblymember.patel@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a76.asmdc.org/",
+        "phone": "916-319-2076",
+        "address": "Room 5140, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://patel.asmdc.org/",
         "social": {}
       }
     ],
@@ -1286,9 +1268,9 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "assemblymember.alvarez@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a80.asmdc.org/",
+        "phone": "916-319-2080",
+        "address": "Room 5320, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://alvarez.asmdc.org/",
         "social": {}
       }
     ],
@@ -1314,8 +1296,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "assemblymember.tangipa@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2008",
+        "address": "Room 4310, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad08.asmrc.org/",
         "social": {}
       }
@@ -1328,9 +1310,9 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "dawn.addis@asm.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a30.asmdc.org/",
+        "phone": "916-319-2030",
+        "address": "Room 4120, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://addis.asmdc.org/",
         "social": {}
       }
     ],
@@ -1356,8 +1338,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "assemblymember.papan@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2021",
+        "address": "Room 4220, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://papan.asmdc.org/",
         "social": {}
       }
@@ -1384,9 +1366,9 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "assemblymember.pellerin@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a28.asmdc.org/",
+        "phone": "916-319-2028",
+        "address": "Room 6310, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://pellerin.asmdc.org/",
         "social": {}
       }
     ],
@@ -1398,8 +1380,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "assemblymember.hart@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2037",
+        "address": "Room 6230, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://hart.asmdc.org/",
         "social": {}
       }
@@ -1412,8 +1394,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "assemblymember.flora@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2009",
+        "address": "Room 4730, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad09.asmrc.org/",
         "social": {}
       }
@@ -1426,8 +1408,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "assemblymember.hadwick@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2001",
+        "address": "Room 5710, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad01.asmrc.org/",
         "social": {}
       }
@@ -1468,8 +1450,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "assemblymember.bryan@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2055",
+        "address": "Room 5630, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://bryan.asmdc.org/",
         "social": {}
       }
@@ -1482,8 +1464,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2012",
+        "address": "Room 5310, 1021 O St., Sacramento, CA 95814",
         "website": null,
         "social": {}
       }
@@ -1496,8 +1478,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "assemblymember.ramos@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2045",
+        "address": "Room 8310, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ramos.asmdc.org/",
         "social": {}
       }
@@ -1510,9 +1492,9 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "assemblymember.gabriel@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a46.asmdc.org/",
+        "phone": "916-319-2046",
+        "address": "Room 8230, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://gabriel.asmdc.org/",
         "social": {}
       }
     ],
@@ -1524,9 +1506,9 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "assemblymember.caloza@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a52.asmdc.org/",
+        "phone": "916-319-2052",
+        "address": "Room 5620, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://caloza.asmdc.org/",
         "social": {}
       }
     ],
@@ -1552,8 +1534,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "assemblymember.joepatterson@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2005",
+        "address": "Room 4530, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad05.asmrc.org",
         "social": {}
       }
@@ -1566,8 +1548,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "assemblymember.harabedian@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2041",
+        "address": "Room 4350, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://harabedian.asmdc.org/",
         "social": {}
       }
@@ -1580,8 +1562,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "assemblymember.solache@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2062",
+        "address": "Room 5110, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://solache.asmdc.org/",
         "social": {}
       }
@@ -1594,9 +1576,9 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "assemblymember.lowenthal@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a69.asmdc.org/",
+        "phone": "916-319-2069",
+        "address": "Room 8320, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://lowenthal.asmdc.org/",
         "social": {}
       }
     ],
@@ -1608,8 +1590,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "assemblymember.alanis@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2022",
+        "address": "Room 4640, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad22.asmrc.org/",
         "social": {}
       }
@@ -1622,8 +1604,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "assemblymember.juancarrillo@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2039",
+        "address": "Room 5610, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://carrillo.asmdc.org/",
         "social": {}
       }
@@ -1636,8 +1618,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "assemblymember.sanchez@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2071",
+        "address": "Room 4340, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad71.asmrc.org/",
         "social": {}
       }
@@ -1650,9 +1632,9 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "assemblymember.sharpcollins@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a79.asmdc.org/",
+        "phone": "916-319-2079",
+        "address": "Room 4130, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://sharp-collins.asmdc.org/",
         "social": {}
       }
     ],
@@ -1678,9 +1660,9 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "assemblymember.calderon@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a56.asmdc.org/",
+        "phone": "916-319-2056",
+        "address": "Room 4650, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://calderon.asmdc.org/",
         "social": {}
       }
     ],
@@ -1692,9 +1674,9 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "assemblymember.ortega@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a20.asmdc.org/",
+        "phone": "916-319-2020",
+        "address": "Room 5120, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://ortega.asmdc.org/",
         "social": {}
       }
     ],
@@ -1706,8 +1688,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "assemblymember.wilson@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2011",
+        "address": "Room 8110, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a11.asmdc.org",
         "social": {}
       }
@@ -1720,8 +1702,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "assemblymember.krell@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2006",
+        "address": "Room 5230, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a06.asmdc.org/",
         "social": {}
       }
@@ -1734,8 +1716,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "assemblymember.berman@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2023",
+        "address": "Room 8130, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://berman.asmdc.org/",
         "social": {}
       }
@@ -1748,9 +1730,9 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "assemblymember.gonzalez@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a54.asmdc.org/",
+        "phone": "916-319-2054",
+        "address": "Room 6150, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://gonzalez.asmdc.org/",
         "social": {}
       }
     ],
@@ -1776,9 +1758,9 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "assemblymember.haney@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a17.asmdc.org/",
+        "phone": "916-319-2017",
+        "address": "Room 5740, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://haney.asmdc.org/",
         "social": {}
       }
     ],
@@ -1792,7 +1774,7 @@
         "email": "assemblymember.mbonta@assembly.ca.gov",
         "phone": null,
         "address": null,
-        "website": "https://a18.asmdc.org/",
+        "website": "https://bonta.asmdc.org/",
         "social": {}
       }
     ],
@@ -1804,8 +1786,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "assemblymember.michellerodriguez@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2053",
+        "address": "Room 5640, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://mrodriguez.asmdc.org/",
         "social": {}
       }
@@ -1818,8 +1800,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "assemblymember.mikefong@asm.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2049",
+        "address": "Room 5650, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://fong.asmdc.org/",
         "social": {}
       }
@@ -1832,8 +1814,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "assemblymember.johnson@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2063",
+        "address": "Room 4520, 1021 O St. P.O. Box 942849, Sacramento, CA 95814",
         "website": "https://ad63.asmrc.org/",
         "social": {}
       }
@@ -1846,9 +1828,9 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "assemblymember.schultz@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a44.asmdc.org/",
+        "phone": "916-319-2044",
+        "address": "Room 5150, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://schultz.asmdc.org/",
         "social": {}
       }
     ],
@@ -1860,9 +1842,9 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "assemblymember.ahrens@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a26.asmdc.org/",
+        "phone": "916-319-2026",
+        "address": "Room 6110, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://ahrens.asmdc.org/",
         "social": {}
       }
     ],
@@ -1902,8 +1884,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "assemblymember.chen@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2059",
+        "address": "Room 4620, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://ad59.asmrc.org",
         "social": {}
       }
@@ -1916,8 +1898,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "assemblymember.schiavo@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2040",
+        "address": "Room 4140, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://schiavo.asmdc.org/",
         "social": {}
       }
@@ -1930,9 +1912,9 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "assemblymember.bauer-kahan@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a16.asmdc.org/",
+        "phone": "916-319-2016",
+        "address": "Room 5210, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://bauer-kahan.asmdc.org/",
         "social": {}
       }
     ],
@@ -1944,8 +1926,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "assemblymember.ransom@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2013",
+        "address": "Room 6340, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a13.asmdc.org/",
         "social": {}
       }
@@ -1958,8 +1940,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "assemblymember.zbur@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2051",
+        "address": "Room 4250, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://www.assembly.ca.gov/assemblymembers/51",
         "social": {}
       }
@@ -1972,9 +1954,9 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "assemblymember.garcia@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a50.asmdc.org/",
+        "phone": "916-319-2050",
+        "address": "Room 6240, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://garcia.asmdc.org/",
         "social": {}
       }
     ],
@@ -1986,8 +1968,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "assemblymember.robertrivas@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2029",
+        "address": "Room 8330, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://speaker.asmdc.org/",
         "social": {}
       }
@@ -2000,9 +1982,9 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "assemblymember.elhawary@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a57.asmdc.org/",
+        "phone": "916-319-2057",
+        "address": "Room 6320, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://elhawary.asmdc.org/",
         "social": {}
       }
     ],
@@ -2028,8 +2010,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "assemblymember.stephanienguyen@assembly.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2010",
+        "address": "Room 5720, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a10.asmdc.org",
         "social": {}
       }
@@ -2042,9 +2024,9 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "assemblymember.bennett@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a38.asmdc.org/",
+        "phone": "916-319-2038",
+        "address": "Room 4710, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://bennett.asmdc.org/",
         "social": {}
       }
     ],
@@ -2056,9 +2038,9 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "assemblymember.boerner@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a77.asmdc.org/",
+        "phone": "916-319-2077",
+        "address": "Room 4150, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://boerner.asmdc.org/",
         "social": {}
       }
     ],
@@ -2070,9 +2052,9 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "assemblymember.mckinnor@assembly.ca.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://a61.asmdc.org/",
+        "phone": "916-319-2061",
+        "address": "Room 5520, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://mckinnor.asmdc.org/",
         "social": {}
       }
     ],
@@ -2084,8 +2066,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "senator.weber@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4039",
+        "address": "1021 O St. Suite 7310, Sacramento, CA 95814",
         "website": "https://sd39.senate.ca.gov/",
         "social": {}
       }
@@ -2112,8 +2094,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "senator.ashby@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4008",
+        "address": "1021 O St. Suite 8630, Sacramento, CA 95814",
         "website": "https://sd08.senate.ca.gov/",
         "social": {}
       }
@@ -2126,9 +2108,9 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
-        "website": "https://a68.asmdc.org/",
+        "phone": "916-319-2068",
+        "address": "Room 5510, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
+        "website": "https://valencia.asmdc.org/",
         "social": {}
       }
     ],
@@ -2140,8 +2122,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "senator.archuleta@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4030",
+        "address": "1021 O St. Suite 6620, Sacramento, CA 95814",
         "website": "https://sd30.senate.ca.gov/",
         "social": {}
       }
@@ -2168,8 +2150,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "senator.menjivar@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4020",
+        "address": "1021 O St. Suite 6630, Sacramento, CA 95814",
         "website": "https://sd20.senate.ca.gov/",
         "social": {}
       }
@@ -2182,8 +2164,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "senator.blakespear@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4038",
+        "address": "1021 O St. Suite 7720, Sacramento, CA 95814",
         "website": "https://sd38.senate.ca.gov/",
         "social": {}
       }
@@ -2210,8 +2192,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "senator.cabaldon@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4003",
+        "address": "1021 O St. Suite 7320, Sacramento, CA 95814",
         "website": "https://sd03.senate.ca.gov/",
         "social": {}
       }
@@ -2224,8 +2206,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "916-319-2012",
+        "address": "Room 5240, 1021 O St. P.O. Box 942849, Sacramento, CA 94249",
         "website": "https://a12.asmdc.org/",
         "social": {}
       }
@@ -2238,8 +2220,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "senator.cortese@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4015",
+        "address": "1021 O St. Suite 7520, Sacramento, CA 95814",
         "website": "https://sd15.senate.ca.gov/",
         "social": {}
       }
@@ -2252,8 +2234,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "senator.reyes@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4029",
+        "address": "1021 O St. Suite 7210, Sacramento, CA 95814",
         "website": "https://sd29.senate.ca.gov/",
         "social": {}
       }
@@ -2266,8 +2248,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4014",
+        "address": "Room 7620, 1021 O St., Sacramento, CA 95814",
         "website": "https://sd14.senate.ca.gov/",
         "social": {}
       }
@@ -2280,8 +2262,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "senator.stern@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4027",
+        "address": "1021 O St. Suite 7710, Sacramento, CA 95814",
         "website": "https://sd27.senate.ca.gov/",
         "social": {}
       }
@@ -2294,8 +2276,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "senator.mcnerney@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4005",
+        "address": "1021 O St. Suite 6640, Sacramento, CA 95814",
         "website": "https://sd05.senate.ca.gov/",
         "social": {}
       }
@@ -2308,8 +2290,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "senator.arreguin@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4007",
+        "address": "1021 O St. Suite 6710, Sacramento, CA 95814",
         "website": "https://sd07.senate.ca.gov/",
         "social": {}
       }
@@ -2322,8 +2304,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "senator.laird@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4017",
+        "address": "1021 O St. Suite 8720, Sacramento, CA 95814",
         "website": "https://sd17.senate.ca.gov/",
         "social": {}
       }
@@ -2336,8 +2318,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "senator.becker@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4013",
+        "address": "1021 O St. Suite 6520, Sacramento, CA 95814",
         "website": "https://sd13.senate.ca.gov/",
         "social": {}
       }
@@ -2350,8 +2332,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "senator.seyarto@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4032",
+        "address": "1021 O St. Suite 7120, Sacramento, CA 95814",
         "website": "https://senate.ca.gov/sd32",
         "social": {}
       }
@@ -2364,8 +2346,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "senator.richardson@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4035",
+        "address": "1021 O St. Suite 7340, Sacramento, CA 95814",
         "website": "https://sd35.senate.ca.gov/",
         "social": {}
       }
@@ -2378,8 +2360,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "senator.gonzalez@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4033",
+        "address": "1021 O St. Suite 8610, Sacramento, CA 95814",
         "website": "https://sd33.senate.ca.gov/",
         "social": {}
       }
@@ -2392,8 +2374,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "senator.smallwood-cuevas@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4028",
+        "address": "1021 O St. Suite 6530, Sacramento, CA 95814",
         "website": "https://sd28.senate.ca.gov/",
         "social": {}
       }
@@ -2420,8 +2402,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "senator.dahle@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4001",
+        "address": "1021 O St. Suite 7230, Sacramento, CA 95814",
         "website": "https://ad01.asmrc.org/",
         "social": {}
       }
@@ -2434,8 +2416,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "senator.hurtado@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4016",
+        "address": "1021 O St. Suite 6510, Sacramento, CA 95814",
         "website": "https://sd16.senate.ca.gov/",
         "social": {}
       }
@@ -2448,8 +2430,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "senator.limon@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4021",
+        "address": "1021 O St. Suite 7610, Sacramento, CA 95814",
         "website": "https://sd21.senate.ca.gov/",
         "social": {}
       }
@@ -2476,8 +2458,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "senator.niello@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4006",
+        "address": "1021 O St. Suite 7110, Sacramento, CA 95814",
         "website": "https://senate.ca.gov/sd06",
         "social": {}
       }
@@ -2490,8 +2472,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "senator.ochoabogh@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4019",
+        "address": "1021 O St. Suite 7220, Sacramento, CA 95814",
         "website": "https://senate.ca.gov/sd23",
         "social": {}
       }
@@ -2504,8 +2486,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "senator.cervantes@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4031",
+        "address": "1021 O St. Suite 7330, Sacramento, CA 95814",
         "website": "https://sd31.senate.ca.gov/",
         "social": {}
       }
@@ -2532,8 +2514,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "senator.perez@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4025",
+        "address": "1021 O St. Suite 6720, Sacramento, CA 95814",
         "website": "https://sd25.senate.ca.gov/",
         "social": {}
       }
@@ -2546,8 +2528,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "senator.wiener@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4011",
+        "address": "1021 O St. Suite 8620, Sacramento, CA 95814",
         "website": "https://sd11.senate.ca.gov/",
         "social": {}
       }
@@ -2574,8 +2556,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "senator.padilla@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4018",
+        "address": "1021 O St. Suite 7630, Sacramento, CA 95814",
         "website": "https://sd18.senate.ca.gov/",
         "social": {}
       }
@@ -2588,8 +2570,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "senator.choi@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4037",
+        "address": "1021 O St. Suite 7130, Sacramento, CA 95814",
         "website": "https://sr37.senate.ca.gov/",
         "social": {}
       }
@@ -2602,8 +2584,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "senator.rubio@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4022",
+        "address": "1021 O St. Suite 8710, Sacramento, CA 95814",
         "website": "https://sd22.senate.ca.gov/",
         "social": {}
       }
@@ -2616,8 +2598,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "senator.valladares@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4023",
+        "address": "1021 O St. Suite 7140, Sacramento, CA 95814",
         "website": "https://sr23.senate.ca.gov/",
         "social": {}
       }
@@ -2630,8 +2612,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "senator.grayson@senate.ca.gov",
-        "phone": null,
-        "address": null,
+        "phone": "916-651-4009",
+        "address": "1021 O St. Suite 7250, Sacramento, CA 95814",
         "website": "https://sd09.senate.ca.gov/",
         "social": {}
       }

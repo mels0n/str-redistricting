@@ -1,9 +1,9 @@
 {
   "state": "ID",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "id.csv": "377fe52405d69755afe99ec137d9d6283b0fbe64d806f1cd221ee757ae0d5674"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "id.csv": "ccb99ca5b84f877164cd749c4901dd67460109ed8dd8e3f76fa8d5b60cb89a38"
   },
   "byKey": {
     "ID:us-senate:state": [
@@ -109,8 +109,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "ahendersonhaws@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1075",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2026/id10055/",
         "social": {}
       },
@@ -135,8 +135,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "behardt@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1189",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id4945/",
         "social": {}
       },
@@ -147,8 +147,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "merickson@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1073",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6700/",
         "social": {}
       }
@@ -161,8 +161,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "bfuhriman@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1038",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9429/",
         "social": {}
       },
@@ -173,8 +173,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "dcannon@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1086",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6699/",
         "social": {}
       }
@@ -187,8 +187,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "bmitchell@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1175",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6704/",
         "social": {}
       },
@@ -199,8 +199,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "cbennett@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1184",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/3coshz/",
         "social": {}
       }
@@ -213,8 +213,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "bcrane@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1058",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id21/",
         "social": {}
       },
@@ -225,8 +225,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "stanner@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1063",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9419/",
         "social": {}
       }
@@ -239,8 +239,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "bbeckley@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1054",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/3cosi0/",
         "social": {}
       },
@@ -251,8 +251,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "rbeiswenger@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1181",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9416/",
         "social": {}
       }
@@ -265,8 +265,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "braybould@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1173",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5381/",
         "social": {}
       },
@@ -277,8 +277,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "jweber@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1053",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6709/",
         "social": {}
       }
@@ -291,8 +291,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "bgreen@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1080",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5374/",
         "social": {}
       },
@@ -303,8 +303,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "irubel@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1034",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id2888/",
         "social": {}
       }
@@ -317,8 +317,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "bskaug@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1178",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6708/",
         "social": {}
       },
@@ -329,8 +329,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "mmoyle@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1122",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id43/",
         "social": {}
       }
@@ -355,8 +355,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "chostetler@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1024",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9425/",
         "social": {}
       }
@@ -369,8 +369,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "cshepherd@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1067",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6707/",
         "social": {}
       },
@@ -381,8 +381,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "kharris@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1133",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9415/",
         "social": {}
       }
@@ -421,8 +421,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "cbruce@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1055",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9423/",
         "social": {}
       },
@@ -433,8 +433,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sdygert@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1047",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9424/",
         "social": {}
       }
@@ -447,8 +447,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "cmathias@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1076",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2021/id6703/",
         "social": {}
       },
@@ -459,8 +459,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "mchurch@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1078",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9422/",
         "social": {}
       }
@@ -473,8 +473,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "chandy@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1074",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7811/",
         "social": {}
       },
@@ -485,8 +485,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "dpickett@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1123",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7810/",
         "social": {}
       }
@@ -499,8 +499,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "crasor@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1185",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2024/id9315/",
         "social": {}
       },
@@ -525,8 +525,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "dhawkins@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1070",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7855/",
         "social": {}
       },
@@ -537,8 +537,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "hscott@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1190",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id3137/",
         "social": {}
       }
@@ -551,8 +551,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "dgarner@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1081",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7813/",
         "social": {}
       },
@@ -563,8 +563,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rcheatum@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1046",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7812/",
         "social": {}
       }
@@ -589,8 +589,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "kmarmon@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1052",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9417/",
         "social": {}
       }
@@ -603,8 +603,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "thill@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1124",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7859/",
         "social": {}
       },
@@ -615,8 +615,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "jtanner@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1057",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7860/",
         "social": {}
       }
@@ -629,8 +629,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "eprice@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1048",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7856/",
         "social": {}
       },
@@ -641,8 +641,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "jalfieri@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1065",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7857/",
         "social": {}
       }
@@ -655,8 +655,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "ebingham@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1071",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2026/id10415/",
         "social": {}
       },
@@ -667,8 +667,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "smickelsen@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1042",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7814/",
         "social": {}
       }
@@ -693,8 +693,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "sberch@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1039",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5368/",
         "social": {}
       }
@@ -707,8 +707,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "jholtzclaw@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1041",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id2086/",
         "social": {}
       },
@@ -719,8 +719,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "jpalmer@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1062",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id749/",
         "social": {}
       }
@@ -733,8 +733,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "jpetzke@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1043",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7863/",
         "social": {}
       },
@@ -745,8 +745,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "jehlers@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1072",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7805/",
         "social": {}
       }
@@ -759,8 +759,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "jcrane@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1059",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7803/",
         "social": {}
       },
@@ -771,8 +771,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "jcornilles@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1033",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7802/",
         "social": {}
       }
@@ -785,8 +785,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "jmonks@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1036",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id2084/",
         "social": {}
       },
@@ -811,8 +811,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "jraymond@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1183",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5382/",
         "social": {}
       },
@@ -823,8 +823,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "rfurniss@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1056",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5372/",
         "social": {}
       }
@@ -837,8 +837,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "jgannon@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1082",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id2144/",
         "social": {}
       },
@@ -849,8 +849,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "megbert@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1049",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2024/id9195/",
         "social": {}
       }
@@ -863,8 +863,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "jredman@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1180",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7800/",
         "social": {}
       },
@@ -875,8 +875,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "vbar@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1177",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id1171/",
         "social": {}
       }
@@ -889,8 +889,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "joshwheeler@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1179",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7839/",
         "social": {}
       },
@@ -901,8 +901,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "mveile@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1045",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2026/id10155/",
         "social": {}
       }
@@ -915,8 +915,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "jboyle@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1064",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2024/id745/",
         "social": {}
       },
@@ -941,8 +941,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "mshea@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1079",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/3cosi8/",
         "social": {}
       },
@@ -967,8 +967,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rmendive@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1040",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2021/id2124/",
         "social": {}
       },
@@ -979,8 +979,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "twisniewski@house.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1060",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5384/",
         "social": {}
       }
@@ -993,8 +993,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "badams@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1336",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6685/",
         "social": {}
       }
@@ -1007,8 +1007,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "btoews@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1322",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7795/",
         "social": {}
       }
@@ -1021,8 +1021,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "bshippy@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1325",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2024/id9215/",
         "social": {}
       }
@@ -1049,8 +1049,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "blenney@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1329",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7778/",
         "social": {}
       }
@@ -1063,8 +1063,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sgrow@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1334",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5126/",
         "social": {}
       }
@@ -1077,8 +1077,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "cblaylock@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1320",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9400/",
         "social": {}
       }
@@ -1091,8 +1091,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "cbjerke@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1421",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7796/",
         "social": {}
       }
@@ -1105,8 +1105,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "csemmelroth@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1352",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7115/",
         "social": {}
       }
@@ -1133,8 +1133,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "czito@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1344",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2021/id4281/",
         "social": {}
       }
@@ -1147,8 +1147,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "ccarlson@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1355",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7776/",
         "social": {}
       }
@@ -1161,8 +1161,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "dforeman@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1405",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id4269/",
         "social": {}
       }
@@ -1175,8 +1175,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "dlent@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1313",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5345/",
         "social": {}
       }
@@ -1189,8 +1189,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "dougo@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1338",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6706/",
         "social": {}
       }
@@ -1203,8 +1203,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "dricks@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1301",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5383/",
         "social": {}
       }
@@ -1217,8 +1217,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jruchti@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1406",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2024/id52/",
         "social": {}
       }
@@ -1231,8 +1231,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "jwardengelking@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1425",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id2091/",
         "social": {}
       }
@@ -1245,8 +1245,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "jguthrie@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1348",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id1179/",
         "social": {}
       }
@@ -1259,8 +1259,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "jkeyser@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1354",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2025/id9395/",
         "social": {}
       }
@@ -1273,8 +1273,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "jvanorden@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1346",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id2129/",
         "social": {}
       }
@@ -1287,8 +1287,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "kanthon@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1327",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id3524/",
         "social": {}
       }
@@ -1301,8 +1301,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "kcook@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1358",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id6686/",
         "social": {}
       }
@@ -1315,8 +1315,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "ldenhartog@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1340",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id3124/",
         "social": {}
       }
@@ -1329,8 +1329,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "mharris@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1429",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id3584/",
         "social": {}
       }
@@ -1343,8 +1343,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "mwintrow@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1339",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id3139/",
         "social": {}
       }
@@ -1371,8 +1371,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "phil.hart@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1345",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id26/",
         "social": {}
       }
@@ -1385,8 +1385,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "rtaylor@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1353",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7836/",
         "social": {}
       }
@@ -1413,8 +1413,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1083",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/c2mhy/",
         "social": {}
       }
@@ -1427,8 +1427,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "tnichols@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1423",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id5380/",
         "social": {}
       }
@@ -1441,8 +1441,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "tlakey@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1328",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id2132/",
         "social": {}
       }
@@ -1455,8 +1455,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "tbernt@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1331",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id7797/",
         "social": {}
       }
@@ -1469,8 +1469,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "vburtenshaw@senate.idaho.gov",
-        "phone": null,
-        "address": null,
+        "phone": "208-332-1342",
+        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
         "website": "https://legislature.idaho.gov/legislators/membership/2023/id3140/",
         "social": {}
       }

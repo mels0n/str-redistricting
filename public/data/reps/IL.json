@@ -1,9 +1,9 @@
 {
   "state": "IL",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "il.csv": "5f7f3c79012cf89786c8a129cc6501b2c3b2bf3e1005a59ee693f5deb9981b5c"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "il.csv": "43f65577b661a190578ec8c19d7fca620d4d2d9fbfdeb3072dd107b9cd36218c"
   },
   "byKey": {
     "IL:us-senate:state": [
@@ -343,8 +343,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "district@repaaronortiz.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1117",
+        "address": "Room 288-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2752",
         "social": {}
       }
@@ -357,8 +357,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "office@reprashid.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5280",
+        "address": "Room 266-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3229",
         "social": {}
       }
@@ -385,8 +385,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "elik@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5996",
+        "address": "Room 204-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=3002",
         "social": {}
       }
@@ -399,8 +399,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "grant@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1037",
+        "address": "Room 210-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2754",
         "social": {}
       }
@@ -413,8 +413,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "angieguerrerocuellar22@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0584",
+        "address": "Room 235-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=3011",
         "social": {}
       }
@@ -427,8 +427,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "ann@repannwilliams.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-2458",
+        "address": "Room 263-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2595",
         "social": {}
       }
@@ -441,8 +441,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "staterepmoeller@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8020",
+        "address": "Room 255-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2647",
         "social": {}
       }
@@ -455,8 +455,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "office@repstavamurray.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6578",
+        "address": "Room 200-1S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2740",
         "social": {}
       }
@@ -469,8 +469,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "repdeluca@sbcglobal.net",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1719",
+        "address": "Room 267-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://anthonydeluca.org/",
         "social": {}
       }
@@ -483,8 +483,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "repbarbarahernandez@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1002",
+        "address": "Room 519-C, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2766",
         "social": {}
       }
@@ -497,8 +497,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "wilhour@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0066",
+        "address": "Room 213-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2761",
         "social": {}
       }
@@ -511,8 +511,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "info@repbobmorgan.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0902",
+        "address": "Room 519-A, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2745",
         "social": {}
       }
@@ -525,8 +525,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "halbrook@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8398",
+        "address": "Room 205A-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2697",
         "social": {}
       }
@@ -539,8 +539,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "fritts@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0535",
+        "address": "Room 200-2N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3237",
         "social": {}
       }
@@ -553,8 +553,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "stephens@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8182",
+        "address": "Room 314, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2770",
         "social": {}
       }
@@ -567,8 +567,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "repschweizer@district104.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4811",
+        "address": "Room 223-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3257",
         "social": {}
       }
@@ -595,8 +595,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "staterepcamilleylilly@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6400",
+        "address": "Room 632, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2584",
         "social": {}
       }
@@ -609,8 +609,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "assistance@staterepcarolammons.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1009",
+        "address": "Room 243-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2651",
         "social": {}
       }
@@ -623,8 +623,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "repcmeier@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6401",
+        "address": "Room 200-5N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://charliemeier.net/",
         "social": {}
       }
@@ -637,8 +637,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "miller@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1040",
+        "address": "Room 230-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2758",
         "social": {}
       }
@@ -651,8 +651,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "office@repcurtisjtarverii.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8121",
+        "address": "Room 521-B, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2748",
         "social": {}
       }
@@ -665,8 +665,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "info@repdagmara.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4179",
+        "address": "Room 265-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2999",
         "social": {}
       }
@@ -679,8 +679,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "ugaste@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5457",
+        "address": "Room 218-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2753",
         "social": {}
       }
@@ -693,8 +693,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "info@repdidech.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0499",
+        "address": "Room 273-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2737",
         "social": {}
       }
@@ -707,8 +707,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "swanson@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8032",
+        "address": "Room 200-3N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2696",
         "social": {}
       }
@@ -721,8 +721,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "severin@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1051",
+        "address": "Room 219-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2691",
         "social": {}
       }
@@ -735,8 +735,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "repdavevella@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0455",
+        "address": "Room 200-8S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2998",
         "social": {}
       }
@@ -749,8 +749,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "friess@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1018",
+        "address": "Room 216-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=3004",
         "social": {}
       }
@@ -763,8 +763,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "staterepdebbiemm@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1007",
+        "address": "Room 254-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2741",
         "social": {}
       }
@@ -777,8 +777,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "tipsword@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0044",
+        "address": "Room 226-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3242",
         "social": {}
       }
@@ -791,8 +791,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "staterep46@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8158",
+        "address": "Room 246-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3234",
         "social": {}
       }
@@ -805,8 +805,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "office@repedgargonzalez.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-7752",
+        "address": "Room 240-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2776",
         "social": {}
       }
@@ -819,8 +819,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "office@repehernandez.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8173",
+        "address": "Room 109, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2568",
         "social": {}
       }
@@ -833,8 +833,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "repwelch@emanuelchriswelch.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5350",
+        "address": "Room 300, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3071",
         "social": {}
       }
@@ -847,8 +847,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "staterepdelgado@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0480",
+        "address": "Room 523-A, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2775",
         "social": {}
       }
@@ -861,8 +861,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "fred@fredcrespo.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0347",
+        "address": "Room 261-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://fredcrespo.com/",
         "social": {}
       }
@@ -875,8 +875,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "support@repgreggjohnson.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5970",
+        "address": "Room 200-5S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3236",
         "social": {}
       }
@@ -889,8 +889,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "hello@rephoanhuynh.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4089",
+        "address": "Room 237-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3227",
         "social": {}
       }
@@ -903,8 +903,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "haas@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5981",
+        "address": "Room 201-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2981",
         "social": {}
       }
@@ -917,8 +917,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "info@staterep40.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8117",
+        "address": "Room 238-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2645",
         "social": {}
       }
@@ -931,8 +931,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "info@repyangrohr.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6507",
+        "address": "Room 286-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2993",
         "social": {}
       }
@@ -945,8 +945,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "bunting@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1039",
+        "address": "Room 209-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3250",
         "social": {}
       }
@@ -959,8 +959,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "repwilliamsoffice@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8077",
+        "address": "Room 256-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2768",
         "social": {}
       }
@@ -973,8 +973,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "repjayhoffman@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0104",
+        "address": "Room 300, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2643",
         "social": {}
       }
@@ -987,8 +987,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "davisstaff@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5997",
+        "address": "Room 220-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3223",
         "social": {}
       }
@@ -1001,8 +1001,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "keicher@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0425",
+        "address": "Room 203-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2706",
         "social": {}
       }
@@ -1015,8 +1015,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "repjgordon@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3186",
+        "address": "Room 632, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2576",
         "social": {}
       }
@@ -1029,8 +1029,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "info@gonggershowitz.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4194",
+        "address": "Room 271-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2744",
         "social": {}
       }
@@ -1043,8 +1043,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "sanalitro@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4014",
+        "address": "Room 208-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3231",
         "social": {}
       }
@@ -1057,8 +1057,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "repdixonheitman@repjdh.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1331",
+        "address": "Room 247-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://www.ilga.gov/House/Members/Details/3465",
         "social": {}
       }
@@ -1071,8 +1071,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "sosnowski@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0548",
+        "address": "Room 215-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2594",
         "social": {}
       }
@@ -1085,8 +1085,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "cabello@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8186",
+        "address": "Room 217-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2607",
         "social": {}
       }
@@ -1099,8 +1099,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "info@repjoycemason.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8151",
+        "address": "Room 245-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2751",
         "social": {}
       }
@@ -1127,8 +1127,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "justin@repslaughter.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0010",
+        "address": "Room 249-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2682",
         "social": {}
       }
@@ -1141,8 +1141,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "buckner@illinois26.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-2023",
+        "address": "Room 300, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2765",
         "social": {}
       }
@@ -1155,8 +1155,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "repkatiestuart@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8018",
+        "address": "Room 278-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2695",
         "social": {}
       }
@@ -1169,8 +1169,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "info@repcassidy.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8088",
+        "address": "Room 269-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2601",
         "social": {}
       }
@@ -1183,8 +1183,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "info@repkevinolickal.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1252",
+        "address": "Room 264-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3228",
         "social": {}
       }
@@ -1197,8 +1197,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "schmidt@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5951",
+        "address": "Room 205-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3245",
         "social": {}
       }
@@ -1211,8 +1211,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rep5information@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4535",
+        "address": "Room 248-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3252",
         "social": {}
       }
@@ -1225,8 +1225,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "moore@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8096",
+        "address": "Room 222-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://repmoore.com/",
         "social": {}
       }
@@ -1239,8 +1239,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "repford@lashawnford.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5962",
+        "address": "Room 239-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2567",
         "social": {}
       }
@@ -1253,8 +1253,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "info@repfaverdias.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-7320",
+        "address": "Room 282-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3235",
         "social": {}
       }
@@ -1267,8 +1267,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "statereplarrywalshjr@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8090",
+        "address": "Room 200-9S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2605",
         "social": {}
       }
@@ -1281,8 +1281,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "info@replilianjimenez.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0150",
+        "address": "Room 290-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3226",
         "social": {}
       }
@@ -1295,8 +1295,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "info@replapointe.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8400",
+        "address": "Room 275-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2771",
         "social": {}
       }
@@ -1309,8 +1309,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "districtdirector32@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1702",
+        "address": "Room 252-W, Stratton Building, Springfield, IL 62706",
         "website": "https://www.ilga.gov/House/Members/Details/3458",
         "social": {}
       }
@@ -1323,8 +1323,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "marcus@repevans.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8272",
+        "address": "Room 268-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2604",
         "social": {}
       }
@@ -1337,8 +1337,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "info@repcroke.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8062",
+        "address": "Room 200-3S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2986",
         "social": {}
       }
@@ -1365,8 +1365,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "office@repmartideuter.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1448",
+        "address": "Room 240A-W, Stratton Building, Springfield, IL 62706",
         "website": "https://www.ilga.gov/House/Members/Details/3455",
         "social": {}
       }
@@ -1379,8 +1379,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "mclaughlin@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1517",
+        "address": "Room 214-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2997",
         "social": {}
       }
@@ -1393,8 +1393,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "info@repmbc.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8026",
+        "address": "Room 280-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3233",
         "social": {}
       }
@@ -1407,8 +1407,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "repmarygill@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8200",
+        "address": "Room 258-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3251",
         "social": {}
       }
@@ -1421,8 +1421,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "info@repmatthanson.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1486",
+        "address": "Room 260-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3225",
         "social": {}
       }
@@ -1435,8 +1435,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "office@repmaura49.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1653",
+        "address": "Room 270-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2995",
         "social": {}
       }
@@ -1449,8 +1449,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "assistance@staterepwest.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3167",
+        "address": "Room 277-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2736",
         "social": {}
       }
@@ -1463,8 +1463,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "coffey@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0053",
+        "address": "Room E-1, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3246",
         "social": {}
       }
@@ -1477,8 +1477,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "district@repkelly.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8198",
+        "address": "Room 279-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=3013",
         "social": {}
       }
@@ -1491,8 +1491,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "staterepmussman@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3725",
+        "address": "Room 257-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2593",
         "social": {}
       }
@@ -1505,8 +1505,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "districtdirector31@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4207",
+        "address": "Room 250-W, Stratton Building, Springfield, IL 62706",
         "website": "https://www.ilga.gov/House/Members/Details/3452",
         "social": {}
       }
@@ -1519,8 +1519,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "contact@staterepbriel.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0140",
+        "address": "Room 244-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://staterepbriel.com/",
         "social": {}
       }
@@ -1533,8 +1533,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "info@repsyed.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3696",
+        "address": "Room 242-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3232",
         "social": {}
       }
@@ -1547,8 +1547,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "repmanley@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3316",
+        "address": "Room 253-E, Stratton Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2639",
         "social": {}
       }
@@ -1561,8 +1561,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "repsmith34@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6476",
+        "address": "Room 632, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2704",
         "social": {}
       }
@@ -1575,8 +1575,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "repnicolelaha@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0494",
+        "address": "Room 200-1N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3256",
         "social": {}
       }
@@ -1589,8 +1589,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "contact@staterepgrasse.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3739",
+        "address": "Room 242A-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://www.ilga.gov/House/Members/Details/3450",
         "social": {}
       }
@@ -1617,8 +1617,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "district@repnormahernandez.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3374",
+        "address": "Room 251-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3224",
         "social": {}
       }
@@ -1631,8 +1631,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "sheehan@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0424",
+        "address": "Room 200-8N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://repsheehan.com/",
         "social": {}
       }
@@ -1645,8 +1645,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "windhorst@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5131",
+        "address": "Room 314, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2760",
         "social": {}
       }
@@ -1659,8 +1659,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "deering@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8163",
+        "address": "Room 221-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://repdeering.com/",
         "social": {}
       }
@@ -1673,8 +1673,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "ryanrep36@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0515",
+        "address": "Room 523-C, Stratton Building, Springfield, IL 62706",
         "website": "https://www.ilga.gov/House/Members/Details/3457",
         "social": {}
       }
@@ -1687,8 +1687,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "60thdistrict@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1012",
+        "address": "Room 229-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2585",
         "social": {}
       }
@@ -1701,8 +1701,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "robertbobrita@aol.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1000",
+        "address": "Room 109, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2547",
         "social": {}
       }
@@ -1715,8 +1715,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "contact@robyngabel.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8052",
+        "address": "Room 300, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2583",
         "social": {}
       }
@@ -1729,8 +1729,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "repryanspain@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8108",
+        "address": "Room 314, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2693",
         "social": {}
       }
@@ -1743,8 +1743,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "doody@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0387",
+        "address": "Room 234-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://www.ilga.gov/House/Members/Details/3464",
         "social": {}
       }
@@ -1757,8 +1757,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "info@repchung.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5199",
+        "address": "Room 231-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3240",
         "social": {}
       }
@@ -1771,8 +1771,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "repsonyaharper@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5971",
+        "address": "Room 274-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2670",
         "social": {}
       }
@@ -1785,8 +1785,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "stephanie.kifowit@att.net",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8028",
+        "address": "Room 200-7S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2637",
         "social": {}
       }
@@ -1799,8 +1799,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "reick@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1717",
+        "address": "Room 225-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2690",
         "social": {}
       }
@@ -1813,8 +1813,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "staterepsue@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-524-0353",
+        "address": "Room E-2, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2640",
         "social": {}
       }
@@ -1827,8 +1827,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "info@repsnessil66.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0432",
+        "address": "Room 272-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=3005",
         "social": {}
       }
@@ -1841,8 +1841,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "repjones.jones@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8087",
+        "address": "Room 241-E, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2591",
         "social": {}
       }
@@ -1855,8 +1855,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "office@reptheresamah.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-2855",
+        "address": "Room 109, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2687",
         "social": {}
       }
@@ -1869,8 +1869,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "weber@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1664",
+        "address": "Room 200-7N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2755",
         "social": {}
       }
@@ -1883,8 +1883,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "mccombie@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3992",
+        "address": "Room 316, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2688",
         "social": {}
       }
@@ -1897,8 +1897,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "info@staterepkatzmuhl.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1004",
+        "address": "Room 284-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://staterepkatzmuhl.com/",
         "social": {}
       }
@@ -1911,8 +1911,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "weaver@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8152",
+        "address": "Room 224-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3244",
         "social": {}
       }
@@ -1925,8 +1925,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "rosenthal@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8071",
+        "address": "Room E-1, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3243",
         "social": {}
       }
@@ -1939,8 +1939,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "will@repguzzardi.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1032",
+        "address": "Room 259-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2662",
         "social": {}
       }
@@ -1953,8 +1953,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "williamd@ilga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8197",
+        "address": "Room 262-W, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2544",
         "social": {}
       }
@@ -1967,8 +1967,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "hauter@ilhousegop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0221",
+        "address": "Room 207-N, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3238",
         "social": {}
       }
@@ -1981,8 +1981,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "9thdistrictinfo@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8116",
+        "address": "Room 276-S, Stratton Office Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3255",
         "social": {}
       }
@@ -1995,8 +1995,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "info@senatoradrianejohnson.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8181",
+        "address": "Room E, Stratton Office Building Section F, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=102&MemberID=2980",
         "social": {}
       }
@@ -2009,8 +2009,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "chesney@ilsenategop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0180",
+        "address": "Stratton Office Building Section A, Office J, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3157",
         "social": {}
       }
@@ -2023,8 +2023,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "district@senatorvillanueva.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5304",
+        "address": "Room 631, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2777",
         "social": {}
       }
@@ -2037,8 +2037,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "senatorchapinrose@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-558-1006",
+        "address": "Room 108, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2621",
         "social": {}
       }
@@ -2051,8 +2051,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "balkema@ilsenategop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6597",
+        "address": "Stratton Office Building Section A, Office C, Springfield, IL 62706",
         "website": "https://www.ilga.gov/Senate/Members/Details/3413",
         "social": {}
       }
@@ -2065,8 +2065,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "christophbeltforilsenate@yahoo.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5399",
+        "address": "Room 417 B, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2721",
         "social": {}
       }
@@ -2079,8 +2079,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "senatorwilcox@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8000",
+        "address": "Room 108, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2711",
         "social": {}
       }
@@ -2093,8 +2093,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "senatorcastro@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-7746",
+        "address": "Room 507, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2677",
         "social": {}
       }
@@ -2107,8 +2107,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8010",
+        "address": "Stratton Office Building Section A, Office D, Springfield, IL 62706",
         "website": "https://www.ilga.gov/Senate/Members/Details/3460",
         "social": {}
       }
@@ -2121,8 +2121,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "info@senatordavesyverson.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5413",
+        "address": "Room 108, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2540",
         "social": {}
       }
@@ -2135,8 +2135,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "46illinois@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8250",
+        "address": "Room 325-C, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2565",
         "social": {}
       }
@@ -2149,8 +2149,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "dharmon@senatedem.ilga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8176",
+        "address": "Room 323, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2551",
         "social": {}
       }
@@ -2163,8 +2163,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "dewitte@ilsenategop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1977",
+        "address": "Room 208, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2709",
         "social": {}
       }
@@ -2177,8 +2177,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "senatorturnermac@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0228",
+        "address": "Stratton Office Building Section F, Office B, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=102&MemberID=3009",
         "social": {}
       }
@@ -2191,8 +2191,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "info@senatorelgiesims.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3201",
+        "address": "Room 218, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2703",
         "social": {}
       }
@@ -2205,8 +2205,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "ejones3@senatedem.ilga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-9573",
+        "address": "Room 119 A, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2579",
         "social": {}
       }
@@ -2219,8 +2219,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "harriss@ilsenategop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5247",
+        "address": "Stratton Office Building Section A, Office H, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3216",
         "social": {}
       }
@@ -2233,8 +2233,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "info@senatorguzman.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8191",
+        "address": "Room J, Stratton Office Building Section F, Springfield, IL 62706",
         "website": "https://www.ilga.gov/Senate/Members/Details/3442",
         "social": {}
       }
@@ -2247,8 +2247,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "senator@senatorjasonplummer.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5755",
+        "address": "Room 309-L, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2730",
         "social": {}
       }
@@ -2261,8 +2261,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "senator.jcervantes@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-9415",
+        "address": "Room 625, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3206",
         "social": {}
       }
@@ -2275,8 +2275,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "tracy@ilsenategop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-2479",
+        "address": "Room 208 B, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2680",
         "social": {}
       }
@@ -2289,8 +2289,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "senatorcurran@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-9407",
+        "address": "Room 309-G, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2699",
         "social": {}
       }
@@ -2303,8 +2303,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "morrison@senatedem.illinois.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3650",
+        "address": "Room 311 C, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2619",
         "social": {}
       }
@@ -2317,8 +2317,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "info@senatorvilla.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0471",
+        "address": "Stratton Office Building Section F, Office M, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2742",
         "social": {}
       }
@@ -2331,8 +2331,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "majorityleader@senatorlightford.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8505",
+        "address": "Room 325-E, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2535",
         "social": {}
       }
@@ -2345,8 +2345,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "office@lakesiacollins.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6252",
+        "address": "Room G, Stratton Office Building Section F, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=2979",
         "social": {}
       }
@@ -2359,8 +2359,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "info@senatorlauraellman.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8192",
+        "address": "Room 627, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2725",
         "social": {}
       }
@@ -2373,8 +2373,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "info@senatorfine.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-2119",
+        "address": "Room 121 A, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2724",
         "social": {}
       }
@@ -2387,8 +2387,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "lmurphy@senatedem.ilga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3875",
+        "address": "State Capitol Room 307, Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2668",
         "social": {}
       }
@@ -2401,8 +2401,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "liandroarellano@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1942",
+        "address": "Stratton Office Building Section A, Office E, Springfield, IL 62706",
         "website": "https://www.ilga.gov/Senate/Members/Details/3383",
         "social": {}
       }
@@ -2415,8 +2415,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "holmes42@senatedem.illinois.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0422",
+        "address": "Room 505, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2564",
         "social": {}
       }
@@ -2429,8 +2429,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "contact@staterepwalker53.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4471",
+        "address": "Stratton Office Building Section F, Office H, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2743",
         "social": {}
       }
@@ -2443,8 +2443,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "info@senatoredlyallen.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-7353",
+        "address": "Stratton Office Building Section F, Office D, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3212",
         "social": {}
       }
@@ -2457,8 +2457,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "senator03district@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5966",
+        "address": "Room 417 C, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2554",
         "social": {}
       }
@@ -2471,8 +2471,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "info@senatorloughrancappel.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0052",
+        "address": "Room 623, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=102&MemberID=2982",
         "social": {}
       }
@@ -2485,8 +2485,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "mhastings@senatedem.ilga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-9595",
+        "address": "Room 121-C, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2616",
         "social": {}
       }
@@ -2499,8 +2499,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "senatormikehalpin@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-4307",
+        "address": "Room 609, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2685",
         "social": {}
       }
@@ -2513,8 +2513,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "info@senatorporfirio.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-0054",
+        "address": "Stratton Office Building Section F, Office L, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3208",
         "social": {}
       }
@@ -2527,8 +2527,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "senatormikesimmons@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8492",
+        "address": "Room 539, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=102&MemberID=3008",
         "social": {}
       }
@@ -2541,8 +2541,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "nharris@senatedem.ilga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8066",
+        "address": "Room 413, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2615",
         "social": {}
       }
@@ -2555,8 +2555,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "senatorneilanderson@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5957",
+        "address": "Room 208 A, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2664",
         "social": {}
       }
@@ -2569,8 +2569,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "aquino.senate2il@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5652",
+        "address": "Room 325-D, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2673",
         "social": {}
       }
@@ -2583,8 +2583,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "pjoyce2133@yahoo.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-7419",
+        "address": "Room 535, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2774",
         "social": {}
       }
@@ -2597,8 +2597,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "217-782-2507",
+        "address": "Room 521, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3221",
         "social": {}
       }
@@ -2611,8 +2611,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "jacobs@ilsenategop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5509",
+        "address": "Stratton Office Building A - Section, Office L, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=102&MemberID=3003",
         "social": {}
       }
@@ -2625,8 +2625,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "info@senatorventura.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8800",
+        "address": "Room 119 B, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3214",
         "social": {}
       }
@@ -2639,8 +2639,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "info@senatorram.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5500",
+        "address": "Room 629, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2731",
         "social": {}
       }
@@ -2653,8 +2653,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "info@senatormartwick.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1035",
+        "address": "Room 607, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2769",
         "social": {}
       }
@@ -2667,8 +2667,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "info@senatorrobertpeters.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5338",
+        "address": "Room 635, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2729",
         "social": {}
       }
@@ -2681,8 +2681,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "turner@ilsenategop.org",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-6216",
+        "address": "Room 108, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=102&MemberID=3007",
         "social": {}
       }
@@ -2695,8 +2695,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sara@senatorsara.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-557-0523",
+        "address": "Room 121-D, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2778",
         "social": {}
       }
@@ -2723,8 +2723,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "senatormcclure@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8206",
+        "address": "Room 309-I, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2728",
         "social": {}
       }
@@ -2737,8 +2737,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "stadelman@senatedem.ilga.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8022",
+        "address": "Room 121 B, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2622",
         "social": {}
       }
@@ -2751,8 +2751,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "senatorrezin@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-3840",
+        "address": "Room 309-H, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2588",
         "social": {}
       }
@@ -2765,8 +2765,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "suzy@suzyforsenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8148",
+        "address": "Room 617, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2727",
         "social": {}
       }
@@ -2779,8 +2779,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "senterribryant58@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-8137",
+        "address": "Room 309-M, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2656",
         "social": {}
       }
@@ -2793,8 +2793,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "cunningham@senatedem.illinois.gov",
-        "phone": null,
-        "address": null,
+        "phone": "217-782-5145",
+        "address": "Room 325-G, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2614",
         "social": {}
       }
@@ -2807,8 +2807,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "217-782-1607",
+        "address": "Room 537, Capitol Building, Springfield, IL 62706",
         "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3209",
         "social": {}
       }

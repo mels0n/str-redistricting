@@ -1,9 +1,9 @@
 {
   "state": "ND",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "nd.csv": "157b530269ff99000444b9fe003c1d2c78be2cf316921d8503f484fcec35d72c"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "nd.csv": "270b80b82b4e32108f478f19f759b91e34766fa9abee4181c886eba3756a1fa3"
   },
   "byKey": {
     "ND:us-senate:state": [
@@ -58,32 +58,6 @@
         }
       }
     ],
-    "ND:state-house:011": [
-      {
-        "id": "ocd-person/3735ca02-1a6a-4f2f-b13b-1a5118d78ae2",
-        "name": "Adam Goldwyn",
-        "office": "state-house",
-        "districtCode": "011",
-        "contactUrl": null,
-        "email": "agoldwyn@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/adam-goldwyn",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/752ba791-ab73-4945-b632-64fcae50c118",
-        "name": "Gretchen Dobervich",
-        "office": "state-house",
-        "districtCode": "011",
-        "contactUrl": null,
-        "email": "gdobervich@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/gretchen-dobervich",
-        "social": {}
-      }
-    ],
     "ND:state-house:025": [
       {
         "id": "ocd-person/9c0f35c1-03de-443e-97bd-5cdf77581897",
@@ -92,21 +66,21 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "amitskog@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-642-6444",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/alisa-mitskog",
         "social": {}
       },
       {
-        "id": "ocd-person/d9bd764d-f08a-4056-ba7d-82bad9e9d17b",
-        "name": "Kathy Skroch",
+        "id": "ocd-person/5120d9b3-d89c-4db4-8432-768e233b5f2a",
+        "name": "Terry Goerger",
         "office": "state-house",
         "districtCode": "025",
         "contactUrl": null,
-        "email": "kskroch@ndlegis.gov",
+        "email": "tgoerger@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/kathy-skroch",
+        "website": "https://ndlegis.gov/biography/terry-goerger",
         "social": {}
       }
     ],
@@ -118,8 +92,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "amarschall@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/andrew-marschall",
         "social": {}
       },
@@ -130,8 +104,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "bkoppelman@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-491-0665",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/ben-koppelman",
         "social": {}
       }
@@ -144,21 +118,21 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "anovak@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-748-2399",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/anna-s-novak",
         "social": {}
       },
       {
-        "id": "ocd-person/50e4864c-095a-43a6-9486-3b071e02ca09",
-        "name": "Bill Tveit",
+        "id": "ocd-person/3d6300ed-0e44-4ba1-b2cc-146344540861",
+        "name": "Mike Heger",
         "office": "state-house",
         "districtCode": "033",
         "contactUrl": null,
-        "email": "btveit@ndlegis.gov",
+        "email": "mheger@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/bill-tveit",
+        "website": "https://ndlegis.gov/biography/mike-heger",
         "social": {}
       }
     ],
@@ -170,8 +144,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "aschauer@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-730-4474",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/austen-schauer",
         "social": {}
       },
@@ -182,8 +156,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jjonas@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jim-jonas",
         "social": {}
       }
@@ -196,8 +170,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "afoss@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-430-2103",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/austin-foss",
         "social": {}
       },
@@ -208,8 +182,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "krhanson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-793-9181",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/karla-rose-hanson",
         "social": {}
       }
@@ -222,8 +196,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "blsatrom@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-320-7239",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/bernie-satrom",
         "social": {}
       },
@@ -234,8 +208,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "mostlie@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/mitch-ostlie",
         "social": {}
       }
@@ -248,8 +222,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "bertanderson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-965-6973",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/bert-anderson",
         "social": {}
       },
@@ -260,9 +234,35 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "dlongmuir@ndlegis.gov",
+        "phone": "701-628-2617",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/donald-w-longmuir",
+        "social": {}
+      }
+    ],
+    "ND:state-house:003": [
+      {
+        "id": "ocd-person/6a703363-c667-47ae-a084-2abe1ca24baf",
+        "name": "Blaine DesLauriers",
+        "office": "state-house",
+        "districtCode": "003",
+        "contactUrl": null,
+        "email": "bdeslauriers@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/donald-w-longmuir",
+        "website": "https://ndlegis.gov/biography/blaine-deslauriers",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/01c707ba-95da-4261-b3a8-71f139178771",
+        "name": "Tim Mihalick",
+        "office": "state-house",
+        "districtCode": "003",
+        "contactUrl": null,
+        "email": "tmihalick@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/timothy-mihalick",
         "social": {}
       }
     ],
@@ -274,8 +274,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "bmartinson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/bob-martinson",
         "social": {}
       },
@@ -286,8 +286,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "kkarls@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-258-6836",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/karen-karls",
         "social": {}
       }
@@ -300,8 +300,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "bpyle@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-388-2622",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/brandy-pyle",
         "social": {}
       },
@@ -312,9 +312,35 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "jwarrey@ndlegis.gov",
+        "phone": "701-388-3417",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/jonathan-warrey",
+        "social": {}
+      }
+    ],
+    "ND:state-house:026": [
+      {
+        "id": "ocd-person/65c989c4-02fb-4091-88d0-e71be4b3ef66",
+        "name": "Brent Schwan",
+        "office": "state-house",
+        "districtCode": "026",
+        "contactUrl": null,
+        "email": "bschwan@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/jonathan-warrey",
+        "website": "https://ndlegis.gov/biography/brent-schwan",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/3bf442fa-fe42-48c3-b10a-6e94bc20e23d",
+        "name": "Roger Maki",
+        "office": "state-house",
+        "districtCode": "026",
+        "contactUrl": null,
+        "email": "rmaki@ndlegis.gov",
+        "phone": "701-842-6454",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/roger-a-maki",
         "social": {}
       }
     ],
@@ -326,8 +352,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "cmcleod@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/carrie-mcleod",
         "social": {}
       },
@@ -338,9 +364,35 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "swagner@ndlegis.gov",
+        "phone": "701-799-2880",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/scott-wagner",
+        "social": {}
+      }
+    ],
+    "ND:state-house:041": [
+      {
+        "id": "ocd-person/a2290ba0-285a-4fe6-8c7c-2b2a88dacede",
+        "name": "Chris Tiongson",
+        "office": "state-house",
+        "districtCode": "041",
+        "contactUrl": null,
+        "email": "ctiongson@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/scott-wagner",
+        "website": "https://ndlegis.gov/biography/chris-tiongson",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/83e9aaad-391a-4670-8ad2-db8563c85c0f",
+        "name": "Stacy Heidenreich",
+        "office": "state-house",
+        "districtCode": "041",
+        "contactUrl": null,
+        "email": "sheidenreich@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/stacy-heidenreich",
         "social": {}
       }
     ],
@@ -352,8 +404,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "cwolff@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-340-3703",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/christina-wolff",
         "social": {}
       },
@@ -364,8 +416,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "druby@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-720-7442",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dan-ruby",
         "social": {}
       }
@@ -378,8 +430,8 @@
         "districtCode": "04B",
         "contactUrl": null,
         "email": "cfegley@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-453-3151",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/clayton-fegley",
         "social": {}
       }
@@ -392,21 +444,73 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "cbrown@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-230-5723",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/collette-brown",
         "social": {}
       },
       {
-        "id": "ocd-person/967219db-3714-49e4-8642-5fb444ef882c",
-        "name": "Jayme Davis",
+        "id": "ocd-person/901535c1-1c33-4df3-9a1f-b4f91b96e59e",
+        "name": "Duane Poitra",
         "office": "state-house",
         "districtCode": "009",
         "contactUrl": null,
-        "email": "jdavis@ndlegis.gov",
+        "email": "dpoitra@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/jayme-davis",
+        "website": "https://ndlegis.gov/biography/duane-poitra",
+        "social": {}
+      }
+    ],
+    "ND:state-house:023": [
+      {
+        "id": "ocd-person/d769cb96-f3bc-4bca-ac75-38f25acecb25",
+        "name": "Corey Johnson",
+        "office": "state-house",
+        "districtCode": "023",
+        "contactUrl": null,
+        "email": "cjohnson@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/corey-a-johnson",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/4e998af9-35f0-457c-8f37-b2fdaa914dbd",
+        "name": "Dennis Nehring",
+        "office": "state-house",
+        "districtCode": "023",
+        "contactUrl": null,
+        "email": "denehring@ndlegis.gov",
+        "phone": "701-875-4257",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/dennis-nehring",
+        "social": {}
+      }
+    ],
+    "ND:state-house:015": [
+      {
+        "id": "ocd-person/8c41dd54-882c-4c4c-b3f7-ef17859d47e8",
+        "name": "Corry Kenner",
+        "office": "state-house",
+        "districtCode": "015",
+        "contactUrl": null,
+        "email": "ckenner@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/corry-g-kenner",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/2674934f-59c0-4caa-8ff4-be3deecc31b3",
+        "name": "Kathy Frelich",
+        "office": "state-house",
+        "districtCode": "015",
+        "contactUrl": null,
+        "email": "kfrelich@ndlegis.gov",
+        "phone": "701-662-6333",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/kathy-frelich",
         "social": {}
       }
     ],
@@ -418,21 +522,21 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "cheadland@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-489-3184",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/craig-headland",
         "social": {}
       },
       {
-        "id": "ocd-person/95e4c82b-ae91-4bc6-a3f1-14ad9b8758ce",
-        "name": "Don Vigesaa",
+        "id": "ocd-person/0da30643-1f4c-465a-9656-48cf0e64e060",
+        "name": "Kevin Wolsky",
         "office": "state-house",
         "districtCode": "029",
         "contactUrl": null,
-        "email": "dwvigesaa@ndlegis.gov",
+        "email": "kwolsky@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/don-vigesaa",
+        "website": "https://ndlegis.gov/biography/kevin-wolsky",
         "social": {}
       }
     ],
@@ -444,8 +548,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "djohnston@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/daniel-johnston",
         "social": {}
       },
@@ -456,8 +560,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "dhkiefert@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-845-0760",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dwight-kiefert",
         "social": {}
       }
@@ -470,8 +574,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "dvollmer@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/daniel-r-vollmer",
         "social": {}
       },
@@ -482,8 +586,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "dickanderson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-366-4625",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dick-anderson",
         "social": {}
       }
@@ -496,8 +600,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "drustebakke@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dave-rustebakke",
         "social": {}
       },
@@ -508,8 +612,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "mbeltz@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-430-1209",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/mike-beltz",
         "social": {}
       }
@@ -522,8 +626,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "dmonson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-496-3394",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/david-monson",
         "social": {}
       },
@@ -534,8 +638,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "kanderson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-520-0559",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/karen-a-anderson",
         "social": {}
       }
@@ -548,21 +652,21 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "dwrichter@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-770-8160",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/david-richter",
         "social": {}
       },
       {
-        "id": "ocd-person/8fd64fab-cbe4-4ad3-bd63-447cc527e567",
-        "name": "Patrick Hatlestad",
+        "id": "ocd-person/af8b435a-1eb9-402a-8bf9-734bd03c2577",
+        "name": "Laurie Garbel",
         "office": "state-house",
         "districtCode": "001",
         "contactUrl": null,
-        "email": "phatlestad@ndlegis.gov",
+        "email": "lgarbel@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/patrick-hatlestad",
+        "website": "https://ndlegis.gov/biography/laurie-garbel",
         "social": {}
       }
     ],
@@ -574,8 +678,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "dholle@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-214-9506",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dawson-holle",
         "social": {}
       },
@@ -586,35 +690,9 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "kmrohr@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/karen-m-rohr",
-        "social": {}
-      }
-    ],
-    "ND:state-house:023": [
-      {
-        "id": "ocd-person/4e998af9-35f0-457c-8f37-b2fdaa914dbd",
-        "name": "Dennis Nehring",
-        "office": "state-house",
-        "districtCode": "023",
-        "contactUrl": null,
-        "email": "denehring@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/dennis-nehring",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/1a0c2ca8-e9ab-4698-a75b-4f40e65a413d",
-        "name": "Nico Rios",
-        "office": "state-house",
-        "districtCode": "023",
-        "contactUrl": null,
-        "email": "nrios@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/nico-rios",
         "social": {}
       }
     ],
@@ -626,8 +704,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "dmorton@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-234-9791",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/desiree-morton",
         "social": {}
       },
@@ -638,35 +716,9 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "jkasper@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-799-9000",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jim-kasper",
-        "social": {}
-      }
-    ],
-    "ND:state-house:015": [
-      {
-        "id": "ocd-person/56cc14e2-12cc-4d70-b37a-0aa0397bc841",
-        "name": "Donna Henderson",
-        "office": "state-house",
-        "districtCode": "015",
-        "contactUrl": null,
-        "email": "dhenderson@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/donna-henderson",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/2674934f-59c0-4caa-8ff4-be3deecc31b3",
-        "name": "Kathy Frelich",
-        "office": "state-house",
-        "districtCode": "015",
-        "contactUrl": null,
-        "email": "kfrelich@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/kathy-frelich",
         "social": {}
       }
     ],
@@ -678,8 +730,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "dorihauck@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "218-790-1345",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dori-hauck",
         "social": {}
       },
@@ -690,8 +742,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "tdressler@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-260-9090",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/ty-dressler",
         "social": {}
       }
@@ -704,47 +756,47 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "dosowski@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-330-7569",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/doug-osowski",
         "social": {}
       },
       {
-        "id": "ocd-person/a7b8cf9d-a22f-479f-ad25-07bd47aab2ba",
-        "name": "Dustin McNally",
+        "id": "ocd-person/a8c0e59e-2ce6-4523-b6cc-3bc11a8300d8",
+        "name": "Nicole Derenne",
         "office": "state-house",
         "districtCode": "042",
         "contactUrl": null,
-        "email": "dmcnally@ndlegis.gov",
+        "email": "nderenne@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/dustin-mcnally",
+        "website": "https://ndlegis.gov/biography/nicole-derenne",
         "social": {}
       }
     ],
-    "ND:state-house:043": [
+    "ND:state-house:011": [
       {
-        "id": "ocd-person/1caabacc-b2df-41c9-a0ff-5719a1d9dea5",
-        "name": "Eric Murphy",
+        "id": "ocd-person/45a1224d-988e-43f9-bbe5-17da78ecb36b",
+        "name": "Doug Sharbono",
         "office": "state-house",
-        "districtCode": "043",
+        "districtCode": "011",
         "contactUrl": null,
-        "email": "emurphy@ndlegis.gov",
+        "email": "dsharbono@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/eric-james-murphy",
+        "website": "https://ndlegis.gov/biography/doug-sharbono",
         "social": {}
       },
       {
-        "id": "ocd-person/edf5f43d-33f6-4b77-a7c1-0b0e05a6b0be",
-        "name": "Zac Ista",
+        "id": "ocd-person/abb3e097-fa15-43e9-9a16-23f1cb5c1c29",
+        "name": "Stass Andrianova",
         "office": "state-house",
-        "districtCode": "043",
+        "districtCode": "011",
         "contactUrl": null,
-        "email": "zmista@ndlegis.gov",
+        "email": "aandrianova@ndlegis.gov",
         "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/zachary-ista",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/anastassiya-andrianova",
         "social": {}
       }
     ],
@@ -756,8 +808,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "gdbosch@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-226-1886",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/glenn-bosch",
         "social": {}
       },
@@ -768,8 +820,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "mrnathe@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-319-1500",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/mike-nathe",
         "social": {}
       }
@@ -782,21 +834,47 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "gstemen@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "507-828-7836",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/greg-stemen",
         "social": {}
       },
       {
-        "id": "ocd-person/1e04adce-2d55-4b2a-bf7b-8a2977cd05f9",
-        "name": "T.J. Brown",
+        "id": "ocd-person/1202d599-0001-4fd6-9e21-6c33cb3eb234",
+        "name": "Shawn Kessel",
         "office": "state-house",
         "districtCode": "027",
         "contactUrl": null,
-        "email": "tbrown@ndlegis.gov",
+        "email": "skessel@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/tj-brown",
+        "website": "https://ndlegis.gov/biography/shawn-kessel",
+        "social": {}
+      }
+    ],
+    "ND:state-house:007": [
+      {
+        "id": "ocd-person/d79c82ec-8e8c-4cc1-948b-6321a5c36680",
+        "name": "Greg Vetter",
+        "office": "state-house",
+        "districtCode": "007",
+        "contactUrl": null,
+        "email": "gvetter@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/greg-vetter",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/ec84d463-8bfa-4b68-a868-07d5e1e1891b",
+        "name": "Steve Sauter",
+        "office": "state-house",
+        "districtCode": "007",
+        "contactUrl": null,
+        "email": "ssauter@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/steve-sauter",
         "social": {}
       }
     ],
@@ -808,8 +886,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "jhendrix@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-712-1487",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jared-hendrix",
         "social": {}
       },
@@ -820,87 +898,9 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sswiontek@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-361-9392",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/steve-swiontek",
-        "social": {}
-      }
-    ],
-    "ND:state-house:007": [
-      {
-        "id": "ocd-person/0b48f460-f41c-4f21-8620-c64728604e4c",
-        "name": "Jason Dockter",
-        "office": "state-house",
-        "districtCode": "007",
-        "contactUrl": null,
-        "email": "jddockter@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/jason-dockter",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/27436563-29f4-4508-be92-0adf91ea442a",
-        "name": "Matt Heilman",
-        "office": "state-house",
-        "districtCode": "007",
-        "contactUrl": null,
-        "email": "mheilman@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/matt-heilman",
-        "social": {}
-      }
-    ],
-    "ND:state-house:005": [
-      {
-        "id": "ocd-person/c141f4ae-fef0-4dfa-8746-81c116e313c1",
-        "name": "Jay Fisher",
-        "office": "state-house",
-        "districtCode": "005",
-        "contactUrl": null,
-        "email": "jayfisher@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/jay-fisher",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/3a13b8c4-9366-4af8-b137-d3f959572a2a",
-        "name": "Scott Louser",
-        "office": "state-house",
-        "districtCode": "005",
-        "contactUrl": null,
-        "email": "slouser@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/scott-louser",
-        "social": {}
-      }
-    ],
-    "ND:state-house:003": [
-      {
-        "id": "ocd-person/4c53491d-adf0-4c18-a645-a63667f2c828",
-        "name": "Jeff Hoverson",
-        "office": "state-house",
-        "districtCode": "003",
-        "contactUrl": null,
-        "email": "jahoverson@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/jeff-a-hoverson",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/f1c4c314-4fe7-4aa1-b243-d075dce4444d",
-        "name": "Lori VanWinkle",
-        "office": "state-house",
-        "districtCode": "003",
-        "contactUrl": null,
-        "email": "lvanwinkle@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/lori-vanwinkle",
         "social": {}
       }
     ],
@@ -912,8 +912,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "jgrueneich@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-535-0286",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jim-grueneich",
         "social": {}
       },
@@ -924,9 +924,35 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "mbrandenburg@ndlegis.gov",
+        "phone": "701-493-2915",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/mike-brandenburg",
+        "social": {}
+      }
+    ],
+    "ND:state-house:047": [
+      {
+        "id": "ocd-person/0c5a520b-90b4-49d1-821c-3e7f5b34b285",
+        "name": "Jon Lee",
+        "office": "state-house",
+        "districtCode": "047",
+        "contactUrl": null,
+        "email": "jonlee@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/mike-brandenburg",
+        "website": "https://ndlegis.gov/biography/jon-lee",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/a8e7843d-466a-4112-9238-707dbbac2696",
+        "name": "Mike Motschenbacher",
+        "office": "state-house",
+        "districtCode": "047",
+        "contactUrl": null,
+        "email": "mmotschenbacher@ndlegis.gov",
+        "phone": "701-471-9014",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/mike-motschenbacher",
         "social": {}
       }
     ],
@@ -938,8 +964,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "jonelson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-776-6738",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jon-o-nelson",
         "social": {}
       },
@@ -950,35 +976,9 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "rweisz@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-220-8007",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/robin-weisz",
-        "social": {}
-      }
-    ],
-    "ND:state-house:041": [
-      {
-        "id": "ocd-person/230e88ef-7b8d-4229-b121-c1df2328c78a",
-        "name": "Jorin Johnson",
-        "office": "state-house",
-        "districtCode": "041",
-        "contactUrl": null,
-        "email": "jjohnson@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/jorin-johnson",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/3e2f8712-9190-4c2d-887a-7e479e27dd81",
-        "name": "Karen Grindberg",
-        "office": "state-house",
-        "districtCode": "041",
-        "contactUrl": null,
-        "email": "kgrindberg@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/karen-grindberg",
         "social": {}
       }
     ],
@@ -990,8 +990,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "kkempenich@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-523-3858",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/keith-kempenich",
         "social": {}
       },
@@ -1002,65 +1002,51 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "mischatz@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-333-8610",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/mike-schatz",
         "social": {}
       }
     ],
-    "ND:state-house:026": [
+    "ND:state-house:037": [
       {
-        "id": "ocd-person/ed4f6720-01ed-42c3-9e33-8fa6ca237b49",
-        "name": "Kelby Timmons",
+        "id": "ocd-person/4b8521d0-73fb-403c-b0f6-7fe1a6ba0a6a",
+        "name": "Kylan Klauzer",
         "office": "state-house",
-        "districtCode": "026",
+        "districtCode": "037",
         "contactUrl": null,
-        "email": "ktimmons@ndlegis.gov",
+        "email": "kklauzer@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/kelby-timmons",
+        "website": "https://ndlegis.gov/biography/kylan-klauzer",
         "social": {}
       },
       {
-        "id": "ocd-person/3bf442fa-fe42-48c3-b10a-6e94bc20e23d",
-        "name": "Roger Maki",
+        "id": "ocd-person/6408b9c3-3e70-4e47-a2c1-d31c11012f4c",
+        "name": "Vicky Steiner",
         "office": "state-house",
-        "districtCode": "026",
+        "districtCode": "037",
         "contactUrl": null,
-        "email": "rmaki@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/roger-a-maki",
-        "social": {}
-      }
-    ],
-    "ND:state-house:017": [
-      {
-        "id": "ocd-person/a7fba7c3-b0ee-4b95-976e-4b38c0b8fa53",
-        "name": "Landon Bahl",
-        "office": "state-house",
-        "districtCode": "017",
-        "contactUrl": null,
-        "email": "lbahl@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/landon-bahl",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/fdaab7d3-77b8-4cf4-bda2-1cb927f675a9",
-        "name": "Mark Sanford",
-        "office": "state-house",
-        "districtCode": "017",
-        "contactUrl": null,
-        "email": "masanford@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/mark-sanford",
+        "email": "vsteiner@ndlegis.gov",
+        "phone": "701-483-6789",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/vicky-steiner",
         "social": {}
       }
     ],
     "ND:state-house:021": [
+      {
+        "id": "ocd-person/ca770209-a074-4c7a-a8fc-977a2229472d",
+        "name": "Laura Dronen",
+        "office": "state-house",
+        "districtCode": "021",
+        "contactUrl": null,
+        "email": "ldronen@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/laura-dronen",
+        "social": {}
+      },
       {
         "id": "ocd-person/f233c739-2bfe-4a96-ba9b-f3c4cbff539c",
         "name": "LaurieBeth Hager",
@@ -1068,47 +1054,9 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "lbhager@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-280-2535",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/lauriebeth-hager",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/891c379b-f866-4029-9f52-a416b5005272",
-        "name": "Mary Schneider",
-        "office": "state-house",
-        "districtCode": "021",
-        "contactUrl": null,
-        "email": "mschneider@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/mary-schneider",
-        "social": {}
-      }
-    ],
-    "ND:state-house:047": [
-      {
-        "id": "ocd-person/3de00ea0-0ad8-4875-8f7f-445b7e67a6d6",
-        "name": "Larry Klemin",
-        "office": "state-house",
-        "districtCode": "047",
-        "contactUrl": null,
-        "email": "lklemin@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/lawrence-r-klemin",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/a8e7843d-466a-4112-9238-707dbbac2696",
-        "name": "Mike Motschenbacher",
-        "office": "state-house",
-        "districtCode": "047",
-        "contactUrl": null,
-        "email": "mmotschenbacher@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/mike-motschenbacher",
         "social": {}
       }
     ],
@@ -1120,8 +1068,8 @@
         "districtCode": "04A",
         "contactUrl": null,
         "email": "lfinleydeville@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/lisa-finley-deville",
         "social": {}
       }
@@ -1134,8 +1082,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "lmeier@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-255-4166",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/lisa-meier",
         "social": {}
       },
@@ -1146,9 +1094,35 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "pdheinert@ndlegis.gov",
+        "phone": "701-222-1354",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/pat-d-heinert",
+        "social": {}
+      }
+    ],
+    "ND:state-house:043": [
+      {
+        "id": "ocd-person/68fd3476-c783-4527-8459-29c72737ab01",
+        "name": "Lukas Maughan",
+        "office": "state-house",
+        "districtCode": "043",
+        "contactUrl": null,
+        "email": "lmaughan@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/pat-d-heinert",
+        "website": "https://ndlegis.gov/biography/lukas-arthur-maughan",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/33c40a16-5ac6-4556-97ca-fcdfcaf1ddd8",
+        "name": "Tyler York",
+        "office": "state-house",
+        "districtCode": "043",
+        "contactUrl": null,
+        "email": "tyork@ndlegis.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://ndlegis.gov/biography/tyler-york",
         "social": {}
       }
     ],
@@ -1160,8 +1134,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "mbolinske@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-500-1391",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/macy-bolinske",
         "social": {}
       },
@@ -1172,9 +1146,35 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "mruby@ndlegis.gov",
+        "phone": "701-509-8149",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/matthew-ruby",
+        "social": {}
+      }
+    ],
+    "ND:state-house:017": [
+      {
+        "id": "ocd-person/fdaab7d3-77b8-4cf4-bda2-1cb927f675a9",
+        "name": "Mark Sanford",
+        "office": "state-house",
+        "districtCode": "017",
+        "contactUrl": null,
+        "email": "masanford@ndlegis.gov",
+        "phone": "701-772-4236",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/mark-sanford",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/1b74df41-60fa-4abf-83d7-f514a41ab1d5",
+        "name": "Reed Johnson",
+        "office": "state-house",
+        "districtCode": "017",
+        "contactUrl": null,
+        "email": "rjohnson@ndlegis.gov",
         "phone": null,
         "address": null,
-        "website": "https://ndlegis.gov/biography/matthew-ruby",
+        "website": "https://ndlegis.gov/biography/reed-m-johnson",
         "social": {}
       }
     ],
@@ -1186,8 +1186,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "mberg@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-426-7458",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/mike-berg",
         "social": {}
       },
@@ -1198,35 +1198,9 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "solson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-258-3887",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/suann-olson",
-        "social": {}
-      }
-    ],
-    "ND:state-house:037": [
-      {
-        "id": "ocd-person/813e59ee-0d23-43d7-b6a9-82ff79cf8f4f",
-        "name": "Mike Lefor",
-        "office": "state-house",
-        "districtCode": "037",
-        "contactUrl": null,
-        "email": "mlefor@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/mike-lefor",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/6408b9c3-3e70-4e47-a2c1-d31c11012f4c",
-        "name": "Vicky Steiner",
-        "office": "state-house",
-        "districtCode": "037",
-        "contactUrl": null,
-        "email": "vsteiner@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/vicky-steiner",
         "social": {}
       }
     ],
@@ -1238,8 +1212,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "nptoman@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-484-1906",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/nathan-toman",
         "social": {}
       },
@@ -1250,8 +1224,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "tkporter@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-667-2922",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/todd-porter",
         "social": {}
       }
@@ -1264,8 +1238,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "nchristianson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "307-680-9623",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/nels-christianson",
         "social": {}
       },
@@ -1276,9 +1250,35 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "smvetter@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "612-770-8689",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/steve-vetter",
+        "social": {}
+      }
+    ],
+    "ND:state-house:005": [
+      {
+        "id": "ocd-person/a14a7288-2730-4f38-a037-e9845b3b6e93",
+        "name": "Roger Brabandt",
+        "office": "state-house",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "rbrabandt@ndlegis.gov",
+        "phone": "701-328-3373",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/roger-brabandt",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/3a13b8c4-9366-4af8-b137-d3f959572a2a",
+        "name": "Scott Louser",
+        "office": "state-house",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "slouser@ndlegis.gov",
+        "phone": "701-852-8151",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/scott-louser",
         "social": {}
       }
     ],
@@ -1290,8 +1290,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "bpaulson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-833-4752",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/bob-paulson",
         "social": {}
       }
@@ -1304,8 +1304,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "bbekkedahl@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/brad-bekkedahl",
         "social": {}
       }
@@ -1318,8 +1318,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "cwalen@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-421-2262",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/chuck-walen",
         "social": {}
       }
@@ -1332,8 +1332,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "clairecory@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/claire-cory",
         "social": {}
       }
@@ -1346,8 +1346,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "cconley@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-320-9460",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/cole-conley",
         "social": {}
       }
@@ -1360,8 +1360,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "dpatten@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-570-4908",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dale-patten",
         "social": {}
       }
@@ -1374,8 +1374,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "dclemens@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-526-6891",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/david-a-clemens",
         "social": {}
       }
@@ -1388,8 +1388,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "dhogue@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/david-hogue",
         "social": {}
       }
@@ -1402,8 +1402,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "drummel@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-290-0593",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dean-rummel",
         "social": {}
       }
@@ -1416,8 +1416,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "dvanoosting@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-301-4012",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/desiree-van-oosting",
         "social": {}
       }
@@ -1430,8 +1430,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "dlarson@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-400-7218",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/diane-larson",
         "social": {}
       }
@@ -1444,8 +1444,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "ddever@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-391-6330",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/dick-dever",
         "social": {}
       }
@@ -1458,8 +1458,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "dgschaible@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-824-3168",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/donald-schaible",
         "social": {}
       }
@@ -1472,8 +1472,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "gkessel@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-575-8017",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/greg-kessel",
         "social": {}
       }
@@ -1486,8 +1486,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "jselzler@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-318-7984",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jamie-selzler",
         "social": {}
       }
@@ -1500,23 +1500,37 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "jmyrdal@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-331-0946",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/janne-myrdal",
         "social": {}
       }
     ],
-    "ND:state-senate:043": [
+    "ND:state-senate:005": [
       {
-        "id": "ocd-person/49d467a4-d6ad-49bb-b498-445117bd1669",
-        "name": "Jeff Barta",
+        "id": "ocd-person/c141f4ae-fef0-4dfa-8746-81c116e313c1",
+        "name": "Jay Fisher",
         "office": "state-senate",
-        "districtCode": "043",
+        "districtCode": "005",
         "contactUrl": null,
-        "email": "jbarta@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/jeff-barta",
+        "email": "jayfisher@ndlegis.gov",
+        "phone": "701-500-5726",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/jay-fisher",
+        "social": {}
+      }
+    ],
+    "ND:state-senate:009": [
+      {
+        "id": "ocd-person/967219db-3714-49e4-8642-5fb444ef882c",
+        "name": "Jayme Davis",
+        "office": "state-senate",
+        "districtCode": "009",
+        "contactUrl": null,
+        "email": "jdavis@ndlegis.gov",
+        "phone": "701-202-8700",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/jayme-davis",
         "social": {}
       }
     ],
@@ -1528,8 +1542,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "jmagrum@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-321-2224",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jeffery-j-magrum",
         "social": {}
       }
@@ -1542,8 +1556,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "jklein@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-547-3517",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jerry-klein",
         "social": {}
       }
@@ -1556,8 +1570,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "jlsickler@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-461-3072",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jonathan-sickler",
         "social": {}
       }
@@ -1570,8 +1584,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "jcastaneda@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "940-882-5804",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/jose-l-castaneda",
         "social": {}
       }
@@ -1584,8 +1598,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jlee@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-282-6512",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/judy-lee",
         "social": {}
       }
@@ -1598,23 +1612,9 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "jgerhardt@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-527-6262",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/justin-gerhardt",
-        "social": {}
-      }
-    ],
-    "ND:state-senate:021": [
-      {
-        "id": "ocd-person/03924b26-a081-4722-947b-2738200f9063",
-        "name": "Kathy Hogan",
-        "office": "state-senate",
-        "districtCode": "021",
-        "contactUrl": null,
-        "email": "khogan@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/kathy-hogan",
         "social": {}
       }
     ],
@@ -1626,23 +1626,23 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "kboehm@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-425-1520",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/keith-boehm",
         "social": {}
       }
     ],
     "ND:state-senate:015": [
       {
-        "id": "ocd-person/f1041f2b-2e6e-41b0-9313-9767f7c03dbe",
-        "name": "Kent Weston",
+        "id": "ocd-person/9e510302-7821-472a-84dd-9bc17e0d69f7",
+        "name": "Kristin Kenner",
         "office": "state-senate",
         "districtCode": "015",
         "contactUrl": null,
-        "email": "kweston@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/kent-weston",
+        "email": "kkenner@ndlegis.gov",
+        "phone": "701-328-3373",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/kristin-kenner",
         "social": {}
       }
     ],
@@ -1654,8 +1654,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "kroers@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-566-0340",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/kristin-roers",
         "social": {}
       }
@@ -1668,8 +1668,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "kdavison@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-261-8703",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/kyle-davison",
         "social": {}
       }
@@ -1682,8 +1682,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "lluick@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-474-5959",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/larry-luick",
         "social": {}
       }
@@ -1696,8 +1696,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "menget@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "303-579-2267",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/mark-enget",
         "social": {}
       }
@@ -1710,9 +1710,37 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "markweber@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/mark-f-weber",
+        "social": {}
+      }
+    ],
+    "ND:state-senate:043": [
+      {
+        "id": "ocd-person/0c6f9edd-4cd3-4049-9006-60cf273a5102",
+        "name": "Mary Adams",
+        "office": "state-senate",
+        "districtCode": "043",
+        "contactUrl": null,
+        "email": "madams@ndlegis.gov",
+        "phone": null,
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/mary-adams",
+        "social": {}
+      }
+    ],
+    "ND:state-senate:021": [
+      {
+        "id": "ocd-person/891c379b-f866-4029-9f52-a416b5005272",
+        "name": "Mary Schneider",
+        "office": "state-senate",
+        "districtCode": "021",
+        "contactUrl": null,
+        "email": "mschneider@ndlegis.gov",
+        "phone": "701-235-0316",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
+        "website": "https://ndlegis.gov/biography/mary-schneider",
         "social": {}
       }
     ],
@@ -1724,8 +1752,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "mwobbema@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-595-1579",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/michael-a-wobbema",
         "social": {}
       }
@@ -1738,8 +1766,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "mdwyer@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-223-4232",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/michael-dwyer",
         "social": {}
       }
@@ -1752,8 +1780,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "maxtman@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "719-351-0654",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/michelle-axtman",
         "social": {}
       }
@@ -1766,8 +1794,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "mpowers@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-388-1605",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/michelle-powers",
         "social": {}
       }
@@ -1780,23 +1808,9 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "paulthomas@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-626-2777",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/paul-j-thomas",
-        "social": {}
-      }
-    ],
-    "ND:state-senate:005": [
-      {
-        "id": "ocd-person/c7d25cc2-0a28-4001-b046-df3e3a996f21",
-        "name": "Randy Burckhard",
-        "office": "state-senate",
-        "districtCode": "005",
-        "contactUrl": null,
-        "email": "raburckhard@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/randy-a-burckhard",
         "social": {}
       }
     ],
@@ -1808,23 +1822,9 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "rlemm@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-636-5465",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/randy-d-lemm",
-        "social": {}
-      }
-    ],
-    "ND:state-senate:009": [
-      {
-        "id": "ocd-person/d87ed27e-35a2-4272-aa04-edf0a2893004",
-        "name": "Richard Marcellais",
-        "office": "state-senate",
-        "districtCode": "009",
-        "contactUrl": null,
-        "email": "rmarcellais@ndlegis.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://ndlegis.gov/biography/richard-marcellais",
         "social": {}
       }
     ],
@@ -1836,8 +1836,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rerbele@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-378-2272",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/robert-erbele",
         "social": {}
       }
@@ -1850,8 +1850,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "rsorvaag@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-361-2156",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/ronald-sorvaag",
         "social": {}
       }
@@ -1864,8 +1864,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "rbraunberger@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-793-3406",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/ryan-braunberger",
         "social": {}
       }
@@ -1878,8 +1878,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "scottmeyer@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "218-791-7655",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/scott-meyer",
         "social": {}
       }
@@ -1892,8 +1892,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "scleary@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/sean-cleary",
         "social": {}
       }
@@ -1906,8 +1906,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "tmwanzek@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-763-6544",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/terry-m-wanzek",
         "social": {}
       }
@@ -1920,8 +1920,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "tmathern@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-235-9817",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/tim-mathern",
         "social": {}
       }
@@ -1934,8 +1934,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "tbeard@ndlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "701-328-2916",
+        "address": "State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505",
         "website": "https://ndlegis.gov/biography/todd-beard",
         "social": {}
       }

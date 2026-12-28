@@ -1,9 +1,9 @@
 {
   "state": "ME",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "me.csv": "d6c411bb431c5c9961310770211f867276574fbeee8483ed2770c8ad4b66f89a"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "me.csv": "a2b63685de12338a9713d00fac5053a3a6306b992f50b8618b5b6b5830963989"
   },
   "byKey": {
     "ME:us-senate:state": [
@@ -95,8 +95,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "adam.lee@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1491",
         "social": {}
       }
@@ -137,8 +137,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "alicia.collins@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3119",
         "social": {}
       }
@@ -151,8 +151,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "amanda.collamore@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Minority Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1432",
         "social": {}
       }
@@ -165,8 +165,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "ambureen.rana@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1464",
         "social": {}
       }
@@ -179,8 +179,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "amy.kuhn@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1474",
         "social": {}
       }
@@ -221,8 +221,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "anne.graham@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/259",
         "social": {}
       }
@@ -249,8 +249,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "arthur.mingo@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3107",
         "social": {}
       }
@@ -291,8 +291,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "benjamin.hymes@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1497",
         "social": {}
       }
@@ -333,8 +333,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "cassie.julia@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3122",
         "social": {}
       }
@@ -375,8 +375,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "cheryl.golek@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1494",
         "social": {}
       }
@@ -403,8 +403,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "christina.mitchell@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3135",
         "social": {}
       }
@@ -431,8 +431,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "clinton.collamore@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1498",
         "social": {}
       }
@@ -445,8 +445,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "dale.crafts@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-728-7901",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/199",
         "social": {}
       }
@@ -473,8 +473,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "dani.o'halloran@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3112",
         "social": {}
       }
@@ -487,8 +487,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "daniel.ankeles@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1495",
         "social": {}
       }
@@ -501,8 +501,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "david.sinclair@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1508",
         "social": {}
       }
@@ -529,8 +529,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "david.boyer@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1489",
         "social": {}
       }
@@ -543,8 +543,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "dean.cray@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/249",
         "social": {}
       }
@@ -557,8 +557,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "donald.ardell@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1457",
         "social": {}
       }
@@ -571,15 +571,15 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "douglas.carlisle@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-728-7901",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3143",
         "social": {}
       }
     ],
     "ME:state-house:072": [
       {
-        "id": "ocd-person/63bad23d-15c8-4ae3-b5e6-3aab4d393d24",
+        "id": "ocd-person/4467a002-ac70-4531-8cea-b62426ad7e4d",
         "name": "Doug Thomas",
         "office": "state-house",
         "districtCode": "072",
@@ -599,8 +599,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "andrew.gattine@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/68",
         "social": {}
       }
@@ -641,8 +641,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "flavia.debrito@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3121",
         "social": {}
       }
@@ -655,8 +655,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "gary.friedmann@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3109",
         "social": {}
       }
@@ -669,8 +669,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "grayson.lookner@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1416",
         "social": {}
       }
@@ -697,8 +697,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "holly.eaton@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1461",
         "social": {}
       }
@@ -711,8 +711,8 @@
         "districtCode": "147",
         "contactUrl": null,
         "email": "holly.sargent@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1471",
         "social": {}
       }
@@ -725,8 +725,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "irene.gifford@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1465",
         "social": {}
       }
@@ -739,8 +739,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "jim.thorne@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1431",
         "social": {}
       }
@@ -753,8 +753,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "james.dill@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/253",
         "social": {}
       }
@@ -767,8 +767,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "james.white@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1466",
         "social": {}
       }
@@ -823,8 +823,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "jeffrey.timberlake@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1505",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District17",
         "social": {}
       }
@@ -837,8 +837,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "jennifer.poirier@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1433",
         "social": {}
       }
@@ -865,8 +865,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "jack.ducharme@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1434",
         "social": {}
       }
@@ -879,8 +879,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "john.eder@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/490",
         "social": {}
       }
@@ -921,8 +921,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "joseph.campbell@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-358-3673",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3173",
         "social": {}
       }
@@ -949,8 +949,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "julia.mccabe@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3130",
         "social": {}
       }
@@ -977,8 +977,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "karen.montell@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1502",
         "social": {}
       }
@@ -1005,8 +1005,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "katrina.smith@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1505",
         "social": {}
       }
@@ -1033,8 +1033,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "kelly.murphy@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1477",
         "social": {}
       }
@@ -1047,8 +1047,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "kenneth.fredette@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/65",
         "social": {}
       }
@@ -1075,8 +1075,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "kilton.webb@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3131",
         "social": {}
       }
@@ -1089,8 +1089,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "kimberly.haggan@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3113",
         "social": {}
       }
@@ -1103,8 +1103,8 @@
         "districtCode": "151",
         "contactUrl": null,
         "email": "kristi.mathieson@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1406",
         "social": {}
       }
@@ -1131,8 +1131,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "laura.supica@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1438",
         "social": {}
       }
@@ -1145,8 +1145,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "laurie.osher@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1436",
         "social": {}
       }
@@ -1159,8 +1159,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "kerryl.clement@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-728-7901",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3168",
         "social": {}
       }
@@ -1189,7 +1189,7 @@
         "email": "lucy.perkins@legislature.maine.gov",
         "phone": null,
         "address": null,
-        "website": "https://lucyformaine.com/",
+        "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3180",
         "social": {}
       }
     ],
@@ -1201,8 +1201,8 @@
         "districtCode": "130",
         "contactUrl": null,
         "email": "lynn.copeland@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1410",
         "social": {}
       }
@@ -1244,7 +1244,7 @@
         "contactUrl": null,
         "email": "marc.boisse@legislature.maine.gov",
         "phone": null,
-        "address": null,
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3186",
         "social": {}
       }
@@ -1257,8 +1257,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "marc.malon@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1478",
         "social": {}
       }
@@ -1285,8 +1285,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "mark.walker@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1487",
         "social": {}
       }
@@ -1299,8 +1299,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "marshall.archer@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3139",
         "social": {}
       }
@@ -1313,8 +1313,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "mathew.mcintyre@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3111",
         "social": {}
       }
@@ -1327,8 +1327,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "matthew.beck@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1509",
         "social": {}
       }
@@ -1341,8 +1341,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "matt.moonen@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/118",
         "social": {}
       }
@@ -1375,6 +1375,20 @@
         "social": {}
       }
     ],
+    "ME:state-house:066": [
+      {
+        "id": "ocd-person/03f4ca7f-dc45-4be6-8542-038e3fc3aabf",
+        "name": "Mike Perkins",
+        "office": "state-house",
+        "districtCode": "066",
+        "contactUrl": null,
+        "email": "mike.perkins@legislature.maine.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://legislature.maine.gov/house/MemberProfiles/Details/125",
+        "social": {}
+      }
+    ],
     "ME:state-house:053": [
       {
         "id": "ocd-person/feb330d7-8122-4547-b38a-38279732a9ce",
@@ -1383,8 +1397,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "michael.lemelin@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1428",
         "social": {}
       }
@@ -1397,8 +1411,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "michael.soboleski@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1482",
         "social": {}
       }
@@ -1411,8 +1425,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "michelle.boyer@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3138",
         "social": {}
       }
@@ -1439,23 +1453,9 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "michael.lance@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3125",
-        "social": {}
-      }
-    ],
-    "ME:state-house:066": [
-      {
-        "id": "ocd-person/6eec16eb-9e6b-4ec7-8147-06b32a24f5b4",
-        "name": "Mike Perkins",
-        "office": "state-house",
-        "districtCode": "066",
-        "contactUrl": null,
-        "email": "mike.perkins@legislature.maine.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://legislature.maine.gov/house/MemberProfiles/Details/125",
         "social": {}
       }
     ],
@@ -1467,8 +1467,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "michael.ray@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3114",
         "social": {}
       }
@@ -1482,7 +1482,7 @@
         "contactUrl": null,
         "email": "maureen.aucoin@legislature.maine.gov",
         "phone": null,
-        "address": null,
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3156",
         "social": {}
       }
@@ -1495,8 +1495,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "morgan.rielly@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1414",
         "social": {}
       }
@@ -1509,8 +1509,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "nancy.theriault@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-731-9901",
+        "address": "2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3142",
         "social": {}
       }
@@ -1523,8 +1523,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "nina.milliken@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1462",
         "social": {}
       }
@@ -1551,8 +1551,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "parnell.terry@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3133",
         "social": {}
       }
@@ -1565,8 +1565,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "paul.flynn@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04330",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3120",
         "social": {}
       }
@@ -1579,8 +1579,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "poppy.arford@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1421",
         "social": {}
       }
@@ -1593,8 +1593,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "rachel.henderson@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1484",
         "social": {}
       }
@@ -1607,8 +1607,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "rafael.macias@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3116",
         "social": {}
       }
@@ -1621,8 +1621,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "randall.greenwood@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/208",
         "social": {}
       }
@@ -1635,8 +1635,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "reagan.paul@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1496",
         "social": {}
       }
@@ -1663,8 +1663,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "richard.campbell@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/21",
         "social": {}
       }
@@ -1677,8 +1677,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "roger.albert@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-728-7901",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1454",
         "social": {}
       }
@@ -1691,8 +1691,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "russell.white@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3108",
         "social": {}
       }
@@ -1705,8 +1705,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "russell.black@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-491-4667",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District5",
         "social": {}
       }
@@ -1719,8 +1719,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "ryan.fecteau@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Majority Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/63",
         "social": {}
       }
@@ -1733,8 +1733,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "sally.cluchey@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1501",
         "social": {}
       }
@@ -1747,8 +1747,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "sam.zager@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1418",
         "social": {}
       }
@@ -1761,8 +1761,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "scott.harriman@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3141",
         "social": {}
       }
@@ -1775,8 +1775,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sean.faircloth@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/430",
         "social": {}
       }
@@ -1817,8 +1817,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "sharon.frost@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Office of the Clerk of the House 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3117",
         "social": {}
       }
@@ -1873,8 +1873,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "sheila.lyman@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1424",
         "social": {}
       }
@@ -1901,8 +1901,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "stephen.wood@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/40",
         "social": {}
       }
@@ -1915,8 +1915,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "steven.bishop@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04330",
         "website": "https://legislature.maine.gov/house/house/memberprofiles/Details/3110",
         "social": {}
       }
@@ -1930,7 +1930,7 @@
         "contactUrl": null,
         "email": "sue.bernard@legislature.maine.gov",
         "phone": null,
-        "address": null,
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/DIstrict1",
         "social": {}
       }
@@ -1943,8 +1943,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "suzanne.salisbury@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1415",
         "social": {}
       }
@@ -1957,8 +1957,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "tammy.schmersal-burgess@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1483",
         "social": {}
       }
@@ -1971,8 +1971,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "tavis.hasenfus@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1427",
         "social": {}
       }
@@ -1985,8 +1985,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "tiffany.strout@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1459",
         "social": {}
       }
@@ -2000,7 +2000,7 @@
         "contactUrl": null,
         "email": "timothy.becker@legislature.maine.gov",
         "phone": null,
-        "address": null,
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/3162",
         "social": {}
       }
@@ -2013,8 +2013,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "timothy.guerrette@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1456",
         "social": {}
       }
@@ -2041,8 +2041,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "traci.gere@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1408",
         "social": {}
       }
@@ -2055,8 +2055,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "tracy.quint@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1443",
         "social": {}
       }
@@ -2083,8 +2083,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "valli.geiger@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1430",
         "social": {}
       }
@@ -2098,7 +2098,7 @@
         "contactUrl": null,
         "email": "victoria.kornfield@legislature.maine.gov",
         "phone": null,
-        "address": null,
+        "address": "Room 333, 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/MemberProfiles/Details/97",
         "social": {}
       }
@@ -2111,8 +2111,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "gerry.runte@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1470",
         "social": {}
       }
@@ -2125,8 +2125,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "wayne.farrin@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3115",
         "social": {}
       }
@@ -2139,8 +2139,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "wayne.parry@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/124",
         "social": {}
       }
@@ -2153,8 +2153,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "william.tuell@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/49",
         "social": {}
       }
@@ -2167,8 +2167,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "william.bridgeo@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1504",
         "social": {}
       }
@@ -2181,8 +2181,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "yusuf.yusuf@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3137",
         "social": {}
       }
@@ -2197,7 +2197,7 @@
         "email": "amanda.heath@legislature.maine.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.mainesenate.org/senator/senator/amanda-heath/",
+        "website": "https://legislature.maine.gov/district15",
         "social": {}
       }
     ],
@@ -2209,8 +2209,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "amy.roeder@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district9",
         "social": {}
       }
@@ -2223,23 +2223,9 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "ann.matlack@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District12",
-        "social": {}
-      }
-    ],
-    "ME:state-senate:029": [
-      {
-        "id": "ocd-person/50f75f0e-328c-413c-8733-de2872c5b7b0",
-        "name": "Anne Carney",
-        "office": "state-senate",
-        "districtCode": "029",
-        "contactUrl": null,
-        "email": "anne.carney@legislature.maine.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://legislature.maine.gov/District29",
         "social": {}
       }
     ],
@@ -2251,9 +2237,9 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "elizabeth.bosworth@legislature.maine.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.mainesenate.org/senator/senator/beth-bosworth/",
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
+        "website": "https://legislature.maine.gov/district18",
         "social": {}
       }
     ],
@@ -2265,8 +2251,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "william.faulkingham@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district6",
         "social": {}
       }
@@ -2279,8 +2265,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "cameron.reny@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District13",
         "social": {}
       }
@@ -2293,8 +2279,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "chad.perkins@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1440",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district4",
         "social": {}
       }
@@ -2307,8 +2293,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "craig.hickman@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District14",
         "social": {}
       }
@@ -2321,8 +2307,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "daniel.sayre@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 333, House Democratic Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district34",
         "social": {}
       }
@@ -2335,8 +2321,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "david.haggan@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1505",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District10",
         "social": {}
       }
@@ -2349,8 +2335,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "denise.tepler@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District24",
         "social": {}
       }
@@ -2363,8 +2349,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "donna.bailey@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District31",
         "social": {}
       }
@@ -2377,8 +2363,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "chip.curry@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District11",
         "social": {}
       }
@@ -2391,8 +2377,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "trey.stewart@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1505",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District2",
         "social": {}
       }
@@ -2405,8 +2391,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "henry.ingwersen@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District32",
         "social": {}
       }
@@ -2419,8 +2405,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "jill.duson@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District27",
         "social": {}
       }
@@ -2433,8 +2419,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "joseph.martin@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1505",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District19",
         "social": {}
       }
@@ -2461,8 +2447,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "kimberly.pomerleau@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District22",
         "social": {}
       }
@@ -2475,8 +2461,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "elizabeth.caruso@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district5",
         "social": {}
       }
@@ -2489,8 +2475,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "lucien.daigle@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-423-2900",
+        "address": "Room 332, House Republican Office 2 State House Station, Augusta, ME 04330",
         "website": "https://legislature.maine.gov/District1",
         "social": {}
       }
@@ -2503,8 +2489,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "mattie.daughtry@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District23",
         "social": {}
       }
@@ -2517,8 +2503,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "matthew.harrington@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1505",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District33",
         "social": {}
       }
@@ -2531,8 +2517,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "mike.tipping@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District8",
         "social": {}
       }
@@ -2545,8 +2531,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "michele.meyer@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district35",
         "social": {}
       }
@@ -2561,7 +2547,7 @@
         "email": "michael.scott@legislature.maine.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.mainesenate.org/senator/senator/mike-scott/",
+        "website": "https://legislature.maine.gov/district20",
         "social": {}
       }
     ],
@@ -2573,8 +2559,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "nicole.grohoski@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District7",
         "social": {}
       }
@@ -2587,9 +2573,9 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "patric.moore@legislature.maine.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.mainesenate.org/senator/senator/patric-moore/",
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
+        "website": "https://legislature.maine.gov/district16",
         "social": {}
       }
     ],
@@ -2601,8 +2587,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rachel.talbotross@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District28",
         "social": {}
       }
@@ -2615,8 +2601,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "rick.mason@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1505",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district17",
         "social": {}
       }
@@ -2629,9 +2615,9 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "shanna.cox@legislature.maine.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.mainesenate.org/senator/senator/shanna-cox/",
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
+        "website": "https://legislature.maine.gov/district21",
         "social": {}
       }
     ],
@@ -2643,8 +2629,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sophie.warren@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/district30",
         "social": {}
       }
@@ -2657,8 +2643,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "teresa.pierce@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District25",
         "social": {}
       }
@@ -2671,8 +2657,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "timothy.nangle@legislature.maine.gov",
-        "phone": null,
-        "address": null,
+        "phone": "207-287-1515",
+        "address": "3 State House Station, Augusta, ME 04333",
         "website": "https://legislature.maine.gov/District26",
         "social": {}
       }

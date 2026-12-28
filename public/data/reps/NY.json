@@ -1,9 +1,9 @@
 {
   "state": "NY",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ny.csv": "c72bf93f8346ee0eb320492a27629377375ba11911dadb11ac5d25983ef91c80"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ny.csv": "630cc24544748b22b2a8c9332fdb0021aa4b002b6eb1a77dabf0552d4b95e5e6"
   },
   "byKey": {
     "NY:us-senate:state": [
@@ -504,8 +504,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "stirpea@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4505",
+        "address": "Room 847, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "StirpeAl",
@@ -521,8 +521,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "taylora@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5491",
+        "address": "Room 602, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "assemblymanalt1"
@@ -537,8 +537,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "brook-krasnya@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5434",
+        "address": "Room 529, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Alec-Brook-Krasny",
         "social": {}
       }
@@ -551,8 +551,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "boresa@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4794",
+        "address": "Room 431, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Alex-Bores",
         "social": {}
       }
@@ -565,8 +565,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "hyndmana@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4451",
+        "address": "Room 717, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "AliciaHyndman"
@@ -581,8 +581,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "septimoa@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5402",
+        "address": "Room 536, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Amanda-Septimo",
         "social": {}
       }
@@ -595,8 +595,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "paulina@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5585",
+        "address": "Room 822, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "amypaulin",
@@ -612,8 +612,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "baileya@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5662",
+        "address": "Room 718, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Andrea-K-Bailey",
         "social": {}
       }
@@ -626,8 +626,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "hevesia@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4926",
+        "address": "Room 626, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "AM_AndrewHevesi",
@@ -643,8 +643,8 @@
         "districtCode": "150",
         "contactUrl": null,
         "email": "molitora@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4511",
+        "address": "Room 721, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Andrew-M-Molitor",
         "social": {}
       }
@@ -657,8 +657,8 @@
         "districtCode": "145",
         "contactUrl": null,
         "email": "morinelloa@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5284",
+        "address": "Room 404, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "VoteJudgeAngelo"
@@ -673,8 +673,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "santabarbaraa@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5197",
+        "address": "Room 502, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "AsmSantabarbara"
@@ -689,8 +689,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "beephana@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5725",
+        "address": "Room 528, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Anil-Beephan-Jr",
         "social": {}
       }
@@ -703,8 +703,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "kellesa@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5444",
+        "address": "Room 538, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Anna-R-Kelles",
         "social": {}
       }
@@ -717,8 +717,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "browna@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3028",
+        "address": "Room 544, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Ari-Brown",
         "social": {}
       }
@@ -745,8 +745,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "cunninghamba@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5262",
+        "address": "Room 555, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Brian-Cunningham",
         "social": {
           "x": "NYAMCunningham"
@@ -761,8 +761,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "maherb@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4807",
+        "address": "Room 819, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Brian-Maher",
         "social": {}
       }
@@ -775,8 +775,8 @@
         "districtCode": "130",
         "contactUrl": null,
         "email": "manktelowb@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5655",
+        "address": "Room 320, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "BrianDManktelow"
@@ -791,8 +791,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "millerb@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5334",
+        "address": "Room 439, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -805,8 +805,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "speaker@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3791",
+        "address": "Room 932, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "CarlHeastie",
@@ -822,8 +822,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "woernerc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5404",
+        "address": "Room 845, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "AMCarrieWoerner"
@@ -838,8 +838,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "cruzc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4567",
+        "address": "Room 652, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "CatalinaCruzNY"
@@ -854,8 +854,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "jacksonc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5272",
+        "address": "Room 547, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Chantel-Jackson",
         "social": {}
       }
@@ -868,8 +868,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "fallc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4677",
+        "address": "Room 729, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "Charlesdfall"
@@ -884,8 +884,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "lavinec@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5456",
+        "address": "Room 831, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "CharlesLavineNY",
@@ -901,8 +901,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "burdickc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5397",
+        "address": "Room 417, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Chris-Burdick",
         "social": {
           "x": "BurdickAD93",
@@ -918,8 +918,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "eachusc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5441",
+        "address": "Room 419, Legislative Office Building 198 State St., Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Chris-Eachus",
         "social": {}
       }
@@ -932,8 +932,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "taguec@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5363",
+        "address": "Room 937, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -946,8 +946,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "friendc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4538",
+        "address": "Room 938, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "Friend4Assembly"
@@ -962,8 +962,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "valdezc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4851",
+        "address": "Room 427, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Claire-Valdez/",
         "social": {}
       }
@@ -976,8 +976,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "vanelc@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4711",
+        "address": "Room 424, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "clydevanel"
@@ -992,8 +992,8 @@
         "districtCode": "141",
         "contactUrl": null,
         "email": "peoplec@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5005",
+        "address": "Room 926, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "CPeoplesStokes"
@@ -1008,8 +1008,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "levenbergd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5348",
+        "address": "Room 325, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Dana-Levenberg",
         "social": {
           "x": "AMDanaLevenberg",
@@ -1025,8 +1025,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "norberd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5192",
+        "address": "Room 545, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Daniel-J-Norber",
         "social": {}
       }
@@ -1039,8 +1039,8 @@
         "districtCode": "147",
         "contactUrl": null,
         "email": "dipietrod@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5314",
+        "address": "Room 546, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "DiPietro4NY"
@@ -1055,8 +1055,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "mcdonoughd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4633",
+        "address": "Room 443, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "facebook": "dave.mcdonough.710?fref=ts&ref=br_tf"
@@ -1071,8 +1071,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "weprind@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5806",
+        "address": "Room 716, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "DavidWeprin"
@@ -1087,8 +1087,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "glickd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4841",
+        "address": "Room 621, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "DeborahJGlick"
@@ -1103,8 +1103,8 @@
         "districtCode": "137",
         "contactUrl": null,
         "email": "meeksd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5606",
+        "address": "Room 619, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Demond-Meeks",
         "social": {}
       }
@@ -1117,8 +1117,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "morenod@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5014",
+        "address": "Room 827, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Diana-C-Moreno",
         "social": {}
       }
@@ -1131,8 +1131,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "barrettd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5177",
+        "address": "Room 724, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "DidiBarrett106",
@@ -1148,8 +1148,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "lupardod@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5431",
+        "address": "Room 828, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "DonnaLupardo"
@@ -1164,8 +1164,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "smithd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5937",
+        "address": "Room 318, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "DougSmithNY"
@@ -1180,8 +1180,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "gibbse@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4781",
+        "address": "Room 734, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Edward-Gibbs",
         "social": {
           "x": "AMEddieGibbs"
@@ -1196,8 +1196,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "braunsteine@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5425",
+        "address": "Room 422, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "edbraunstein"
@@ -1212,8 +1212,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rae@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3751",
+        "address": "Room 933, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "EdwardRa19"
@@ -1228,8 +1228,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "gallaghere@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4477",
+        "address": "Room 441, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Emily-Gallagher",
         "social": {}
       }
@@ -1242,8 +1242,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "torrese@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5514",
+        "address": "Room 833, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Emerita-Torres/",
         "social": {}
       }
@@ -1256,12 +1256,26 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "dilane@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5821",
+        "address": "Room 526, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "edilan37"
         }
+      }
+    ],
+    "NY:state-house:090": [
+      {
+        "id": "ocd-person/623b2cee-ca8c-4a75-85ba-3bc67ee4303c",
+        "name": "Frank Jereis",
+        "office": "state-house",
+        "districtCode": "090",
+        "contactUrl": null,
+        "email": "jereisf@nyassembly.gov",
+        "phone": "518-455-3662",
+        "address": "Legislative Office Building, Albany, NY 12248",
+        "website": "https://nyassembly.gov/mem/Frank-Jereis",
+        "social": {}
       }
     ],
     "NY:state-house:109": [
@@ -1272,8 +1286,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "romerog@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4178",
+        "address": "Room 704, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Gabriella-A-Romero",
         "social": {}
       }
@@ -1286,8 +1300,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "alvarezg@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5414",
+        "address": "Room 456, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/George-Alvarez",
         "social": {}
       }
@@ -1300,8 +1314,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "leeg@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3640",
+        "address": "Room 429, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Grace-Lee",
         "social": {}
       }
@@ -1314,8 +1328,8 @@
         "districtCode": "138",
         "contactUrl": null,
         "email": "bronsonh@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4527",
+        "address": "Room 522, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "HarryBBronson"
@@ -1330,8 +1344,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "pretloj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5291",
+        "address": "Room 923, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "JGPretlow"
@@ -1346,8 +1360,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "williamsja@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5211",
+        "address": "Room 641, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -1360,8 +1374,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "blumencranzj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4684",
+        "address": "Room 722, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jake-Blumencranz",
         "social": {}
       }
@@ -1374,8 +1388,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "gandolfoj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4611",
+        "address": "Room 450, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jarett-Gandolfo",
         "social": {}
       }
@@ -1388,8 +1402,8 @@
         "districtCode": "131",
         "contactUrl": null,
         "email": "gallahanj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3979",
+        "address": "Room 725, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jeff-Gallahan",
         "social": {
           "x": "JeffGallahan",
@@ -1405,8 +1419,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "dinowitzj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5965",
+        "address": "Room 632, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "JeffreyDinowitz"
@@ -1421,8 +1435,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rajkumarj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4621",
+        "address": "Room 637, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar",
         "social": {}
       }
@@ -1435,8 +1449,8 @@
         "districtCode": "135",
         "contactUrl": null,
         "email": "lunsfordj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5784",
+        "address": "Room 736, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jen-Lunsford",
         "social": {}
       }
@@ -1449,8 +1463,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "gonzalezrojasj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4545",
+        "address": "Room 654, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jessica-Gonzalez-Rojas",
         "social": {}
       }
@@ -1463,8 +1477,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "simonj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5426",
+        "address": "Room 826, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "JoAnneSimonBK52"
@@ -1479,8 +1493,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "giglioj2@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5294",
+        "address": "Room 329, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jodi-Giglio",
         "social": {}
       }
@@ -1493,8 +1507,8 @@
         "districtCode": "121",
         "contactUrl": null,
         "email": "angelinoj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5741",
+        "address": "Room 549, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Joe-Angelino",
         "social": {}
       }
@@ -1507,8 +1521,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "destefanoj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4901",
+        "address": "Room 430, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "dacomish"
@@ -1523,8 +1537,8 @@
         "districtCode": "148",
         "contactUrl": null,
         "email": "sempolinskij@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5241",
+        "address": "Room 548, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Joe-Sempolinski",
         "social": {}
       }
@@ -1537,8 +1551,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "mcdonaldj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4474",
+        "address": "Room 625, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "johnmcdonald108"
@@ -1553,8 +1567,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "lemondesj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5878",
+        "address": "Room 720, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/John-Lemondes",
         "social": {}
       }
@@ -1567,8 +1581,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "mikulinj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5341",
+        "address": "Room 550, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "JohnMikulin"
@@ -1583,8 +1597,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "zaccaroj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5844",
+        "address": "Room 530, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/John-Zaccaro-Jr",
         "social": {}
       }
@@ -1597,8 +1611,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "jacobsonj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5762",
+        "address": "Room 650, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "JacobsonNY104"
@@ -1613,8 +1627,8 @@
         "districtCode": "149",
         "contactUrl": null,
         "email": "riverajd@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4886",
+        "address": "Room 540, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Jonathan-Rivera",
         "social": {
           "x": "JonRivera149",
@@ -1630,8 +1644,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "wrightjj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4793",
+        "address": "Room 532, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Jordan-J.G-Wright",
         "social": {}
       }
@@ -1644,8 +1658,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "jensenj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4664",
+        "address": "Room 402, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Josh-Jensen",
         "social": {}
       }
@@ -1658,8 +1672,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "griffij@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5801",
+        "address": "Room 452, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "judygriffinny?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
@@ -1674,8 +1688,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "askkalman@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5462",
+        "address": "Room 324, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Kalman-Yeger",
         "social": {}
       }
@@ -1688,8 +1702,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "mcmahonk@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4618",
+        "address": "Room 643, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "McMahonforNYS"
@@ -1704,8 +1718,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "reyesk@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5102",
+        "address": "Room 327, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "KarinesReyes87"
@@ -1720,8 +1734,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "brabeneck@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5991",
+        "address": "Room 525, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "KarlBrabenec"
@@ -1736,8 +1750,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "brownk@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5952",
+        "address": "Room 719, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Keith-P-Brown",
         "social": {}
       }
@@ -1750,8 +1764,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "powersk@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5506",
+        "address": "Room 432, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Keith-Powers",
         "social": {}
       }
@@ -1764,8 +1778,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "blankenbushk@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5797",
+        "address": "Room 322, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "blankenbush"
@@ -1780,8 +1794,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "andersonk@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5668",
+        "address": "Room 742, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Khaleel-M-Anderson",
         "social": {}
       }
@@ -1794,8 +1808,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "opharrk@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5787",
+        "address": "Room 919, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Kwani-B-O'Pharrow",
         "social": {}
       }
@@ -1808,8 +1822,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "daisl@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5671",
+        "address": "Room 834, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Landon-C-Dais/",
         "social": {}
       }
@@ -1822,8 +1836,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "hooksl@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4561",
+        "address": "Room 633, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Larinda-C-Hooks",
         "social": {}
       }
@@ -1836,8 +1850,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "walkerl@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4466",
+        "address": "Room 713, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "TheRealLatriceW"
@@ -1852,8 +1866,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "changl@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3060",
+        "address": "Room 523, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Lester-Chang",
         "social": {}
       }
@@ -1866,8 +1880,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "rosentl@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5802",
+        "address": "Room 943, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "LindaBRosenthal"
@@ -1882,8 +1896,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "delossm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5807",
+        "address": "Room 454, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Manny-De-Los-Santos",
         "social": {
           "x": "AMDeLosSantos72",
@@ -1899,8 +1913,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "mitaynesm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3821",
+        "address": "Room 741, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Marcela-Mitaynes",
         "social": {
           "x": "MMitaynes",
@@ -1916,8 +1930,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "buttenschonm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5454",
+        "address": "Room 622, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "mbuttenschon_NY"
@@ -1932,8 +1946,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "davilam@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5537",
+        "address": "Room 844, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "DavilaAssembly",
@@ -1949,8 +1963,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "walshm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5772",
+        "address": "Room 446, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "MBWalsh112"
@@ -1965,8 +1979,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "shimskym@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5753",
+        "address": "Room 542, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/MaryJane-Shimsky",
         "social": {}
       }
@@ -1979,8 +1993,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "slaterm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5783",
+        "address": "Room 433, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Matt-Slater",
         "social": {}
       }
@@ -1993,8 +2007,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "simpsonm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5565",
+        "address": "Room 426, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Matthew-Simpson",
         "social": {}
       }
@@ -2007,8 +2021,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "lasherm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5603",
+        "address": "Room 534, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Micah-C-Lasher",
         "social": {}
       }
@@ -2021,8 +2035,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "benedettom@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5296",
+        "address": "Room 836, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "mikebenedetto82?lang=en"
@@ -2037,8 +2051,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "cashmanm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5943",
+        "address": "Room 628, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Michael-Cashman/",
         "social": {}
       }
@@ -2051,8 +2065,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "dursom@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5305",
+        "address": "Room 723, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Michael-Durso",
         "social": {}
       }
@@ -2065,8 +2079,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "fitzpatrickm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5021",
+        "address": "Room 458, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -2079,8 +2093,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "novakhovm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5403",
+        "address": "Room 527, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Michael-Novakhov",
         "social": {
           "facebook": "profile.php?id=100093149859224"
@@ -2095,8 +2109,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "reillym@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4495",
+        "address": "Room 437, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "TeamReillyNY"
@@ -2111,8 +2125,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "tannousism@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5716",
+        "address": "Room 543, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Michael-Tannousis",
         "social": {}
       }
@@ -2125,8 +2139,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "solagesm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4465",
+        "address": "Room 837, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "solagesNY"
@@ -2141,26 +2155,10 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "chandlerwatermanm@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4166",
+        "address": "Room 656, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Monique-Chandler-Waterman",
         "social": {}
-      }
-    ],
-    "NY:state-house:090": [
-      {
-        "id": "ocd-person/12dbcb73-95de-4067-8e68-7d7af51eac55",
-        "name": "Nader Sayegh",
-        "office": "state-house",
-        "districtCode": "090",
-        "contactUrl": null,
-        "email": "sayeghn@nyassembly.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://assembly.state.ny.us/mem/?sh=email",
-        "social": {
-          "x": "NaderJSayegh"
-        }
       }
     ],
     "NY:state-house:060": [
@@ -2171,8 +2169,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "lucasn@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5912",
+        "address": "Room 702, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Nikki-Lucas",
         "social": {}
       }
@@ -2185,8 +2183,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "rozicn@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5172",
+        "address": "Room 941, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "nily"
@@ -2201,8 +2199,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "burroughsn@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5861",
+        "address": "Room 323, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Noah-Burroughs",
         "social": {}
       }
@@ -2215,8 +2213,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "hunterp@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5383",
+        "address": "Room 646, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "PamelaHunter128"
@@ -2231,8 +2229,8 @@
         "districtCode": "143",
         "contactUrl": null,
         "email": "chludzinskip@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5921",
+        "address": "Room 629, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Patrick-J-Chludzinski",
         "social": {}
       }
@@ -2245,8 +2243,8 @@
         "districtCode": "142",
         "contactUrl": null,
         "email": "burkep@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4691",
+        "address": "Room 842, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "PatBurkeNY"
@@ -2261,8 +2259,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "carrollp@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5735",
+        "address": "Room 631, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Patrick-J-Carroll",
         "social": {}
       }
@@ -2275,8 +2273,8 @@
         "districtCode": "144",
         "contactUrl": null,
         "email": "bolognap@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4601",
+        "address": "Room 428, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Paul-A-Bologna",
         "social": {}
       }
@@ -2289,8 +2287,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "kayp@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5355",
+        "address": "Room 435, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Paula-Elaine-Kay",
         "social": {}
       }
@@ -2303,8 +2301,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "souffrantforrestp@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5325",
+        "address": "Room 731, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Phara-Souffrant-Forrest",
         "social": {}
       }
@@ -2317,8 +2315,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "ramosp@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5185",
+        "address": "Room 648, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "philramos6AD"
@@ -2333,8 +2331,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "steckp@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5931",
+        "address": "Room 627, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "steck_phil"
@@ -2349,8 +2347,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "palmesanop@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5791",
+        "address": "Room 444, Capitol Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -2363,8 +2361,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "kassayr@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3600",
+        "address": "Room 921, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Rebecca-Kassay",
         "social": {}
       }
@@ -2377,8 +2375,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "seawrightr@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5676",
+        "address": "Room 824, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "SeawrightForNY",
@@ -2394,8 +2392,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "carrollr@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5377",
+        "address": "Room 557, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "Bobby4Brooklyn"
@@ -2410,8 +2408,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "smullenr@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5393",
+        "address": "Room 635, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -2424,8 +2422,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "bichotter@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5385",
+        "address": "Room 727, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "NYSBichotteHerm"
@@ -2440,8 +2438,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "kimr@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5411",
+        "address": "Room 712, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "rontkim"
@@ -2456,8 +2454,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "bergers@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4404",
+        "address": "Room 818, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Sam-Berger",
         "social": {}
       }
@@ -2470,8 +2468,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "pirozzolos@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5481",
+        "address": "Room 531, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Sam-Pirozzolo",
         "social": {}
       }
@@ -2484,8 +2482,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "clarks@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5373",
+        "address": "Room 746, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Sarah-Clark",
         "social": {}
       }
@@ -2498,8 +2496,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "shresthas@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4436",
+        "address": "Room 820, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Sarahana-Shrestha",
         "social": {}
       }
@@ -2512,8 +2510,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "bendetts@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5777",
+        "address": "Room 533, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Scott-Bendett",
         "social": {}
       }
@@ -2526,8 +2524,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "grays@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5545",
+        "address": "Room 940, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Scott-Gray",
         "social": {}
       }
@@ -2540,8 +2538,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "eichensteins@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5721",
+        "address": "Room 519, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "SEichenstein"
@@ -2556,8 +2554,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "amatos@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4292",
+        "address": "Room 839, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "Stacey23AD"
@@ -2572,8 +2570,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "zinermans@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5474",
+        "address": "Room 553, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Stefani-Zinerman",
         "social": {}
       }
@@ -2586,8 +2584,8 @@
         "districtCode": "139",
         "contactUrl": null,
         "email": "hawleys@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5811",
+        "address": "Room 521, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -2600,8 +2598,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sterns@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5732",
+        "address": "Room 841, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "SteveSternNY"
@@ -2616,8 +2614,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "otiss@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4897",
+        "address": "Room 739, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "facebook": "303717623097704"
@@ -2632,8 +2630,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "ragas@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4755",
+        "address": "Room 744, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Steven-Raga",
         "social": {}
       }
@@ -2646,8 +2644,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "schiavonitj@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5997",
+        "address": "Room 920, Legislative Office Building, Albany, NY 12248",
         "website": "https://nyassembly.gov/mem/Tommy-John-Schiavoni",
         "social": {}
       }
@@ -2660,8 +2658,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "simonet@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4941",
+        "address": "Room 326, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Tony-Simone",
         "social": {}
       }
@@ -2674,8 +2672,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "cookv@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4203",
+        "address": "Room 939, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -2688,8 +2686,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "barclaw@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5841",
+        "address": "Room 448, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -2702,8 +2700,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "coltonw@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5828",
+        "address": "Room 733, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "AMWilliamColton"
@@ -2718,8 +2716,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "conradw@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4767",
+        "address": "Room 639, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/William-Conrad",
         "social": {
           "x": "140thBill",
@@ -2735,8 +2733,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "magnarw@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-4826",
+        "address": "Room 830, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "BillMagnarelli"
@@ -2751,8 +2749,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "tapiay@nyassembly.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-5511",
+        "address": "Room 551, Legislative Office Building, Albany, NY 12248",
         "website": "https://assembly.state.ny.us/mem/Yudelka-Tapia",
         "social": {}
       }
@@ -2765,26 +2763,10 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "weik@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2950",
+        "address": "Room 413, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {}
-      }
-    ],
-    "NY:state-senate:035": [
-      {
-        "id": "ocd-person/5f3e7bcf-9e43-423b-946b-982cc6ecc154",
-        "name": "Andrea Stewart-Cousins",
-        "office": "state-senate",
-        "districtCode": "035",
-        "contactUrl": null,
-        "email": "scousins@nysenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.nysenate.gov/senators-committees",
-        "social": {
-          "x": "AndreaSCousins"
-        }
       }
     ],
     "NY:state-senate:026": [
@@ -2795,8 +2777,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "gounardes@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3270",
+        "address": "Room 917, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "agounardes"
@@ -2811,8 +2793,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "lanza@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3215",
+        "address": "Room 413, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "senatorlanza"
@@ -2827,8 +2809,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "palumbo@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3121",
+        "address": "Room 604, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "AnthonyHPalumbo"
@@ -2843,8 +2825,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "baskin@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2426",
+        "address": "Room 815, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/april-baskin",
         "social": {}
       }
@@ -2857,8 +2839,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "weber@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2991",
+        "address": "Room 504, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/bill-weber",
         "social": {}
       }
@@ -2871,8 +2853,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "kavanagh@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2625",
+        "address": "Room 512, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "BrianKavanaghNY"
@@ -2887,8 +2869,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "chrisryan@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3511",
+        "address": "Room 946, Legislative Office Building 188 State St., Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/christopher-j-ryan",
         "social": {}
       }
@@ -2901,8 +2883,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "cleare@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2441",
+        "address": "Room 905, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "CordellCleare"
@@ -2917,8 +2899,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "stec@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2811",
+        "address": "Room 408, Legislative Office Building 188 State St., Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "danstec"
@@ -2933,8 +2915,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "murray@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3411",
+        "address": "Room 406, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/dean-murray",
         "social": {}
       }
@@ -2947,8 +2929,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "bottcher@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2451",
+        "address": "Room 902, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/erik-bottcher",
         "social": {}
       }
@@ -2961,8 +2943,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "borrello@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3563",
+        "address": "Room 707, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {}
       }
@@ -2975,8 +2957,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "grivera@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3395",
+        "address": "Room 502C, Capitol Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "NYSenatorRivera"
@@ -2991,8 +2973,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "brisport@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3451",
+        "address": "Room 805, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "JabariBrisport"
@@ -3007,8 +2989,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "martins@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2677",
+        "address": "Room 608, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/jack-m-martins",
         "social": {}
       }
@@ -3021,8 +3003,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "ashby@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2381",
+        "address": "Room 517, Legislative Office Building, Albany, NY 12247",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {}
       }
@@ -3035,8 +3017,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "senatorjbailey@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2061",
+        "address": "Room 609, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "jamaaltbailey"
@@ -3051,8 +3033,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sanders@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3531",
+        "address": "Room 711, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "JSandersNYC"
@@ -3067,8 +3049,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "skoufis@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3290",
+        "address": "Room 612, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "JamesSkoufis"
@@ -3083,8 +3065,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "tedisco@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2181",
+        "address": "Room 515, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "JamesTedisco"
@@ -3099,8 +3081,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "cooney@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2909",
+        "address": "Room 802, Legislative Office Building 188 State St., Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "JeremyCooneyROC"
@@ -3115,8 +3097,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "zellner@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3240",
+        "address": "Room 617, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/jeremy-j-zellner",
         "social": {}
       }
@@ -3129,8 +3111,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "ramos@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2529",
+        "address": "Room 307, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "jessicaramos"
@@ -3145,8 +3127,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "spanton@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2437",
+        "address": "Room 944, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/jessica-scarcella-spanton",
         "social": {}
       }
@@ -3159,8 +3141,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "liu@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2210",
+        "address": "Room 915, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "LiuNewYork"
@@ -3175,8 +3157,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "serrano@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2795",
+        "address": "Room 418, Capitol Building 172 State St., Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenatorSerrano"
@@ -3191,8 +3173,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "griffo@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3334",
+        "address": "Room 414, Capitol Building 172 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenGriffo"
@@ -3207,8 +3189,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "addabbo@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2322",
+        "address": "Room 811, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {}
       }
@@ -3221,8 +3203,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "salazar@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2177",
+        "address": "State Capitol Room 514, Building 172 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "JuliaCarmel__"
@@ -3237,8 +3219,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "parker@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2580",
+        "address": "Room 504C, Legislative Office Building 172 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenatorParker"
@@ -3253,8 +3235,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "gonzalez@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3250",
+        "address": "Room 817, Legislative Office Building 198 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/kristen-gonzalez",
         "social": {}
       }
@@ -3267,8 +3249,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "leawebb@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2170",
+        "address": "Room 848, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/lea-webb",
         "social": {}
       }
@@ -3281,8 +3263,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "comrie@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2701",
+        "address": "Room 913, Legislative Office Building 188 State St., Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "LeroyComrie"
@@ -3297,8 +3279,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "lkrueger@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2297",
+        "address": "Room 416, Capitol Building 172 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "LizKrueger"
@@ -3313,8 +3295,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "sepulveda@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2511",
+        "address": "Room 412, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "LuisSepulvedaNY"
@@ -3329,8 +3311,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "mattera@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2071",
+        "address": "Room 508, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {}
       }
@@ -3343,8 +3325,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "walczyk@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3438",
+        "address": "Room 302, Legislative Office Building, Albany, NY 12247",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "MarkWalczyk"
@@ -3359,8 +3341,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "hinchey@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2350",
+        "address": "Room 315, Legislative Office Building 198 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "MichelleHinchey"
@@ -3375,8 +3357,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "martinez@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2765",
+        "address": "Room 903, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/monica-r-martinez",
         "social": {}
       }
@@ -3389,8 +3371,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "fernandez@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3595",
+        "address": "Room 814, Legislative Office Building 188 State St., Albany, NY 12247",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "Fernandez4NY"
@@ -3405,8 +3387,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "helming@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2366",
+        "address": "Room 711B, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenatorHelming"
@@ -3421,8 +3403,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "canzoneri@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2400",
+        "address": "Room 415, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/patricia-canzoneri-fitzpatrick",
         "social": {}
       }
@@ -3435,8 +3417,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "fahy@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2225",
+        "address": "Room 708, Legislative Office Building 198 State St., Albany, NY 12247",
         "website": "https://assembly.state.ny.us/mem/?sh=email",
         "social": {
           "x": "PatriciaFahy109",
@@ -3452,8 +3434,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "gallivan@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3471",
+        "address": "Room 311, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "senatorgallivan"
@@ -3468,8 +3450,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "harckham@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2340",
+        "address": "Room 310, Legislative Office Building 198 State St., Albany, NY 12210",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenatorHarckham"
@@ -3484,8 +3466,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "oberacker@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3131",
+        "address": "Room 506, Legislative Office Building 198 State St., Albany, NY 12210",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "peter4senate51"
@@ -3500,8 +3482,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "may@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2838",
+        "address": "Room 803, Legislative Office Building 198 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "RachelMayNY"
@@ -3516,8 +3498,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "ortt@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2024",
+        "address": "Room 315, Capitol Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {}
       }
@@ -3530,8 +3512,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "jackson@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2041",
+        "address": "Room 306, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenatorRJackson"
@@ -3546,8 +3528,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rolison@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2945",
+        "address": "Room 613, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/rob-rolison",
         "social": {}
       }
@@ -3560,8 +3542,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "persaud@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2788",
+        "address": "Room 409, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenatorPersaud"
@@ -3576,8 +3558,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sutton@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2754",
+        "address": "Room 809, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/sam-sutton",
         "social": {}
       }
@@ -3590,8 +3572,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "brouk@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2215",
+        "address": "Room 812, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "samraforsenate"
@@ -3606,8 +3588,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "smayer@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2031",
+        "address": "Room 509, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "ShelleyBMayer"
@@ -3622,8 +3604,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "bynoe@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3260",
+        "address": "Room 947, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/siela-bynoe",
         "social": {}
       }
@@ -3636,8 +3618,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "chan@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3401",
+        "address": "Room 615, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/stephen-t-chan",
         "social": {}
       }
@@ -3650,8 +3632,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rhoads@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3161",
+        "address": "Room 513, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators/steven-d-rhoads",
         "social": {}
       }
@@ -3664,8 +3646,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "omara@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2091",
+        "address": "Room 706, Legislative Office Building, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "SenatorOMara"
@@ -3680,8 +3662,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "stavisky@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-3461",
+        "address": "Room 430, Capitol Building 172 State St., Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "tobystavisky"
@@ -3696,8 +3678,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "myrie@nysenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "518-455-2410",
+        "address": "Room 806, Legislative Office Building 188 State Street, Albany, NY 12247",
         "website": "https://www.nysenate.gov/senators-committees",
         "social": {
           "x": "zellnor4ny"

@@ -1,9 +1,9 @@
 {
   "state": "DE",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "de.csv": "72895de6dfa14b0131224b18a91553e26613ee6f5a8b2009b224aab786cb6eca"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "de.csv": "19c74ab952fa52f28a77736ccc8ef8a5178b54e96db9b931df5cbfaed971f995"
   },
   "byKey": {
     "DE:us-senate:state": [
@@ -65,8 +65,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "alonna.berry@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepAlonnaBerry",
@@ -82,8 +82,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "annie.norman@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -96,8 +96,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "ayanna.khanflowers@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -110,8 +110,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "branden.fletcher@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -124,8 +124,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "bryan.shupe@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "BryanShupeDelaware",
@@ -141,8 +141,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "carlie.carey@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -155,8 +155,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "claire.snyder-hall@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -169,8 +169,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "cyndie.romer@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepCyndieRomer",
@@ -186,8 +186,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "daniel.short@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "dannyshort39th"
@@ -202,8 +202,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "david.redlawsk@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -216,8 +216,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "deshanna.neal@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "DeShanna4DE13",
@@ -233,8 +233,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "edward.osienski@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "EdOsienski",
@@ -250,8 +250,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "eric.morrison@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "EricMorrison_DE",
@@ -268,8 +268,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "frank.burns@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepresentativeFrankBurns",
@@ -285,8 +285,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "gregg.lindner@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -299,8 +299,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "jeff.spiegelman@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "friends4jeff"
@@ -315,8 +315,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "jesse.vanderwende@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -329,8 +329,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "john.atkins@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -343,8 +343,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "kamela.smith@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepKamSmith",
@@ -360,8 +360,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "kendra.johnson@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepKendraJohnson"
@@ -376,8 +376,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "kerrievelyn.harris@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "KEEVHA_DE",
@@ -394,8 +394,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "kimberly.williams@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "kimwilliamsde",
@@ -411,8 +411,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "krista.griffith@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepKristaGriffith",
@@ -428,8 +428,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "larry.lambert@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "LarryForDel",
@@ -445,8 +445,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "madinah.wilson-anton@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "MadinahForDE",
@@ -463,8 +463,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "melanie.rosslevin@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepRossLevin",
@@ -480,8 +480,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "melissa.minorbrown@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "RepMinor",
@@ -498,8 +498,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "michael.f.smith@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "ILikeMikeSmith",
@@ -516,8 +516,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "michelle.booker@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -530,8 +530,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "morgan.hudson@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -544,8 +544,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "nnamdi.chukwuocha@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepNnamdiChukwuocha",
@@ -561,8 +561,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "pamela.salaam@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -575,8 +575,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rachel.krantz@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -589,8 +589,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "sean.lynn@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -603,8 +603,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "rae.moore@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "MooreforDE",
@@ -621,8 +621,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sophie.phillips@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "sophiekp4de",
@@ -639,8 +639,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "timothy.dukes@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "x": "timothydukes",
@@ -657,8 +657,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "shay.frisby@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -671,8 +671,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "valerie.jonesgiltner@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "StateRepresentativeValerieJonesGiltner"
@@ -687,8 +687,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "shannon.morris@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4171",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "staterepshannonmorris"
@@ -703,8 +703,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "william.bush@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4351",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepBillBush"
@@ -719,8 +719,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "brian.pettyjohn@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4117",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Pettyjohn",
         "social": {
           "x": "brianpettyjohn",
@@ -737,8 +737,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "bryan.townsend@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4165",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Townsend",
         "social": {
           "x": "BryanTownsendDE",
@@ -754,8 +754,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "bryant.richardson@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4298",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/151/Richardson",
         "social": {
           "instagram": "brichardson19973"
@@ -770,8 +770,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "daniel.cruce@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4147",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "SenDanCruce",
@@ -787,8 +787,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "darius.brown@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4286",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Brown",
         "social": {
           "x": "votefordarius",
@@ -805,8 +805,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "david.l.wilson@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4048",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Wilson",
         "social": {
           "facebook": "DaveWilsonforStateSenate"
@@ -821,8 +821,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "emily.a.thompson@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4237",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -835,8 +835,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "eric.buckson@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4169",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/152/Buckson",
         "social": {
           "facebook": "SenEricBuckson",
@@ -852,8 +852,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "gerald.hocker@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4144",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Hocker",
         "social": {
           "facebook": "Senatorgeraldhocker"
@@ -868,8 +868,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "john.walsh@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4163",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Walsh",
         "social": {
           "x": "SenWalshOffice",
@@ -885,8 +885,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "kyra.hoffner@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4286",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/152/Hoffner",
         "social": {
           "facebook": "SenKyraHoffner"
@@ -901,8 +901,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "laura.sturgeon@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4135",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Sturgeon",
         "social": {
           "facebook": "SenLauraSturgeon",
@@ -918,8 +918,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "mara.gorman@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4139",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {
           "facebook": "RepMaraGorman",
@@ -935,8 +935,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "marie.pinkney@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4167",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/151/Pinkney",
         "social": {
           "x": "Marie4Senate",
@@ -953,8 +953,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "nicole.poore@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4164",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Poore",
         "social": {
           "facebook": "SenatorNicolePoore",
@@ -970,8 +970,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "russell.huxtable@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4286",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/152/Huxtable",
         "social": {
           "x": "RussSenate",
@@ -987,8 +987,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "elizabeth.lockman@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4168",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Lockman",
         "social": {
           "x": "tizzylockmande",
@@ -1004,8 +1004,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "shay.frisby@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4137",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": null,
         "social": {}
       }
@@ -1018,8 +1018,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "spiros.mantzavinos@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4133",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/151/Mantzavinos",
         "social": {
           "facebook": "SenSpiros"
@@ -1034,8 +1034,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "stephanie.hansen@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4138",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Hansen",
         "social": {
           "x": "HansenForSenate",
@@ -1051,8 +1051,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "trey.paradee@delaware.gov",
-        "phone": null,
-        "address": null,
+        "phone": "302-744-4162",
+        "address": "P.O. Box 1401 411 Legislative Ave., Dover, DE 19901",
         "website": "https://legis.delaware.gov/AssemblyMember/150/Paradee",
         "social": {
           "facebook": "SenTreyParadee"

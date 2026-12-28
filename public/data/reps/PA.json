@@ -1,9 +1,9 @@
 {
   "state": "PA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "pa.csv": "49f9d3cefacaaedf1d38d9ab3153a6b47ea319bd0692594ab16d3a13e91e6696"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "pa.csv": "9b68f50ef04210240ea378e0fc28f079db993dc8b7ed687f3afec4893e11ee67"
   },
   "byKey": {
     "PA:us-house:16": [
@@ -346,8 +346,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "abernstine@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8322",
+        "address": "Room 211, Ryan Office Building P.O. Box 202008, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1742",
         "social": {
           "facebook": "repbernstine"
@@ -362,8 +362,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "amajor@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-5327",
+        "address": "Room 53B, East Wing P.O. Box 202060, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1926",
         "social": {}
       }
@@ -376,8 +376,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "repsalisbury@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1914",
+        "address": "Room 123B, East Wing P.O. Box 202034, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=2012",
         "social": {}
       }
@@ -390,8 +390,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "aabney@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-3783",
+        "address": "Room 218, Irvis Office Building P.O. Box 202019, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1933",
         "social": {}
       }
@@ -404,8 +404,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "aryncavage@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-2041",
+        "address": "Room 52A, East Wing P.O. Box 202119, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1967",
         "social": {}
       }
@@ -418,8 +418,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "repbrown@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-3822",
+        "address": "Room 200, Irvis Office Building P.O. Box 202010, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1919",
         "social": {
           "x": "RepAmenBrown",
@@ -435,8 +435,8 @@
         "districtCode": "201",
         "contactUrl": null,
         "email": "repcarroll@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3181",
+        "address": "Room 6B, East Wing P.O. Box 202201, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/Carroll/",
         "social": {}
       }
@@ -448,9 +448,9 @@
         "office": "state-house",
         "districtCode": "079",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "averobish@pahousegop.com",
+        "phone": "717-787-6419",
+        "address": "Room 160A, East Wing P.O. Box 202079, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/house/members/bio/2065/rep-verobish",
         "social": {}
       }
@@ -463,8 +463,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "akuzma@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6122",
+        "address": "Room 159B, East Wing P.O. Box 202039, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1946",
         "social": {
           "facebook": "RepKuzma"
@@ -479,8 +479,8 @@
         "districtCode": "138",
         "contactUrl": null,
         "email": "aflood@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8573",
+        "address": "Room 402, Irvis Office Building P.O. Box 202138, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1910",
         "social": {
           "facebook": "PA-State-Rep-Ann-Flood-102454235027275"
@@ -495,8 +495,8 @@
         "districtCode": "203",
         "contactUrl": null,
         "email": "repbellmon@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4111",
+        "address": "Room 26B, East Wing P.O. Box 202203, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1984",
         "social": {
           "x": "RepBellmon",
@@ -512,8 +512,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "repvenkat@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-2363",
+        "address": "Room 101B, East Wing P.O. Box 202030, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1944",
         "social": {
           "x": "RepVenkat",
@@ -529,8 +529,8 @@
         "districtCode": "199",
         "contactUrl": null,
         "email": "bgleim@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-2280",
+        "address": "Room 427, Irvis Office Building P.O. Box 202199, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1864",
         "social": {
           "x": "repgleim",
@@ -545,7 +545,7 @@
         "office": "state-house",
         "districtCode": "050",
         "contactUrl": null,
-        "email": null,
+        "email": "bhumble@pahousegop.com",
         "phone": null,
         "address": null,
         "website": "https://www.palegis.us/house/members/bio/2068/rep-humble",
@@ -560,8 +560,8 @@
         "districtCode": "182",
         "contactUrl": null,
         "email": "repwaxman@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4072",
+        "address": "Room 226, Irvis Office Building P.O. Box 202182, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1981",
         "social": {
           "x": "RepBenWaxman",
@@ -577,8 +577,8 @@
         "districtCode": "153",
         "contactUrl": null,
         "email": "repsanchez@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-7619",
+        "address": "Room 311, Irvis Office Building P.O. Box 202153, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1849",
         "social": {
           "x": "RepBenSanchez",
@@ -593,10 +593,10 @@
         "office": "state-house",
         "districtCode": "041",
         "contactUrl": null,
-        "email": null,
+        "email": "bchambers@pahouse.net",
         "phone": null,
-        "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2084/rep-chambers",
+        "address": "Room 223, Irvis Office Building P.O. Box 202041, Harrisburg, PA 17120",
+        "website": "https://www.pahouse.com/chambers/",
         "social": {}
       }
     ],
@@ -608,8 +608,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "broae@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-2353",
+        "address": "Room 151, East Wing P.O. Box 202006, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1083",
         "social": {
           "x": "RepRoae"
@@ -624,8 +624,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "repmarkosek@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-4511",
+        "address": "Room 305, Irvis Office Building P.O. Box 202025, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1825",
         "social": {
           "x": "RepMarkosek",
@@ -641,8 +641,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "bpugh@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3798",
+        "address": "Room 423, Irvis Office Building P.O. Box 202120, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/house/members/bio/2033/rep-pugh",
         "social": {}
       }
@@ -655,8 +655,8 @@
         "districtCode": "144",
         "contactUrl": null,
         "email": "repmunroe@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-1983",
+        "address": "Room 104B, East Wing P.O. Box 202144, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1972",
         "social": {
           "x": "RepMunroe",
@@ -672,8 +672,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "brasel@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6132",
+        "address": "Room 147B, East Wing P.O. Box 202056, Harrisburg, PA 17120",
         "website": "https://reprasel.com/",
         "social": {}
       }
@@ -686,8 +686,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "bsmith@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3845",
+        "address": "Room 145A, East Wing P.O. Box 202066, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1902",
         "social": {
           "facebook": "PA-State-Rep-Brian-Smith-104029998216098"
@@ -702,8 +702,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "repkosierowski@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4874",
+        "address": "Room 527E, Main Capitol Building P.O. Box 202114, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1866",
         "social": {
           "x": "RepBridget",
@@ -718,10 +718,10 @@
         "office": "state-house",
         "districtCode": "045",
         "contactUrl": null,
-        "email": null,
+        "email": "bbloam@pahouse.net",
         "phone": null,
-        "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2081/rep-bloam",
+        "address": "Room 223, Irvis Office Building P.O. Box 202045, Harrisburg, PA 17120",
+        "website": "https://www.pahouse.com/Bloam/",
         "social": {}
       }
     ],
@@ -732,10 +732,10 @@
         "office": "state-house",
         "districtCode": "018",
         "contactUrl": null,
-        "email": null,
+        "email": "ballen@pahouse.net",
         "phone": null,
-        "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2080/rep-allen",
+        "address": "Room 223, Irvis Office Building P.O. Box 202018, Harrisburg, PA 17120",
+        "website": "https://www.pahouse.com/Allen/",
         "social": {}
       }
     ],
@@ -747,8 +747,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "cmetzgar@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8756",
+        "address": "Room 216, Ryan Office Building P.O. Box 202069, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1174",
         "social": {}
       }
@@ -761,8 +761,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "rephill-evans@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7514",
+        "address": "Room 528E, Main Capitol Building P.O. Box 202095, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1749",
         "social": {
           "x": "RepHillEvans",
@@ -778,8 +778,8 @@
         "districtCode": "159",
         "contactUrl": null,
         "email": "repkazeem@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5881",
+        "address": "Room 26A, East Wing P.O. Box 202159, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1976",
         "social": {
           "x": "RepKazeem",
@@ -794,9 +794,9 @@
         "office": "state-house",
         "districtCode": "193",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "cwallen@pahousegop.com",
+        "phone": "717-783-8875",
+        "address": "Room 163B, East Wing P.O. Box 202193, Harrisburg, PA 17120",
         "website": "https://repwallen.com/",
         "social": {}
       }
@@ -808,10 +808,10 @@
         "office": "state-house",
         "districtCode": "022",
         "contactUrl": null,
-        "email": null,
+        "email": "cgerlach@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2075/rep-gerlach",
+        "website": "https://www.pahouse.com/Gerlach/",
         "social": {}
       }
     ],
@@ -823,8 +823,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "creichard@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-5218",
+        "address": "Room B16, Main Capitol Building P.O. Box 202090, Harrisburg, PA 17120",
         "website": "https://repreichard.com/",
         "social": {}
       }
@@ -837,8 +837,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "ckrupa@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-5173",
+        "address": "Room 406, Irvis Office Building P.O. Box 202051, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1949",
         "social": {
           "facebook": "RepGrimmKrupa"
@@ -852,10 +852,10 @@
         "office": "state-house",
         "districtCode": "200",
         "contactUrl": null,
-        "email": null,
+        "email": "cjohnson@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2088/rep-johnson",
+        "website": "https://www.pahouse.com/Johnson/",
         "social": {}
       }
     ],
@@ -867,8 +867,8 @@
         "districtCode": "156",
         "contactUrl": null,
         "email": "reppielli@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-2075",
+        "address": "Room 115B, East Wing P.O. Box 202156, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1975",
         "social": {
           "x": "RepPielli",
@@ -884,8 +884,8 @@
         "districtCode": "158",
         "contactUrl": null,
         "email": "repsappey@pahouse.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9973",
+        "address": "Room 112, Irvis Office Building P.O. Box 202158, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1852",
         "social": {
           "x": "RepSappey",
@@ -901,8 +901,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "cowlett@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-5371",
+        "address": "Room 316A, Main Capitol Building P.O. Box 202068, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1796",
         "social": {}
       }
@@ -915,8 +915,8 @@
         "districtCode": "145",
         "contactUrl": null,
         "email": "cstaats@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-3154",
+        "address": "Room 110, Ryan Office Building P.O. Box 202145, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1707",
         "social": {
           "facebook": "PA-State-Rep-Craig-Staats"
@@ -931,8 +931,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "dkephart@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7099",
+        "address": "Room 53A, East Wing P.O. Box 202073, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1952",
         "social": {
           "facebook": "RepKephart"
@@ -947,8 +947,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "repfrankel@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-1875",
+        "address": "Room 152, Main Capitol Building P.O. Box 202023, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=84",
         "social": {
           "x": "RepDanFrankel",
@@ -964,8 +964,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "repgergely@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1018",
+        "address": "Room 117A, P.O. Box 202035, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/gergely",
         "social": {}
       }
@@ -978,8 +978,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "dwilliams@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4103",
+        "address": "Room 36, East Wing P.O. Box 202074, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1837",
         "social": {
           "x": "RepDanWilliams",
@@ -995,8 +995,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "dmoul@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-5217",
+        "address": "Room 416, Irvis Office Building P.O. Box 202091, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1101",
         "social": {}
       }
@@ -1009,8 +1009,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "dwatro@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6136",
+        "address": "Room 164B, East Wing P.O. Box 202116, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1964",
         "social": {
           "facebook": "RepWatro"
@@ -1025,8 +1025,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "ddeasy@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-8187",
+        "address": "Room 202, Irvis Office Building P.O. Box 202027, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1166",
         "social": {}
       }
@@ -1039,8 +1039,8 @@
         "districtCode": "155",
         "contactUrl": null,
         "email": "repotten@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-5009",
+        "address": "Room 34, East Wing P.O. Box 202155, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1850",
         "social": {
           "x": "RepDanielle",
@@ -1056,8 +1056,8 @@
         "districtCode": "197",
         "contactUrl": null,
         "email": "dburgos@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-2004",
+        "address": "Room 106, Irvis Office Building P.O. Box 202197, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1863",
         "social": {
           "x": "RepBurgos",
@@ -1073,8 +1073,8 @@
         "districtCode": "198",
         "contactUrl": null,
         "email": "repparker@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7727",
+        "address": "Room 116A, East Wing P.O. Box 202198, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1920",
         "social": {
           "x": "RepDarisha",
@@ -1090,8 +1090,8 @@
         "districtCode": "162",
         "contactUrl": null,
         "email": "repdelloso@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-6437",
+        "address": "Room 301, Irvis Office Building P.O. Box 202162, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1853",
         "social": {
           "x": "RepDelloso",
@@ -1107,8 +1107,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "repmadsen@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-2362",
+        "address": "Room 25B, East Wing P.O. Box 202104, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1959",
         "social": {
           "x": "RepMadsen",
@@ -1123,7 +1123,7 @@
         "office": "state-house",
         "districtCode": "100",
         "contactUrl": null,
-        "email": null,
+        "email": "dnissley@pahousegop.com",
         "phone": null,
         "address": null,
         "website": "https://www.palegis.us/house/members/bio/2070/rep-nissley",
@@ -1138,8 +1138,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "dzimmerman@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3531",
+        "address": "Room 420, Irvis Office Building P.O. Box 202099, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1711",
         "social": {
           "facebook": "PA-State-Rep-Dave-Zimmerman"
@@ -1154,8 +1154,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "drowe@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3443",
+        "address": "Room 414, Main Capitol Building P.O. Box 202085, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1871",
         "social": {}
       }
@@ -1184,8 +1184,8 @@
         "districtCode": "174",
         "contactUrl": null,
         "email": "repneilson@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-4032",
+        "address": "Room 127, Irvis Office Building P.O. Box 202174, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1615",
         "social": {
           "x": "RepNeilson",
@@ -1201,8 +1201,8 @@
         "districtCode": "184",
         "contactUrl": null,
         "email": "repfiedler@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5774",
+        "address": "Room 317, Irvis Office Building P.O. Box 202184, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1861",
         "social": {
           "x": "RepFiedler",
@@ -1217,10 +1217,10 @@
         "office": "state-house",
         "districtCode": "160",
         "contactUrl": null,
-        "email": null,
+        "email": "emoro@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2083/rep-moro",
+        "website": "https://www.pahouse.com/Moro/",
         "social": {}
       }
     ],
@@ -1232,8 +1232,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "repkinkead@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5470",
+        "address": "Room 116B, East Wing P.O. Box 202020, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1896",
         "social": {
           "x": "RepKinkead",
@@ -1249,8 +1249,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "edavanzo@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-3825",
+        "address": "Room B12, Main Capitol Building P.O. Box 202058, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1875",
         "social": {
           "facebook": "RepDavanzo"
@@ -1265,8 +1265,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "enelson@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6146",
+        "address": "Room 121, Ryan Office Building P.O. Box 202057, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1738",
         "social": {}
       }
@@ -1279,8 +1279,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "eweaknecht@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9940",
+        "address": "Room 432, Irvis Office Building P.O. Box 202005, Harrisburg, PA 17120",
         "website": "https://repweaknecht.com/",
         "social": {}
       }
@@ -1293,8 +1293,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "repburns@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-8056",
+        "address": "Room 332, Main Capitol Building P.O. Box 202072, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1163",
         "social": {
           "x": "RepFrankBurns",
@@ -1310,8 +1310,8 @@
         "districtCode": "190",
         "contactUrl": null,
         "email": "repgreen@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-1876",
+        "address": "Room 28A, East Wing P.O. Box 202190, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1874",
         "social": {
           "x": "RepRoniGreen",
@@ -1327,8 +1327,8 @@
         "districtCode": "196",
         "contactUrl": null,
         "email": "gmargetas@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-2655",
+        "address": "Room 414, Irvis Office Building P.O. Box 202196, Harrisburg, PA 17120",
         "website": "https://repmargetas.com/",
         "social": {}
       }
@@ -1341,8 +1341,8 @@
         "districtCode": "164",
         "contactUrl": null,
         "email": "repcurry@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4907",
+        "address": "Room 111, Irvis Office Building P.O. Box 202164, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1932",
         "social": {}
       }
@@ -1355,8 +1355,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "repscott@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-0749",
+        "address": "Room 5B, East Wing P.O. Box 202054, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1950",
         "social": {
           "x": "RepGregScott",
@@ -1371,10 +1371,10 @@
         "office": "state-house",
         "districtCode": "044",
         "contactUrl": null,
-        "email": null,
+        "email": "hhaas@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2089/rep-haas",
+        "website": "https://www.pahouse.com/haas/",
         "social": {}
       }
     ],
@@ -1386,8 +1386,8 @@
         "districtCode": "163",
         "contactUrl": null,
         "email": "hboyd@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8099",
+        "address": "Room 106A, East Wing P.O. Box 202163, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=2015",
         "social": {}
       }
@@ -1400,8 +1400,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "repsmithwadeel@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-0752",
+        "address": "Room 103A, East Wing P.O. Box 202049, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1948",
         "social": {
           "x": "RepIzzy",
@@ -1417,8 +1417,8 @@
         "districtCode": "176",
         "contactUrl": null,
         "email": "jrader@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7732",
+        "address": "Room 423, Irvis Office Building P.O. Box 202176, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1703",
         "social": {
           "facebook": "PA-State-Rep-Jack-Rader"
@@ -1433,8 +1433,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "jrusnock@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-3290",
+        "address": "Room 4F, East Wing P.O. Box 202126, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/Rusnock/",
         "social": {}
       }
@@ -1447,8 +1447,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "jbanta@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-9087",
+        "address": "Room 162B, East Wing P.O. Box 202004, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1937",
         "social": {
           "facebook": "RepBanta"
@@ -1463,8 +1463,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "jstruzzi@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-7173",
+        "address": "Room 245, Main Capitol Building P.O. Box 202062, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1835",
         "social": {
           "facebook": "RepStruzzi"
@@ -1479,8 +1479,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "jbarton@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-9029",
+        "address": "Room 160B, East Wing P.O. Box 202124, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1968",
         "social": {
           "facebook": "RepBarton"
@@ -1495,8 +1495,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "jflick@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-2885",
+        "address": "Room 150, East Wing P.O. Box 202083, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1954",
         "social": {
           "facebook": "RepFlick"
@@ -1511,8 +1511,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "jwalsh@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1117",
+        "address": "Room 408, Irvis Office Building P.O. Box 202117, Harrisburg, PA 17120",
         "website": "https://repwalsh.com/",
         "social": {}
       }
@@ -1525,8 +1525,8 @@
         "districtCode": "202",
         "contactUrl": null,
         "email": "jsolomon@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4117",
+        "address": "Room 323, Main Capitol Building P.O. Box 202202, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1761",
         "social": {}
       }
@@ -1539,8 +1539,8 @@
         "districtCode": "179",
         "contactUrl": null,
         "email": "jdawkins@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1354",
+        "address": "Room 150, Main Capitol Building P.O. Box 202179, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1685",
         "social": {}
       }
@@ -1553,8 +1553,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "jortitay@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1281",
+        "address": "Room B15, Main Capitol Building P.O. Box 202046, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1701",
         "social": {
           "facebook": "PA-State-Rep-Jason-Ortitay"
@@ -1569,8 +1569,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "jmcneill@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9902",
+        "address": "Room 38A, East Wing P.O. Box 202133, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1793",
         "social": {
           "x": "RepMcNeill",
@@ -1586,8 +1586,8 @@
         "districtCode": "139",
         "contactUrl": null,
         "email": "jolsommer@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-2037",
+        "address": "Room 164, East Wing P.O. Box 202139, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=2018",
         "social": {}
       }
@@ -1599,10 +1599,10 @@
         "office": "state-house",
         "districtCode": "137",
         "contactUrl": null,
-        "email": null,
+        "email": "jwarren@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2086/rep-j-warren",
+        "website": "https://www.pahouse.com/JWarren/",
         "social": {}
       }
     ],
@@ -1614,8 +1614,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "repmazzocco@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1850",
+        "address": "Room 117B, East Wing P.O. Box 202042, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/Mazzocco/",
         "social": {}
       }
@@ -1628,8 +1628,8 @@
         "districtCode": "165",
         "contactUrl": null,
         "email": "repomara@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4090",
+        "address": "Room 217, Irvis Office Building P.O. Box 202165, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1855",
         "social": {
           "x": "RepOMara",
@@ -1645,8 +1645,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "jshaffer@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9943",
+        "address": "Room 413, Irvis Office Building P.O. Box 202028, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/house/members/bio/2023/rep-shaffer",
         "social": {}
       }
@@ -1659,8 +1659,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "jtopper@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7076",
+        "address": "Room 423, Main Capitol Building P.O. Box 202078, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1681",
         "social": {}
       }
@@ -1673,8 +1673,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "repbenham@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-0411",
+        "address": "Room 219, Irvis Office Building P.O. Box 202036, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1899",
         "social": {
           "x": "RepBenham",
@@ -1689,10 +1689,10 @@
         "office": "state-house",
         "districtCode": "121",
         "contactUrl": null,
-        "email": null,
+        "email": "jmcclay@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2077/rep-mcclay",
+        "website": "https://www.pahouse.com/McClay/",
         "social": {}
       }
     ],
@@ -1704,8 +1704,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "jcooper@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8939",
+        "address": "Room 150, East Wing P.O. Box 202055, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1951",
         "social": {
           "facebook": "RepJillCooper"
@@ -1720,8 +1720,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "rephaddock@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3589",
+        "address": "Room 101A, East Wing P.O. Box 202118, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1966",
         "social": {
           "x": "RepHaddock",
@@ -1737,8 +1737,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "repprokopiak@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1292",
+        "address": "Room 121B, East Wing P.O. Box 202140, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=2017",
         "social": {}
       }
@@ -1751,8 +1751,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "jrigby@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9924",
+        "address": "Room 400, Irvis Office Building P.O. Box 202071, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1836",
         "social": {
           "facebook": "RepJimRigby"
@@ -1767,8 +1767,8 @@
         "districtCode": "191",
         "contactUrl": null,
         "email": "repmcclinton@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9850",
+        "address": "Room 139, Main Capitol Building P.O. Box 202191, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1734",
         "social": {}
       }
@@ -1781,8 +1781,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "jstehr@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6134",
+        "address": "Room 141A, East Wing P.O. Box 202107, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1961",
         "social": {
           "facebook": "RepStehr"
@@ -1797,8 +1797,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "jciresi@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4086",
+        "address": "Room 325, Main Capitol Building P.O. Box 202146, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1847",
         "social": {
           "x": "RepCiresi",
@@ -1815,8 +1815,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "jhamm@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5270",
+        "address": "Room 431, Irvis Office Building P.O. Box 202084, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1904",
         "social": {
           "facebook": "PA-State-Rep-Joe-Hamm-106088111338800"
@@ -1831,8 +1831,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "jkerwin@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6148",
+        "address": "Room 115, Ryan Office Building P.O. Box 202125, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1907",
         "social": {
           "facebook": "PA-State-Rep-Joe-Kerwin-100763238533524"
@@ -1847,8 +1847,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "repmcandrew@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1011",
+        "address": "Room 5C, East Wing P.O. Box 202032, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=2011",
         "social": {}
       }
@@ -1861,8 +1861,8 @@
         "districtCode": "150",
         "contactUrl": null,
         "email": "repwebster@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-0419",
+        "address": "Room 125B, East Wing P.O. Box 202150, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1848",
         "social": {
           "x": "RepJoeWebster",
@@ -1878,8 +1878,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "repcepedafreytiz@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-1858",
+        "address": "Room 104A, East Wing P.O. Box 202129, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1969",
         "social": {
           "x": "RepJohanny",
@@ -1895,8 +1895,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "jschlegel@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1815",
+        "address": "Room 163A, East Wing P.O. Box 202101, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1958",
         "social": {
           "facebook": "RepSchlegel"
@@ -1911,8 +1911,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "repinglis@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8175",
+        "address": "Room 125A, East Wing P.O. Box 202038, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/inglis/",
         "social": {}
       }
@@ -1925,8 +1925,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "jfritz@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-2910",
+        "address": "Room 414, Irvis Office Building P.O. Box 202111, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1752",
         "social": {
           "facebook": "repfritz"
@@ -1941,8 +1941,8 @@
         "districtCode": "186",
         "contactUrl": null,
         "email": "repharris@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1540",
+        "address": "Room 512E, Main Capitol Building P.O. Box 202186, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1633",
         "social": {
           "x": "RepHarris",
@@ -1958,8 +1958,8 @@
         "districtCode": "180",
         "contactUrl": null,
         "email": "repgiral@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1407",
+        "address": "Room 224, Irvis Office Building P.O. Box 202180, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1980",
         "social": {
           "x": "repgiral",
@@ -1975,8 +1975,8 @@
         "districtCode": "177",
         "contactUrl": null,
         "email": "jhohenstein@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4087",
+        "address": "Room G07, Irvis Office Building P.O. Box 202177, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1858",
         "social": {
           "x": "RepHohenstein",
@@ -1992,8 +1992,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "jdorsie@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-7167",
+        "address": "Room 113, Ryan Office Building P.O. Box 202047, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1947",
         "social": {
           "facebook": "RepJoeD"
@@ -2008,8 +2008,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "jbashline@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9908",
+        "address": "Room 412, Irvis Office Building P.O. Box 202063, Harrisburg, PA 17120",
         "website": "https://repbashline.com/",
         "social": {}
       }
@@ -2040,7 +2040,7 @@
         "email": "reptrombetta@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2085/rep-trombetta",
+        "website": "https://www.pahouse.com/Trombetta/",
         "social": {}
       }
     ],
@@ -2052,8 +2052,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "repfleming@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-0674",
+        "address": "Room 27A, East Wing P.O. Box 202105, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1960",
         "social": {
           "x": "RepJFleming",
@@ -2069,8 +2069,8 @@
         "districtCode": "169",
         "contactUrl": null,
         "email": "kklunk@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4790",
+        "address": "Room 105, Ryan Office Building P.O. Box 202169, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1694",
         "social": {
           "facebook": "repklunk"
@@ -2085,8 +2085,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "klrapp@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1367",
+        "address": "Room 312, Main Capitol Building P.O. Box 202065, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1028",
         "social": {}
       }
@@ -2130,10 +2130,10 @@
         "office": "state-house",
         "districtCode": "142",
         "contactUrl": null,
-        "email": null,
+        "email": "kegan@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2090/rep-egan",
+        "website": "https://www.pahouse.com/Egan/",
         "social": {}
       }
     ],
@@ -2145,8 +2145,8 @@
         "districtCode": "178",
         "contactUrl": null,
         "email": "kmarcell@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9926",
+        "address": "Room 153A, East Wing P.O. Box 202178, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1979",
         "social": {
           "facebook": "RepMarcell"
@@ -2161,8 +2161,8 @@
         "districtCode": "167",
         "contactUrl": null,
         "email": "khoward@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4088",
+        "address": "Room 107, East Wing P.O. Box 202167, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1856",
         "social": {
           "x": "RepKHoward",
@@ -2178,8 +2178,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "repdonahue@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8981",
+        "address": "Room 104, Irvis Office Building P.O. Box 202113, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1963",
         "social": {
           "x": "RepDonahue",
@@ -2195,8 +2195,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "repmullins@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-5043",
+        "address": "Room 103, Irvis Office Building PO. Box 202112, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1844",
         "social": {
           "x": "RepKyleMullins",
@@ -2212,8 +2212,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "repmayes@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1017",
+        "address": "Room 111A, East Wing P.O. Box 202024, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1941",
         "social": {
           "x": "RepMayes",
@@ -2229,8 +2229,8 @@
         "districtCode": "161",
         "contactUrl": null,
         "email": "repkrueger@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-2567",
+        "address": "Room 512E, Main Capitol Building P.O. Box 202161, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1735",
         "social": {
           "x": "RepLeanne",
@@ -2260,8 +2260,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "reppowell@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-9114",
+        "address": "Room 106B, East Wing P.O. Box 202021, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=2016",
         "social": {}
       }
@@ -2274,8 +2274,8 @@
         "districtCode": "168",
         "contactUrl": null,
         "email": "repborowski@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-2005",
+        "address": "Room 28B, East Wing P.O. Box 202168, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1977",
         "social": {
           "x": "RepBorowski",
@@ -2291,8 +2291,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "lhanbidge@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4102",
+        "address": "Room 121, Irvis Office Building P.O. Box 202061, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1834",
         "social": {
           "x": "RepHanbidge",
@@ -2307,10 +2307,10 @@
         "office": "state-house",
         "districtCode": "013",
         "contactUrl": null,
-        "email": null,
+        "email": "malvarino@pahouse.net",
         "phone": null,
-        "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2087/rep-alvarino",
+        "address": "P.O. Box 202013, Harrisburg, PA 17120",
+        "website": "https://www.pahouse.com/Alvarino/",
         "social": {}
       }
     ],
@@ -2322,8 +2322,8 @@
         "districtCode": "181",
         "contactUrl": null,
         "email": "mkenyatta@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-9471",
+        "address": "Room 300, Irvis Office Building P.O. Box 202181, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1860",
         "social": {
           "x": "RepKenyatta",
@@ -2339,8 +2339,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "repsteele@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-7141",
+        "address": "Room 111B, East Wing P.O. Box 202033, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1945",
         "social": {
           "x": "RepSteele",
@@ -2356,8 +2356,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "repguzman@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3525",
+        "address": "Room 32, East Wing P.O. Box 202127, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1908",
         "social": {
           "x": "RepMannyGuzman",
@@ -2373,8 +2373,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "manderson@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8783",
+        "address": "Room 428, Irvis Office Building P.O. Box 202092, Harrisburg, PA 17120",
         "website": "https://repmarcanderson.com/",
         "social": {}
       }
@@ -2387,8 +2387,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "mmustello@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7686",
+        "address": "Room 161B, East Wing P.O. Box 202011, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1868",
         "social": {
           "facebook": "RepMustello"
@@ -2402,10 +2402,10 @@
         "office": "state-house",
         "districtCode": "147",
         "contactUrl": null,
-        "email": null,
+        "email": "mburke@pahouse.net",
         "phone": null,
-        "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2082/rep-burke",
+        "address": "Room 223, Irvis Office Building P.O. Box 202147, Harrisburg, PA 17120",
+        "website": "https://www.pahouse.com/Burke/",
         "social": {}
       }
     ],
@@ -2417,8 +2417,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "mgillen@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8550",
+        "address": "Room 18, East Wing P.O. Box 202128, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1209",
         "social": {
           "facebook": "RepGillen"
@@ -2433,8 +2433,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "mbrown@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-2017",
+        "address": "Room 149A, East Wing P.O. Box 202009, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1938",
         "social": {
           "facebook": "RepMarlaBrown"
@@ -2449,8 +2449,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "mcauser@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5075",
+        "address": "Room 47, East Wing P.O. Box 202067, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=982",
         "social": {
           "facebook": "RepCauser"
@@ -2465,8 +2465,8 @@
         "districtCode": "170",
         "contactUrl": null,
         "email": "mwhite@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6740",
+        "address": "Room 412, Main Capitol Building P.O. Box 202170, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1732",
         "social": {
           "facebook": "repmartinawhite"
@@ -2481,8 +2481,8 @@
         "districtCode": "175",
         "contactUrl": null,
         "email": "misaacson@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8098",
+        "address": "Room 300, Main Capitol Building P.O. Box 202175, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1857",
         "social": {
           "x": "RepMaryIsaacson",
@@ -2515,8 +2515,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "repmadden@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5811",
+        "address": "Room 326, Main Capitol Building P.O. Box 202115, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1753",
         "social": {
           "x": "RepMadden",
@@ -2531,10 +2531,10 @@
         "office": "state-house",
         "districtCode": "148",
         "contactUrl": null,
-        "email": null,
+        "email": "mshelley@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2072/rep-griffin-shelley",
+        "website": "https://www.pahouse.com/Griffin-Shelley/",
         "social": {}
       }
     ],
@@ -2545,9 +2545,9 @@
         "office": "state-house",
         "districtCode": "130",
         "contactUrl": null,
-        "email": null,
+        "email": "mbrewer@pahousegop.com",
         "phone": null,
-        "address": null,
+        "address": "P.O. Box 202130, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/house/members/bio/2069/rep-brewer",
         "social": {}
       }
@@ -2560,8 +2560,8 @@
         "districtCode": "151",
         "contactUrl": null,
         "email": "repcerrato@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-1999",
+        "address": "Room 122, Irvis Office Building P.O. Box 202151, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1974",
         "social": {
           "x": "RepCerrato",
@@ -2577,8 +2577,8 @@
         "districtCode": "157",
         "contactUrl": null,
         "email": "repshusterman@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7524",
+        "address": "Room 114, Irvis Office Building P.O. Box 202157, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1851",
         "social": {
           "x": "RepShusterman",
@@ -2593,10 +2593,10 @@
         "office": "state-house",
         "districtCode": "131",
         "contactUrl": null,
-        "email": null,
+        "email": "msabih@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2091/rep-sabih",
+        "website": "https://www.pahouse.com/Sabih/",
         "social": {}
       }
     ],
@@ -2608,8 +2608,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "mstender@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3485",
+        "address": "Room 51, East Wing P.O. Box 202108, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=2014",
         "social": {
           "facebook": "repstender"
@@ -2624,8 +2624,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "repschlossberg@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-1869",
+        "address": "Room 121, Main Capitol Building P.O. Box 202132, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1649",
         "social": {
           "x": "RepSchlossberg",
@@ -2641,8 +2641,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "marmanini@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6142",
+        "address": "Room 145B, East Wing P.O. Box 202075, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1903",
         "social": {
           "facebook": "PA-State-Rep-Mike-Armanini-101954888430243"
@@ -2657,8 +2657,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "mjones@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8389",
+        "address": "Room 210, Ryan Office Building P.O. Box 202093, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1842",
         "social": {
           "facebook": "RepMikeJonesPA"
@@ -2673,8 +2673,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "mfee@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-5290",
+        "address": "Room 43, East Wing P.O. Box 202037, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1625",
         "social": {
           "facebook": "RepFee"
@@ -2689,8 +2689,8 @@
         "districtCode": "192",
         "contactUrl": null,
         "email": "mcephas@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-2192",
+        "address": "Room 324, Main Capitol Building P.O. Box 202192, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1759",
         "social": {
           "x": "RepCephas",
@@ -2706,8 +2706,8 @@
         "districtCode": "152",
         "contactUrl": null,
         "email": "repguenst@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-2044",
+        "address": "Room 105B, East Wing P.O. Box 202152, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1913",
         "social": {
           "x": "RepGuenst",
@@ -2723,8 +2723,8 @@
         "districtCode": "154",
         "contactUrl": null,
         "email": "repnelson@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1079",
+        "address": "Room 325, Irvis Office Building P.O. Box 202154, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1914",
         "social": {
           "x": "RepNapoleon",
@@ -2740,8 +2740,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "nmihalek@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1522",
+        "address": "Room 143B, East Wing P.O. Box 202040, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1830",
         "social": {
           "facebook": "RepMihalek"
@@ -2756,8 +2756,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "repdavidson@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-9342",
+        "address": "Room 4E, East Wing P.O. Box 202103, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/davidson/",
         "social": {}
       }
@@ -2769,9 +2769,9 @@
         "office": "state-house",
         "districtCode": "098",
         "contactUrl": null,
-        "email": null,
-        "phone": null,
-        "address": null,
+        "email": "nwoods@pahousegop.com",
+        "phone": "717-783-2076",
+        "address": "P.O. Box 202098 411 Irvis Office Building, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/house/members/bio/2078/rep-woods",
         "social": {}
       }
@@ -2784,8 +2784,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "reprivera@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3555",
+        "address": "Room 109A, East Wing P.O. Box 202096, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/Rivera/",
         "social": {}
       }
@@ -2798,8 +2798,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "pwentling@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-5008",
+        "address": "Room 162A, East Wing P.O. Box 202007, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1709",
         "social": {
           "facebook": "PA-State-Rep-Parke-Wentling"
@@ -2814,8 +2814,8 @@
         "districtCode": "173",
         "contactUrl": null,
         "email": "repgallagher@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4331",
+        "address": "Room G01, Irvis Office Building P.O. Box 202173, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1978",
         "social": {
           "x": "ReppGallagher",
@@ -2831,8 +2831,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "pharkins@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7406",
+        "address": "Room 331, Irvis Office Building P.O. Box 202001, Harrisburg, PA 17120",
         "website": "https://pahouse.com/Harkins",
         "social": {}
       }
@@ -2845,8 +2845,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "repfriel@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-1411",
+        "address": "Room 123A, East Wing P.O. Box 202026, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1942",
         "social": {
           "x": "RepFriel",
@@ -2862,8 +2862,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "reptakac@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-0750",
+        "address": "Room 103B, East Wing P.O. Box 202082, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1953",
         "social": {
           "x": "RepTakac",
@@ -2879,8 +2879,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "pstambaugh@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1593",
+        "address": "Room 430, Irvis Office Building P.O. Box 202086, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1905",
         "social": {
           "facebook": "PA-State-Rep-Perry-Stambaugh-102591118365034"
@@ -2895,8 +2895,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "repwarren@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5475",
+        "address": "Room 115, Irvis Office Building P.O. Box 202031, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1743",
         "social": {
           "x": "RepPerryWarren",
@@ -2912,8 +2912,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "repschweyer@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-2909",
+        "address": "Room 128, Main Capitol Building P.O. Box 202134, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1706",
         "social": {
           "x": "RepSchweyer",
@@ -2944,7 +2944,7 @@
         "office": "state-house",
         "districtCode": "187",
         "contactUrl": null,
-        "email": null,
+        "email": "rcuevas@pahouse.net",
         "phone": null,
         "address": null,
         "website": "https://www.pahouse.com/Cuevas/",
@@ -2959,8 +2959,8 @@
         "districtCode": "185",
         "contactUrl": null,
         "email": "repyoung@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8634",
+        "address": "Room 105A, East Wing P.O. Box 202185, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1917",
         "social": {
           "x": "RepReginaYoung",
@@ -2976,8 +2976,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "rirvin@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3335",
+        "address": "Room 209, Ryan Office Building P.O. Box 202081, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1691",
         "social": {
           "facebook": "PA-State-Rep-Rich-Irvin"
@@ -2992,8 +2992,8 @@
         "districtCode": "188",
         "contactUrl": null,
         "email": "repkrajewski@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1000",
+        "address": "Room 109, Irvis Office Building P.O. Box 202188, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1918",
         "social": {
           "x": "RepKrajewski",
@@ -3009,8 +3009,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "rkauffma@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-2004",
+        "address": "Room 313, Main Capitol Building P.O. Box 202089, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1022",
         "social": {}
       }
@@ -3023,8 +3023,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "rmerski@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4358",
+        "address": "Room 221, Irvis Office Building P.O. Box 202002, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1822",
         "social": {
           "x": "bobmerski",
@@ -3040,8 +3040,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "rmatzie@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4444",
+        "address": "Room 146, Main Capitol Building P.O. Box 202016, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1173",
         "social": {
           "x": "RobMatzie"
@@ -3056,8 +3056,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "rfreeman@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-3815",
+        "address": "Room 207, Irvis Office Building P.O. Box 202136, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=136",
         "social": {}
       }
@@ -3070,8 +3070,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "rleadbeter@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-1102",
+        "address": "Room 141B, East Wing P.O. Box 202109, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1962",
         "social": {
           "facebook": "RepLeadbeter"
@@ -3086,8 +3086,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "rkozak@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-260-6432",
+        "address": "Room 52B, East Wing P.O. Box 202014, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/house/members/bio/2022/rep-kozak",
         "social": {}
       }
@@ -3100,8 +3100,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "rdiamond@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-2686",
+        "address": "Room 155, East Wing P.O. Box 202102, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1686",
         "social": {
           "facebook": "repdiamond"
@@ -3116,8 +3116,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "repbizzarro@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-2297",
+        "address": "Room 116, Main Capitol Building P.O. Box 202003, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1619",
         "social": {
           "x": "ryanbizzarro",
@@ -3133,8 +3133,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "rwarner@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1540",
+        "address": "Room B12, Main Capitol Building P.O. Box 202052, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1708",
         "social": {
           "facebook": "RepWarner"
@@ -3150,7 +3150,7 @@
         "contactUrl": null,
         "email": "repagerton@pahouse.net",
         "phone": null,
-        "address": null,
+        "address": "Room 223, Irvis Office Building P.O. Box 202088, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/Agerton/",
         "social": {}
       }
@@ -3163,8 +3163,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "sbarger@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-9020",
+        "address": "Room 409, Irvis Office Building P.O. Box 202080, Harrisburg, PA 17120",
         "website": "https://repbarger.com/",
         "social": {}
       }
@@ -3177,8 +3177,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "sconklin@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-9473",
+        "address": "Room 314, Irvis Office Building P.O. Box 202077, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1096",
         "social": {
           "x": "scottconklin"
@@ -3192,7 +3192,7 @@
         "office": "state-house",
         "districtCode": "012",
         "contactUrl": null,
-        "email": null,
+        "email": "stimko@pahousegop.com",
         "phone": null,
         "address": null,
         "website": "https://www.palegis.us/house/members/bio/2076/rep-timko",
@@ -3207,8 +3207,8 @@
         "districtCode": "172",
         "contactUrl": null,
         "email": "repdougherty@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4944",
+        "address": "Room G05, Irvis Office Building P.O. Box 202172, Harrisburg, PA 17120",
         "website": "https://www.pahouse.com/dougherty/",
         "social": {}
       }
@@ -3220,10 +3220,10 @@
         "office": "state-house",
         "districtCode": "195",
         "contactUrl": null,
-        "email": null,
+        "email": "smcneil@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2073/rep-s-mcneil",
+        "website": "https://www.pahouse.com/McNeil/",
         "social": {}
       }
     ],
@@ -3235,8 +3235,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "sborowicz@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-9925",
+        "address": "Room 111, Ryan Office Building P.O. Box 202076, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1838",
         "social": {
           "facebook": "RepBorowicz"
@@ -3251,8 +3251,8 @@
         "districtCode": "135",
         "contactUrl": null,
         "email": "ssamuels@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-1881",
+        "address": "Room 208, Irvis Office Building P.O. Box 202135, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=80",
         "social": {}
       }
@@ -3281,8 +3281,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "repmalagari@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8515",
+        "address": "Room G11, Irvis Office Building P.O. Box 202253, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1832",
         "social": {
           "x": "RepMalagari",
@@ -3298,8 +3298,8 @@
         "districtCode": "189",
         "contactUrl": null,
         "email": "repprobst@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-1421",
+        "address": "Room 5A, East Wing P.O. Box 202189, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1982",
         "social": {
           "x": "RepProbst",
@@ -3315,8 +3315,8 @@
         "districtCode": "194",
         "contactUrl": null,
         "email": "reptarik@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4945",
+        "address": "Room 121A, East Wing P.O. Box 202194, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1983",
         "social": {
           "x": "RepTarik",
@@ -3332,8 +3332,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "tkutz@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-2063",
+        "address": "Room 149B, East Wing P.O. Box 202087, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1955",
         "social": {
           "facebook": "RepKutz"
@@ -3348,8 +3348,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "tmehaffie@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-2684",
+        "address": "Room 144, Main Capitol Building P.O. Box 202106, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1751",
         "social": {
           "facebook": "repmehaffie"
@@ -3364,8 +3364,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "repbrennan@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-2361",
+        "address": "Room 27B, East Wing P.O. Box 202029, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1943",
         "social": {
           "x": "RepTimBrennan",
@@ -3381,8 +3381,8 @@
         "districtCode": "149",
         "contactUrl": null,
         "email": "repbriggs@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-705-7011",
+        "address": "Room 302, Main Capitol Building P.O. Box 202149, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1159",
         "social": {
           "x": "RepBriggs",
@@ -3397,10 +3397,10 @@
         "office": "state-house",
         "districtCode": "143",
         "contactUrl": null,
-        "email": null,
+        "email": "thayes@pahouse.net",
         "phone": null,
         "address": null,
-        "website": "https://www.palegis.us/house/members/bio/2074/rep-hayes",
+        "website": "https://www.pahouse.com/Hayes/",
         "social": {}
       }
     ],
@@ -3412,8 +3412,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "ttwardzik@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8956",
+        "address": "Room 106, Ryan Office Building P.O. Box 202123, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1906",
         "social": {
           "facebook": "PA-State-Rep-Tim-Twardzik-102703721686271"
@@ -3428,8 +3428,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "toneal@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3315",
+        "address": "Room 428, Main Capitol Building P.O. Box 202048, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1797",
         "social": {
           "facebook": "RepTimONeal"
@@ -3444,8 +3444,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "tbonner@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-6438",
+        "address": "Room 314C, Main Capitol Building P.O. Box 202017, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1877",
         "social": {
           "facebook": "RepBonner"
@@ -3460,8 +3460,8 @@
         "districtCode": "141",
         "contactUrl": null,
         "email": "repdavis@pahouse.net",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-4903",
+        "address": "Room 331, Main Capitol Building P.O. Box 202141, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1204",
         "social": {
           "x": "RepTinaDavis",
@@ -3477,8 +3477,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "tpickett@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-8238",
+        "address": "Room 315A, Main Capitol Building P.O. Box 202110, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=97",
         "social": {
           "facebook": "RepPickett"
@@ -3493,8 +3493,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "wfink@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-783-6426",
+        "address": "Room 410, Irvis Office Building P.O. Box 202094, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1956",
         "social": {
           "facebook": "RepWendyFink"
@@ -3509,8 +3509,8 @@
         "districtCode": "183",
         "contactUrl": null,
         "email": "zmako@pahousegop.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-772-5398",
+        "address": "Room 402, Irvis Office Building P.O. Box 202183, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1758",
         "social": {
           "facebook": "repmako"
@@ -3525,8 +3525,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "cappelletti@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5544",
+        "address": "Room 11, East Wing Senate Box 203017, Harrisburg, PA 17120",
         "website": "https://pasenatorcappelletti.com/",
         "social": {}
       }
@@ -3539,8 +3539,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "williams@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5970",
+        "address": "Room 177, Main Capitol Senate Box 203008, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=153",
         "social": {
           "x": "SenTonyWilliams",
@@ -3557,8 +3557,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "senatorhaywood@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1427",
+        "address": "Room 10, East Wing Senate Box 203004, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1689",
         "social": {
           "x": "SenatorHaywood",
@@ -3588,8 +3588,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "cbartolotta@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1463",
+        "address": "Room 19, East Wing Senate Box 203046, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1698",
         "social": {
           "x": "senbartolotta",
@@ -3605,8 +3605,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "senatorcomitta@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5709",
+        "address": "Room 457, Main Capitol Senate Box 203019, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1790",
         "social": {
           "x": "senatorcomitta",
@@ -3623,8 +3623,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3110",
+        "address": "Room 168, Main Capitol Senate Box 203024, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/senate/members/bio/2094/sen-thomas",
         "social": {}
       }
@@ -3637,8 +3637,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "tartaglione@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1141",
+        "address": "Room 173, Main Capitol Senate Box 203002, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=277",
         "social": {
           "x": "sentartaglione",
@@ -3654,8 +3654,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "cgebhard@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5708",
+        "address": "Room 187, Main Capitol Senate Box 203048, Harrisburg, PA 17120",
         "website": "https://senatorgebhard.com/",
         "social": {
           "x": "SenatorGebhard",
@@ -3671,8 +3671,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "cdush@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7084",
+        "address": "Room 351, Main Capitol Senate Box 203025, Harrisburg, PA 17120",
         "website": "https://senatordush.com/",
         "social": {}
       }
@@ -3685,8 +3685,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "dlaughlin@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8927",
+        "address": "Room 16, East Wing Senate Box 203049, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1766",
         "social": {
           "x": "senatorlaughlin",
@@ -3719,8 +3719,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "dkeefer@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8524",
+        "address": "Room 169, Main Capitol Senate Box 203031, Harrisburg, PA 17120",
         "website": "https://senatorkeefer.com/",
         "social": {
           "facebook": "repkeefer"
@@ -3735,8 +3735,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "drobinson@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5839",
+        "address": "Room 184, Main Capitol Senate Box 203037, Harrisburg, PA 17120",
         "website": "https://senatorrobinson.com/",
         "social": {
           "x": "SenRobinsonPA",
@@ -3752,8 +3752,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "dmastriano@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4651",
+        "address": "Room 15, East Wing Senate Box 203033, Harrisburg, PA 17120",
         "website": "https://senatormastriano.com/",
         "social": {
           "x": "senmastriano",
@@ -3784,8 +3784,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "evogel@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3076",
+        "address": "Room 286, Main Capitol Senate Box 203047, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1189",
         "social": {
           "x": "SenElderVogelJr",
@@ -3802,8 +3802,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "gyaw@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-3280",
+        "address": "Room 20, East Wing Senate Box 203023, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1186",
         "social": {
           "x": "SenatorGeneYaw",
@@ -3838,8 +3838,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "costa@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7683",
+        "address": "Room 292, Main Capitol Senate Box 203043, Harrisburg, PA 17120",
         "website": "https://senatorcosta.com/",
         "social": {
           "x": "senatorcosta",
@@ -3856,8 +3856,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "jpicozzi@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-9608",
+        "address": "Room 352, Main Capitol Senate Box 203005, Harrisburg, PA 17120",
         "website": null,
         "social": {}
       }
@@ -3870,8 +3870,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8724",
+        "address": "Room 535, Main Capitol Senate Box 203041, Harrisburg, PA 17120",
         "website": "https://senatorpittman.com/",
         "social": {
           "facebook": "SenatorPittman"
@@ -3886,8 +3886,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "kane@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4712",
+        "address": "Room 458, Main Capitol Senate Box 203009, Harrisburg, PA 17120",
         "website": "https://pasenatorkane.com/",
         "social": {
           "x": "senatorjohnkane",
@@ -3904,8 +3904,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "senatorschwank@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8925",
+        "address": "Room 457, Main Capitol Senate Box 203011, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1234",
         "social": {
           "x": "senjudyschwank",
@@ -3937,8 +3937,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "senatormuth@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1398",
+        "address": "Room 185, Main Capitol Senate Box 203044, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1802",
         "social": {
           "x": "senatormuth",
@@ -3954,8 +3954,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "kward@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6063",
+        "address": "Room 362, Main Capitol Senate Box 203039, Harrisburg, PA 17120",
         "website": "https://senatorward.com/",
         "social": {
           "x": "SenatorKimWard"
@@ -3970,8 +3970,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "senatorkristin@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7085",
+        "address": "Room 362, Main Capitol Senate Box 203028, Harrisburg, PA 17120",
         "website": "https://senatorkristin.com/",
         "social": {
           "x": "SenatorKristin",
@@ -3988,8 +3988,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "senatorlindseywilliams@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6538",
+        "address": "Room 458, Main Capitol Senate Box 203038, Harrisburg, PA 17120",
         "website": "https://senatorlindseywilliams.com/",
         "social": {
           "x": "SenWilliamsPA",
@@ -4006,8 +4006,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "lbaker@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7428",
+        "address": "Room 19, East Wing Senate Box 203020, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1077",
         "social": {
           "x": "SenLisaBaker",
@@ -4023,8 +4023,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "boscola@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4236",
+        "address": "Room 286, Main Capitol Senate Box 203018, Harrisburg, PA 17120",
         "website": "https://senatorboscola.com/",
         "social": {
           "x": "SenLisaBoscola",
@@ -4040,8 +4040,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "lculver@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-8928",
+        "address": "Room 543, Main Capitol Senate Box 203027, Harrisburg, PA 17120",
         "website": "https://senatorculver.com/",
         "social": {
           "facebook": "SenatorCulver"
@@ -4056,8 +4056,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "senatorcollett@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6599",
+        "address": "Room 350, Capitol Building Senate Box 203012, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1799",
         "social": {
           "x": "SenatorCollett",
@@ -4074,8 +4074,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1349",
+        "address": "Room 463, Main Capitol Senate Box 203016, Harrisburg, PA 17120",
         "website": "https://www.palegis.us/senate/members/bio/2095/sen-pinsley",
         "social": {}
       }
@@ -4088,8 +4088,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "flynn@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6481",
+        "address": "Room 543, Main Capitol Senate Box 203022, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1626",
         "social": {
           "x": "senmartyflynn",
@@ -4106,8 +4106,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "mbrooks@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1322",
+        "address": "Room 168, Main Capitol Senate Box 203050, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1087",
         "social": {
           "facebook": "senatormichelebrooks"
@@ -4122,8 +4122,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "miller@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7105",
+        "address": "Room 459, Main Capitol Senate Box 203014, Harrisburg, PA 17120",
         "website": "https://pasenatormiller.com/",
         "social": {}
       }
@@ -4136,8 +4136,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "nick.pisciottano@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5580",
+        "address": "Room 460, Main Capitol Senate Box 203045, Harrisburg, PA 17120",
         "website": "https://pasenatornick.com/",
         "social": {
           "x": "RepPisciottano",
@@ -4153,8 +4153,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "saval@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5662",
+        "address": "Room 172, Main Capitol Senate Box 203001, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1921",
         "social": {
           "x": "senatorsaval",
@@ -4171,8 +4171,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "pstefano@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7175",
+        "address": "Room 187, Main Capitol Senate Box 203032, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1697",
         "social": {
           "x": "Senatorstefano",
@@ -4189,8 +4189,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "patty.kim@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6801",
+        "address": "Room 17, East Wing Senate Box 203015, Harrisburg, PA 17120",
         "website": "https://pasenatorkim.com/",
         "social": {
           "x": "RepPattyKim",
@@ -4206,8 +4206,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "shutchinson@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-9684",
+        "address": "Room 170, Main Capitol Senate Box 203021, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1629",
         "social": {
           "x": "SenHutchinson",
@@ -4223,8 +4223,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "smartin@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6535",
+        "address": "Room 545, Main Capitol Senate Box 203013, Harrisburg, PA 17120",
         "website": "https://senatorscottmartinpa.com/",
         "social": {
           "x": "ScottFMartin",
@@ -4240,8 +4240,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "street@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-6735",
+        "address": "Room 169, Main Capitol Senate Box 203003, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1767",
         "social": {
           "x": "SenSharifStreet",
@@ -4258,8 +4258,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "senatorsantarsiero@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7305",
+        "address": "Room 168, Main Capitol Senate Box 203010, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1179",
         "social": {
           "x": "SenSantarsiero",
@@ -4275,8 +4275,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "senatorkearney@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-1350",
+        "address": "Room 458, Main Capitol Senate Box 203026, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1800",
         "social": {
           "x": "SenTimKearney",
@@ -4293,8 +4293,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": null,
-        "phone": null,
-        "address": null,
+        "phone": "717-787-4420",
+        "address": "Room 543, Main Capitol P.O. Box 203036, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1957",
         "social": {
           "facebook": "RepTomJones"
@@ -4309,8 +4309,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "hughes@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-7112",
+        "address": "Room 281, Main Capitol Senate Box 203007, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=152",
         "social": {
           "x": "SenatorHughes",
@@ -4327,8 +4327,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "fontana@pasenate.com",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5300",
+        "address": "Room 168, Main Capitol Senate Box 203042, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1041",
         "social": {
           "x": "waynedfontana"
@@ -4343,8 +4343,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "wlangerholc@pasen.gov",
-        "phone": null,
-        "address": null,
+        "phone": "717-787-5400",
+        "address": "Room 543, Main Capitol Senate Box 203035, Harrisburg, PA 17120",
         "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1764",
         "social": {
           "x": "senlangerholc",

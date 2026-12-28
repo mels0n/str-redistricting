@@ -1,9 +1,9 @@
 {
   "state": "SD",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "sd.csv": "7d58e6b5ecd93e36c5f2b09db352cd02798ed578801d2a26d547e9859d68ae72"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "sd.csv": "cce693145a10d9989c76f0d00e219cafeee89faa1f0bcae133a40acdce4944b6"
   },
   "byKey": {
     "SD:us-senate:state": [
@@ -64,8 +64,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "aaron.aylward@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3786/Detail",
         "social": {}
       },
@@ -76,8 +76,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "tim.czmowski@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4730/Detail",
         "social": {}
       }
@@ -90,8 +90,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "al.novstrup@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1456&Session=2018s",
         "social": {}
       },
@@ -102,8 +102,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "brandei.schaefbauer@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4444/Detail",
         "social": {}
       }
@@ -116,8 +116,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "amber.arlint@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4456/Detail",
         "social": {}
       },
@@ -128,8 +128,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "greg.jamison@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1536&Session=2018s",
         "social": {}
       }
@@ -142,8 +142,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "bethany.soye@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3793/Detail",
         "social": {}
       },
@@ -154,8 +154,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "tesa.schwans@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4717/Detail",
         "social": {}
       }
@@ -168,8 +168,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "bobbi.andera@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4715/Detail",
         "social": {}
       },
@@ -180,8 +180,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "erin.healy@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1624&Session=2019",
         "social": {}
       }
@@ -194,8 +194,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "brian.mulder@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4447/Detail",
         "social": {}
       },
@@ -206,8 +206,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "keri.weems@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4691/Detail",
         "social": {}
       }
@@ -220,8 +220,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "chris.kassin@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4462/Detail",
         "social": {}
       },
@@ -232,8 +232,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "william.shorma@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4463/Detail",
         "social": {}
       }
@@ -246,8 +246,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "curt.massie@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4451/Detail",
         "social": {}
       },
@@ -258,8 +258,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "phil.jensen@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1442&Session=2019",
         "social": {}
       }
@@ -272,8 +272,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "david.kull@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4438/Detail",
         "social": {}
       },
@@ -284,8 +284,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "john.sjaarda@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4439/Detail",
         "social": {}
       }
@@ -298,8 +298,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "drew.peterson@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4440/Detail",
         "social": {}
       },
@@ -310,8 +310,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "jessica.bahmuller@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4441/Detail",
         "social": {}
       }
@@ -324,8 +324,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "dylan.jordan@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4714/Detail",
         "social": {}
       },
@@ -336,8 +336,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "kent.roe@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4713/Detail",
         "social": {}
       }
@@ -350,8 +350,8 @@
         "districtCode": "26A",
         "contactUrl": null,
         "email": "eric.emery@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4471/Detail",
         "social": {}
       }
@@ -364,8 +364,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "erik.muckey@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4719/Detail",
         "social": {}
       },
@@ -376,8 +376,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "kadyn.wittman@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4461/Detail",
         "social": {}
       }
@@ -390,8 +390,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "heather.baxter@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4721/Detail",
         "social": {}
       },
@@ -402,8 +402,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "mike.derby@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3791/Detail",
         "social": {}
       }
@@ -416,8 +416,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "les.heinemann@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/#/Legislators/Profile/1250/Detail",
         "social": {}
       },
@@ -428,8 +428,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "jon.hansen@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1635&Session=2019",
         "social": {}
       }
@@ -442,8 +442,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jack.kolbeck@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1538&Session=2018s",
         "social": {}
       },
@@ -454,8 +454,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "john.hughes@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4690/Detail",
         "social": {}
       }
@@ -468,8 +468,8 @@
         "districtCode": "28A",
         "contactUrl": null,
         "email": "jana.hunt@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4718/Detail",
         "social": {}
       }
@@ -482,8 +482,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "jeff.bathke@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4688/Detail",
         "social": {}
       },
@@ -494,8 +494,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "kaley.nolz@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4689/Detail",
         "social": {}
       }
@@ -508,8 +508,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "jim.halverson@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4712/Detail",
         "social": {}
       },
@@ -520,8 +520,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "marty.overweg@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/1832/Detail",
         "social": {}
       }
@@ -534,8 +534,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "john.shubeck@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4947/Detail",
         "social": {}
       },
@@ -546,8 +546,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "karla.lems@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4443/Detail",
         "social": {}
       }
@@ -560,8 +560,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "josephine.garcia@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4705/Detail",
         "social": {}
       },
@@ -572,8 +572,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "matt.roby@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4704/Detail",
         "social": {}
       }
@@ -586,8 +586,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "julie.auch@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4445/Detail",
         "social": {}
       },
@@ -598,8 +598,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "mike.stevens@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3790/Detail",
         "social": {}
       }
@@ -612,8 +612,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "kathy.rice@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4711/Detail",
         "social": {}
       },
@@ -624,8 +624,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "terri.jorgenson@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4710/Detail",
         "social": {}
       }
@@ -638,8 +638,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "kevin.vandiepen@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4699/Detail",
         "social": {}
       },
@@ -650,8 +650,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "lana.greenfield@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1509&Session=2018s",
         "social": {}
       }
@@ -664,8 +664,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "liz.may@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3806/Detail",
         "social": {}
       },
@@ -676,8 +676,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "peri.pourier@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1638&Session=2019",
         "social": {}
       }
@@ -690,8 +690,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "logan.manhart@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4685/Detail",
         "social": {}
       },
@@ -702,8 +702,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "nick.fosness@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4839/Detail",
         "social": {}
       }
@@ -716,8 +716,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "mary.fitzgerald@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3785/Detail",
         "social": {}
       },
@@ -728,8 +728,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "scott.odenbach@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3784/Detail",
         "social": {}
       }
@@ -742,8 +742,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "mellissa.heermann@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4450/Detail",
         "social": {}
       },
@@ -754,8 +754,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "roger.degroot@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4449/Detail",
         "social": {}
       }
@@ -768,8 +768,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "mike.weisgram@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3789/Detail",
         "social": {}
       },
@@ -780,8 +780,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "will.mortenson@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3788/Detail",
         "social": {}
       }
@@ -794,8 +794,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "nicole.uhre-balk@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4693/Detail",
         "social": {}
       },
@@ -806,8 +806,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "steve.duffy@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4468/Detail",
         "social": {}
       }
@@ -820,8 +820,8 @@
         "districtCode": "26B",
         "contactUrl": null,
         "email": "rebecca.reimer@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1554&Session=2018s",
         "social": {}
       }
@@ -834,8 +834,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "scott.moore@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4469/Detail",
         "social": {}
       },
@@ -846,8 +846,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "spencer.gosch@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1434&Session=2019",
         "social": {}
       }
@@ -860,8 +860,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "taylor.rehfeldt@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3799/Detail",
         "social": {}
       },
@@ -872,8 +872,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "tony.kayser@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4724/Detail",
         "social": {}
       }
@@ -886,8 +886,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "tim.goodwin@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1444&Session=2019",
         "social": {}
       },
@@ -898,8 +898,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "trish.ladner@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3802/Detail",
         "social": {}
       }
@@ -912,8 +912,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "tim.reisch@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4458/Detail",
         "social": {}
       },
@@ -924,8 +924,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "tim.walburg@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4687/Detail",
         "social": {}
       }
@@ -938,8 +938,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "tina.mulally@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1646&Session=2019",
         "social": {}
       },
@@ -950,8 +950,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "tony.randolph@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1647&Session=2019",
         "social": {}
       }
@@ -964,8 +964,8 @@
         "districtCode": "28B",
         "contactUrl": null,
         "email": "travis.ismay@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3851",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4725/Detail",
         "social": {}
       }
@@ -978,8 +978,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "amber.hulse@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4701/Detail",
         "social": {}
       }
@@ -992,8 +992,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "arch.beal@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1518&Session=2018s",
         "social": {}
       }
@@ -1006,8 +1006,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "brandon.wipf@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4837/Detail",
         "social": {}
       }
@@ -1020,8 +1020,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "carl.perry@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1612&Session=2019",
         "social": {}
       }
@@ -1034,8 +1034,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "casey.crabtree@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/1881/Detail",
         "social": {}
       }
@@ -1048,8 +1048,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "chris.karr@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1549&Session=2018s",
         "social": {}
       }
@@ -1062,8 +1062,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "curt.voight@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4702/Detail",
         "social": {}
       }
@@ -1076,8 +1076,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "ernie.otten@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1479&Session=2018s",
         "social": {}
       }
@@ -1090,8 +1090,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "glen.vilhauer@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4706/Detail",
         "social": {}
       }
@@ -1104,8 +1104,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "greg.blanc@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4709/Detail",
         "social": {}
       }
@@ -1118,8 +1118,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "helene.duhamel@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/1785/Detail",
         "social": {}
       }
@@ -1132,8 +1132,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "jamie.smith@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1539&Session=2018s",
         "social": {}
       }
@@ -1146,8 +1146,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "jim.mehlhaff@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4460/Detail",
         "social": {}
       }
@@ -1160,8 +1160,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "john.carley@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4692/Detail",
         "social": {}
       }
@@ -1174,8 +1174,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "joy.hohn@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4723/Detail",
         "social": {}
       }
@@ -1188,8 +1188,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "kevin.jensen@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1427&Session=2019",
         "social": {}
       }
@@ -1202,8 +1202,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "kyle.schoenfish@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/1851/Detail",
         "social": {}
       }
@@ -1216,8 +1216,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "larry.zikmund@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/1870/Detail",
         "social": {}
       }
@@ -1230,8 +1230,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "lauren.nelson@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4695/Detail",
         "social": {}
       }
@@ -1244,8 +1244,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "liz.larson@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4466/Detail",
         "social": {}
       }
@@ -1258,8 +1258,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "mark.lapka@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4696/Detail",
         "social": {}
       }
@@ -1272,8 +1272,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "michael.rohl@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3805/Detail",
         "social": {}
       }
@@ -1286,8 +1286,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "mykala.voita@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4697/Detail",
         "social": {}
       }
@@ -1300,8 +1300,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "paul.miskimins@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1632&Session=2019",
         "social": {}
       }
@@ -1314,8 +1314,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "randy.deibert@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4448/Detail",
         "social": {}
       }
@@ -1328,8 +1328,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "reddawn.foster@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1605&Session=2019",
         "social": {}
       }
@@ -1342,8 +1342,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sam.marty@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1514&Session=2018s",
         "social": {}
       }
@@ -1356,8 +1356,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "stephanie.sauder@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4455/Detail",
         "social": {}
       }
@@ -1370,8 +1370,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "steve.kolbeck@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4453/Detail",
         "social": {}
       }
@@ -1384,8 +1384,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sue.peterson@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1431&Session=2019",
         "social": {}
       }
@@ -1398,8 +1398,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sydney.davis@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/3783/Detail",
         "social": {}
       }
@@ -1412,8 +1412,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "taffy.howard@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1547&Session=2018s",
         "social": {}
       }
@@ -1426,8 +1426,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "tamara.grove@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Profile/4716/Detail",
         "social": {}
       }
@@ -1440,8 +1440,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "tim.reed@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1533&Session=2018s",
         "social": {}
       }
@@ -1454,8 +1454,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "tom.pischke@sdlegislature.gov",
-        "phone": null,
-        "address": null,
+        "phone": "605-773-3821",
+        "address": "Capitol Building 500 E. Capitol Ave., Pierre, SD 57501",
         "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1446&Session=2019",
         "social": {}
       }

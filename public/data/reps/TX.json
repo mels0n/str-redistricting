@@ -1,9 +1,9 @@
 {
   "state": "TX",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "tx.csv": "dda6030dc197bfaff539dcb307c77853d58cca4ae1e57223347d98c10af52b3a"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "tx.csv": "083177f1bb27054c714b0c053a9e8f598ebea1d3c7065ef2c94700a0a01368aa"
   },
   "byKey": {
     "TX:us-senate:state": [
@@ -703,8 +703,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "aj.louderback@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0456",
+        "address": "Room E1.418, P.O. Box 12910, Austin, TX 78711",
         "website": "https://ajlouderback.com/",
         "social": {}
       }
@@ -717,8 +717,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "aicha.davis@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0953",
+        "address": "Room E2.302, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/109",
         "social": {}
       }
@@ -731,8 +731,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "alan.schoolcraft@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0602",
+        "address": "Room 1N.5, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4745",
         "social": {}
       }
@@ -745,8 +745,8 @@
         "districtCode": "131",
         "contactUrl": null,
         "email": "alma.allen@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0744",
+        "address": "Room 4N.10, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2100",
         "social": {}
       }
@@ -759,8 +759,8 @@
         "districtCode": "143",
         "contactUrl": null,
         "email": "ana.hernandez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0614",
+        "address": "Room 1W.11, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3155",
         "social": {}
       }
@@ -773,8 +773,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "ana-maria.ramos@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0454",
+        "address": "Room E2.204, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3735",
         "social": {}
       }
@@ -787,8 +787,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "andy.hopper@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0582",
+        "address": "Room E2.316, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/64",
         "social": {}
       }
@@ -801,8 +801,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "angelia.orr@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0600",
+        "address": "Room E1.220, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4340",
         "social": {}
       }
@@ -815,8 +815,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "angie.button@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0486",
+        "address": "Room GW.7, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2510",
         "social": {}
       }
@@ -829,8 +829,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "ann.johnson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0389",
+        "address": "Room E2.718, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/134",
         "social": {}
       }
@@ -843,8 +843,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "mando.martinez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0530",
+        "address": "Room 1N.10, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3780",
         "social": {}
       }
@@ -857,8 +857,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "armando.walle@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0924",
+        "address": "Room GW.16, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4930",
         "social": {}
       }
@@ -871,8 +871,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "barbara.gervin-hawkins@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0708",
+        "address": "Room GN.12, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/120",
         "social": {}
       }
@@ -885,8 +885,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "ben.bumgarner@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0688",
+        "address": "Room E1.310, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/63",
         "social": {}
       }
@@ -899,8 +899,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "bobby.guerra@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0578",
+        "address": "Room GN.7, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2325",
         "social": {}
       }
@@ -913,8 +913,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "brad.buckley@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0684",
+        "address": "Room E2.510, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/54",
         "social": {}
       }
@@ -927,8 +927,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "brent.money@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0880",
+        "address": "Room E2.414, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/2",
         "social": {}
       }
@@ -941,8 +941,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "brian.harrison@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0516",
+        "address": "Room E1.414, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4085",
         "social": {}
       }
@@ -955,8 +955,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "briscoe.cain@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0733",
+        "address": "Room E1.320, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3265",
         "social": {}
       }
@@ -969,8 +969,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "brooks.landgraf@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0546",
+        "address": "Room E2.602, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3040",
         "social": {}
       }
@@ -983,8 +983,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "candy.noble@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0186",
+        "address": "Room E1.508, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3740",
         "social": {}
       }
@@ -997,8 +997,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "carl.tepper@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0676",
+        "address": "Room E1.316, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4360",
         "social": {}
       }
@@ -1006,13 +1006,13 @@
     "TX:state-house:087": [
       {
         "id": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e",
-        "name": "Caroline Dunmoyer",
+        "name": "Caroline Fairly",
         "office": "state-house",
         "districtCode": "087",
         "contactUrl": null,
         "email": "caroline.fairly@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0470",
+        "address": "Room E2.816, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/87",
         "social": {}
       }
@@ -1025,8 +1025,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "caroline.harrisdavila@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0670",
+        "address": "Room E1.324, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4205",
         "social": {}
       }
@@ -1039,8 +1039,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "carrie.isaac@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0325",
+        "address": "Room E1.306, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/73",
         "social": {}
       }
@@ -1053,8 +1053,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "cassandra.garciahernandez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0468",
+        "address": "Room E2.712, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/115",
         "social": {}
       }
@@ -1067,8 +1067,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "cecil.bell@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0650",
+        "address": "Room E2.708, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2335",
         "social": {}
       }
@@ -1081,8 +1081,8 @@
         "districtCode": "139",
         "contactUrl": null,
         "email": "charlene.wardjohnson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0554",
+        "address": "Room E2.320, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/139",
         "social": {}
       }
@@ -1095,8 +1095,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "charles.cunningham@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0520",
+        "address": "Room E2.410, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4130",
         "social": {}
       }
@@ -1109,8 +1109,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "charlie.geren@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0610",
+        "address": "Room GW.15, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2945",
         "social": {}
       }
@@ -1123,8 +1123,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "chris.turner@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0574",
+        "address": "Room 1N.5, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4680",
         "social": {}
       }
@@ -1137,8 +1137,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "christian.manuel@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0662",
+        "address": "Room E2.412, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4255",
         "social": {}
       }
@@ -1165,8 +1165,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "claudia.ordaz@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0622",
+        "address": "Room E2.706, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4015",
         "social": {}
       }
@@ -1179,8 +1179,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "cody.harris@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0730",
+        "address": "Room E2.504, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3580",
         "social": {}
       }
@@ -1193,8 +1193,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "cody.vasut@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0564",
+        "address": "Room E1.314, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4065",
         "social": {}
       }
@@ -1207,8 +1207,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "cole.hefner@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0271",
+        "address": "Room E2.610, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3505",
         "social": {}
       }
@@ -1221,8 +1221,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "dade.phelan@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0706",
+        "address": "Room GW.8, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2905",
         "social": {}
       }
@@ -1235,23 +1235,9 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "daniel.alders@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0584",
+        "address": "Room E2.402, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/4395",
-        "social": {}
-      }
-    ],
-    "TX:state-house:096": [
-      {
-        "id": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6",
-        "name": "David Cook",
-        "office": "state-house",
-        "districtCode": "096",
-        "contactUrl": null,
-        "email": "david.cook@house.texas.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://house.texas.gov/members/3960",
         "social": {}
       }
     ],
@@ -1263,8 +1249,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "david.lowe@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0599",
+        "address": "Room E1.412, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/91",
         "social": {}
       }
@@ -1277,8 +1263,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "david.spiller@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0526",
+        "address": "Room E1.302, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4075",
         "social": {}
       }
@@ -1291,8 +1277,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "denise.villalobos@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0462",
+        "address": "Room E2.812, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/34",
         "social": {}
       }
@@ -1305,8 +1291,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "dennis.paul@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0734",
+        "address": "Room GS.2, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3090",
         "social": {}
       }
@@ -1319,8 +1305,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "diego.bernal@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0532",
+        "address": "Room 4N.6, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3110",
         "social": {}
       }
@@ -1333,8 +1319,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "don.mclaughlin@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0194",
+        "address": "Room E2.820, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4655",
         "social": {}
       }
@@ -1347,8 +1333,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "donna.howard@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0631",
+        "address": "Room GW.11, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3310",
         "social": {}
       }
@@ -1361,8 +1347,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "drew.darby@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0331",
+        "address": "Room GW.12, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2645",
         "social": {}
       }
@@ -1375,8 +1361,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "dustin.burrows@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0542",
+        "address": "P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3055",
         "social": {}
       }
@@ -1389,8 +1375,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "eddie.morales@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0566",
+        "address": "Room E2.406, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4000",
         "social": {}
       }
@@ -1403,8 +1389,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "elizabeth.campos@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0452",
+        "address": "Room E2.422, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/119",
         "social": {}
       }
@@ -1417,8 +1403,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "ellen.troxclair@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0490",
+        "address": "Room E1.322, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/19",
         "social": {}
       }
@@ -1431,8 +1417,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "erin.gamez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0606",
+        "address": "Room E1.510, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/38",
         "social": {}
       }
@@ -1445,8 +1431,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "erin.zwiener@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0647",
+        "address": "Room E2.306, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3710",
         "social": {}
       }
@@ -1459,8 +1445,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "gary.gates@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0657",
+        "address": "Room E2.322, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3920",
         "social": {}
       }
@@ -1473,8 +1459,8 @@
         "districtCode": "137",
         "contactUrl": null,
         "email": "gene.wu@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0492",
+        "address": "Room GW.5, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2865",
         "social": {}
       }
@@ -1487,23 +1473,9 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "gina.hinojosa@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0668",
+        "address": "Room 4S.2, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3210",
-        "social": {}
-      }
-    ],
-    "TX:state-house:098": [
-      {
-        "id": "ocd-person/40ecf6ee-92a4-4daf-b950-ac70b6cdfeee",
-        "name": "Giovanni Capriglione",
-        "office": "state-house",
-        "districtCode": "098",
-        "contactUrl": null,
-        "email": "giovanni.capriglione@house.texas.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://house.texas.gov/members/98",
         "social": {}
       }
     ],
@@ -1515,8 +1487,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "greg.bonnen@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0729",
+        "address": "Room E2.502, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/24",
         "social": {}
       }
@@ -1529,8 +1501,8 @@
         "districtCode": "142",
         "contactUrl": null,
         "email": "harold.dutton@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0510",
+        "address": "Room 3N.5, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2650",
         "social": {}
       }
@@ -1543,8 +1515,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "helen.kerwin@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0538",
+        "address": "Room E1.216, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/58",
         "social": {}
       }
@@ -1557,8 +1529,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "hillary.hickland@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0630",
+        "address": "Room E1.218, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/55",
         "social": {}
       }
@@ -1571,8 +1543,8 @@
         "districtCode": "149",
         "contactUrl": null,
         "email": "hubert.vo@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0568",
+        "address": "Room 4N.8, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4900",
         "social": {}
       }
@@ -1585,8 +1557,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "jm.lozano@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0463",
+        "address": "Room 1W.4, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2065",
         "social": {}
       }
@@ -1599,8 +1571,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "james.frank@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0534",
+        "address": "Room 1N.9, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2385",
         "social": {}
       }
@@ -1613,8 +1585,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "james.talarico@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0821",
+        "address": "Room E2.902, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3685",
         "social": {}
       }
@@ -1627,8 +1599,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "janie.lopez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0640",
+        "address": "Room E1.422, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/37",
         "social": {}
       }
@@ -1641,8 +1613,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "janis.holt@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0570",
+        "address": "Room E1.416, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/18",
         "social": {}
       }
@@ -1655,8 +1627,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "jared.patterson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0694",
+        "address": "Room E2.608, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3655",
         "social": {}
       }
@@ -1669,8 +1641,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "jay.dean@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0750",
+        "address": "Room GN.11, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3515",
         "social": {}
       }
@@ -1683,8 +1655,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jeff.barry@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0707",
+        "address": "Room E2.814, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/29",
         "social": {}
       }
@@ -1697,8 +1669,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "jeff.leach@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0544",
+        "address": "Room 1W.3, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2475",
         "social": {}
       }
@@ -1711,8 +1683,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "jessica.gonzalez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0408",
+        "address": "Room E2.808, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3335",
         "social": {}
       }
@@ -1725,8 +1697,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "joanne.shofner@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0592",
+        "address": "Room E1.208, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/11",
         "social": {}
       }
@@ -1739,8 +1711,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "joe.moody@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0728",
+        "address": "Room GW.18, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3850",
         "social": {}
       }
@@ -1753,8 +1725,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "john.bryant@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0576",
+        "address": "Room 4S.3, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4120",
         "social": {}
       }
@@ -1767,8 +1739,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "john.bucy@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0696",
+        "address": "Room GN.9, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/136",
         "social": {}
       }
@@ -1781,8 +1753,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "john.lujan@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0714",
+        "address": "Room E2.822, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3145",
         "social": {}
       }
@@ -1795,8 +1767,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "john.mcqueeney@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0608",
+        "address": "Room E2.720, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/97",
         "social": {}
       }
@@ -1809,8 +1781,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "john.smithee@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0702",
+        "address": "Room 1W.10, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4530",
         "social": {}
       }
@@ -1823,8 +1795,8 @@
         "districtCode": "147",
         "contactUrl": null,
         "email": "jolanda.jones@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0524",
+        "address": "Room E2.908, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4105",
         "social": {}
       }
@@ -1837,8 +1809,8 @@
         "districtCode": "135",
         "contactUrl": null,
         "email": "jon.rosenthal@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0722",
+        "address": "Room E2.308, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/135",
         "social": {}
       }
@@ -1851,8 +1823,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "josey.garcia@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0634",
+        "address": "Room E2.904, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/124",
         "social": {}
       }
@@ -1865,8 +1837,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "katrina.pierson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0484",
+        "address": "Room E2.714, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/33",
         "social": {}
       }
@@ -1879,8 +1851,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "keith.bell@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0458",
+        "address": "Room E2.508, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3695",
         "social": {}
       }
@@ -1893,8 +1865,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "ken.king@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0736",
+        "address": "Room GW.17, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2455",
         "social": {}
       }
@@ -1907,8 +1879,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "keresa.richardson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0738",
+        "address": "Room E2.416, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/61",
         "social": {}
       }
@@ -1921,8 +1893,8 @@
         "districtCode": "138",
         "contactUrl": null,
         "email": "lacey.hull@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0727",
+        "address": "Room E2.212, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3975",
         "social": {}
       }
@@ -1935,8 +1907,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "laurena.simmons@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0518",
+        "address": "Room E2.314, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4765",
         "social": {}
       }
@@ -1949,8 +1921,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "linda.garcia@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0244",
+        "address": "Room E2.716, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/107",
         "social": {}
       }
@@ -1963,8 +1935,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "lulu.flores@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0674",
+        "address": "Room E2.310, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4150",
         "social": {}
       }
@@ -1977,8 +1949,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "mano.deayala@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0514",
+        "address": "Room E1.318, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4135",
         "social": {}
       }
@@ -1991,8 +1963,8 @@
         "districtCode": "121",
         "contactUrl": null,
         "email": "marc.lahood@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0686",
+        "address": "Room E2.804, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/121",
         "social": {}
       }
@@ -2005,8 +1977,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "mark.dorazio@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0646",
+        "address": "Room E1.406, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/122",
         "social": {}
       }
@@ -2019,8 +1991,8 @@
         "districtCode": "144",
         "contactUrl": null,
         "email": "maryann.perez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0460",
+        "address": "Room 1N.7, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2535",
         "social": {}
       }
@@ -2033,8 +2005,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "mary.gonzalez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0613",
+        "address": "Room E1.504, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2410",
         "social": {}
       }
@@ -2047,8 +2019,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "matt.morgan@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0710",
+        "address": "Room E2.802, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/26",
         "social": {}
       }
@@ -2061,8 +2033,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "matt.shaheen@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0594",
+        "address": "Room GS.6, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/66",
         "social": {}
       }
@@ -2075,8 +2047,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "mihaela.plesa@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0356",
+        "address": "Room E2.210, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/70",
         "social": {}
       }
@@ -2089,8 +2061,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "mike.olcott@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0656",
+        "address": "Room E2.704, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/60",
         "social": {}
       }
@@ -2103,8 +2075,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "mike.schofield@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0528",
+        "address": "Room E2.418, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3095",
         "social": {}
       }
@@ -2117,8 +2089,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "mitch.little@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0478",
+        "address": "Room E2.420, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4615",
         "social": {}
       }
@@ -2131,8 +2103,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "morgan.meyer@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0367",
+        "address": "Room GN.8, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3075",
         "social": {}
       }
@@ -2145,8 +2117,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "nicole.collier@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0716",
+        "address": "Room 3S.2, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/95",
         "social": {}
       }
@@ -2173,8 +2145,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "pat.curry@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0135",
+        "address": "Room E1.512, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4415",
         "social": {}
       }
@@ -2187,8 +2159,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "paul.dyson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0698",
+        "address": "Room E2.702, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/14",
         "social": {}
       }
@@ -2201,8 +2173,8 @@
         "districtCode": "148",
         "contactUrl": null,
         "email": "penny.moralesshaw@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0620",
+        "address": "Room E2.710, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4035",
         "social": {}
       }
@@ -2215,8 +2187,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "philip.cortez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0269",
+        "address": "Room 4N.3, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2365",
         "social": {}
       }
@@ -2229,8 +2201,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "rafael.anchia@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0746",
+        "address": "Room 1W.5, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2150",
         "social": {}
       }
@@ -2243,8 +2215,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "ramon.romero@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0740",
+        "address": "Room 4S.6, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3060",
         "social": {}
       }
@@ -2257,8 +2229,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "ray.lopez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0669",
+        "address": "Room GW.4, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3915",
         "social": {}
       }
@@ -2271,8 +2243,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "rhetta.bowers@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0464",
+        "address": "Room E2.214, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3565",
         "social": {}
       }
@@ -2285,8 +2257,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "richard.hayes@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0556",
+        "address": "Room E1.424, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4165",
         "social": {}
       }
@@ -2313,8 +2285,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "ron.reynolds@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0494",
+        "address": "Room 4N.7, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2040",
         "social": {}
       }
@@ -2327,8 +2299,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "ryan.guillen@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0416",
+        "address": "Room 3N.6, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3045",
         "social": {}
       }
@@ -2341,8 +2313,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "salman.bhojani@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0522",
+        "address": "Room E2.906, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/92",
         "social": {}
       }
@@ -2355,8 +2327,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "sam.harless@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0496",
+        "address": "Room GW.6, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3775",
         "social": {}
       }
@@ -2369,8 +2341,8 @@
         "districtCode": "141",
         "contactUrl": null,
         "email": "senfronia.thompson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0720",
+        "address": "Room 3S.6, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4630",
         "social": {}
       }
@@ -2383,8 +2355,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "sergio.munoz@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0704",
+        "address": "Room 1N.8, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2060",
         "social": {}
       }
@@ -2397,8 +2369,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "shelby.slawson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0628",
+        "address": "Room E2.506, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4055",
         "social": {}
       }
@@ -2411,8 +2383,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "shelley.luther@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0297",
+        "address": "Room E2.404, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/62",
         "social": {}
       }
@@ -2425,8 +2397,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "sheryl.cole@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0506",
+        "address": "Room E2.910, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3625",
         "social": {}
       }
@@ -2439,8 +2411,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "stan.gerdes@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0682",
+        "address": "Room E2.604, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4195",
         "social": {}
       }
@@ -2453,8 +2425,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "stan.kitzman@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0604",
+        "address": "Room E2.606, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4280",
         "social": {}
       }
@@ -2467,8 +2439,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "stan.lambert@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0718",
+        "address": "Room E2.818, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3225",
         "social": {}
       }
@@ -2481,8 +2453,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "steve.toth@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0797",
+        "address": "Room E1.404, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2825",
         "social": {}
       }
@@ -2495,8 +2467,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "suleman.lalani@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0596",
+        "address": "Room E1.212, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4285",
         "social": {}
       }
@@ -2509,8 +2481,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "terri.leo-wilson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0502",
+        "address": "Room E2.810, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4290",
         "social": {}
       }
@@ -2523,8 +2495,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "terry.canales@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0426",
+        "address": "Room 4S.4, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2340",
         "social": {}
       }
@@ -2537,8 +2509,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "terry.wilson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0309",
+        "address": "Room E2.722, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3525",
         "social": {}
       }
@@ -2551,8 +2523,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "terry.meza@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0641",
+        "address": "Room E1.204, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3455",
         "social": {}
       }
@@ -2565,8 +2537,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "todd.hunter@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0672",
+        "address": "Room 1W.6, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3365",
         "social": {}
       }
@@ -2579,8 +2551,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "tom.craddick@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0500",
+        "address": "Room 1W.9, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2610",
         "social": {}
       }
@@ -2593,8 +2565,8 @@
         "districtCode": "130",
         "contactUrl": null,
         "email": "tom.oliverson@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0661",
+        "address": "Room E2.408, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3535",
         "social": {}
       }
@@ -2607,8 +2579,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "toni.rose@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0664",
+        "address": "Room 4N.5, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2555",
         "social": {}
       }
@@ -2621,8 +2593,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "tony.tinderholt@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0624",
+        "address": "Room E1.420, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3065",
         "social": {}
       }
@@ -2635,8 +2607,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "trent.ashby@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0508",
+        "address": "Room E2.806, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2330",
         "social": {}
       }
@@ -2649,8 +2621,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "trey.martinezfischer@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0616",
+        "address": "Room 4S.5, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2835",
         "social": {}
       }
@@ -2663,8 +2635,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "trey.wharton@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0412",
+        "address": "Room E1.312, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4795",
         "social": {}
       }
@@ -2691,8 +2663,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "venton.jones@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0586",
+        "address": "Room E2.208, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/4275",
         "social": {}
       }
@@ -2705,8 +2677,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "vikki.goodwin@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0652",
+        "address": "Room E2.318, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/3820",
         "social": {}
       }
@@ -2719,8 +2691,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "vincent.perez@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0638",
+        "address": "Room E2.312, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/77",
         "social": {}
       }
@@ -2733,8 +2705,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "wes.virdell@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0536",
+        "address": "Room E2.304, P.O. Box 12910, Austin, TX 78711",
         "website": "https://www.house.texas.gov/members/53",
         "social": {}
       }
@@ -2747,8 +2719,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "will.metcalf@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0726",
+        "address": "Room 1N.12, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2900",
         "social": {}
       }
@@ -2761,8 +2733,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "yvonne.davis@house.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0598",
+        "address": "Room 4N.9, P.O. Box 12910, Austin, TX 78711",
         "website": "https://house.texas.gov/members/2625",
         "social": {}
       }
@@ -2775,8 +2747,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "adam.hinojosa@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0127",
+        "address": "Room E1.712, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=27",
         "social": {}
       }
@@ -2789,8 +2761,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "angela.paxton@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0108",
+        "address": "Room 3E.10, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=8",
         "social": {}
       }
@@ -2803,8 +2775,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "bob.hall@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0102",
+        "address": "Room 1E.15, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=2",
         "social": {}
       }
@@ -2817,8 +2789,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "borris.miles@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0113",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=13",
         "social": {}
       }
@@ -2831,8 +2803,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "brent.hagenbuch@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0130",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://www.senate.texas.gov/member.php?d=30",
         "social": {}
       }
@@ -2845,8 +2817,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "brett.ligon@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0104",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=4",
         "social": {}
       }
@@ -2859,8 +2831,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "bryan.hughes@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0101",
+        "address": "Room 3E.8, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=1",
         "social": {}
       }
@@ -2873,8 +2845,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "carol.alvarado@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0106",
+        "address": "Room 1E.9, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=6",
         "social": {}
       }
@@ -2887,8 +2859,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "charles.perry@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0128",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=28",
         "social": {}
       }
@@ -2901,8 +2873,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "charles.schwertner@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0105",
+        "address": "Room 3S.5, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=5",
         "social": {}
       }
@@ -2921,6 +2893,20 @@
         "social": {}
       }
     ],
+    "TX:state-senate:022": [
+      {
+        "id": "ocd-person/2d5f629c-76a7-455b-aff7-262d8c1c23f6",
+        "name": "David Cook",
+        "office": "state-senate",
+        "districtCode": "022",
+        "contactUrl": null,
+        "email": "david.cook@senate.texas.gov",
+        "phone": "512-463-0122",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
+        "website": "https://house.texas.gov/members/3960",
+        "social": {}
+      }
+    ],
     "TX:state-senate:025": [
       {
         "id": "ocd-person/9f80cd7f-1067-4322-8777-62bc129cd6f2",
@@ -2929,8 +2915,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "donna.campbell@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0125",
+        "address": "Room 3E.18, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=25",
         "social": {}
       }
@@ -2943,8 +2929,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "joan.huffman@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0117",
+        "address": "Room 1E.14, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=17",
         "social": {}
       }
@@ -2957,8 +2943,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "jose.menendez@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0126",
+        "address": "Room E1.610, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=26",
         "social": {}
       }
@@ -2971,8 +2957,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "juan.hinojosa@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0120",
+        "address": "Room 3E.6, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=20",
         "social": {}
       }
@@ -2985,8 +2971,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "judith.zaffirini@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0121",
+        "address": "Room 1E.13, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=21",
         "social": {}
       }
@@ -3013,8 +2999,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "lois.kolkhorst@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0118",
+        "address": "Room GE.4, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=18",
         "social": {}
       }
@@ -3027,8 +3013,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "mayes.middleton@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0111",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://house.texas.gov/members/member-page/?district=23",
         "social": {}
       }
@@ -3041,8 +3027,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "molly.cook@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0115",
+        "address": "Room E1.810, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=15",
         "social": {}
       }
@@ -3055,8 +3041,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "nathan.johnson@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0116",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=16",
         "social": {}
       }
@@ -3069,8 +3055,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "paul.bettencourt@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0107",
+        "address": "Room 3E.16, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=7",
         "social": {}
       }
@@ -3083,8 +3069,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "pete.flores@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0124",
+        "address": "Room E1.808, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=24",
         "social": {}
       }
@@ -3097,8 +3083,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "phil.king@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0110",
+        "address": "Room GE.5, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://house.texas.gov/members/member-page/?district=61",
         "social": {}
       }
@@ -3111,8 +3097,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "robert.nichols@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0103",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=3",
         "social": {}
       }
@@ -3125,8 +3111,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "roland.gutierrez@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0119",
+        "address": "Room 3S.3, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://house.texas.gov/members/member-page/?district=119",
         "social": {}
       }
@@ -3139,8 +3125,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "royce.west@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0123",
+        "address": "Room 1E.5, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=23",
         "social": {}
       }
@@ -3153,8 +3139,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sarah.eckhardt@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0114",
+        "address": "Room E1.804, 1100 Congress Ave., Austin, TX 78701",
         "website": "https://senate.texas.gov/member.php?d=14",
         "social": {}
       }
@@ -3167,8 +3153,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "tan.parker@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0112",
+        "address": "Room E1.608, P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://house.texas.gov/members/member-page/?district=63",
         "social": {}
       }
@@ -3181,8 +3167,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "taylor.rehmet@senate.texas.gov",
-        "phone": null,
-        "address": null,
+        "phone": "512-463-0109",
+        "address": "P.O. Box 12068 Capitol Station, Austin, TX 78711",
         "website": "https://senate.texas.gov/member.php?d=9",
         "social": {}
       }

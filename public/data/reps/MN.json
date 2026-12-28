@@ -1,9 +1,9 @@
 {
   "state": "MN",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "mn.csv": "4af48e2c92fb7f46f879e9ba2a45bc96ff714fd83a4c862820d817d89f9aef6e"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "mn.csv": "e0b213e46f2f76351421e8cbc7e3133345f16cc36bfccf3d7cdbdbeedc26e977"
   },
   "byKey": {
     "MN:us-senate:state": [
@@ -186,8 +186,8 @@
         "districtCode": "62A",
         "contactUrl": null,
         "email": "rep.aisha.gomez@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7152",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15531",
         "social": {}
       }
@@ -200,8 +200,8 @@
         "districtCode": "49A",
         "contactUrl": null,
         "email": "rep.alex.falconer@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3964",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15630",
         "social": {}
       }
@@ -214,8 +214,8 @@
         "districtCode": "08B",
         "contactUrl": null,
         "email": "rep.alicia.kozlowski@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2228",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15595",
         "social": {}
       }
@@ -228,8 +228,8 @@
         "districtCode": "45A",
         "contactUrl": null,
         "email": "rep.andrew.myers@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9188",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15618",
         "social": {}
       }
@@ -242,8 +242,8 @@
         "districtCode": "25B",
         "contactUrl": null,
         "email": "rep.andy.smith@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9249",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15606",
         "social": {}
       }
@@ -256,8 +256,8 @@
         "districtCode": "62B",
         "contactUrl": null,
         "email": "rep.anquam.mahamoud@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0294",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15639",
         "social": {}
       }
@@ -270,8 +270,8 @@
         "districtCode": "66B",
         "contactUrl": null,
         "email": "rep.athena.hollins@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4224",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.leg.state.mn.us/members/profile/15553",
         "social": {}
       }
@@ -284,8 +284,8 @@
         "districtCode": "54B",
         "contactUrl": null,
         "email": "rep.ben.bakeberg@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5185",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15569",
         "social": {}
       }
@@ -298,8 +298,8 @@
         "districtCode": "06A",
         "contactUrl": null,
         "email": "rep.ben.davis@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0172",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15594",
         "social": {}
       }
@@ -312,8 +312,8 @@
         "districtCode": "14A",
         "contactUrl": null,
         "email": "rep.bernie.perryman@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6316",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15599",
         "social": {}
       }
@@ -326,8 +326,8 @@
         "districtCode": "52B",
         "contactUrl": null,
         "email": "rep.bianca.virnig@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4192",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15625",
         "social": {}
       }
@@ -340,8 +340,8 @@
         "districtCode": "02A",
         "contactUrl": null,
         "email": "rep.bidal.duran@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4265",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15629",
         "social": {}
       }
@@ -354,8 +354,8 @@
         "districtCode": "22A",
         "contactUrl": null,
         "email": "rep.bjorn.olson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3240",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15544",
         "social": {}
       }
@@ -368,8 +368,8 @@
         "districtCode": "17B",
         "contactUrl": null,
         "email": "rep.bobbie.harder@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4229",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15601",
         "social": {}
       }
@@ -382,8 +382,8 @@
         "districtCode": "54A",
         "contactUrl": null,
         "email": "rep.brad.tabke@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8872",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15523",
         "social": {}
       }
@@ -396,8 +396,8 @@
         "districtCode": "36B",
         "contactUrl": null,
         "email": "rep.brion.curran@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4342",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15614",
         "social": {}
       }
@@ -410,8 +410,8 @@
         "districtCode": "27B",
         "contactUrl": null,
         "email": "rep.bryan.lawrence@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5364",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15626",
         "social": {}
       }
@@ -424,8 +424,8 @@
         "districtCode": "07B",
         "contactUrl": null,
         "email": "rep.cal.warwas@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0170",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15648",
         "social": {}
       }
@@ -438,8 +438,8 @@
         "districtCode": "49B",
         "contactUrl": null,
         "email": "rep.carlie.kotyza-witthuhn@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7449",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15515",
         "social": {}
       }
@@ -452,8 +452,8 @@
         "districtCode": "43A",
         "contactUrl": null,
         "email": "rep.cedrick.frazier@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4255",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15548",
         "social": {}
       }
@@ -466,8 +466,8 @@
         "districtCode": "46B",
         "contactUrl": null,
         "email": "rep.cheryl.youakim@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9889",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15450",
         "social": {}
       }
@@ -480,8 +480,8 @@
         "districtCode": "15A",
         "contactUrl": null,
         "email": "rep.chris.swedzinski@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5374",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15369",
         "social": {}
       }
@@ -494,8 +494,8 @@
         "districtCode": "14B",
         "contactUrl": null,
         "email": "rep.dan.wolgamott@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6612",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15499",
         "social": {}
       }
@@ -508,8 +508,8 @@
         "districtCode": "34A",
         "contactUrl": null,
         "email": "rep.danny.nadeau@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4315",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15612",
         "social": {}
       }
@@ -522,8 +522,8 @@
         "districtCode": "16B",
         "contactUrl": null,
         "email": "rep.dave.baker@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6206",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15429",
         "social": {}
       }
@@ -536,8 +536,8 @@
         "districtCode": "64B",
         "contactUrl": null,
         "email": "rep.dave.pinto@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4199",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15444",
         "social": {}
       }
@@ -550,8 +550,8 @@
         "districtCode": "40B",
         "contactUrl": null,
         "email": "rep.david.gottfried@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7153",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15650",
         "social": {}
       }
@@ -564,8 +564,8 @@
         "districtCode": "17A",
         "contactUrl": null,
         "email": "rep.dawn.gillman@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4228",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15600",
         "social": {}
       }
@@ -578,8 +578,8 @@
         "districtCode": "58B",
         "contactUrl": null,
         "email": "rep.drew.roach@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1069",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15642",
         "social": {}
       }
@@ -592,8 +592,8 @@
         "districtCode": "24A",
         "contactUrl": null,
         "email": "rep.duane.quam@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9236",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15366",
         "social": {}
       }
@@ -606,8 +606,8 @@
         "districtCode": "36A",
         "contactUrl": null,
         "email": "rep.elliott.engen@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2365",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15613",
         "social": {}
       }
@@ -620,8 +620,8 @@
         "districtCode": "63B",
         "contactUrl": null,
         "email": "rep.emma.greenman@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4200",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15552",
         "social": {}
       }
@@ -634,8 +634,8 @@
         "districtCode": "18A",
         "contactUrl": null,
         "email": "rep.erica.schwartz@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8634",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15644",
         "social": {}
       }
@@ -648,8 +648,8 @@
         "districtCode": "39A",
         "contactUrl": null,
         "email": "rep.erin.koegel@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5369",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15465",
         "social": {}
       }
@@ -662,8 +662,8 @@
         "districtCode": "59B",
         "contactUrl": null,
         "email": "rep.esther.agbaje@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8659",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15551",
         "social": {}
       }
@@ -676,8 +676,8 @@
         "districtCode": "47B",
         "contactUrl": null,
         "email": "rep.ethan.cha@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1147",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15621",
         "social": {}
       }
@@ -690,8 +690,8 @@
         "districtCode": "59A",
         "contactUrl": null,
         "email": "rep.fue.lee@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4262",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15468",
         "social": {}
       }
@@ -704,8 +704,8 @@
         "districtCode": "42B",
         "contactUrl": null,
         "email": "rep.ginny.klevorn@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5511",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.ginnyklevorn.com/",
         "social": {}
       }
@@ -718,8 +718,8 @@
         "districtCode": "26B",
         "contactUrl": null,
         "email": "rep.greg.davids@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9278",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/10123",
         "social": {}
       }
@@ -732,8 +732,8 @@
         "districtCode": "31A",
         "contactUrl": null,
         "email": "rep.harry.niska@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2439",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15608",
         "social": {}
       }
@@ -746,8 +746,8 @@
         "districtCode": "04A",
         "contactUrl": null,
         "email": "rep.heather.keeler@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5515",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15539",
         "social": {}
       }
@@ -760,8 +760,8 @@
         "districtCode": "38A",
         "contactUrl": null,
         "email": "rep.huldah.momanyi-hiltsley@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3751",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15634",
         "social": {}
       }
@@ -774,8 +774,8 @@
         "districtCode": "10B",
         "contactUrl": null,
         "email": "rep.isaac.schultz@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6746",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15597",
         "social": {}
       }
@@ -788,8 +788,8 @@
         "districtCode": "61B",
         "contactUrl": null,
         "email": "rep.jamie.long@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5375",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15529",
         "social": {}
       }
@@ -802,8 +802,8 @@
         "districtCode": "67B",
         "contactUrl": null,
         "email": "rep.jay.xiong@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4201",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15533",
         "social": {}
       }
@@ -816,8 +816,8 @@
         "districtCode": "09A",
         "contactUrl": null,
         "email": "rep.jeff.backer@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4929",
+        "address": "2nd Floor Centennial Office Building, 658 Cedar Street, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15428",
         "social": {}
       }
@@ -830,8 +830,8 @@
         "districtCode": "11A",
         "contactUrl": null,
         "email": "rep.jeff.dotseth@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4308",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15598",
         "social": {}
       }
@@ -844,8 +844,8 @@
         "districtCode": "57B",
         "contactUrl": null,
         "email": "rep.jeff.witte@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4240",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15570",
         "social": {}
       }
@@ -858,8 +858,8 @@
         "districtCode": "55A",
         "contactUrl": null,
         "email": "rep.jessica.hanson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4212",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15563",
         "social": {}
       }
@@ -872,8 +872,8 @@
         "districtCode": "04B",
         "contactUrl": null,
         "email": "rep.jim.joy@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6829",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.leg.state.mn.us/members/profile/15591",
         "social": {}
       }
@@ -886,8 +886,8 @@
         "districtCode": "48A",
         "contactUrl": null,
         "email": "rep.jim.nash@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4282",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15441",
         "social": {}
       }
@@ -900,8 +900,8 @@
         "districtCode": "28A",
         "contactUrl": null,
         "email": "rep.jimmy.gordon@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4346",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15632",
         "social": {}
       }
@@ -914,8 +914,8 @@
         "districtCode": "29A",
         "contactUrl": null,
         "email": "rep.joe.mcdonald@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4336",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15360",
         "social": {}
       }
@@ -928,8 +928,8 @@
         "districtCode": "01A",
         "contactUrl": null,
         "email": "rep.john.burkel@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9635",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15538",
         "social": {}
       }
@@ -942,8 +942,8 @@
         "districtCode": "56B",
         "contactUrl": null,
         "email": "rep.john.huot@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4306",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15527",
         "social": {}
       }
@@ -956,8 +956,8 @@
         "districtCode": "57A",
         "contactUrl": null,
         "email": "rep.jon.koznick@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6926",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15436",
         "social": {}
       }
@@ -970,8 +970,8 @@
         "districtCode": "06B",
         "contactUrl": null,
         "email": "rep.josh.heintzeman@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4333",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15435",
         "social": {}
       }
@@ -984,8 +984,8 @@
         "districtCode": "33B",
         "contactUrl": null,
         "email": "rep.josiah.hill@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4124",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15611",
         "social": {}
       }
@@ -998,8 +998,8 @@
         "districtCode": "50A",
         "contactUrl": null,
         "email": "rep.julie.greene@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4363",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15633",
         "social": {}
       }
@@ -1012,8 +1012,8 @@
         "districtCode": "55B",
         "contactUrl": null,
         "email": "rep.kaela.berg@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5387",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15550",
         "social": {}
       }
@@ -1026,8 +1026,8 @@
         "districtCode": "35B",
         "contactUrl": null,
         "email": "rep.kari.rehrauer@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1729",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15640",
         "social": {}
       }
@@ -1040,8 +1040,8 @@
         "districtCode": "61A",
         "contactUrl": null,
         "email": "rep.katie.jones@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9281",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15638",
         "social": {}
       }
@@ -1054,8 +1054,8 @@
         "districtCode": "19A",
         "contactUrl": null,
         "email": "rep.keith.allen@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8237",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15627",
         "social": {}
       }
@@ -1068,8 +1068,8 @@
         "districtCode": "40A",
         "contactUrl": null,
         "email": "rep.kelly.moller@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0141",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15511",
         "social": {}
       }
@@ -1082,8 +1082,8 @@
         "districtCode": "25A",
         "contactUrl": null,
         "email": "rep.kim.hicks@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4378",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15605",
         "social": {}
       }
@@ -1096,8 +1096,8 @@
         "districtCode": "05A",
         "contactUrl": null,
         "email": "rep.krista.knudsen@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9918",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15592",
         "social": {}
       }
@@ -1110,8 +1110,8 @@
         "districtCode": "58A",
         "contactUrl": null,
         "email": "rep.kristi.pursell@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0171",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15571",
         "social": {}
       }
@@ -1124,8 +1124,8 @@
         "districtCode": "37B",
         "contactUrl": null,
         "email": "rep.kristin.bahner@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5502",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15505",
         "social": {}
       }
@@ -1138,8 +1138,8 @@
         "districtCode": "37A",
         "contactUrl": null,
         "email": "rep.kristin.robbins@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7806",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15504",
         "social": {}
       }
@@ -1152,8 +1152,8 @@
         "districtCode": "46A",
         "contactUrl": null,
         "email": "rep.larry.kraft@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7026",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15619",
         "social": {}
       }
@@ -1166,8 +1166,8 @@
         "districtCode": "66A",
         "contactUrl": null,
         "email": "rep.leigh.finke@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3824",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15575",
         "social": {}
       }
@@ -1180,8 +1180,8 @@
         "districtCode": "44B",
         "contactUrl": null,
         "email": "rep.leon.lillie@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1188",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/12269",
         "social": {}
       }
@@ -1194,8 +1194,8 @@
         "districtCode": "13A",
         "contactUrl": null,
         "email": "rep.lisa.demuth@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4373",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15498",
         "social": {}
       }
@@ -1208,8 +1208,8 @@
         "districtCode": "67A",
         "contactUrl": null,
         "email": "rep.liz.lee@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4277",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15576",
         "social": {}
       }
@@ -1222,8 +1222,8 @@
         "districtCode": "52A",
         "contactUrl": null,
         "email": "rep.liz.reyer@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4128",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.leg.state.mn.us/members/profile/15549",
         "social": {}
       }
@@ -1236,8 +1236,8 @@
         "districtCode": "48B",
         "contactUrl": null,
         "email": "rep.lucy.rehm@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5066",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15622",
         "social": {}
       }
@@ -1250,8 +1250,8 @@
         "districtCode": "18B",
         "contactUrl": null,
         "email": "rep.luke.frederick@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3248",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15542",
         "social": {}
       }
@@ -1264,8 +1264,8 @@
         "districtCode": "65B",
         "contactUrl": null,
         "email": "rep.maria.isa.perez-vega@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9714",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15574",
         "social": {}
       }
@@ -1278,8 +1278,8 @@
         "districtCode": "29B",
         "contactUrl": null,
         "email": "rep.marion.rarick@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5063",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15409",
         "social": {}
       }
@@ -1292,8 +1292,8 @@
         "districtCode": "21B",
         "contactUrl": null,
         "email": "rep.marj.fogelman@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5373",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15604",
         "social": {}
       }
@@ -1306,8 +1306,8 @@
         "districtCode": "53A",
         "contactUrl": null,
         "email": "rep.mary.frances.clardy@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3533",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15568",
         "social": {}
       }
@@ -1320,8 +1320,8 @@
         "districtCode": "12B",
         "contactUrl": null,
         "email": "rep.mary.franson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3201",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15347",
         "social": {}
       }
@@ -1334,8 +1334,8 @@
         "districtCode": "02B",
         "contactUrl": null,
         "email": "rep.matt.bliss@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5516",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15458",
         "social": {}
       }
@@ -1348,8 +1348,8 @@
         "districtCode": "32B",
         "contactUrl": null,
         "email": "rep.matt.norris@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2907",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15609",
         "social": {}
       }
@@ -1362,8 +1362,8 @@
         "districtCode": "28B",
         "contactUrl": null,
         "email": "rep.max.rymer@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5377",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15643",
         "social": {}
       }
@@ -1376,8 +1376,8 @@
         "districtCode": "64A",
         "contactUrl": null,
         "email": "rep.meg.luger-nikolai@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8799",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15654",
         "social": {}
       }
@@ -1390,8 +1390,8 @@
         "districtCode": "51A",
         "contactUrl": null,
         "email": "rep.michael.howard@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7158",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15518",
         "social": {}
       }
@@ -1404,8 +1404,8 @@
         "districtCode": "43B",
         "contactUrl": null,
         "email": "rep.mike.freiberg@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4176",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15398",
         "social": {}
       }
@@ -1418,8 +1418,8 @@
         "districtCode": "05B",
         "contactUrl": null,
         "email": "rep.mike.wiener@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4293",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15593",
         "social": {}
       }
@@ -1432,8 +1432,8 @@
         "districtCode": "60B",
         "contactUrl": null,
         "email": "rep.mohamud.noor@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4257",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15528",
         "social": {}
       }
@@ -1446,8 +1446,8 @@
         "districtCode": "03B",
         "contactUrl": null,
         "email": "rep.natalie.zeleznikar@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2676",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15624",
         "social": {}
       }
@@ -1460,8 +1460,8 @@
         "districtCode": "51B",
         "contactUrl": null,
         "email": "rep.nathan.coulter@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4218",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15567",
         "social": {}
       }
@@ -1474,8 +1474,8 @@
         "districtCode": "11B",
         "contactUrl": null,
         "email": "rep.nathan.nelson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0518",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15534",
         "social": {}
       }
@@ -1488,8 +1488,8 @@
         "districtCode": "42A",
         "contactUrl": null,
         "email": "rep.ned.carroll@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5510",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15617",
         "social": {}
       }
@@ -1502,8 +1502,8 @@
         "districtCode": "32A",
         "contactUrl": null,
         "email": "rep.nolan.west@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4226",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15476",
         "social": {}
       }
@@ -1516,8 +1516,8 @@
         "districtCode": "20A",
         "contactUrl": null,
         "email": "rep.pam.altendorf@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8635",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15602",
         "social": {}
       }
@@ -1530,8 +1530,8 @@
         "districtCode": "23B",
         "contactUrl": null,
         "email": "rep.patricia.mueller@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4193",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15561",
         "social": {}
       }
@@ -1544,8 +1544,8 @@
         "districtCode": "33A",
         "contactUrl": null,
         "email": "rep.patti.anderson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3018",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15610",
         "social": {}
       }
@@ -1558,8 +1558,8 @@
         "districtCode": "45B",
         "contactUrl": null,
         "email": "rep.patty.acomb@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9934",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15513",
         "social": {}
       }
@@ -1572,8 +1572,8 @@
         "districtCode": "12A",
         "contactUrl": null,
         "email": "rep.paul.anderson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4317",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15301",
         "social": {}
       }
@@ -1586,8 +1586,8 @@
         "districtCode": "30B",
         "contactUrl": null,
         "email": "rep.paul.novotny@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4237",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15536",
         "social": {}
       }
@@ -1600,8 +1600,8 @@
         "districtCode": "15B",
         "contactUrl": null,
         "email": "rep.paul.torkelson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9303",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15304",
         "social": {}
       }
@@ -1614,8 +1614,8 @@
         "districtCode": "23A",
         "contactUrl": null,
         "email": "rep.peggy.bennett@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8216",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15430",
         "social": {}
       }
@@ -1628,8 +1628,8 @@
         "districtCode": "31B",
         "contactUrl": null,
         "email": "rep.peggy.scott@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4231",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15314",
         "social": {}
       }
@@ -1642,8 +1642,8 @@
         "districtCode": "08A",
         "contactUrl": null,
         "email": "rep.pete.johnson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4246",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15636",
         "social": {}
       }
@@ -1656,8 +1656,8 @@
         "districtCode": "44A",
         "contactUrl": null,
         "email": "rep.peter.fischer@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5363",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15396",
         "social": {}
       }
@@ -1670,8 +1670,8 @@
         "districtCode": "53B",
         "contactUrl": null,
         "email": "rep.rick.hansen@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6828",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/12282",
         "social": {}
       }
@@ -1684,8 +1684,8 @@
         "districtCode": "26A",
         "contactUrl": null,
         "email": "rep.aaron.repinski@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8637",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15641",
         "social": {}
       }
@@ -1698,8 +1698,8 @@
         "districtCode": "56A",
         "contactUrl": null,
         "email": "rep.robert.bierman@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5506",
+        "address": "5th Floor Centennial Office Building, 658 Cedar Street, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15526",
         "social": {}
       }
@@ -1712,8 +1712,8 @@
         "districtCode": "03A",
         "contactUrl": null,
         "email": "rep.roger.skraba@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2190",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15623",
         "social": {}
       }
@@ -1726,8 +1726,8 @@
         "districtCode": "10A",
         "contactUrl": null,
         "email": "rep.ron.kresha@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4247",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15404",
         "social": {}
       }
@@ -1740,8 +1740,8 @@
         "districtCode": "65A",
         "contactUrl": null,
         "email": "rep.samakab.hussein@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5158",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15573",
         "social": {}
       }
@@ -1754,8 +1754,8 @@
         "districtCode": "63A",
         "contactUrl": null,
         "email": "rep.samantha.sencer-mura@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0173",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15572",
         "social": {}
       }
@@ -1768,8 +1768,8 @@
         "districtCode": "38B",
         "contactUrl": null,
         "email": "rep.samantha.vang@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3709",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15510",
         "social": {}
       }
@@ -1782,8 +1782,8 @@
         "districtCode": "39B",
         "contactUrl": null,
         "email": "rep.sandra.feist@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4331",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15547",
         "social": {}
       }
@@ -1796,8 +1796,8 @@
         "districtCode": "16A",
         "contactUrl": null,
         "email": "rep.scott.vanbinsbergen@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4344",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15647",
         "social": {}
       }
@@ -1810,8 +1810,8 @@
         "districtCode": "27A",
         "contactUrl": null,
         "email": "rep.shane.mekeland@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2451",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15500",
         "social": {}
       }
@@ -1824,8 +1824,8 @@
         "districtCode": "47A",
         "contactUrl": null,
         "email": "rep.shelley.buck@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7807",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15655",
         "social": {}
       }
@@ -1838,8 +1838,8 @@
         "districtCode": "07A",
         "contactUrl": null,
         "email": "rep.spencer.igo@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4936",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15540",
         "social": {}
       }
@@ -1852,8 +1852,8 @@
         "districtCode": "50B",
         "contactUrl": null,
         "email": "rep.steve.elkins@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7803",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15517",
         "social": {}
       }
@@ -1866,8 +1866,8 @@
         "districtCode": "01B",
         "contactUrl": null,
         "email": "rep.steve.gander@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5091",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15631",
         "social": {}
       }
@@ -1880,8 +1880,8 @@
         "districtCode": "20B",
         "contactUrl": null,
         "email": "rep.steven.jacob@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2273",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15603",
         "social": {}
       }
@@ -1894,8 +1894,8 @@
         "districtCode": "60A",
         "contactUrl": null,
         "email": "rep.sydney.jordan@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4219",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15535",
         "social": {}
       }
@@ -1908,8 +1908,8 @@
         "districtCode": "22B",
         "contactUrl": null,
         "email": "rep.terry.stier@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7065",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15646",
         "social": {}
       }
@@ -1922,8 +1922,8 @@
         "districtCode": "13B",
         "contactUrl": null,
         "email": "rep.tim.odriscoll@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7808",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15364",
         "social": {}
       }
@@ -1936,8 +1936,8 @@
         "districtCode": "24B",
         "contactUrl": null,
         "email": "rep.tina.liebling@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0573",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/12268",
         "social": {}
       }
@@ -1950,8 +1950,8 @@
         "districtCode": "41B",
         "contactUrl": null,
         "email": "rep.tom.dippel@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3135",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15628",
         "social": {}
       }
@@ -1964,8 +1964,8 @@
         "districtCode": "09B",
         "contactUrl": null,
         "email": "rep.tom.murphy@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4946",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15596",
         "social": {}
       }
@@ -1978,8 +1978,8 @@
         "districtCode": "19B",
         "contactUrl": null,
         "email": "rep.tom.sexton@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5368",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15645",
         "social": {}
       }
@@ -1992,8 +1992,8 @@
         "districtCode": "30A",
         "contactUrl": null,
         "email": "rep.walter.hudson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1534",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15607",
         "social": {}
       }
@@ -2006,8 +2006,8 @@
         "districtCode": "41A",
         "contactUrl": null,
         "email": "rep.wayne.johnson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4244",
+        "address": "Centennial Office Building 658 Cedar St., Second Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15637",
         "social": {}
       }
@@ -2020,8 +2020,8 @@
         "districtCode": "34B",
         "contactUrl": null,
         "email": "rep.xp.lee@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4280",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15652",
         "social": {}
       }
@@ -2034,8 +2034,8 @@
         "districtCode": "35A",
         "contactUrl": null,
         "email": "rep.zack.stephenson@house.mn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5513",
+        "address": "Centennial Office Building 658 Cedar St., Fifth Floor, St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15507",
         "social": {}
       }
@@ -2048,8 +2048,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "sen.alice.mann@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6238",
+        "address": "Room 3225, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1270",
         "social": {}
       }
@@ -2062,8 +2062,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "sen.amanda.hemmingsen.jaeger@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5537",
+        "address": "Room 3227, Minnesota Senate Building 95 W. University Ave., St. Paul, MN 55155",
         "website": "https://www.house.mn.gov/members/profile/15620",
         "social": {}
       }
@@ -2076,8 +2076,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sen.andrew.mathews@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8075",
+        "address": "Room 2211, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1222",
         "social": {}
       }
@@ -2090,8 +2090,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sen.andrew.lang@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4918",
+        "address": "Room 2217, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1223",
         "social": {}
       }
@@ -2104,8 +2104,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "sen.ann.rest@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2889",
+        "address": "Room 328, Capitol Building 75 Rev. Dr. Martin Luther King Jr. Blvd., St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1051",
         "social": {}
       }
@@ -2118,8 +2118,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "sen.ann.johnson.stewart@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9261",
+        "address": "Room 3211, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1243",
         "social": {}
       }
@@ -2132,8 +2132,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sen.aric.putnam@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6455",
+        "address": "Room 3107, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1249",
         "social": {}
       }
@@ -2146,8 +2146,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "sen.bill.lieske@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5019",
+        "address": "Room 2327, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1272",
         "social": {}
       }
@@ -2160,8 +2160,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sen.bill.weber@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5650",
+        "address": "Room 2211, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1199",
         "social": {}
       }
@@ -2173,9 +2173,9 @@
         "office": "state-senate",
         "districtCode": "059",
         "contactUrl": null,
-        "email": "sen.bobby.champion@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "email": "bobbyc@mnsenate.gov",
+        "phone": "651-296-9246",
+        "address": "Room 3401, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1212",
         "social": {}
       }
@@ -2188,8 +2188,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "sen.bwestlin@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8869",
+        "address": "Room 3207, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1266",
         "social": {}
       }
@@ -2202,8 +2202,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "sen.cal.bahr@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3219",
+        "address": "Room 2303, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1261",
         "social": {}
       }
@@ -2216,8 +2216,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sen.carla.nelson@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4848",
+        "address": "Room 2301, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1178",
         "social": {}
       }
@@ -2230,8 +2230,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "sen.clare.oumou.verbeten@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8866",
+        "address": "Room 2103, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1274",
         "social": {}
       }
@@ -2244,8 +2244,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "sen.scott.dibble@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4191",
+        "address": "Room 3221, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1010",
         "social": {}
       }
@@ -2258,8 +2258,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "sen.doron.clark@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7809",
+        "address": "Room 3205, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1275",
         "social": {}
       }
@@ -2272,8 +2272,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sen.eric.lucero@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5655",
+        "address": "Room 2235, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1260",
         "social": {}
       }
@@ -2286,8 +2286,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "sen.eric.pratt@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4123",
+        "address": "Room 2217, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1210",
         "social": {}
       }
@@ -2300,8 +2300,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "sen.erin.mayequade@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4120",
+        "address": "Room 3225, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://erinmayequade.com/",
         "social": {}
       }
@@ -2314,8 +2314,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "sen.erin.murphy@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5931",
+        "address": "Room 3113, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1248",
         "social": {}
       }
@@ -2328,8 +2328,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "sen.foung.hawj@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5285",
+        "address": "Room 3231, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1213",
         "social": {}
       }
@@ -2342,8 +2342,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "sen.gary.dahms@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8138",
+        "address": "Room 2219, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1174",
         "social": {}
       }
@@ -2356,8 +2356,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sen.gene.dornink@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5240",
+        "address": "Room 2207, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1250",
         "social": {}
       }
@@ -2370,8 +2370,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sen.glenn.gruenhagen@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4131",
+        "address": "Room 2417, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1257",
         "social": {}
       }
@@ -2384,8 +2384,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "sen.grant.hauschild@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1789",
+        "address": "Room 3111, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1252",
         "social": {}
       }
@@ -2398,8 +2398,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "sen.heather.gustafson@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1253",
+        "address": "Room 3103, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1263",
         "social": {}
       }
@@ -2412,8 +2412,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sen.jason.rarick@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1508",
+        "address": "Room 2301, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": null,
         "social": {}
       }
@@ -2426,8 +2426,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sen.jeff.howe@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2084",
+        "address": "Room 2231, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1239",
         "social": {}
       }
@@ -2440,8 +2440,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "sen.jennifer.mcewen@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4188",
+        "address": "Room 3217, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1241",
         "social": {}
       }
@@ -2454,8 +2454,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "sen.jeremy.miller@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5649",
+        "address": "Room 2215, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1179",
         "social": {}
       }
@@ -2468,8 +2468,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "sen.jim.abeler@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3733",
+        "address": "Room 2207, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1216",
         "social": {}
       }
@@ -2482,8 +2482,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "sen.jim.carlson@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-297-8073",
+        "address": "Room 3221, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1140",
         "social": {}
       }
@@ -2496,8 +2496,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "sen.john.hoffman@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4154",
+        "address": "Room 2111, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1205",
         "social": {}
       }
@@ -2510,8 +2510,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "sen.john.marty@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5645",
+        "address": "Room 3235, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.johnmarty.org/",
         "social": {}
       }
@@ -2524,8 +2524,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sen.john.jasinski@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-0284",
+        "address": "Room 2215, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1227",
         "social": {}
       }
@@ -2538,8 +2538,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "sen.jordan.rasmusson@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4875",
+        "address": "Room 2221, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1255",
         "social": {}
       }
@@ -2552,8 +2552,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "sen.judy.seeberger@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-297-8060",
+        "address": "Room 2109, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1265",
         "social": {}
       }
@@ -2566,8 +2566,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "sen.julia.coleman@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4837",
+        "address": "Room 2205, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1244",
         "social": {}
       }
@@ -2580,8 +2580,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "sen.karin.housley@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4351",
+        "address": "Room 2213, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1214",
         "social": {}
       }
@@ -2594,8 +2594,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sen.keri.heintzeman@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7079",
+        "address": "Room 2231, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1276",
         "social": {}
       }
@@ -2608,8 +2608,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "sen.lindsey.port@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5975",
+        "address": "Room 3213, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1245",
         "social": {}
       }
@@ -2622,8 +2622,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "sen.liz.boldon@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3903",
+        "address": "Room 3215, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://lizboldon.com/",
         "social": {}
       }
@@ -2636,8 +2636,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sen.mark.johnson@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5782",
+        "address": "Room 2219, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1217",
         "social": {}
       }
@@ -2650,8 +2650,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sen.mark.koran@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5419",
+        "address": "Room 2203, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.markkoranmn.com/",
         "social": {}
       }
@@ -2664,8 +2664,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "sen.mary.kunesh@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4334",
+        "address": "Room 3209, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1242",
         "social": {}
       }
@@ -2678,8 +2678,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "sen.matt.klein@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4370",
+        "address": "Room 2105, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1235",
         "social": {}
       }
@@ -2692,8 +2692,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "sen.melissa.wiklund@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-297-8061",
+        "address": "Room 2107, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1209",
         "social": {}
       }
@@ -2706,8 +2706,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "sen.michael.kreun@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1282",
+        "address": "Room 2321, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1262",
         "social": {}
       }
@@ -2720,8 +2720,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sen.michael.holmstrom@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5981",
+        "address": "Room 2233, Minnesota Senate Building 95 W. University Ave., St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1277",
         "social": {}
       }
@@ -2734,8 +2734,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sen.nathan.wesenberg@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4913",
+        "address": "Room 2325, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1256",
         "social": {}
       }
@@ -2748,8 +2748,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sen.nick.frentz@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6153",
+        "address": "Room 3109, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1224",
         "social": {}
       }
@@ -2762,8 +2762,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "sen.omar.fateh@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4261",
+        "address": "Room 3219, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1247",
         "social": {}
       }
@@ -2776,8 +2776,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "sen.paul.utke@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-9651",
+        "address": "Room 2403, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1218",
         "social": {}
       }
@@ -2790,8 +2790,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sen.rich.draheim@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5558",
+        "address": "Room 2225, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1225",
         "social": {}
       }
@@ -2804,8 +2804,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sen.robert.farnsworth@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-8436",
+        "address": "Room 2323, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1254",
         "social": {}
       }
@@ -2818,8 +2818,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "sen.robert.kupec@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3205",
+        "address": "Room 3101, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1253",
         "social": {}
       }
@@ -2832,8 +2832,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "sen.ron.latz@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-297-8065",
+        "address": "Room 3105, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1102",
         "social": {}
       }
@@ -2846,8 +2846,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "sen.sandra.parry@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1802",
+        "address": "Room 2113, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1046",
         "social": {}
       }
@@ -2860,8 +2860,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "sen.steve.cwodzinski@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-1314",
+        "address": "Room 3207, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1234",
         "social": {}
       }
@@ -2874,8 +2874,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sen.steve.drazkowski@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-5612",
+        "address": "Room 2411, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1258",
         "social": {}
       }
@@ -2888,8 +2888,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sen.steve.green@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-297-8063",
+        "address": "Room 2227, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1251",
         "social": {}
       }
@@ -2902,8 +2902,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "sen.susan.pha@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2556",
+        "address": "Room 3233, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1264",
         "social": {}
       }
@@ -2916,8 +2916,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "sen.torrey.westrom@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-3826",
+        "address": "Room 2201, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1197",
         "social": {}
       }
@@ -2930,8 +2930,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "sen.tou.xiong@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-6820",
+        "address": "Room 3203, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1267",
         "social": {}
       }
@@ -2944,8 +2944,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "sen.warren.limmer@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-2159",
+        "address": "Room 2221, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1032",
         "social": {}
       }
@@ -2958,8 +2958,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "sen.zach.duckworth@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-7633",
+        "address": "Room 2209, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1246",
         "social": {}
       }
@@ -2972,8 +2972,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "sen.zaynab.mohamed@mnsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "651-296-4274",
+        "address": "Room 2103, Minnesota Senate Building 95 University Ave. West, St. Paul, MN 55155",
         "website": "https://www.senate.mn/members/member_bio.html?mem_id=1273",
         "social": {}
       }

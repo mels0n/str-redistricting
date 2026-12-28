@@ -1,9 +1,9 @@
 {
   "state": "WV",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "wv.csv": "15752a146f9c0221b5ca7af06af3d7d2bd047a4dd235710f6222f0e62c745aac"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "wv.csv": "b1ba9155d6b5d7cad9764423605f1093069bf448792ba9a09829244274720d90"
   },
   "byKey": {
     "WV:us-senate:state": [
@@ -81,8 +81,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "aaron.holley@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3277",
+        "address": "State Capitol Room 150R, Complex Building 1, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Holley",
         "social": {}
       }
@@ -95,23 +95,23 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "adam.burkhammer@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3123",
+        "address": "State Capitol Room 219E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Burkhammer",
         "social": {}
       }
     ],
-    "WV:state-house:035": [
+    "WV:state-house:085": [
       {
-        "id": "ocd-person/c15b4eb1-1dc4-498f-9929-43ff34445317",
-        "name": "Adam Vance",
+        "id": "ocd-person/b2b29b9e-69ea-43e5-9db6-189865760fc8",
+        "name": "Alex Bosley",
         "office": "state-house",
-        "districtCode": "035",
+        "districtCode": "085",
         "contactUrl": null,
-        "email": "adam.vance@wvhouse.gov",
+        "email": "alex.bosley@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vance",
+        "website": null,
         "social": {}
       }
     ],
@@ -123,8 +123,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "andy.shamblin@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3392",
+        "address": "State Capitol Room 207E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Shamblin",
         "social": {}
       }
@@ -137,51 +137,23 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "anitra.hamilton@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3900",
+        "address": "State Capitol Room 2R, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hamilton",
         "social": {}
       }
     ],
-    "WV:state-house:009": [
+    "WV:state-house:034": [
       {
-        "id": "ocd-person/ffd4b452-510d-48f0-ac07-51af538b46f0",
-        "name": "Betsy Kelly",
+        "id": "ocd-person/73d1c63d-2c0a-478f-b029-5281f8d4d9bc",
+        "name": "Barry Marcum",
         "office": "state-house",
-        "districtCode": "009",
+        "districtCode": "034",
         "contactUrl": null,
-        "email": "betsy.kelly@wvhouse.gov",
+        "email": "barry.marcum@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kelly",
-        "social": {}
-      }
-    ],
-    "WV:state-house:008": [
-      {
-        "id": "ocd-person/4d4f0511-706a-406b-9259-05c4008d8b64",
-        "name": "Bill Bell",
-        "office": "state-house",
-        "districtCode": "008",
-        "contactUrl": null,
-        "email": "bill.bell@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bell",
-        "social": {}
-      }
-    ],
-    "WV:state-house:100": [
-      {
-        "id": "ocd-person/ad2e5607-a6ef-4458-88fc-bea91da19ac6",
-        "name": "Bill Ridenour",
-        "office": "state-house",
-        "districtCode": "100",
-        "contactUrl": null,
-        "email": "bill.ridenour@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ridenour",
+        "website": null,
         "social": {}
       }
     ],
@@ -193,65 +165,23 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "bill.roop@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3180",
+        "address": "State Capitol Room 203E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Roop",
         "social": {}
       }
     ],
-    "WV:state-house:050": [
+    "WV:state-house:021": [
       {
-        "id": "ocd-person/a49643ec-8dac-4464-8658-1cf68602be17",
-        "name": "Bill Vest",
+        "id": "ocd-person/87f4773c-d384-4f68-9fc0-96fa1a5aae7e",
+        "name": "C.D. Caldwell",
         "office": "state-house",
-        "districtCode": "050",
+        "districtCode": "021",
         "contactUrl": null,
-        "email": "william.vest@wvhouse.gov",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vest",
-        "social": {}
-      }
-    ],
-    "WV:state-house:011": [
-      {
-        "id": "ocd-person/a70a295b-82a5-44a0-ba22-a462823f7abb",
-        "name": "Bob Fehrenbacher",
-        "office": "state-house",
-        "districtCode": "011",
-        "contactUrl": null,
-        "email": "bob.fehrenbacher@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Fehrenbacher",
-        "social": {}
-      }
-    ],
-    "WV:state-house:073": [
-      {
-        "id": "ocd-person/9cdbf48f-3fd5-4147-9f26-a78632d99929",
-        "name": "Bryan Smith",
-        "office": "state-house",
-        "districtCode": "073",
-        "contactUrl": null,
-        "email": "bryan.smith@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Smith,%20B.",
-        "social": {}
-      }
-    ],
-    "WV:state-house:086": [
-      {
-        "id": "ocd-person/6e588e9a-4d48-444d-92b4-629e00900440",
-        "name": "Bryan Ward",
-        "office": "state-house",
-        "districtCode": "086",
-        "contactUrl": null,
-        "email": "bryan.ward@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Ward%2C+B.",
+        "website": null,
         "social": {}
       }
     ],
@@ -263,8 +193,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "carl.martin@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3167",
+        "address": "State Capitol Room 226E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Martin",
         "social": {}
       }
@@ -277,23 +207,23 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "charles.sheedy@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3111",
+        "address": "State Capitol Room 205E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Sheedy",
         "social": {}
       }
     ],
-    "WV:state-house:097": [
+    "WV:state-house:091": [
       {
-        "id": "ocd-person/7ad5da9a-c2b3-4f9b-b62c-6cd7f0564f43",
-        "name": "Chris Anders",
+        "id": "ocd-person/b5fdb442-86ae-4a80-843f-63be2be34d28",
+        "name": "Chris Clagett",
         "office": "state-house",
-        "districtCode": "097",
+        "districtCode": "091",
         "contactUrl": null,
-        "email": "chris.anders@wvhouse.gov",
+        "email": "chris.clagett@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Anders",
+        "website": null,
         "social": {}
       }
     ],
@@ -305,9 +235,23 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "chris.phillips@wvhouse.gov",
+        "phone": "304-340-3192",
+        "address": "State Capitol Room 213E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Phillips",
+        "social": {}
+      }
+    ],
+    "WV:state-house:033": [
+      {
+        "id": "ocd-person/01f22ac5-2d7d-4cd6-a842-17571ef2f2e4",
+        "name": "Chris Tipton",
+        "office": "state-house",
+        "districtCode": "033",
+        "contactUrl": null,
+        "email": "chris.tipton@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Phillips",
+        "website": null,
         "social": {}
       }
     ],
@@ -319,8 +263,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "chris.toney@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3265",
+        "address": "State Capitol Room 150R-A, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Toney",
         "social": {}
       }
@@ -333,8 +277,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "charles.horst@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3148",
+        "address": "State Capitol Room 202E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Horst",
         "social": {}
       }
@@ -347,9 +291,23 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "clay.riley@wvhouse.gov",
+        "phone": "304-340-3144",
+        "address": "State Capitol Room 472M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Riley",
+        "social": {}
+      }
+    ],
+    "WV:state-house:051": [
+      {
+        "id": "ocd-person/7702fa46-7016-439f-8556-e4b6f07cca74",
+        "name": "Cy Persinger",
+        "office": "state-house",
+        "districtCode": "051",
+        "contactUrl": null,
+        "email": "cy.persinger@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Riley",
+        "website": null,
         "social": {}
       }
     ],
@@ -361,8 +319,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "buck.jennings@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3396",
+        "address": "State Capitol Room 207E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Jennings",
         "social": {}
       }
@@ -375,9 +333,23 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "dana.ferrell@wvhouse.gov",
+        "phone": "304-340-3194",
+        "address": "State Capitol Room 224E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Ferrell",
+        "social": {}
+      }
+    ],
+    "WV:state-house:069": [
+      {
+        "id": "ocd-person/4b7b38f6-0269-4ace-b3c7-541ee4b92c8b",
+        "name": "Danny Hamrick",
+        "office": "state-house",
+        "districtCode": "069",
+        "contactUrl": null,
+        "email": "danny.hamrick@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Ferrell",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Hamrick",
         "social": {}
       }
     ],
@@ -389,23 +361,9 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "dave.foggin@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3136",
+        "address": "State Capitol Room 208E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Foggin",
-        "social": {}
-      }
-    ],
-    "WV:state-house:082": [
-      {
-        "id": "ocd-person/297732cd-3e12-4ce1-b6ca-7e046d8b3e46",
-        "name": "Dave McCormick",
-        "office": "state-house",
-        "districtCode": "082",
-        "contactUrl": null,
-        "email": "david.mccormick@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20McCormick",
         "social": {}
       }
     ],
@@ -417,8 +375,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "david.cannon@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3157",
+        "address": "State Capitol Room 231E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cannon,%20D.",
         "social": {}
       }
@@ -431,8 +389,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "david.green@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3165",
+        "address": "State Capitol Room 226E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Green",
         "social": {}
       }
@@ -445,9 +403,51 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "dean.jeffries@wvhouse.gov",
+        "phone": "304-340-3149",
+        "address": "State Capitol Room 221E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Jeffries",
+        "social": {}
+      }
+    ],
+    "WV:state-house:012": [
+      {
+        "id": "ocd-person/db05c3e6-8b6a-4e46-ae29-8fd10b3d2b28",
+        "name": "Dennis Rempel",
+        "office": "state-house",
+        "districtCode": "012",
+        "contactUrl": null,
+        "email": "dennis.rempel@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Jeffries",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:004": [
+      {
+        "id": "ocd-person/f61f3b84-19f7-49bb-ae06-3173217c7cbe",
+        "name": "Derek Ennis",
+        "office": "state-house",
+        "districtCode": "004",
+        "contactUrl": null,
+        "email": "derek.ennis@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:006": [
+      {
+        "id": "ocd-person/db921b26-fab9-4de6-a772-aacea436701a",
+        "name": "Don Dewitt",
+        "office": "state-house",
+        "districtCode": "006",
+        "contactUrl": null,
+        "email": "don.dewitt@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -459,37 +459,23 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "donaldlee.bennett@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3122",
+        "address": "State Capitol Room MB 68, Complex Building 1, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bennett",
         "social": {}
       }
     ],
-    "WV:state-house:039": [
+    "WV:state-house:082": [
       {
-        "id": "ocd-person/70ac0a53-79d8-426b-950b-83e9be022bf3",
-        "name": "Doug Smith",
+        "id": "ocd-person/09b79b3c-6865-412f-8fe4-4f184a83d2d2",
+        "name": "Eddie Wagoner",
         "office": "state-house",
-        "districtCode": "039",
+        "districtCode": "082",
         "contactUrl": null,
-        "email": "doug.smith@wvhouse.gov",
+        "email": "eddie.wagoner@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Smith",
-        "social": {}
-      }
-    ],
-    "WV:state-house:067": [
-      {
-        "id": "ocd-person/0714e7e4-9da4-46bf-a8f5-e48be1af2242",
-        "name": "Elías Coop-González",
-        "office": "state-house",
-        "districtCode": "067",
-        "contactUrl": null,
-        "email": "elias.coop-gonzalez@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Coop-Gonzalez",
+        "website": null,
         "social": {}
       }
     ],
@@ -501,8 +487,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "eric.brooks@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3197",
+        "address": "State Capitol Room 220E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Brooks",
         "social": {}
       }
@@ -515,8 +501,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "erica.moore@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3185",
+        "address": "State Capitol Room 209E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Moore",
         "social": {}
       }
@@ -529,23 +515,23 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "evan.hansen@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3125",
+        "address": "State Capitol Room 2R, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Hansen",
         "social": {}
       }
     ],
-    "WV:state-house:023": [
+    "WV:state-house:073": [
       {
-        "id": "ocd-person/b875b7d6-4941-42a6-bcdf-c5da19bf0ced",
-        "name": "Evan Worrell",
+        "id": "ocd-person/bfdf7621-7a46-41a6-84ce-623f6dc3053f",
+        "name": "Frank Sturm",
         "office": "state-house",
-        "districtCode": "023",
+        "districtCode": "073",
         "contactUrl": null,
-        "email": "evan.worrell@wvhouse.gov",
+        "email": "frank.sturm@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Worrell",
+        "website": null,
         "social": {}
       }
     ],
@@ -557,23 +543,9 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "gary.howell@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3191",
+        "address": "State Capitol Room 151R, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Howell",
-        "social": {}
-      }
-    ],
-    "WV:state-house:078": [
-      {
-        "id": "ocd-person/409397ae-ceea-4b1b-bce5-b042af057232",
-        "name": "Geno Chiarelli",
-        "office": "state-house",
-        "districtCode": "078",
-        "contactUrl": null,
-        "email": "geno.chiarelli@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Chiarelli",
         "social": {}
       }
     ],
@@ -585,8 +557,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "george.miller@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3177",
+        "address": "State Capitol Room 276M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Miller",
         "social": {}
       }
@@ -599,23 +571,9 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "george.street@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3160",
+        "address": "State Capitol Room 222E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Street",
-        "social": {}
-      }
-    ],
-    "WV:state-house:048": [
-      {
-        "id": "ocd-person/c66e0d8a-9d20-47ce-8d45-50d4b5aaa0d3",
-        "name": "Greg Watt",
-        "office": "state-house",
-        "districtCode": "048",
-        "contactUrl": null,
-        "email": "gregory.watt@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Watt",
         "social": {}
       }
     ],
@@ -627,8 +585,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "guy.ward@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3249",
+        "address": "State Capitol Room 151R, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Ward",
         "social": {}
       }
@@ -641,8 +599,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "henry.dillon@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3155",
+        "address": "State Capitol Room 230E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dillon",
         "social": {}
       }
@@ -655,23 +613,9 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "hollis.lewis@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3183",
+        "address": "State Capitol Room 6U-A, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Lewis",
-        "social": {}
-      }
-    ],
-    "WV:state-house:091": [
-      {
-        "id": "ocd-person/f8921713-413e-4f72-8291-464f2cef3f7b",
-        "name": "Ian Masters",
-        "office": "state-house",
-        "districtCode": "091",
-        "contactUrl": null,
-        "email": "ian.masters@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/house/lawmaker.cfm?member=Delegate%20Masters",
         "social": {}
       }
     ],
@@ -683,23 +627,9 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "jb.akers@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3340",
+        "address": "State Capitol Room 418M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/house/lawmaker.cfm?member=Delegate%20Akers",
-        "social": {}
-      }
-    ],
-    "WV:state-house:021": [
-      {
-        "id": "ocd-person/e617259d-e2c9-4043-a759-321c7e3ff7f0",
-        "name": "Jarred Cannon",
-        "office": "state-house",
-        "districtCode": "021",
-        "contactUrl": null,
-        "email": "jarred.cannon@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cannon",
         "social": {}
       }
     ],
@@ -711,8 +641,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "jeff.campbell@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3131",
+        "address": "State Capitol Room 204E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Campbell",
         "social": {}
       }
@@ -725,23 +655,37 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "jeff.eldridge@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3152",
+        "address": "State Capitol Room 220E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Eldridge",
         "social": {}
       }
     ],
-    "WV:state-house:006": [
+    "WV:state-house:011": [
       {
-        "id": "ocd-person/0092e49c-3dfe-4a2b-b053-e7a0360accf1",
-        "name": "Jeff Stephens",
+        "id": "ocd-person/623f922c-0739-4c55-a4ae-cf179b8c5aee",
+        "name": "Jeff Sandy",
         "office": "state-house",
-        "districtCode": "006",
+        "districtCode": "011",
         "contactUrl": null,
-        "email": "jeffrey.stephens@wvhouse.gov",
+        "email": "jeff.sandy@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stephens",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:100": [
+      {
+        "id": "ocd-person/d16526f8-ad74-4b67-980a-076ab5a37980",
+        "name": "Jenny Thacker",
+        "office": "state-house",
+        "districtCode": "100",
+        "contactUrl": null,
+        "email": "jenny.thacker@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -753,8 +697,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "jim.butler@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3199",
+        "address": "State Capitol Room 225E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Butler",
         "social": {}
       }
@@ -767,8 +711,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "jimmy.willis@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3367",
+        "address": "State Capitol Room 224E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Willis",
         "social": {}
       }
@@ -781,8 +725,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "joe.ellington@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3265",
+        "address": "State Capitol Room 246M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Ellington",
         "social": {}
       }
@@ -795,8 +739,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "joe.funkhouser@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3130",
+        "address": "State Capitol Room 150R, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Funkhouser",
         "social": {}
       }
@@ -809,8 +753,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "frederick.parsons@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3140",
+        "address": "State Capitol Room 230E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Parsons",
         "social": {}
       }
@@ -823,8 +767,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "joe.statler@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3265",
+        "address": "State Capitol Room 434M-A, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Statler",
         "social": {}
       }
@@ -837,37 +781,23 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "john.jordan@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3162",
+        "address": "State Capitol Room 206E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Jordan",
         "social": {}
       }
     ],
-    "WV:state-house:085": [
+    "WV:state-house:035": [
       {
-        "id": "ocd-person/06c041be-0a45-4bfe-8e2d-49055af1205f",
-        "name": "John Paul Hott",
+        "id": "ocd-person/a536e064-4d26-489e-b2b4-f0449e4adfda",
+        "name": "John Morgan",
         "office": "state-house",
-        "districtCode": "085",
+        "districtCode": "035",
         "contactUrl": null,
-        "email": "johnpaul.hott@wvhouse.gov",
+        "email": "john.morgan@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Hott",
-        "social": {}
-      }
-    ],
-    "WV:state-house:080": [
-      {
-        "id": "ocd-person/2c8a36d4-5afa-4b68-a6a0-1a9b170401b0",
-        "name": "John Williams",
-        "office": "state-house",
-        "districtCode": "080",
-        "contactUrl": null,
-        "email": "john.williams@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Williams",
+        "website": null,
         "social": {}
       }
     ],
@@ -879,8 +809,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "jonathan.kyle@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3178",
+        "address": "State Capitol Room 231E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kyle",
         "social": {}
       }
@@ -893,23 +823,9 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "jonathan.pinson@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3146",
+        "address": "State Capitol Room 219E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Pinson",
-        "social": {}
-      }
-    ],
-    "WV:state-house:033": [
-      {
-        "id": "ocd-person/be682c29-e66f-4a19-89cc-761c60330eea",
-        "name": "Jordan Bridges",
-        "office": "state-house",
-        "districtCode": "033",
-        "contactUrl": null,
-        "email": "jordan.bridges@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Bridges",
         "social": {}
       }
     ],
@@ -921,8 +837,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "jordan.maynor@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3164",
+        "address": "State Capitol Room 408M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Maynor",
         "social": {}
       }
@@ -935,9 +851,37 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "josh.holstein@wvhouse.gov",
+        "phone": "304-340-3184",
+        "address": "State Capitol Room 222E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Holstein",
+        "social": {}
+      }
+    ],
+    "WV:state-house:010": [
+      {
+        "id": "ocd-person/22aea3f3-4dcf-4305-9dad-1bd804777976",
+        "name": "Justin Beanard",
+        "office": "state-house",
+        "districtCode": "010",
+        "contactUrl": null,
+        "email": "justin.beanard@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Holstein",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:005": [
+      {
+        "id": "ocd-person/4e6334c8-4ef4-456b-a72d-a5bb6cabc4e0",
+        "name": "Karen Stakem",
+        "office": "state-house",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "karen.stakem@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -949,9 +893,23 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "kathie.crouse@wvhouse.gov",
+        "phone": "304-340-3118",
+        "address": "State Capitol Room 210E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Crouse",
+        "social": {}
+      }
+    ],
+    "WV:state-house:096": [
+      {
+        "id": "ocd-person/63d02c33-f347-4044-a628-996bee20977f",
+        "name": "Katie Rose",
+        "office": "state-house",
+        "districtCode": "096",
+        "contactUrl": null,
+        "email": "katie.rose@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Crouse",
+        "website": null,
         "social": {}
       }
     ],
@@ -963,51 +921,51 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "kayla.young@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3362",
+        "address": "State Capitol Room 6R-A, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Young",
         "social": {}
       }
     ],
-    "WV:state-house:069": [
+    "WV:state-house:009": [
       {
-        "id": "ocd-person/13a851e4-7ecb-4609-bd19-3bd4ff7fbc1c",
-        "name": "Keith Marple",
+        "id": "ocd-person/3103a951-a895-4811-8fd7-20efacd0e42b",
+        "name": "Kerry Murphy",
         "office": "state-house",
-        "districtCode": "069",
+        "districtCode": "009",
         "contactUrl": null,
-        "email": "keith.marple@wvhouse.gov",
+        "email": "kerry.murphy@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Marple",
+        "website": null,
         "social": {}
       }
     ],
-    "WV:state-house:071": [
+    "WV:state-house:067": [
       {
-        "id": "ocd-person/ce1e7053-19d4-4405-8e31-f5c39af87ae9",
-        "name": "Laura Kimble",
+        "id": "ocd-person/6c5f6a72-45f0-404b-be64-014354674879",
+        "name": "Les Mallow",
         "office": "state-house",
-        "districtCode": "071",
+        "districtCode": "067",
         "contactUrl": null,
-        "email": "laura.kimble@wvhouse.gov",
+        "email": "les.mallow@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Kimble",
+        "website": null,
         "social": {}
       }
     ],
-    "WV:state-house:096": [
+    "WV:state-house:075": [
       {
-        "id": "ocd-person/7ae7ca12-88dc-4387-a9ee-49295af32fb7",
-        "name": "Lisa White",
+        "id": "ocd-person/8f92055f-a6ab-4ca4-8258-71de0e497b88",
+        "name": "Linda Longstreth",
         "office": "state-house",
-        "districtCode": "096",
+        "districtCode": "075",
         "contactUrl": null,
-        "email": "lisa.white@wvhouse.gov",
+        "email": "linda.longstreth@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20White",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Longstreth",
         "social": {}
       }
     ],
@@ -1019,9 +977,37 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "lori.dittman@wvhouse.gov",
+        "phone": "304-340-3142",
+        "address": "State Capitol Room 209E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dittman",
+        "social": {}
+      }
+    ],
+    "WV:state-house:097": [
+      {
+        "id": "ocd-person/0eb6824b-92e2-4ed0-8df9-e50bb543dce9",
+        "name": "Lucia Valentine",
+        "office": "state-house",
+        "districtCode": "097",
+        "contactUrl": null,
+        "email": "lucia.valentine@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dittman",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:048": [
+      {
+        "id": "ocd-person/11c85dda-47b5-44a5-b194-077fe4bae487",
+        "name": "Mackenzie Holdren",
+        "office": "state-house",
+        "districtCode": "048",
+        "contactUrl": null,
+        "email": "mackenzie.holdren@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1033,51 +1019,23 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "margitta.mazzocchi@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3174",
+        "address": "State Capitol Room 227E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Mazzocchi",
         "social": {}
       }
     ],
-    "WV:state-house:034": [
+    "WV:state-house:058": [
       {
-        "id": "ocd-person/2461647c-b7dc-4df2-b1b8-6acee9700b7c",
-        "name": "Mark Dean",
+        "id": "ocd-person/747c30e6-3867-47ff-9b9e-1e6699cffdb6",
+        "name": "Marisa Jackson",
         "office": "state-house",
-        "districtCode": "034",
+        "districtCode": "058",
         "contactUrl": null,
-        "email": "mark.dean@wvhouse.gov",
+        "email": "marisa.jackson@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Dean",
-        "social": {}
-      }
-    ],
-    "WV:state-house:002": [
-      {
-        "id": "ocd-person/af0b8606-3832-40d4-91e2-3b71975e4b8f",
-        "name": "Mark Zatezalo",
-        "office": "state-house",
-        "districtCode": "002",
-        "contactUrl": null,
-        "email": "mark.zatezalo@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Zatezalo",
-        "social": {}
-      }
-    ],
-    "WV:state-house:051": [
-      {
-        "id": "ocd-person/6a8371d3-32ba-4997-9cd4-ad26bafab694",
-        "name": "Marshall Clay",
-        "office": "state-house",
-        "districtCode": "051",
-        "contactUrl": null,
-        "email": "marshall.clay@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Clay",
+        "website": null,
         "social": {}
       }
     ],
@@ -1089,9 +1047,23 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "marty.gearheart@wvhouse.gov",
+        "phone": "304-340-3179",
+        "address": "State Capitol Room 200E-A, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Gearheart",
+        "social": {}
+      }
+    ],
+    "WV:state-house:050": [
+      {
+        "id": "ocd-person/cb3b158c-e29b-4b97-8c6a-20e74f38f680",
+        "name": "Mat Anderson",
+        "office": "state-house",
+        "districtCode": "050",
+        "contactUrl": null,
+        "email": "mat.anderson@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Gearheart",
+        "website": null,
         "social": {}
       }
     ],
@@ -1103,23 +1075,23 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "matthew.rohrbach@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3221",
+        "address": "State Capitol Room 242M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Rohrbach",
         "social": {}
       }
     ],
-    "WV:state-house:027": [
+    "WV:state-house:013": [
       {
-        "id": "ocd-person/3d5db222-66fb-4f3a-a178-d12246697654",
-        "name": "Michael Amos",
+        "id": "ocd-person/84daeb89-c8d5-4613-92bd-153b641efeb9",
+        "name": "Melissa McCrady",
         "office": "state-house",
-        "districtCode": "027",
+        "districtCode": "013",
         "contactUrl": null,
-        "email": "michael.amos@wvhouse.gov",
+        "email": "melissa.mccrady@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Amos",
+        "website": null,
         "social": {}
       }
     ],
@@ -1131,8 +1103,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "michael.hite@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3269",
+        "address": "State Capitol Room 215E-C, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hite",
         "social": {}
       }
@@ -1145,23 +1117,23 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "michael.hornby@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3138",
+        "address": "State Capitol Room 214E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hornby",
         "social": {}
       }
     ],
-    "WV:state-house:070": [
+    "WV:state-house:078": [
       {
-        "id": "ocd-person/354b56ae-dee4-4536-879e-cfb0d80b4069",
-        "name": "Mickey Petitto",
+        "id": "ocd-person/42f315ef-b680-47f1-b448-a2a956637a07",
+        "name": "Michael Wendell",
         "office": "state-house",
-        "districtCode": "070",
+        "districtCode": "078",
         "contactUrl": null,
-        "email": "mickey.petitto@wvhouse.gov",
+        "email": "michael.wendell@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Petitto",
+        "website": null,
         "social": {}
       }
     ],
@@ -1173,9 +1145,37 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "mike.pushkin@wvhouse.gov",
+        "phone": "304-340-3106",
+        "address": "State Capitol Room 6U-B, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Pushkin",
+        "social": {}
+      }
+    ],
+    "WV:state-house:049": [
+      {
+        "id": "ocd-person/68f7b806-9e9b-42fe-8288-d5e019ed8f1b",
+        "name": "Newt McCutcheon",
+        "office": "state-house",
+        "districtCode": "049",
+        "contactUrl": null,
+        "email": "newt.mccutcheon@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Pushkin",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:080": [
+      {
+        "id": "ocd-person/02cb888f-ba72-44f3-b52c-e874dd0242ff",
+        "name": "Olivia Miller",
+        "office": "state-house",
+        "districtCode": "080",
+        "contactUrl": null,
+        "email": "olivia.miller@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1187,37 +1187,9 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "pat.mcgeehan@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3220",
+        "address": "State Capitol Room 228M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+McGeehan",
-        "social": {}
-      }
-    ],
-    "WV:state-house:024": [
-      {
-        "id": "ocd-person/9a7c2d4d-002a-439e-b095-e7b86329fc1c",
-        "name": "Patrick Lucas",
-        "office": "state-house",
-        "districtCode": "024",
-        "contactUrl": null,
-        "email": "patrick.lucas@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Lucas",
-        "social": {}
-      }
-    ],
-    "WV:state-house:075": [
-      {
-        "id": "ocd-person/ca7ec436-00a0-447d-8592-00fc7d358571",
-        "name": "Phil Mallow",
-        "office": "state-house",
-        "districtCode": "075",
-        "contactUrl": null,
-        "email": "phil.mallow@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Mallow",
         "social": {}
       }
     ],
@@ -1229,9 +1201,37 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "ray.canterbury@wvhouse.gov",
+        "phone": "304-340-3129",
+        "address": "State Capitol Room 229E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Canterbury",
+        "social": {}
+      }
+    ],
+    "WV:state-house:099": [
+      {
+        "id": "ocd-person/0ebd5f91-f7af-46b4-a870-f5711264bf7f",
+        "name": "Regina Dyer",
+        "office": "state-house",
+        "districtCode": "099",
+        "contactUrl": null,
+        "email": "regina.dyer@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Canterbury",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:027": [
+      {
+        "id": "ocd-person/8d3bb7bf-d02a-4d5f-a3c3-04a6218ffbea",
+        "name": "Ric Griffith",
+        "office": "state-house",
+        "districtCode": "027",
+        "contactUrl": null,
+        "email": "ric.griffith@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Griffith",
         "social": {}
       }
     ],
@@ -1243,8 +1243,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "rick.garcia@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3124",
+        "address": "State Capitol Room 6R, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Garcia",
         "social": {}
       }
@@ -1257,8 +1257,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "rick.hillenbrand@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3176",
+        "address": "State Capitol Room 218E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hillenbrand",
         "social": {}
       }
@@ -1271,8 +1271,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "roger.hanshaw@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3210",
+        "address": "State Capitol Room 228M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Speaker+Hanshaw",
         "social": {}
       }
@@ -1285,8 +1285,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "roy.cooper@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3119",
+        "address": "State Capitol Room 203E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Cooper",
         "social": {}
       }
@@ -1299,9 +1299,23 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "ryan.browning@wvhouse.gov",
+        "phone": "304-340-3126",
+        "address": "State Capitol Room 231E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Browning",
+        "social": {}
+      }
+    ],
+    "WV:state-house:039": [
+      {
+        "id": "ocd-person/a4f9d3df-9b3a-4776-b707-a9c8dffb27a9",
+        "name": "Sam Lusk",
+        "office": "state-house",
+        "districtCode": "039",
+        "contactUrl": null,
+        "email": "sam.lusk@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Browning",
+        "website": null,
         "social": {}
       }
     ],
@@ -1313,23 +1327,9 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sarah.drennan@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3121",
+        "address": "State Capitol Room 209E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Drennan",
-        "social": {}
-      }
-    ],
-    "WV:state-house:013": [
-      {
-        "id": "ocd-person/5cd39fcf-7682-4cb0-8ac3-f7c4816f950d",
-        "name": "Scot Heckert",
-        "office": "state-house",
-        "districtCode": "013",
-        "contactUrl": null,
-        "email": "scot.heckert@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Heckert",
         "social": {}
       }
     ],
@@ -1341,51 +1341,93 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "sean.hornbuckle@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3395",
+        "address": "State Capitol Room 260M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Hornbuckle",
         "social": {}
       }
     ],
-    "WV:state-house:004": [
+    "WV:state-house:070": [
       {
-        "id": "ocd-person/290eeecf-40a3-4418-a80d-15a61b809607",
-        "name": "Shane Stack",
+        "id": "ocd-person/f51dd35a-247d-4da5-b1a8-7261bcc72dde",
+        "name": "Shannon Welsh",
         "office": "state-house",
-        "districtCode": "004",
+        "districtCode": "070",
         "contactUrl": null,
-        "email": "shane.stack@wvhouse.gov",
+        "email": "shannon.welsh@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stack",
+        "website": null,
         "social": {}
       }
     ],
-    "WV:state-house:005": [
+    "WV:state-house:024": [
       {
-        "id": "ocd-person/bd0e9ba2-fe37-4251-96f2-44715a186750",
-        "name": "Shawn Fluharty",
+        "id": "ocd-person/0487814b-a1e7-4448-9834-ff0c900ff042",
+        "name": "Steve Williams",
         "office": "state-house",
-        "districtCode": "005",
+        "districtCode": "024",
         "contactUrl": null,
-        "email": "shawn.fluharty@wvhouse.gov",
+        "email": "steve.williams@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Fluharty",
+        "website": null,
         "social": {}
       }
     ],
-    "WV:state-house:049": [
+    "WV:state-house:086": [
       {
-        "id": "ocd-person/4b7f8925-344a-4ce2-b70c-76bb9127c4fa",
-        "name": "Stan Adkins",
+        "id": "ocd-person/f56b4371-8240-4514-8415-54cd07b111ee",
+        "name": "Steven Schetrom",
         "office": "state-house",
-        "districtCode": "049",
+        "districtCode": "086",
         "contactUrl": null,
-        "email": "stanley.adkins@wvhouse.gov",
+        "email": "steven.schetrom@wvhouse.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Adkins",
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:008": [
+      {
+        "id": "ocd-person/a60e8ee7-3eda-4c1f-b44d-692d12a50205",
+        "name": "Steven Smith",
+        "office": "state-house",
+        "districtCode": "008",
+        "contactUrl": null,
+        "email": "steven.smith@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:071": [
+      {
+        "id": "ocd-person/6c5593a7-938e-43cc-ac3f-c955589e3904",
+        "name": "Tim McNeely",
+        "office": "state-house",
+        "districtCode": "071",
+        "contactUrl": null,
+        "email": "tim.mcneely@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
+        "social": {}
+      }
+    ],
+    "WV:state-house:002": [
+      {
+        "id": "ocd-person/dde6aa94-88bc-48ce-9352-4de7c94f71fb",
+        "name": "Tony Viola",
+        "office": "state-house",
+        "districtCode": "002",
+        "contactUrl": null,
+        "email": "tony.viola@wvhouse.gov",
+        "phone": null,
+        "address": null,
+        "website": null,
         "social": {}
       }
     ],
@@ -1397,8 +1439,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "tresa.howell@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3287",
+        "address": "State Capitol Room 227E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Howell,%20T.",
         "social": {}
       }
@@ -1411,65 +1453,9 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "tristan.leavitt@wvhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-340-3156",
+        "address": "State Capitol Room 150R-A, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Leavitt",
-        "social": {}
-      }
-    ],
-    "WV:state-house:012": [
-      {
-        "id": "ocd-person/381e0784-9202-4308-a138-399c84740804",
-        "name": "Vernon Criss",
-        "office": "state-house",
-        "districtCode": "012",
-        "contactUrl": null,
-        "email": "vernon.criss@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Criss",
-        "social": {}
-      }
-    ],
-    "WV:state-house:058": [
-      {
-        "id": "ocd-person/542b49b1-72ed-4e96-98bf-e7c236b92e12",
-        "name": "Walter Hall",
-        "office": "state-house",
-        "districtCode": "058",
-        "contactUrl": null,
-        "email": "walter.hall@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hall",
-        "social": {}
-      }
-    ],
-    "WV:state-house:099": [
-      {
-        "id": "ocd-person/de66a26a-0d5d-44d4-a687-58cffa1a2512",
-        "name": "Wayne Clark",
-        "office": "state-house",
-        "districtCode": "099",
-        "contactUrl": null,
-        "email": "wayne.clark@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Clark",
-        "social": {}
-      }
-    ],
-    "WV:state-house:010": [
-      {
-        "id": "ocd-person/b5b3734c-fa9f-422b-b0d4-ce8b2b2624c5",
-        "name": "Bill Anderson",
-        "office": "state-house",
-        "districtCode": "010",
-        "contactUrl": null,
-        "email": "bill.anderson@wvhouse.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Anderson",
         "social": {}
       }
     ],
@@ -1481,8 +1467,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "amy.grady@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7855",
+        "address": "State Capitol Room 417M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Grady",
         "social": {}
       },
@@ -1493,35 +1479,9 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "eric.tarr@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7901",
+        "address": "State Capitol Room 213W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Tarr",
-        "social": {}
-      }
-    ],
-    "WV:state-senate:017": [
-      {
-        "id": "ocd-person/37bf9de9-84b5-4983-8742-a5c3eeeca64a",
-        "name": "Anne Charnock",
-        "office": "state-senate",
-        "districtCode": "017",
-        "contactUrl": null,
-        "email": "anne.charnock@wvsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Charnock",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/c6a91d2b-9230-4d3e-a3d0-c3844ad9e985",
-        "name": "Tom Takubo",
-        "office": "state-senate",
-        "districtCode": "017",
-        "contactUrl": null,
-        "email": "tom.takubo@wvsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://senatortomtakubo.com/",
         "social": {}
       }
     ],
@@ -1533,8 +1493,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "ben.queen@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7904",
+        "address": "State Capitol Room 204W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Queen",
         "social": {}
       },
@@ -1545,8 +1505,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "patrick.martin@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7845",
+        "address": "State Capitol Room 227M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Martin",
         "social": {}
       }
@@ -1559,8 +1519,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "bill.hamilton@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7906",
+        "address": "State Capitol Room 223W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Hamilton",
         "social": {}
       },
@@ -1571,8 +1531,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "robbie.morris@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7973",
+        "address": "State Capitol Room 214W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Morris",
         "social": {}
       }
@@ -1585,8 +1545,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "brian.helton@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7807",
+        "address": "State Capitol Room 439M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Helton",
         "social": {}
       },
@@ -1597,25 +1557,13 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "rollan.roberts@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7831",
+        "address": "State Capitol Room 229W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Roberts",
         "social": {}
       }
     ],
     "WV:state-senate:002": [
-      {
-        "id": "ocd-person/8941d02d-cee0-47a4-9c68-de73382b20af",
-        "name": "Charles Clements",
-        "office": "state-senate",
-        "districtCode": "002",
-        "contactUrl": null,
-        "email": "charles.clements@wvsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Clements",
-        "social": {}
-      },
       {
         "id": "ocd-person/9c82f11d-28f2-4167-b10c-26815533f73a",
         "name": "Chris Rose",
@@ -1623,9 +1571,21 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "chris.rose@wvsenate.gov",
+        "phone": "304-357-7902",
+        "address": "State Capitol Room 209W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Rose",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/485922b5-6b5e-4d5f-a63d-94e7ef29fcdb",
+        "name": "Toby Heaney",
+        "office": "state-senate",
+        "districtCode": "002",
+        "contactUrl": null,
+        "email": "toby.heaney@wvsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Rose",
+        "website": null,
         "social": {}
       }
     ],
@@ -1637,8 +1597,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "craig.hart@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7843",
+        "address": "State Capitol Room 209W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/senate1/lawmaker.cfm?member=Senator%20Hart",
         "social": {}
       },
@@ -1649,8 +1609,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "mark.maynard@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7808",
+        "address": "State Capitol Room 441M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Maynard",
         "social": {}
       }
@@ -1663,8 +1623,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "darren.thorne@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7980",
+        "address": "State Capitol Room 200W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Thorne",
         "social": {}
       },
@@ -1675,9 +1635,35 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "tom.willis@wvsenate.gov",
+        "phone": "304-357-7867",
+        "address": "State Capitol Room 210W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Willis",
+        "social": {}
+      }
+    ],
+    "WV:state-senate:005": [
+      {
+        "id": "ocd-person/927ff348-6fac-4e5e-aeb9-3f0895fe8a12",
+        "name": "Duron Jackson",
+        "office": "state-senate",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "duron.jackson@wvsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Willis",
+        "website": null,
+        "social": {}
+      },
+      {
+        "id": "ocd-person/7a94bf35-24ea-49ba-bf09-b53c1465ffa7",
+        "name": "Scott Fuller",
+        "office": "state-senate",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "scott.fuller@wvsenate.gov",
+        "phone": "304-357-7937",
+        "address": "State Capitol Room 218W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Fuller",
         "social": {}
       }
     ],
@@ -1689,21 +1675,21 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "glenn.jeffries@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7866",
+        "address": "State Capitol Room 214W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Jeffries",
         "social": {}
       },
       {
-        "id": "ocd-person/bf1213a4-9f13-4c3e-a900-c1722909f8a6",
-        "name": "Kevan Bartlett",
+        "id": "ocd-person/8f602d4c-556e-47b2-915b-2d52e861ef53",
+        "name": "Lance Wheeler",
         "office": "state-senate",
         "districtCode": "008",
         "contactUrl": null,
-        "email": "kevan.bartlett@wvsenate.gov",
+        "email": "lance.wheeler@wvsenate.gov",
         "phone": null,
         "address": null,
-        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Bartlett",
+        "website": null,
         "social": {}
       }
     ],
@@ -1715,8 +1701,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "jack.woodrum@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7849",
+        "address": "State Capitol Room 229W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Woodrum",
         "social": {}
       },
@@ -1727,8 +1713,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "vince.deeds@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7959",
+        "address": "State Capitol Room 200W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Deeds",
         "social": {}
       }
@@ -1741,8 +1727,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "jason.barrett@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7933",
+        "address": "State Capitol Room 461M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Barrett",
         "social": {}
       },
@@ -1753,8 +1739,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "patricia.rucker@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7957",
+        "address": "State Capitol Room 206W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Rucker",
         "social": {}
       }
@@ -1767,8 +1753,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "jay.taylor@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7914",
+        "address": "State Capitol Room 217W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Taylor",
         "social": {}
       },
@@ -1779,8 +1765,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "randy.smith@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7995",
+        "address": "State Capitol Room 229M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Smith",
         "social": {}
       }
@@ -1793,21 +1779,21 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "joey.garcia@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7961",
+        "address": "State Capitol Room 213W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Garcia",
         "social": {}
       },
       {
-        "id": "ocd-person/c00003a6-3518-496e-b972-fd5aa566d4c4",
-        "name": "Mike Oliverio",
+        "id": "ocd-person/2c8a36d4-5afa-4b68-a6a0-1a9b170401b0",
+        "name": "John Williams",
         "office": "state-senate",
         "districtCode": "013",
         "contactUrl": null,
-        "email": "mike.oliverio@wvsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Oliverio",
+        "email": "john.williams@wvsenate.gov",
+        "phone": "304-340-3173",
+        "address": "State Capitol Room 4R, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Williams",
         "social": {}
       }
     ],
@@ -1819,8 +1805,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "laura.chapman@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7918",
+        "address": "State Capitol Room 218W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Chapman",
         "social": {}
       },
@@ -1831,8 +1817,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "ryan.weld@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7984",
+        "address": "State Capitol Room 216W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://ryanweld.com/",
         "social": {}
       }
@@ -1845,8 +1831,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "mike.azinger@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7970",
+        "address": "State Capitol Room 441M, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Azinger",
         "social": {}
       },
@@ -1857,35 +1843,35 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "trenton.barnhart@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7905",
+        "address": "State Capitol Room 223W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barnhart",
         "social": {}
       }
     ],
-    "WV:state-senate:005": [
+    "WV:state-senate:017": [
       {
-        "id": "ocd-person/500ddd59-2fb2-406a-869c-2b06f6cc2385",
-        "name": "Mike Woelfel",
+        "id": "ocd-person/d41c9198-2c36-40fc-87dc-e0d6bddced89",
+        "name": "Richie Robb",
         "office": "state-senate",
-        "districtCode": "005",
+        "districtCode": "017",
         "contactUrl": null,
-        "email": "mike.woelfel@wvsenate.gov",
+        "email": null,
         "phone": null,
         "address": null,
-        "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Woelfel",
+        "website": null,
         "social": {}
       },
       {
-        "id": "ocd-person/7a94bf35-24ea-49ba-bf09-b53c1465ffa7",
-        "name": "Scott Fuller",
+        "id": "ocd-person/c6a91d2b-9230-4d3e-a3d0-c3844ad9e985",
+        "name": "Tom Takubo",
         "office": "state-senate",
-        "districtCode": "005",
+        "districtCode": "017",
         "contactUrl": null,
-        "email": "scott.fuller@wvsenate.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Fuller",
+        "email": "tom.takubo@wvsenate.gov",
+        "phone": "304-357-7990",
+        "address": "State Capitol Room 203W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
+        "website": "https://senatortomtakubo.com/",
         "social": {}
       }
     ],
@@ -1897,8 +1883,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "rupie.phillips@wvsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "304-357-7857",
+        "address": "State Capitol Room 217W, Complex, Building 1 1900 Kanawha Blvd. East, Charleston, WV 25305",
         "website": "https://www.legis.state.wv.us/Senate1/lawmaker.cfm?member=Senator+Phillips",
         "social": {}
       },

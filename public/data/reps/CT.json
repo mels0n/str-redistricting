@@ -1,9 +1,9 @@
 {
   "state": "CT",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ct.csv": "e6afec96041bb0a30cba9a8f9f8925521e7328bbd00ebf8ab8e0c79b4803d2b7"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ct.csv": "c932cf366e13b25981ab514fd101ce054ee75e05d084b4ddcbce1b70a6fde621"
   },
   "byKey": {
     "CT:us-senate:state": [
@@ -137,8 +137,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "aimee.berger-girvalo@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2301, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27111%27&dist_name=Berger-Girvalo,%20Aimee",
         "social": {}
       }
@@ -151,8 +151,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "alphonse.paolillo@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 5008, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27097%27&dist_name=Paolillo,%20Alphonse",
         "social": {}
       }
@@ -165,8 +165,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "amy.morrinbello@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4040, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27028%27&dist_name=Morrin%20Bello,%20Amy",
         "social": {}
       }
@@ -179,8 +179,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "amy.romano@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -193,8 +193,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "andre.baker@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 5005, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27124%27&dist_name=Baker,%20Andre%20F.",
         "social": {}
       }
@@ -207,8 +207,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "anne.dauphinais@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27044%27&dist_name=Dauphinais,%20Anne",
         "social": {}
       }
@@ -221,8 +221,8 @@
         "districtCode": "135",
         "contactUrl": null,
         "email": "anne.hughes@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4021, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27135%27&dist_name=Hughes,%20Anne%20M.",
         "social": {}
       }
@@ -235,8 +235,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "anthony.nolan@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 5004, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27039%27&dist_name=Nolan,%20Anthony%20L.",
         "social": {}
       }
@@ -249,8 +249,8 @@
         "districtCode": "130",
         "contactUrl": null,
         "email": "antonio.felipe@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 1801, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27130%27&dist_name=Felipe,%20Antonio",
         "social": {}
       }
@@ -263,8 +263,8 @@
         "districtCode": "131",
         "contactUrl": null,
         "email": "arnold.jensen@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4000, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -277,8 +277,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "aundre.bumgardner@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 1001, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -291,8 +291,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "ben.mcgorty@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27122%27&dist_name=McGorty,%20Ben",
         "social": {}
       }
@@ -305,8 +305,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "bill.buckbee@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27067%27&dist_name=Buckbee,%20Bill",
         "social": {}
       }
@@ -319,8 +319,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "bill.heffernan@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4017, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -333,8 +333,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "bob.godfrey@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8500",
+        "address": "Room 4107, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27110%27&dist_name=Godfrey,%20Bob",
         "social": {}
       }
@@ -347,8 +347,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "bobby.gibson@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4038, Legislative Office Building 300 Capitol Ave., Hartford, CT 06107",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27015%27&dist_name=Gibson,%20Bobby%20G.",
         "social": {}
       }
@@ -361,8 +361,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "brandon.chafee@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2104, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27033%27&dist_name=Chafee,%20Brandon",
         "social": {}
       }
@@ -375,8 +375,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "brian.lanoue@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27045%27&dist_name=Lanoue,%20Brian",
         "social": {}
       }
@@ -389,8 +389,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "cara.pavalock@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27077%27&dist_name=Pavalock-D%27Amato,%20Cara%20Christine",
         "social": {}
       }
@@ -403,8 +403,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "carol.hall@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27059%27&dist_name=Hall,%20Carol",
         "social": {}
       }
@@ -417,8 +417,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "chris.aniskovich@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -431,8 +431,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "chris.stewart@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -445,8 +445,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "christie.carpino@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27032%27&dist_name=Carpino,%20Christie%20M.",
         "social": {}
       }
@@ -459,8 +459,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "chris.poulos@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4111, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -473,8 +473,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "christopher.rosario@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4013, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27128%27&dist_name=Rosario,%20Christopher",
         "social": {}
       }
@@ -487,8 +487,8 @@
         "districtCode": "145",
         "contactUrl": null,
         "email": "corey.paris@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 011, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27145%27&dist_name=Paris,%20Corey%20P.",
         "social": {}
       }
@@ -501,8 +501,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "craig.fishbein@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27090%27&dist_name=Fishbein,%20Craig%20C.",
         "social": {}
       }
@@ -515,8 +515,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "cristin.mccarthyvahey@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 3004, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27133%27&dist_name=McCarthy%20Vahey,%20Cristin",
         "social": {}
       }
@@ -529,8 +529,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "daniel.gaiewski@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4022, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -543,8 +543,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "dave.defronzo@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4054, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -557,8 +557,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "dave.yaccarino@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27087%27&dist_name=Yaccarino,%20Dave%20W.",
         "social": {}
       }
@@ -571,8 +571,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "dave.rutigliano@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27123%27&dist_name=Rutigliano,%20David",
         "social": {}
       }
@@ -585,8 +585,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "derell.wilson@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 3802, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -599,8 +599,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "devin.carney@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27023%27&dist_name=Carney,%20Devin%20R.",
         "social": {}
       }
@@ -613,8 +613,8 @@
         "districtCode": "143",
         "contactUrl": null,
         "email": "dominique.johnson@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4006, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -627,8 +627,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "donna.veach@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27030%27&dist_name=Veach,%20Donna",
         "social": {}
       }
@@ -641,8 +641,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "doug.dubitsky@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27047%27&dist_name=Dubitsky,%20Doug",
         "social": {}
       }
@@ -655,8 +655,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "eilish.collinsmain@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4002, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -669,8 +669,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "elenikavros.degraw@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2103, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27017%27&dist_name=Kavros%20DeGraw,%20Eleni",
         "social": {}
       }
@@ -683,8 +683,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "emmanuel.sanchez@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 3804, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27024%27&dist_name=Sanchez,%20Emmanuel",
         "social": {}
       }
@@ -697,8 +697,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "farley.santos@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4050, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -711,8 +711,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "frank.smith@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 5006, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27118%27&dist_name=Smith,%20Frank",
         "social": {}
       }
@@ -725,8 +725,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "fred.gee@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4115, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -739,8 +739,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "gale.mastrofrancesco@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27080%27&dist_name=Mastrofrancesco,%20Gale%20L.",
         "social": {}
       }
@@ -753,8 +753,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "gary.turco@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4027, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27027%27&dist_name=Turco,%20Gary%20A.",
         "social": {}
       }
@@ -767,8 +767,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "geoff.luxenberg@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0449",
+        "address": "Room 5002, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27012%27&dist_name=Luxenberg,%20Geoff",
         "social": {}
       }
@@ -781,8 +781,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "geraldo.reyes@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4114, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27075%27&dist_name=Reyes,%20Geraldo%20C.",
         "social": {}
       }
@@ -795,8 +795,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "greg.howard@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27043%27&dist_name=Howard,%20Greg%20S.",
         "social": {}
       }
@@ -809,8 +809,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "gregory.haddad@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 1804, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27054%27&dist_name=Haddad,%20Gregory",
         "social": {}
       }
@@ -823,8 +823,8 @@
         "districtCode": "151",
         "contactUrl": null,
         "email": "hector.arzeno@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4028, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -837,8 +837,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "henry.genga@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4030, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27010%27&dist_name=Genga,%20Henry%20J.",
         "social": {}
       }
@@ -851,8 +851,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "hilda.santiago@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4035, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27084%27&dist_name=Santiago,%20Hilda%20E.",
         "social": {}
       }
@@ -865,8 +865,8 @@
         "districtCode": "144",
         "contactUrl": null,
         "email": "hubert.delany@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 5007, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27144%27&dist_name=144%20-%Delany,%Hubert",
         "social": {}
       }
@@ -879,8 +879,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "irene.haines@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27034%27&dist_name=Haines,%20Irene%20M.",
         "social": {}
       }
@@ -893,8 +893,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "iris.sanchez@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4031, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -907,8 +907,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "jaime.foster@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4009, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27057%27&dist_name=057%20-%Foster,%Jaime",
         "social": {}
       }
@@ -921,8 +921,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "james.sanchez@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4046, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -935,8 +935,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "jane.garibay@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 5003, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27060%27&dist_name=060%20-%Garibay,%Jane",
         "social": {}
       }
@@ -949,8 +949,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "jason.buchsbaum@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -963,8 +963,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jason.doucette@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2403, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -977,8 +977,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "jason.rojas@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4106, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27009%27&dist_name=009%20-%Rojas,%Jason",
         "social": {}
       }
@@ -991,8 +991,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "jay.case@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27063%27&dist_name=Jay,%20Case",
         "social": {}
       }
@@ -1005,8 +1005,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "jennifer.leeper@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 3103, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27132%27&dist_name=132%20-%Leeper,%Jennifer",
         "social": {}
       }
@@ -1019,8 +1019,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "jill.barry@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4010, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27031%27&dist_name=031%20-%Barry,%Jill",
         "social": {}
       }
@@ -1033,8 +1033,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "jillian.gilchrest@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2002, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27018%27&dist_name=018%20-%Gilchrest,%Jillian",
         "social": {}
       }
@@ -1047,8 +1047,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "joe.canino@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1061,8 +1061,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "joe.hoxha@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1075,8 +1075,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "joe.polletta@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27068%27&dist_name=Polletta,%20Joe",
         "social": {}
       }
@@ -1089,8 +1089,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "john.piscopo@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27076%27&dist_name=Piscopo,%20John",
         "social": {}
       }
@@ -1103,8 +1103,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "john-michael.parker@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 3201, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27101%27&dist_name=101%20-%Parker,%John-Michael",
         "social": {}
       }
@@ -1117,8 +1117,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "john.santanella@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4032, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1131,8 +1131,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "jack.fazzino@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 2504, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1145,8 +1145,8 @@
         "districtCode": "148",
         "contactUrl": null,
         "email": "jonathan.jacobson@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4018, Legislative Office Building 300 Capitol Ave., Hartford, CT 06016",
         "website": null,
         "social": {}
       }
@@ -1159,8 +1159,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "jonathan.steinberg@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0562",
+        "address": "Room 3902, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27136%27&dist_name=136%20-%Steinberg,%Jonathan",
         "social": {}
       }
@@ -1173,8 +1173,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "joe.zullo@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-1423",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27099%27&dist_name=Zullo,%20Joseph%20H.",
         "social": {}
       }
@@ -1187,8 +1187,8 @@
         "districtCode": "121",
         "contactUrl": null,
         "email": "joseph.gresko@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4025, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27121%27&dist_name=121%20-%Gresko,%Joseph%20P.",
         "social": {}
       }
@@ -1201,8 +1201,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "josh.elliott@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4019, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27088%27&dist_name=088%20-%Elliott,%Josh",
         "social": {}
       }
@@ -1215,8 +1215,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "joshua.hall@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4023, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27007%27&dist_name=007%20-%Hall,%Joshua",
         "social": {}
       }
@@ -1229,8 +1229,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "juan.candelaria@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4015, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27095%27&dist_name=095%20-%Candelaria,%Juan%20R.",
         "social": {}
       }
@@ -1243,8 +1243,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "julio.concepcion@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 1003, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27004%27&dist_name=004%20-%Concepcion,%Julio",
         "social": {}
       }
@@ -1257,8 +1257,8 @@
         "districtCode": "137",
         "contactUrl": null,
         "email": "kadeem.roberts@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4005, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1271,8 +1271,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "kai.belton@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 3001, Legislative Office Building 300 Capitol Ave., Hartford, CT 06016",
         "website": null,
         "social": {}
       }
@@ -1285,8 +1285,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "kaitlyn.shake@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4024, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1299,8 +1299,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "kara.rochelle@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 1802, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27104%27&dist_name=104%20-%Rochelle,%Kara",
         "social": {}
       }
@@ -1313,8 +1313,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "karen.reddington-hughes@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1327,8 +1327,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "kate.farrar@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4043, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27020%27&dist_name=020%20-%Farrar,%Kate",
         "social": {}
       }
@@ -1341,8 +1341,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "kathy.kennedy@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27119%27",
         "social": {}
       }
@@ -1355,8 +1355,8 @@
         "districtCode": "138",
         "contactUrl": null,
         "email": "ken.gucker@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4052, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1369,8 +1369,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "kerry.wood@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2802, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27029%27&dist_name=029%20-%Wood,%Kerry",
         "social": {}
       }
@@ -1383,8 +1383,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "kevin.brown@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4026, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1397,8 +1397,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "kurt.vail@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27052%27&dist_name=Kurt,%20Vail",
         "social": {}
       }
@@ -1411,8 +1411,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "larry.butler@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 5001, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27072%27&dist_name=072%20-%Butler,%Larry%20B.",
         "social": {}
       }
@@ -1425,8 +1425,8 @@
         "districtCode": "139",
         "contactUrl": null,
         "email": "larry.pemberton@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4112, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1439,8 +1439,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "laurie.sweet@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4033, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1453,8 +1453,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "lezlye.zupkus@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27089%27&dist_name=089-Lezlye%20Zupkus",
         "social": {}
       }
@@ -1467,8 +1467,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "liz.linehan@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "State Capitol Room 407, 210 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27103%27&dist_name=103%20-%Linehan,%Liz",
         "social": {}
       }
@@ -1481,8 +1481,8 @@
         "districtCode": "142",
         "contactUrl": null,
         "email": "lucy.dathan@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4047, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27142%27&dist_name=142%20-%Dathan,%Lucy",
         "social": {}
       }
@@ -1495,8 +1495,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "mj.shannon@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4048, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1509,8 +1509,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "marcus.brown@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 2303, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1523,8 +1523,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "maria.horn@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 3704, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27064%27&dist_name=064%20-%Horn,%Maria",
         "social": {}
       }
@@ -1537,8 +1537,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "mark.decaprio@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1551,8 +1551,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "mark.anderson@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-1423",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27062%27&dist_name=Anderson,%20Mark%20W",
         "social": {}
       }
@@ -1565,8 +1565,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "martin.foncello@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1579,8 +1579,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "mary.fortier@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4042, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1593,8 +1593,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "mary.mushinsky@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4012, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27085%27&dist_name=085%20-%Mushinsky,%Mary%20M.",
         "social": {}
       }
@@ -1607,8 +1607,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "mary.welander@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4002, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27114%27&dist_name=114%20-%Welander,%Mary",
         "social": {}
       }
@@ -1621,8 +1621,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "maryam.khan@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 5009, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27005%27&dist_name=005%20-%Khan,%Maryam",
         "social": {}
       }
@@ -1635,8 +1635,8 @@
         "districtCode": "147",
         "contactUrl": null,
         "email": "matt.blumenthal@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2202, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27147%27&dist_name=147%20-%Blumenthal,%Matt",
         "social": {}
       }
@@ -1649,8 +1649,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "matthew.ritter@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4105, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27001%27&dist_name=001%20-%Ritter,%Matt",
         "social": {}
       }
@@ -1663,8 +1663,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "melissa.osborne@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4045, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1677,8 +1677,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "michaeld.quinn@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4053, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27082%27&dist_name=082%20-%Quinn,%Michael%20D.",
         "social": {}
       }
@@ -1691,8 +1691,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "michael.digiovancarlo@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4051, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27074%27&dist_name=074%20-%DiGiovancarlo,%Michael",
         "social": {}
       }
@@ -1705,8 +1705,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "mike.demicco@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4001, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27021%27&dist_name=Demicco,%20Mike",
         "social": {}
       }
@@ -1719,8 +1719,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "minnie.gonzalez@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4018, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27003%27&dist_name=Gonzalez,%20Minnie",
         "social": {}
       }
@@ -1733,8 +1733,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "mitch.bolinsky@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27106%27&dist_name=Bolinsky,%20Mitch",
         "social": {}
       }
@@ -1747,8 +1747,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "moira.rader@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4004, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1761,8 +1761,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "nick.gauthier@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4055, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1775,8 +1775,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "nick.menapace@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4043, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1789,8 +1789,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "nicole.klarides-ditria@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27105%27&dist_name=Klarides-Ditria,%20Nicole",
         "social": {}
       }
@@ -1803,8 +1803,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "patricia.dillon@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4019, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27092%27&dist_name=Dillon,%20Patricia%20A.",
         "social": {}
       }
@@ -1817,8 +1817,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "patrick.biggins@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4037, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1831,8 +1831,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "patrick.callahan@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27108%27&dist_name=Callahan,%20Patrick%20E.",
         "social": {}
       }
@@ -1845,8 +1845,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "pat.boyd@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 3603, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27050%27&dist_name=Boyd,%20Patrick%20S.",
         "social": {}
       }
@@ -1859,8 +1859,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "raghib.allie-brennan@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4041, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27002%27&dist_name=Allie-Brennan,%20Raghib",
         "social": {}
       }
@@ -1873,8 +1873,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "rebecca.martinez@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4044, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1887,8 +1887,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "renee.lamarkmuir@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4020, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1901,8 +1901,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "robin.comey@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4034, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27102%27&dist_name=Comey,%20Robin%20E.",
         "social": {}
       }
@@ -1915,8 +1915,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "roland.lemar@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 3504, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27096%27&dist_name=Lemar,%20Roland%20J.",
         "social": {}
       }
@@ -1929,8 +1929,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "ron.napoli@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4011, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27073%27&dist_name=Napoli,%20Ronald%20A.",
         "social": {}
       }
@@ -1943,8 +1943,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "sarah.keitt@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4014, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1957,8 +1957,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "savet.constantine@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4026, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1971,8 +1971,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "seth.bronko@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -1985,8 +1985,8 @@
         "districtCode": "150",
         "contactUrl": null,
         "email": "stephen.meskers@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4036, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27150%27&dist_name=Meskers,%20Stephen%20R",
         "social": {}
       }
@@ -1999,8 +1999,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "steve.weir@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2013,8 +2013,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "steven.stafstrom@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 2502, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27129%27&dist_name=Stafstrom,%20Steven%20J.",
         "social": {}
       }
@@ -2027,8 +2027,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "steve.winter@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4016, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2041,8 +2041,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "susan.johnson@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 4029, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27049%27&dist_name=Johnson,%20Susan%20M.",
         "social": {}
       }
@@ -2055,8 +2055,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "tami.zawistowski@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27061%27&dist_name=Zawistowski,%20Tami",
         "social": {}
       }
@@ -2069,8 +2069,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "tammy.nuccio@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27053%27&dist_name=Nuccio,%20Tammy",
         "social": {}
       }
@@ -2083,8 +2083,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "tammy.exum@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 2704, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27019%27&dist_name=Exum,%20Tammy%20R.",
         "social": {}
       }
@@ -2097,8 +2097,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "tim.ackert@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27008%27&dist_name=Ackert,%20Tim",
         "social": {}
       }
@@ -2111,8 +2111,8 @@
         "districtCode": "149",
         "contactUrl": null,
         "email": "tina.courpas@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2125,8 +2125,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "tom.delnicki@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27014%27&dist_name=Delnicki,%20Tom",
         "social": {}
       }
@@ -2139,8 +2139,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "tom.odea@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27125%27&dist_name=O%27Dea,%20Tom",
         "social": {}
       }
@@ -2153,8 +2153,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "toni.walker@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8585",
+        "address": "Room 2701, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27093%27&dist_name=Walker,%20Toni%20E.",
         "social": {}
       }
@@ -2167,8 +2167,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "tony.scott@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-1423",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27112%27&dist_name=Scott,%20Tony%20J",
         "social": {}
       }
@@ -2181,8 +2181,8 @@
         "districtCode": "141",
         "contactUrl": null,
         "email": "tracy.marra@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2195,8 +2195,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "travis.simms@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4049, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27140%27&dist_name=Simms,%20Travis",
         "social": {}
       }
@@ -2209,8 +2209,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "trenee.mcgee@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-8267",
+        "address": "Room 4003, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27116%27&dist_name=McGee,%20Trenee",
         "social": {}
       }
@@ -2223,8 +2223,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "vincent.candelora@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8700",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27086%27&dist_name=Candelora,%20Vincent%20J.",
         "social": {}
       }
@@ -2237,8 +2237,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "william.pizzuto@housegop.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "800-842-1423",
+        "address": "Room 4200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27071%27&dist_name=Pizzuto,%20William",
         "social": {}
       }
@@ -2251,8 +2251,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "duff@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0414",
+        "address": "Room 3300, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S25%27&dist_name=Duff,%20Bob",
         "social": {}
       }
@@ -2265,8 +2265,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "osten@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0579",
+        "address": "Room 2700, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S19%27&dist_name=Osten,%20Catherine%20A.",
         "social": {}
       }
@@ -2279,8 +2279,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "ceci.maher@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0068",
+        "address": "Room 3100, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2293,8 +2293,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "christine.cohen@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0455",
+        "address": "Room 2200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S12%27&dist_name=Cohen,%20Christine",
         "social": {}
       }
@@ -2307,8 +2307,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "derek.slap@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-1436",
+        "address": "Room 1800, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S05%27&dist_name=Slap,%20Derek",
         "social": {}
       }
@@ -2321,8 +2321,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "douglas.mccrory@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-1453",
+        "address": "Room 3100, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S02%27&dist_name=McCrory,%20Douglas",
         "social": {}
       }
@@ -2335,8 +2335,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "eric.berthel@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 3901, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S32%27&dist_name=Berthel,%20Eric%20C.",
         "social": {}
       }
@@ -2349,8 +2349,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "winfield@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0475",
+        "address": "Room 2500, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S10%27&dist_name=Winfield,%20Gary%20A.",
         "social": {}
       }
@@ -2363,8 +2363,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "heather.somers@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 3104, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S18%27&dist_name=Somers,%20Heather%20S.",
         "social": {}
       }
@@ -2377,8 +2377,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "henri.martin@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 2403, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S31%27&dist_name=Martin,%20Henri",
         "social": {}
       }
@@ -2391,8 +2391,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "herron.gaston@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0591",
+        "address": "Room 2000, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2405,8 +2405,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "maroney@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0381",
+        "address": "Room 3500, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S14%27&dist_name=Maroney,%20James%20J.",
         "social": {}
       }
@@ -2419,8 +2419,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "jan.hochadel@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0584",
+        "address": "Room 2400, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2433,8 +2433,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "jason.perillo@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8808",
+        "address": "Room 2803, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27113%27&dist_name=Jason,%20Perillo",
         "social": {}
       }
@@ -2447,8 +2447,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "jeffrey.gordon@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 3400, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2461,8 +2461,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "hartley@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0006",
+        "address": "Room 2100, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2475,8 +2475,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "john.a.kissel@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 2503, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S07%27&dist_name=Kissel,%20John%20A.",
         "social": {}
       }
@@ -2489,8 +2489,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "fonfara@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0043",
+        "address": "Room 3700, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S01%27&dist_name=Fonfara,%20John%20W.",
         "social": {}
       }
@@ -2503,8 +2503,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "jorge.cabrera@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0050",
+        "address": "Room 2800, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S17%27&dist_name=Cabrera,%20Jorge",
         "social": {}
       }
@@ -2517,8 +2517,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "julie.kushner@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0509",
+        "address": "Room 3800, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S24%27&dist_name=Kushner,%20Julie",
         "social": {}
       }
@@ -2531,8 +2531,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "md.rahman@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-5302",
+        "address": "Room 2100, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2545,8 +2545,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "flexer@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8634",
+        "address": "Room 1000, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S29%27&dist_name=Flexer,%20Mae",
         "social": {}
       }
@@ -2559,8 +2559,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "martha.marx@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0436",
+        "address": "Room 2200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2573,8 +2573,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "looney@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0375",
+        "address": "Room 3300, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S11%27&dist_name=Looney,%20Martin%20M.",
         "social": {}
       }
@@ -2587,8 +2587,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "matthew.lesser@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0511",
+        "address": "Room 2800, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S09%27&dist_name=Lesser,%20Matthew%20L.",
         "social": {}
       }
@@ -2601,8 +2601,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "norm.needleman@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0428",
+        "address": "Room 3900, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S33%27&dist_name=Needleman,%20Norman",
         "social": {}
       }
@@ -2615,8 +2615,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "patricia.miller@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0589",
+        "address": "Room 2402, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S27%27&dist_name=Miller,%20Patricia%20Billie",
         "social": {}
       }
@@ -2629,8 +2629,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "paul.cicarella@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 3402, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S34%27&dist_name=Cicarella,%20Paul",
         "social": {}
       }
@@ -2643,8 +2643,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "paul.honig@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0598",
+        "address": "Room 2302, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2657,8 +2657,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rick.lopes@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0099",
+        "address": "Room 3200, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S06%27&dist_name=Lopes,%20Rick",
         "social": {}
       }
@@ -2671,8 +2671,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "rob.sampson@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 3602, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S16%27&dist_name=Sampson,%20Rob",
         "social": {}
       }
@@ -2685,8 +2685,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "ryan.fazio@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 2803, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S36%27&dist_name=Fazio,%20Ryan",
         "social": {}
       }
@@ -2699,8 +2699,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "saud.anwar@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0347",
+        "address": "Room 3000, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S03%27&dist_name=Anwar,%20Saud",
         "social": {}
       }
@@ -2713,8 +2713,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "stephen.harding@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 3402, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27107%27&dist_name=Harding,%20Stephen%20G.",
         "social": {}
       }
@@ -2727,8 +2727,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "gadkarwilcox@senatedems.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-0425",
+        "address": "Room 2001, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": null,
         "social": {}
       }
@@ -2741,8 +2741,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "tony.hwang@cga.ct.gov",
-        "phone": null,
-        "address": null,
+        "phone": "860-240-8800",
+        "address": "Room 3602, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106",
         "website": "https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S28%27&dist_name=Hwang,%20Tony",
         "social": {}
       }

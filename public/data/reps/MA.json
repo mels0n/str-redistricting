@@ -1,9 +1,9 @@
 {
   "state": "MA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ma.csv": "f423850fa9aea0feedd8d0c4123e1724dbbc4af67490faf534f83a9b3f892627"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ma.csv": "18a332244281bb88eaf69f03856e74c3f8a3d4efaf7a17d8e72b60aac1cc3bb3"
   },
   "byKey": {
     "MA:us-house:09": [
@@ -207,8 +207,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "aaron.saunders@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2320",
+        "address": "Room 34, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/ALS1",
         "social": {}
       }
@@ -221,8 +221,8 @@
         "districtCode": "125",
         "contactUrl": null,
         "email": "aaron.m.michlewitz@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2990",
+        "address": "Room 243, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AMM1",
         "social": {}
       }
@@ -235,8 +235,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "adam.scanlon@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2680",
+        "address": "Room 127, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AJS1",
         "social": {}
       }
@@ -249,8 +249,8 @@
         "districtCode": "123",
         "contactUrl": null,
         "email": "adrian.madaro@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2320",
+        "address": "Room 34, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/ACM1",
         "social": {}
       }
@@ -263,8 +263,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "adrianne.ramos@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2140",
+        "address": "Room 21, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/APR1",
         "social": {}
       }
@@ -277,8 +277,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "alan.silvia@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2230",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/A_S1",
         "social": {}
       }
@@ -291,8 +291,8 @@
         "districtCode": "109",
         "contactUrl": null,
         "email": "alice.peisch@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2783",
+        "address": "Room 234, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AHP1",
         "social": {}
       }
@@ -305,8 +305,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "alyson.sullivan@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2488",
+        "address": "Room 548, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AMS2",
         "social": {}
       }
@@ -319,8 +319,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "amy.sangiolo@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2130",
+        "address": "Room 130, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AMS3",
         "social": {}
       }
@@ -333,8 +333,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "andy.vargas@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2080",
+        "address": "Room 26, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AXV1",
         "social": {}
       }
@@ -347,8 +347,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "angelo.puppolo@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2006",
+        "address": "Room 122, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AJP1",
         "social": {}
       }
@@ -361,8 +361,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "antonio.cabral@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2017",
+        "address": "Room 466, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AFC1",
         "social": {}
       }
@@ -375,8 +375,8 @@
         "districtCode": "078",
         "contactUrl": null,
         "email": "bradley.jones@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2100",
+        "address": "Room 124, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BHJ1",
         "social": {}
       }
@@ -389,8 +389,8 @@
         "districtCode": "134",
         "contactUrl": null,
         "email": "brandy.flukerreid@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2396",
+        "address": "Room 136, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BFO1",
         "social": {}
       }
@@ -403,8 +403,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "brian.ashe@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2304",
+        "address": "Room 160, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BMA1",
         "social": {}
       }
@@ -417,8 +417,8 @@
         "districtCode": "151",
         "contactUrl": null,
         "email": "brian.murray@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2380",
+        "address": "Room 238, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BWM1",
         "social": {}
       }
@@ -431,8 +431,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "bridget.plouffe@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 443, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BMP1",
         "social": {}
       }
@@ -445,8 +445,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "bruce.ayers@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2070",
+        "address": "Room 473-C, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BJA1",
         "social": {}
       }
@@ -459,8 +459,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "bud.williams@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2430",
+        "address": "Room 236, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BLW1",
         "social": {}
       }
@@ -473,8 +473,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "carlos.gonzalez@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2199",
+        "address": "Room 163, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/C_G1",
         "social": {}
       }
@@ -487,8 +487,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "carmine.gentile@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2810",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CLG1",
         "social": {}
       }
@@ -501,8 +501,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "carole.fiola@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2430",
+        "address": "Room 236, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CAF1",
         "social": {}
       }
@@ -515,8 +515,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "christine.barber@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2230",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CPB2",
         "social": {}
       }
@@ -529,8 +529,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "chris.hendricks@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2080",
+        "address": "Room 26, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/C_H1",
         "social": {}
       }
@@ -543,8 +543,8 @@
         "districtCode": "127",
         "contactUrl": null,
         "email": "christopher.worrell@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2396",
+        "address": "Room 136, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CJW1",
         "social": {}
       }
@@ -557,8 +557,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "christopher.markey@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2676",
+        "address": "Room 276, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CMM1",
         "social": {}
       }
@@ -571,8 +571,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "christopher.flanagan@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2080",
+        "address": "Room 26, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CRF1",
         "social": {}
       }
@@ -585,8 +585,8 @@
         "districtCode": "129",
         "contactUrl": null,
         "email": "chynah.tyler@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2060",
+        "address": "Room 33, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/C_T1",
         "social": {}
       }
@@ -599,8 +599,8 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "colleen.garry@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2380",
+        "address": "Room 238, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CMG1",
         "social": {}
       }
@@ -613,8 +613,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "daniel.cahill@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2020",
+        "address": "Room 527A, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DFC1",
         "social": {}
       }
@@ -627,8 +627,8 @@
         "districtCode": "135",
         "contactUrl": null,
         "email": "daniel.hunt@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 443, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/djh1",
         "social": {}
       }
@@ -641,8 +641,8 @@
         "districtCode": "124",
         "contactUrl": null,
         "email": "dan.ryan@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2240",
+        "address": "Room 156, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/djr1",
         "social": {}
       }
@@ -655,8 +655,8 @@
         "districtCode": "157",
         "contactUrl": null,
         "email": "daniel.donahue@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2637",
+        "address": "Room 544, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DMD1",
         "social": {}
       }
@@ -669,8 +669,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "danielle.gregoire@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2140",
+        "address": "Room 21, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DWG1",
         "social": {}
       }
@@ -683,8 +683,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "danillo.sena@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2014",
+        "address": "Room 39, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DAS1",
         "social": {}
       }
@@ -697,8 +697,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "david.robertson@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2210",
+        "address": "Room 473F, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/D_R1",
         "social": {}
       }
@@ -711,8 +711,8 @@
         "districtCode": "126",
         "contactUrl": null,
         "email": "david.biele@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2220",
+        "address": "Room 254, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/D_B1",
         "social": {}
       }
@@ -725,8 +725,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "david.decoste@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2489",
+        "address": "Room 542, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DFD1",
         "social": {}
       }
@@ -739,8 +739,8 @@
         "districtCode": "158",
         "contactUrl": null,
         "email": "david.leboeuf@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2305",
+        "address": "Room 237, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DAL1",
         "social": {}
       }
@@ -753,8 +753,8 @@
         "districtCode": "150",
         "contactUrl": null,
         "email": "david.muradian@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2100",
+        "address": "Room 128, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DKM1",
         "social": {}
       }
@@ -767,8 +767,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "dave.rogers@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2263",
+        "address": "Room 473B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DMR1",
         "social": {}
       }
@@ -781,8 +781,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "david.linsky@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2810",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DPL1",
         "social": {}
       }
@@ -795,8 +795,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "david.vieira@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2230",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DTV1",
         "social": {}
       }
@@ -809,8 +809,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "dawne.shand@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2263",
+        "address": "Room 473B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/D_S1",
         "social": {}
       }
@@ -823,8 +823,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "dennis.gallagher@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2014",
+        "address": "Room 39, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DCG2",
         "social": {}
       }
@@ -837,8 +837,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "donald.wong@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2488",
+        "address": "Room 541, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DHW1",
         "social": {}
       }
@@ -851,8 +851,8 @@
         "districtCode": "146",
         "contactUrl": null,
         "email": "donald.berthiaume@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2488",
+        "address": "Room 548, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DRB1",
         "social": {}
       }
@@ -865,8 +865,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "andrew.tarr@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2014",
+        "address": "Room 39, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/AFT1",
         "social": {}
       }
@@ -879,8 +879,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "edward.philips@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2400",
+        "address": "Room 134, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/ERP1",
         "social": {}
       }
@@ -893,8 +893,8 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "erika.uyterhoeven@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "508-319-9510",
+        "address": "Room 473B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/E_U1",
         "social": {}
       }
@@ -907,8 +907,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "estela.reyes@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2240",
+        "address": "Room 156, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/EAR1",
         "social": {}
       }
@@ -921,8 +921,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "francisco.paulino@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2060",
+        "address": "Room 33, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/FEP1",
         "social": {}
       }
@@ -935,8 +935,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "frank.moran@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2180",
+        "address": "Room 481, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/FAM1",
         "social": {}
       }
@@ -949,8 +949,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "greg.schwartz@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2014",
+        "address": "Room 39, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/G_S1",
         "social": {}
       }
@@ -963,8 +963,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "hadley.luddy@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2582",
+        "address": "Room 448, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/H_L1",
         "social": {}
       }
@@ -977,8 +977,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "hannah.bowen@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 443, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/HLB1",
         "social": {}
       }
@@ -991,8 +991,8 @@
         "districtCode": "152",
         "contactUrl": null,
         "email": "hannah.kane@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2810",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/HEK1",
         "social": {}
       }
@@ -1005,8 +1005,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "homar.gomez@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "413-977-2676",
+        "address": "Room 130, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/H_G1",
         "social": {}
       }
@@ -1019,8 +1019,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "jack.lewis@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2582",
+        "address": "Room 452, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JPL1",
         "social": {}
       }
@@ -1033,8 +1033,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "james.arciero@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2400",
+        "address": "Room 134, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/J_A1",
         "social": {}
       }
@@ -1047,8 +1047,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "james.arena-derosa@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2810",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JCD1",
         "social": {}
       }
@@ -1061,8 +1061,8 @@
         "districtCode": "155",
         "contactUrl": null,
         "email": "james.o'day@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2090",
+        "address": "Room 540, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JJO1",
         "social": {}
       }
@@ -1075,8 +1075,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "james.hawkins@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2013",
+        "address": "Room 472, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JKH1",
         "social": {}
       }
@@ -1089,8 +1089,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "james.murphy@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2220",
+        "address": "Room 254, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JMM1",
         "social": {}
       }
@@ -1103,8 +1103,8 @@
         "districtCode": "130",
         "contactUrl": null,
         "email": "jay.livingstone@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2011",
+        "address": "Room 146, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/J_L1",
         "social": {}
       }
@@ -1117,8 +1117,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "jeffrey.roy@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2040",
+        "address": "Room 7, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JNR1",
         "social": {}
       }
@@ -1131,8 +1131,8 @@
         "districtCode": "141",
         "contactUrl": null,
         "email": "jeffrey.turco@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2230",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JRT1",
         "social": {}
       }
@@ -1145,8 +1145,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "jennifer.armini@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2140",
+        "address": "Room 21, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JBA1",
         "social": {}
       }
@@ -1159,8 +1159,8 @@
         "districtCode": "138",
         "contactUrl": null,
         "email": "jessica.giannino@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2020",
+        "address": "Room 527A, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JAG1",
         "social": {}
       }
@@ -1173,8 +1173,8 @@
         "districtCode": "113",
         "contactUrl": null,
         "email": "joan.meschino@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2092",
+        "address": "Room 162, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/J_M1",
         "social": {}
       }
@@ -1187,8 +1187,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "john.barrett@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2012",
+        "address": "Room 277, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/J_B1",
         "social": {}
       }
@@ -1201,8 +1201,8 @@
         "districtCode": "131",
         "contactUrl": null,
         "email": "john.moran@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 443, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JFM1",
         "social": {}
       }
@@ -1215,8 +1215,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "john.gaskey@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2060",
+        "address": "Room 33, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JRG2",
         "social": {}
       }
@@ -1229,8 +1229,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "john.rogers@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2450",
+        "address": "Room 155, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JHR1",
         "social": {}
       }
@@ -1243,8 +1243,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "john.lawn@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2430",
+        "address": "Room 236, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JJL2",
         "social": {}
       }
@@ -1257,8 +1257,8 @@
         "districtCode": "154",
         "contactUrl": null,
         "email": "john.mahoney@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2575",
+        "address": "Room 146, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JJM2",
         "social": {}
       }
@@ -1271,8 +1271,8 @@
         "districtCode": "147",
         "contactUrl": null,
         "email": "john.marsi@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2240",
+        "address": "Room 156, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JJM1",
         "social": {}
       }
@@ -1285,8 +1285,8 @@
         "districtCode": "143",
         "contactUrl": null,
         "email": "jon.zlotnik@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2582",
+        "address": "Room 449, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JDZ1",
         "social": {}
       }
@@ -1299,8 +1299,8 @@
         "districtCode": "159",
         "contactUrl": null,
         "email": "joseph.mckenna@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2810",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JDM1",
         "social": {}
       }
@@ -1313,8 +1313,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "joseph.mcgonagle@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2015",
+        "address": "Room 171, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/jwm1",
         "social": {}
       }
@@ -1327,8 +1327,8 @@
         "districtCode": "108",
         "contactUrl": null,
         "email": "joshua.tarsky@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2582",
+        "address": "Room 448, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/J_T1",
         "social": {}
       }
@@ -1341,8 +1341,8 @@
         "districtCode": "133",
         "contactUrl": null,
         "email": "judith.garcia@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2011",
+        "address": "Room 146, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JAG2",
         "social": {}
       }
@@ -1355,8 +1355,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "justin.thurber@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 443, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/J_T2",
         "social": {}
       }
@@ -1369,8 +1369,8 @@
         "districtCode": "160",
         "contactUrl": null,
         "email": "kate.donaghue@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2013",
+        "address": "Room 472, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/K_D1",
         "social": {}
       }
@@ -1383,8 +1383,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "kate.hogan@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2600",
+        "address": "Room 370, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/K_H1",
         "social": {}
       }
@@ -1397,8 +1397,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "kate.lipper-garabedian@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2960",
+        "address": "Room 185, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KLG1",
         "social": {}
       }
@@ -1411,8 +1411,8 @@
         "districtCode": "122",
         "contactUrl": null,
         "email": "kathleen.lanatra@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2370",
+        "address": "Room 42, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KPL1",
         "social": {}
       }
@@ -1425,8 +1425,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "kelly.pease@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "413-875-8787",
+        "address": "Room 237, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KWP1",
         "social": {}
       }
@@ -1439,8 +1439,8 @@
         "districtCode": "116",
         "contactUrl": null,
         "email": "ken.sweezey@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2305",
+        "address": "Room 237, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KPS1",
         "social": {}
       }
@@ -1453,8 +1453,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "ken.gordon@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2070",
+        "address": "Room 473G, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KIG1",
         "social": {}
       }
@@ -1467,8 +1467,8 @@
         "districtCode": "139",
         "contactUrl": null,
         "email": "kevin.honan@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2470",
+        "address": "Room 38, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KGH1",
         "social": {}
       }
@@ -1481,8 +1481,8 @@
         "districtCode": "142",
         "contactUrl": null,
         "email": "kimberly.ferguson@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2100",
+        "address": "Room 124, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KNF1",
         "social": {}
       }
@@ -1495,8 +1495,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "kip.diggs@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2380",
+        "address": "Room 238, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KAD1",
         "social": {}
       }
@@ -1509,8 +1509,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "kristin.kassner@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2220",
+        "address": "Room 254, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/K_K2",
         "social": {}
       }
@@ -1523,8 +1523,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "leigh.davis@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2400",
+        "address": "Room 134, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/LSD1",
         "social": {}
       }
@@ -1537,8 +1537,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "lindsay.sabadosa@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2304",
+        "address": "Room 160, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/L_S1",
         "social": {}
       }
@@ -1551,8 +1551,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "lisa.field@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/LMF1",
         "social": {}
       }
@@ -1565,8 +1565,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "manny.cruz@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2011",
+        "address": "Room 146, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/M_C3",
         "social": {}
       }
@@ -1579,8 +1579,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "marc.lombardo@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 443, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MTL1",
         "social": {}
       }
@@ -1593,8 +1593,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "marcus.vaughn@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2263",
+        "address": "Room 473B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MSV1",
         "social": {}
       }
@@ -1607,8 +1607,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "margaret.scarsdale@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2210",
+        "address": "Room 473F, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MRS1",
         "social": {}
       }
@@ -1621,8 +1621,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "marjorie.decker@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2130",
+        "address": "Room 130, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MCD1",
         "social": {}
       }
@@ -1635,8 +1635,8 @@
         "districtCode": "100",
         "contactUrl": null,
         "email": "mark.cusack@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2030",
+        "address": "Room 43, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MJC1",
         "social": {}
       }
@@ -1649,8 +1649,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "mark.sylvia@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2400",
+        "address": "Room 134, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MDS1",
         "social": {}
       }
@@ -1663,8 +1663,8 @@
         "districtCode": "156",
         "contactUrl": null,
         "email": "mary.keefe@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-626-0286",
+        "address": "Room 466, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MSK1",
         "social": {}
       }
@@ -1677,8 +1677,8 @@
         "districtCode": "153",
         "contactUrl": null,
         "email": "meghan.kilcoyne@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2575",
+        "address": "Room 146, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/M_K1",
         "social": {}
       }
@@ -1691,8 +1691,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "michael.finn@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2014",
+        "address": "Room 39, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MJF1",
         "social": {}
       }
@@ -1705,8 +1705,8 @@
         "districtCode": "140",
         "contactUrl": null,
         "email": "michael.moran@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2300",
+        "address": "Room 343, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MJM1",
         "social": {}
       }
@@ -1719,8 +1719,8 @@
         "districtCode": "149",
         "contactUrl": null,
         "email": "michael.soter@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2488",
+        "address": "Room 551, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MJS3",
         "social": {}
       }
@@ -1733,8 +1733,8 @@
         "districtCode": "144",
         "contactUrl": null,
         "email": "michael.kushmerek@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2396",
+        "address": "Room 136, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MPK1",
         "social": {}
       }
@@ -1747,8 +1747,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "michael.day@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2396",
+        "address": "Room 136, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MSD1",
         "social": {}
       }
@@ -1761,8 +1761,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "michelle.badger@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2060",
+        "address": "Room 33, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MLB1",
         "social": {}
       }
@@ -1775,8 +1775,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "michelle.ciccolo@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2210",
+        "address": "Room 473F, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/M_C2",
         "social": {}
       }
@@ -1789,8 +1789,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "michelle.dubois@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2017",
+        "address": "Room 466, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MMD1",
         "social": {}
       }
@@ -1803,8 +1803,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "michael.chaisson@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2090",
+        "address": "Room 540, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MSC1",
         "social": {}
       }
@@ -1817,8 +1817,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "mike.connolly@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2230",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/M_C1",
         "social": {}
       }
@@ -1831,8 +1831,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "mindy.domb@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2060",
+        "address": "Room 33, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/M_D2",
         "social": {}
       }
@@ -1845,8 +1845,8 @@
         "districtCode": "145",
         "contactUrl": null,
         "email": "natalie.higgins@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2014",
+        "address": "Room 39, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/N_H1",
         "social": {}
       }
@@ -1859,8 +1859,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "nicholas.boldyga@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "413-274-8084",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/NAG1",
         "social": {}
       }
@@ -1873,8 +1873,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "norman.orrall@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2090",
+        "address": "Room 540, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/NJO1",
         "social": {}
       }
@@ -1887,8 +1887,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "orlando.ramos@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2430",
+        "address": "Room 236, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/O_R1",
         "social": {}
       }
@@ -1901,8 +1901,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "patricia.duffy@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2637",
+        "address": "Room 544, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PAD1",
         "social": {}
       }
@@ -1915,8 +1915,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "patrick.kearney@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2017",
+        "address": "Room 279, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PJK1",
         "social": {}
       }
@@ -1929,8 +1929,8 @@
         "districtCode": "093",
         "contactUrl": null,
         "email": "paul.donato@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2520",
+        "address": "Room 478, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PJD1",
         "social": {}
       }
@@ -1943,8 +1943,8 @@
         "districtCode": "148",
         "contactUrl": null,
         "email": "paul.frost@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2100",
+        "address": "Room 124, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PKF1",
         "social": {}
       }
@@ -1957,8 +1957,8 @@
         "districtCode": "106",
         "contactUrl": null,
         "email": "paul.mcmurtry@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2013",
+        "address": "Room 472, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/P_M1",
         "social": {}
       }
@@ -1971,8 +1971,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "priscila.sousa@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2396",
+        "address": "Room 136, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PSS1",
         "social": {}
       }
@@ -1985,8 +1985,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "richard.haggerty@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2575",
+        "address": "Room 146, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/RMH1",
         "social": {}
       }
@@ -1999,8 +1999,8 @@
         "districtCode": "102",
         "contactUrl": null,
         "email": "richard.wells@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2582",
+        "address": "Room 448, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/RGW1",
         "social": {}
       }
@@ -2013,8 +2013,8 @@
         "districtCode": "121",
         "contactUrl": null,
         "email": "rita.mendes@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 446, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/RAM1",
         "social": {}
       }
@@ -2027,8 +2027,8 @@
         "districtCode": "136",
         "contactUrl": null,
         "email": "rob.consalvo@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2692",
+        "address": "Room 166, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/R_C1",
         "social": {}
       }
@@ -2041,8 +2041,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "ronald.mariano@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2500",
+        "address": "Room 356, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/R_M1",
         "social": {}
       }
@@ -2055,8 +2055,8 @@
         "districtCode": "128",
         "contactUrl": null,
         "email": "russell.holmes@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2220",
+        "address": "Room 254, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/REH1",
         "social": {}
       }
@@ -2069,8 +2069,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "ryan.hamilton@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2090",
+        "address": "Room 540, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/RMH2",
         "social": {}
       }
@@ -2083,8 +2083,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "sally.kerans@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2210",
+        "address": "Room 473F, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SPK1",
         "social": {}
       }
@@ -2097,8 +2097,8 @@
         "districtCode": "137",
         "contactUrl": null,
         "email": "samantha.montano@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 446, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/S_M1",
         "social": {}
       }
@@ -2111,8 +2111,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "sean.garballey@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2090",
+        "address": "Room 540, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/S_G1",
         "social": {}
       }
@@ -2125,8 +2125,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "sean.reid@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2460",
+        "address": "Room 443, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/S_R1",
         "social": {}
       }
@@ -2139,8 +2139,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "shirley.arriaga@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2305",
+        "address": "Room 237, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SBA1",
         "social": {}
       }
@@ -2153,8 +2153,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "simon.cataldo@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2396",
+        "address": "Room 136, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/S_C1",
         "social": {}
       }
@@ -2167,8 +2167,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "steven.owens@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2230",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SCO1",
         "social": {}
       }
@@ -2181,8 +2181,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "steven.xiarhos@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2488",
+        "address": "Room 542, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SGX1",
         "social": {}
       }
@@ -2195,8 +2195,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "steve.ouellette@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2060",
+        "address": "Room 33, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SJO1",
         "social": {}
       }
@@ -2209,8 +2209,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "steven.howitt@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2305",
+        "address": "Room 237, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SSH1",
         "social": {}
       }
@@ -2223,8 +2223,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "steven.ultrino@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2877",
+        "address": "Room 174, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/S_G2",
         "social": {}
       }
@@ -2237,8 +2237,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "susannah.whipps@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2090",
+        "address": "Room 540, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SLG1",
         "social": {}
       }
@@ -2251,8 +2251,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "tackey.chan@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2370",
+        "address": "Room 42, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/T_C1",
         "social": {}
       }
@@ -2265,8 +2265,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "tara.hong@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2080",
+        "address": "Room 26, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/TTH1",
         "social": {}
       }
@@ -2279,8 +2279,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "thomas.stanley@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2810",
+        "address": "Room 167, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/TMS1",
         "social": {}
       }
@@ -2293,8 +2293,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "thomas.moakley@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2400",
+        "address": "Room 134, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/TWM1",
         "social": {}
       }
@@ -2307,8 +2307,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "thomas.walsh@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2410",
+        "address": "Room 20, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/TJW1",
         "social": {}
       }
@@ -2321,8 +2321,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "todd.smola@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2100",
+        "address": "Room 124, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/TMS2",
         "social": {}
       }
@@ -2335,8 +2335,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "tommy.vitolo@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2013",
+        "address": "Room 472, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/T_V1",
         "social": {}
       }
@@ -2349,8 +2349,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "tram.nguyen@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2370",
+        "address": "Room 36, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/TTN1",
         "social": {}
       }
@@ -2363,8 +2363,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "tricia.farley-bouvier@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2676",
+        "address": "Room 274, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/TFB1",
         "social": {}
       }
@@ -2377,8 +2377,8 @@
         "districtCode": "101",
         "contactUrl": null,
         "email": "william.galvin@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2692",
+        "address": "Room 166, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/WCG1",
         "social": {}
       }
@@ -2391,8 +2391,8 @@
         "districtCode": "132",
         "contactUrl": null,
         "email": "bill.macgregor@mahouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-2020",
+        "address": "Room 527, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/WFM1",
         "social": {}
       }
@@ -2405,8 +2405,8 @@
         "districtCode": "D03",
         "contactUrl": null,
         "email": "adam.gomez@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1660",
+        "address": "Room 312-E, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/A_G0",
         "social": {}
       }
@@ -2419,8 +2419,8 @@
         "districtCode": "D20",
         "contactUrl": null,
         "email": "barry.finegold@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1612",
+        "address": "Room 109-D, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BRF0",
         "social": {}
       }
@@ -2433,8 +2433,8 @@
         "districtCode": "D24",
         "contactUrl": null,
         "email": "brendan.crighton@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1350",
+        "address": "Room 109-C, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BPC0",
         "social": {}
       }
@@ -2447,8 +2447,8 @@
         "districtCode": "D21",
         "contactUrl": null,
         "email": "bruce.tarr@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1600",
+        "address": "Room 308, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/BET0",
         "social": {}
       }
@@ -2461,8 +2461,8 @@
         "districtCode": "D16",
         "contactUrl": null,
         "email": "cindy.friedman@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1432",
+        "address": "Room 313, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://cindyfriedman.org/",
         "social": {}
       }
@@ -2475,8 +2475,8 @@
         "districtCode": "D17",
         "contactUrl": null,
         "email": "cynthia.creem@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1639",
+        "address": "Room 312-A, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/CSC0",
         "social": {}
       }
@@ -2489,8 +2489,8 @@
         "districtCode": "D39",
         "contactUrl": null,
         "email": "dylan.fernandes@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1330",
+        "address": "Room 519, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/DAF0",
         "social": {}
       }
@@ -2503,8 +2503,8 @@
         "districtCode": "D04",
         "contactUrl": null,
         "email": "jacob.oliveira@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1291",
+        "address": "Room 416-B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JRO0",
         "social": {}
       }
@@ -2517,8 +2517,8 @@
         "districtCode": "D12",
         "contactUrl": null,
         "email": "james.eldridge@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1120",
+        "address": "Room 511-C, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JBE0",
         "social": {}
       }
@@ -2531,8 +2531,8 @@
         "districtCode": "D23",
         "contactUrl": null,
         "email": "jason.lewis@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1206",
+        "address": "Room 511-B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/jml0",
         "social": {}
       }
@@ -2545,8 +2545,8 @@
         "districtCode": "D22",
         "contactUrl": null,
         "email": "joan.lovely@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1410",
+        "address": "Room 413-D, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JBL0",
         "social": {}
       }
@@ -2559,8 +2559,8 @@
         "districtCode": "D05",
         "contactUrl": null,
         "email": "jo.comerford@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1532",
+        "address": "Room 410, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JMC0",
         "social": {}
       }
@@ -2573,8 +2573,8 @@
         "districtCode": "D02",
         "contactUrl": null,
         "email": "john.velis@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1415",
+        "address": "Room 513, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JCV0",
         "social": {}
       }
@@ -2587,8 +2587,8 @@
         "districtCode": "D10",
         "contactUrl": null,
         "email": "john.cronin@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1230",
+        "address": "Room 218, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://johnjcronin.com/",
         "social": {}
       }
@@ -2601,8 +2601,8 @@
         "districtCode": "D32",
         "contactUrl": null,
         "email": "john.keenan@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1494",
+        "address": "Room 413-F, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JFK0",
         "social": {}
       }
@@ -2615,8 +2615,8 @@
         "districtCode": "D40",
         "contactUrl": null,
         "email": "julian.cyr@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1570",
+        "address": "Room 111, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/JAC0",
         "social": {}
       }
@@ -2629,8 +2629,8 @@
         "districtCode": "D13",
         "contactUrl": null,
         "email": "karen.spilka@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1500",
+        "address": "Room 332, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://karenspilka.com/",
         "social": {}
       }
@@ -2643,8 +2643,8 @@
         "districtCode": "D36",
         "contactUrl": null,
         "email": "kelly.dooner@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1551",
+        "address": "Room 213-B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/KAD0",
         "social": {}
       }
@@ -2657,8 +2657,8 @@
         "districtCode": "D29",
         "contactUrl": null,
         "email": "liz.miranda@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1673",
+        "address": "Room 413-C, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/L M0",
         "social": {}
       }
@@ -2671,8 +2671,8 @@
         "districtCode": "D25",
         "contactUrl": null,
         "email": "lydia.edwards@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1634",
+        "address": "Room 413-A, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/LME0",
         "social": {}
       }
@@ -2685,8 +2685,8 @@
         "districtCode": "D38",
         "contactUrl": null,
         "email": "mark.montigny@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1440",
+        "address": "Room 312C, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MCM0",
         "social": {}
       }
@@ -2699,8 +2699,8 @@
         "districtCode": "D34",
         "contactUrl": null,
         "email": "michael.brady@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1200",
+        "address": "Room 416-A, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MDB0",
         "social": {}
       }
@@ -2713,8 +2713,8 @@
         "districtCode": "D18",
         "contactUrl": null,
         "email": "mike.rush@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1348",
+        "address": "Room 208, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MFR0",
         "social": {}
       }
@@ -2727,8 +2727,8 @@
         "districtCode": "D15",
         "contactUrl": null,
         "email": "mike.barrett@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1572",
+        "address": "Room 312-B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MJB0",
         "social": {}
       }
@@ -2741,8 +2741,8 @@
         "districtCode": "D37",
         "contactUrl": null,
         "email": "michael.rodrigues@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1114",
+        "address": "Room 212, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MJR0",
         "social": {}
       }
@@ -2755,8 +2755,8 @@
         "districtCode": "D08",
         "contactUrl": null,
         "email": "michael.moore@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1485",
+        "address": "Room 109-B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/MOM0",
         "social": {}
       }
@@ -2769,8 +2769,8 @@
         "districtCode": "D30",
         "contactUrl": null,
         "email": "nick.collins@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1150",
+        "address": "Room 511-A, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/N_C0",
         "social": {}
       }
@@ -2783,8 +2783,8 @@
         "districtCode": "D27",
         "contactUrl": null,
         "email": "patricia.jehlen@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1578",
+        "address": "Room 424, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PDJ0",
         "social": {}
       }
@@ -2797,8 +2797,8 @@
         "districtCode": "D31",
         "contactUrl": null,
         "email": "patrick.oconnor@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1646",
+        "address": "Room 419, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PMO",
         "social": {}
       }
@@ -2811,8 +2811,8 @@
         "districtCode": "D35",
         "contactUrl": null,
         "email": "paul.feeney@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1222",
+        "address": "Room 112, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PRF0",
         "social": {}
       }
@@ -2825,8 +2825,8 @@
         "districtCode": "D01",
         "contactUrl": null,
         "email": "paul.mark@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1625",
+        "address": "Room 504, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PWM0",
         "social": {}
       }
@@ -2839,8 +2839,8 @@
         "districtCode": "D19",
         "contactUrl": null,
         "email": "pavel.payano@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1604",
+        "address": "Room 413-B, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PMP0",
         "social": {}
       }
@@ -2853,8 +2853,8 @@
         "districtCode": "D06",
         "contactUrl": null,
         "email": "peter.durant@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1540",
+        "address": "Room 520, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/PJD0",
         "social": {}
       }
@@ -2867,8 +2867,8 @@
         "districtCode": "D14",
         "contactUrl": null,
         "email": "becca.rausch@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1555",
+        "address": "Room 215, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/RLR0",
         "social": {}
       }
@@ -2881,8 +2881,8 @@
         "districtCode": "D09",
         "contactUrl": null,
         "email": "robyn.kennedy@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1544",
+        "address": "Room 312-D, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/RKK0",
         "social": {}
       }
@@ -2895,8 +2895,8 @@
         "districtCode": "D07",
         "contactUrl": null,
         "email": "ryan.fattman@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1420",
+        "address": "Room 213-A, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/RCF0",
         "social": {}
       }
@@ -2909,8 +2909,8 @@
         "districtCode": "D26",
         "contactUrl": null,
         "email": "sal.didomenico@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1650",
+        "address": "Room 405, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/SND0",
         "social": {}
       }
@@ -2923,8 +2923,8 @@
         "districtCode": "D11",
         "contactUrl": null,
         "email": "vanna.howard@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1630",
+        "address": "Room 109-E, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/V_H0",
         "social": {}
       }
@@ -2937,8 +2937,8 @@
         "districtCode": "D33",
         "contactUrl": null,
         "email": "william.driscoll@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1643",
+        "address": "Room 507, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/WJD0",
         "social": {}
       }
@@ -2951,8 +2951,8 @@
         "districtCode": "D28",
         "contactUrl": null,
         "email": "william.brownsberger@masenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "617-722-1280",
+        "address": "Room 319, State House 24 Beacon St., Boston, MA 02133",
         "website": "https://malegislature.gov/Legislators/Profile/WNB0",
         "social": {}
       }

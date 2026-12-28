@@ -1,9 +1,9 @@
 {
   "state": "WA",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "wa.csv": "6178873de8fb5c5d634043a4992493124171853973e7401085318cf685a79453"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "wa.csv": "4fb7f89addd8e2e316d4330da32088d60478440950f1403222c77a045dfac53b"
   },
   "byKey": {
     "WA:us-senate:state": [
@@ -224,8 +224,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "adam.bernbaum@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7916",
+        "address": "Room 315A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -236,8 +236,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "steve.tharinger@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7904",
+        "address": "Room 314, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -250,8 +250,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "adison.richards@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7964",
+        "address": "Room 314A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -262,8 +262,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "michelle.valdez@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7802",
+        "address": "Room 427B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -276,8 +276,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "alex.ramel@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7970",
+        "address": "Room 434A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -288,8 +288,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "debra.lekanoff@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7800",
+        "address": "Room 411A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -302,8 +302,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "alex.ybarra@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7808",
+        "address": "Room 470, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -314,8 +314,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "tom.dent@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7932",
+        "address": "Room 403A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -328,8 +328,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "alicia.rule@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7980",
+        "address": "Room 427A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -340,8 +340,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "joe.timmons@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7854",
+        "address": "Room 412A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -354,8 +354,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "amy.walen@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7848",
+        "address": "Room 437B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -366,8 +366,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "osman.salahuddin@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7936",
+        "address": "Room 328, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -380,8 +380,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "andrew.barkis@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7824",
+        "address": "Room 427A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -392,8 +392,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "matt.marshall@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7912",
+        "address": "Room 406, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/matt-marshall",
         "social": {}
       }
@@ -406,8 +406,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "andrew.engell@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7908",
+        "address": "Room 122C, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -418,8 +418,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "hunter.abell@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7988",
+        "address": "Room 122B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -432,8 +432,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "april.berg@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7892",
+        "address": "Room 132C, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -444,8 +444,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "brandy.donaghy@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7804",
+        "address": "Room 417, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -458,8 +458,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "april.connors@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7882",
+        "address": "Room 426A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -470,8 +470,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "stephanie.barnard@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7986",
+        "address": "Room 122D, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/stephanie-barnard",
         "social": {}
       }
@@ -484,8 +484,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "beth.doglio@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7940",
+        "address": "Room 308, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -496,8 +496,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "lisa.parshley@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7992",
+        "address": "Room 317, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -510,8 +510,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "brian.burnett@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7954",
+        "address": "Room 410, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -522,8 +522,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "mike.steele@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7832",
+        "address": "Room 425A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -536,8 +536,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "brianna.thomas@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7978",
+        "address": "Room 434B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -548,8 +548,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "joe.fitzgibbon@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7952",
+        "address": "Room 339A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -562,8 +562,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "carolyn.eslick@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7816",
+        "address": "Room 436, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -574,8 +574,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "sam.low@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7967",
+        "address": "Room 122D, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/sam-low",
         "social": {}
       }
@@ -588,8 +588,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "chipalo.street@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7838",
+        "address": "Room 310, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -600,8 +600,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "sharontomiko.santos@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7944",
+        "address": "Room 320, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -614,8 +614,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "chris.corry@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7810",
+        "address": "Room 335A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -626,8 +626,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "jeremie.dufault@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7874",
+        "address": "Room 122E, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -640,8 +640,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "chris.stearns@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7858",
+        "address": "Room 430, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -652,8 +652,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "debra.entenman@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7918",
+        "address": "Room 317A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -666,8 +666,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "cindy.ryu@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7880",
+        "address": "Room 303, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -678,8 +678,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "lauren.davis@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7910",
+        "address": "Room 331, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -692,8 +692,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "clyde.shavers@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7884",
+        "address": "Room 304A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -704,9 +704,35 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "dave.paul@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7914",
+        "address": "Room 427B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
+        "social": {}
+      }
+    ],
+    "WA:state-house:016": [
+      {
+        "id": "ocd-person/1bdaae5f-7705-447b-8006-8954e755a01e",
+        "name": "Colin Hastings",
+        "office": "state-house",
+        "districtCode": "016",
+        "contactUrl": null,
+        "email": "colin.hastings@leg.wa.gov",
+        "phone": "360-786-7828",
+        "address": "Room 4FL, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
+        "website": "https://leg.wa.gov/legislators/member/colin-hastings",
+        "social": {}
+      },
+      {
+        "id": "ocd-person/db28a021-1409-4f8f-8d2b-4a2f8c2243ef",
+        "name": "Mark Klicker",
+        "office": "state-house",
+        "districtCode": "016",
+        "contactUrl": null,
+        "email": "mark.klicker@leg.wa.gov",
+        "phone": "360-786-7836",
+        "address": "Room 122H, Legislative Building P.O. Box 40600, Olympia, WA 98504",
+        "website": "https://leg.wa.gov/legislators/member/mark-klicker",
         "social": {}
       }
     ],
@@ -718,8 +744,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "cyndy.jacobsen@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7968",
+        "address": "Room 122A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -730,8 +756,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "michael.keaton@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7948",
+        "address": "Room 406, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/michael-keaton",
         "social": {}
       }
@@ -744,8 +770,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "dan.bronoske@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7958",
+        "address": "Room 132D, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -756,8 +782,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "mari.leavitt@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7890",
+        "address": "Room 332, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -770,8 +796,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "dan.griffey@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7966",
+        "address": "Room 403, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -782,8 +808,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "travis.couture@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7902",
+        "address": "Room 404, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/travis-couture",
         "social": {}
       }
@@ -796,8 +822,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "darya.farivar@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7818",
+        "address": "Room 369, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -808,8 +834,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "gerry.pollet@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7886",
+        "address": "Room 438A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -822,8 +848,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "david.stuebe@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7976",
+        "address": "Room 427, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -834,8 +860,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "kevin.waters@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7994",
+        "address": "Room 467, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -848,8 +874,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "david.hackney@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7956",
+        "address": "Room 330, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -860,8 +886,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "steve.bergquist@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7862",
+        "address": "Room 438B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -874,8 +900,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "davina.duerr@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7928",
+        "address": "Room 322, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -886,8 +912,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "shelley.kloba@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7900",
+        "address": "Room 132A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -900,8 +926,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "deb.manjarrez@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7856",
+        "address": "Room 122F, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -912,8 +938,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "gloria.mendoza@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7960",
+        "address": "Room 430, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -926,8 +952,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "drew.stokesbary@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7846",
+        "address": "Room 335C, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -938,8 +964,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "joshua.penner@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7866",
+        "address": "Room 469, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -952,8 +978,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "ed.orcutt@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7990",
+        "address": "Room 405A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -964,8 +990,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "peter.abbarno@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7896",
+        "address": "Room 425B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/peter-abbarno",
         "social": {}
       }
@@ -978,8 +1004,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "edwin.obras@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7834",
+        "address": "Room 305, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -990,8 +1016,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "mia.gregerson@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7868",
+        "address": "Room 321, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1004,8 +1030,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "greg.nance@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7842",
+        "address": "Room 414A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1016,8 +1042,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "tarra.simmons@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7934",
+        "address": "Room 429A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1030,8 +1056,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "jake.fey@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7974",
+        "address": "Room 415, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1042,8 +1068,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "laurie.jinkins@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7930",
+        "address": "Room 339C, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1056,8 +1082,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "jamila.taylor@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7898",
+        "address": "Room 303A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1068,8 +1094,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "kristine.reeves@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7830",
+        "address": "Room 132F, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1082,8 +1108,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "janice.zahn@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7894",
+        "address": "Room 213A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1094,8 +1120,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "my-linh.thai@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7926",
+        "address": "Room 408A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1108,8 +1134,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "jenny.graham@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7962",
+        "address": "Room 230A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1120,8 +1146,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "mike.volz@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7922",
+        "address": "Room 232A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1134,8 +1160,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "jim.walsh@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7806",
+        "address": "Room 406A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1146,8 +1172,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "joel.mcentire@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7870",
+        "address": "Room 409, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1160,8 +1186,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "joe.schmick@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7844",
+        "address": "Room 426B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1172,8 +1198,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "mary.dye@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7942",
+        "address": "Room 432, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1186,8 +1212,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "john.ley@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7812",
+        "address": "Room 411, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1198,8 +1224,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "stephanie.mcclintock@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7850",
+        "address": "Room 418, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/stephanie-mcclintock",
         "social": {}
       }
@@ -1212,8 +1238,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "julia.reed@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7814",
+        "address": "Room 307A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1224,8 +1250,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "liz.berry@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7860",
+        "address": "Room 132B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1238,8 +1264,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "julio.cortes@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7840",
+        "address": "Room 327, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1250,8 +1276,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "mary.fosse@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7864",
+        "address": "Room 368, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1264,8 +1290,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "larry.springer@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7822",
+        "address": "Room 437A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1276,8 +1302,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "roger.goodman@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7878",
+        "address": "Room 436B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1290,8 +1316,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "lillian.ortiz-self@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7972",
+        "address": "Room 434B, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1302,8 +1328,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "strom.peterson@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7950",
+        "address": "Room 311A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1316,8 +1342,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "lisa.callan@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7876",
+        "address": "Room 201A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1334,32 +1360,6 @@
         "social": {}
       }
     ],
-    "WA:state-house:016": [
-      {
-        "id": "ocd-person/db28a021-1409-4f8f-8d2b-4a2f8c2243ef",
-        "name": "Mark Klicker",
-        "office": "state-house",
-        "districtCode": "016",
-        "contactUrl": null,
-        "email": "mark.klicker@leg.wa.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://leg.wa.gov/legislators/member/mark-klicker",
-        "social": {}
-      },
-      {
-        "id": "ocd-person/43c0e02f-19f5-4c29-bcb7-e9975baa0e61",
-        "name": "Skyler Rude",
-        "office": "state-house",
-        "districtCode": "016",
-        "contactUrl": null,
-        "email": "skyler.rude@leg.wa.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {}
-      }
-    ],
     "WA:state-house:029": [
       {
         "id": "ocd-person/4929d403-f712-4fe4-9e99-ed62ad22b44f",
@@ -1368,8 +1368,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "melanie.morgan@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7906",
+        "address": "Room 132E, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1380,8 +1380,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sharlett.mena@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7996",
+        "address": "Room 319, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1394,8 +1394,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "monica.stonier@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7872",
+        "address": "Room 436A, Legislative Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1406,8 +1406,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "sharon.wylie@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7924",
+        "address": "Room 414, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1420,8 +1420,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "natasha.hill@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7888",
+        "address": "Room 327A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1432,8 +1432,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "timm.ormsby@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7946",
+        "address": "Room 315, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1446,8 +1446,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "nicole.macri@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7826",
+        "address": "Room 308A, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       },
@@ -1458,8 +1458,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "shaun.scott@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7920",
+        "address": "Room 329A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1472,8 +1472,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "rob.chase@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7984",
+        "address": "Room 225A, Joel Pritchard Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/rob-chase",
         "social": {}
       },
@@ -1484,8 +1484,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "suzanne.schmidt@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7820",
+        "address": "Room 468, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/suzanne-schmidt",
         "social": {}
       }
@@ -1498,8 +1498,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "adrian.cortes@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7634",
+        "address": "Room 411, Legislative Building P.O. Box 40418, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/adrian-cortes",
         "social": {}
       }
@@ -1512,8 +1512,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "annette.cleveland@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7696",
+        "address": "Room 223, John A. Cherberg Building P.O. Box 40449, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/annette-cleveland",
         "social": {}
       }
@@ -1526,8 +1526,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "bob.hasegawa@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7616",
+        "address": "Room 305, Legislative Building P.O. Box 40411, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/bob-hasegawa",
         "social": {}
       }
@@ -1540,8 +1540,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "chris.gildon@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7648",
+        "address": "Room 311A, Irv Newhouse Building P.O. Box 40425, Olympia, WA 98504",
         "website": "https://ChrisGildon.src.wastateleg.org/",
         "social": {}
       }
@@ -1554,8 +1554,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "claire.wilson@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7658",
+        "address": "Room 407, Legislative Building P.O. Box 40430, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/claire-wilson",
         "social": {}
       }
@@ -1568,8 +1568,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "claudia.kauffman@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7692",
+        "address": "Room 218, John A. Cherberg Building P.O. Box 40447, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/claudia-kauffman",
         "social": {}
       }
@@ -1582,8 +1582,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "curtis.king@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7626",
+        "address": "Room 340A, Irv Newhouse Building P.O. Box 40414, Olympia, WA 98504",
         "website": "https://CurtisKing.src.wastateleg.org/",
         "social": {}
       }
@@ -1596,8 +1596,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "deborah.krishnadasan@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7650",
+        "address": "Room 230, John A. Cherberg Building P.O. Box 40426, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/deborah-krishnadasan",
         "social": {}
       }
@@ -1610,8 +1610,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "derek.stanford@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7600",
+        "address": "Room 237, John A. Cherberg Building P.O. Box 40401, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/derek-stanford",
         "social": {}
       }
@@ -1624,8 +1624,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "drew.hansen@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7644",
+        "address": "Room 403, Legislative Building P.O. Box 40423, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1638,8 +1638,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "drew.macewen@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7668",
+        "address": "Room 321A, Irv Newhouse Building P.O. Box 40435, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1652,8 +1652,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "emily.alvarado@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7667",
+        "address": "Room 212, John A. Cherberg Building P.O. Box 40434, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/emily-alvarado",
         "social": {}
       }
@@ -1666,8 +1666,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "jamie.pedersen@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7628",
+        "address": "Room 307, Legislative Building P.O. Box 40443, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/jamie-pedersen",
         "social": {}
       }
@@ -1680,8 +1680,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "javier.valdez@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7690",
+        "address": "Room 226, John A. Cherberg Building P.O. Box 40446, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/javier-valdez",
         "social": {}
       }
@@ -1694,8 +1694,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "jeff.holy@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7610",
+        "address": "Room 312A, Irv Newhouse Building P.O. Box 40406, Olympia, WA 98504",
         "website": "https://JeffHoly.src.wastateleg.org/",
         "social": {}
       }
@@ -1708,8 +1708,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "jeff.wilson@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7636",
+        "address": "Room 330A, Irv Newhouse Building P.O. Box 40419, Olympia, WA 98504",
         "website": "https://JeffWilson.src.wastateleg.org/",
         "social": {}
       }
@@ -1722,8 +1722,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "jesse.salomon@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7662",
+        "address": "Room 239, John A. Cherberg Building P.O. Box 40432, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/jesse-salomon",
         "social": {}
       }
@@ -1736,8 +1736,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "jessica.bateman@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7642",
+        "address": "Room 409, Legislative Building P.O. Box 40422, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/17117",
         "social": {}
       }
@@ -1750,8 +1750,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "jim.mccune@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7602",
+        "address": "Room 210A, Irv Newhouse Building P.O. Box 40402, Olympia, WA 98504",
         "website": "https://JimMcCune.src.wastateleg.org/",
         "social": {}
       }
@@ -1764,8 +1764,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "john.braun@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7638",
+        "address": "Room 314, Legislative Building P.O. Box 40420, Olympia, WA 98504",
         "website": "https://JohnBraun.src.wastateleg.org/",
         "social": {}
       }
@@ -1778,8 +1778,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "john.lovick@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7686",
+        "address": "Room 235, John A. Cherberg Building P.O. Box 40444, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/john-lovick",
         "social": {}
       }
@@ -1792,8 +1792,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "judy.warnick@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7624",
+        "address": "Room 316, Legislative Building P.O. Box 40413, Olympia, WA 98504",
         "website": "https://JudyWarnick.src.wastateleg.org/",
         "social": {}
       }
@@ -1806,8 +1806,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "june.robinson@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7674",
+        "address": "Room 303, John A. Cherberg Building P.O. Box 40438, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1820,8 +1820,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "keith.goehner@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7622",
+        "address": "Room 331A, Irv Newhouse Building P.O. Box 40412, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1834,8 +1834,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "keith.wagoner@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7676",
+        "address": "Room 332A, Irv Newhouse Building P.O. Box 40439, Olympia, WA 98504",
         "website": "https://KeithWagoner.src.wastateleg.org/",
         "social": {}
       }
@@ -1848,8 +1848,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "leonard.christian@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7606",
+        "address": "Room 322A, Irv Newhouse Building P.O. Box 40404, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/leonard-christian",
         "social": {}
       }
@@ -1862,8 +1862,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "lisa.wellman@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7641",
+        "address": "Room 224, John A. Cherberg Building P.O. Box 40441, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/lisa-wellman",
         "social": {}
       }
@@ -1876,8 +1876,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "liz.lovelett@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7678",
+        "address": "Room 233, John A. Cherberg Building P.O. Box 40440, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/liz-lovelett",
         "social": {}
       }
@@ -1890,8 +1890,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "manka.dhingra@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7672",
+        "address": "Room 219, John A. Cherberg Building P.O. Box 40445, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/manka-dhingra",
         "social": {}
       }
@@ -1904,8 +1904,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "marcus.riccelli@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7604",
+        "address": "Room 309, Legislative Building P.O. Box 40403, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/marcus-riccelli",
         "social": {}
       }
@@ -1918,8 +1918,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "mark.schoesler@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7620",
+        "address": "Room 417, Legislative Building P.O. Box 40409, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/mark-schoesler",
         "social": {}
       }
@@ -1932,8 +1932,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "marko.liias@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7640",
+        "address": "Room 305, John A. Cherberg Building P.O. Box 40421, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/marko-liias",
         "social": {}
       }
@@ -1946,8 +1946,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "matt.boehnke@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7614",
+        "address": "Room 241A, Irv Newhouse Building P.O. Box 40408, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -1960,8 +1960,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "mike.chapman@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7646",
+        "address": "Room 402, Legislative Building P.O. Box 40424, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/mike-chapman",
         "social": {}
       }
@@ -1974,8 +1974,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "nikki.torres@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7684",
+        "address": "Room 323A, Irv Newhouse Building P.O. Box 40415, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/nikki-torres",
         "social": {}
       }
@@ -1988,8 +1988,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "noel.frame@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7670",
+        "address": "Room 215, John A. Cherberg Building P.O. Box 40436, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/noel-frame",
         "social": {}
       }
@@ -2002,8 +2002,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "paul.harris@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7632",
+        "address": "Room 242A, Irv Newhouse Building P.O. Box 40417, Olympia, WA 98504",
         "website": null,
         "social": {}
       }
@@ -2016,8 +2016,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "perry.dozier@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7630",
+        "address": "Room 342, Irv Newhouse Building P.O. Box 40416, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/perry-dozier",
         "social": {}
       }
@@ -2030,8 +2030,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "phil.fortunato@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7660",
+        "address": "Room 341A, Irv Newhouse Building P.O. Box 40431, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/phil-fortunato",
         "social": {}
       }
@@ -2044,8 +2044,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "rebecca.saldana@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7688",
+        "address": "Room 219, John A. Cherberg Building P.O. Box 40437, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/rebecca-salda%C3%B1a",
         "social": {}
       }
@@ -2058,8 +2058,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "ron.muzzall@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7618",
+        "address": "Room 316A, Legislative Building P.O. Box 40410, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/ron-muzzall",
         "social": {}
       }
@@ -2072,8 +2072,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "sharon.shewmake@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7682",
+        "address": "Room 215, John A. Cherberg Building P.O. Box 40442, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/sharon-shewmake",
         "social": {}
       }
@@ -2086,8 +2086,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "shelly.short@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7612",
+        "address": "Room 240A, Irv Newhouse Building P.O. Box 40407, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/shelly-short",
         "social": {}
       }
@@ -2100,8 +2100,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "steve.conway@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7656",
+        "address": "Room 241, John A. Cherberg Building P.O. Box 40429, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/steve-conway",
         "social": {}
       }
@@ -2114,8 +2114,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "tina.orwall@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7664",
+        "address": "Room 404, Legislative Building P.O. Box 40433, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/tina-orwall",
         "social": {}
       }
@@ -2128,8 +2128,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "t'wina.nobles@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7654",
+        "address": "Room 416, Legislative Building P.O. Box 40428, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/t'wina-nobles",
         "social": {}
       }
@@ -2142,8 +2142,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "vandana.slatter@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7694",
+        "address": "Room 213, John A. Cherberg Building P.O. Box 40448, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/vandana-slatter",
         "social": {}
       }
@@ -2170,8 +2170,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "yasmin.trudeau@leg.wa.gov",
-        "phone": null,
-        "address": null,
+        "phone": "360-786-7652",
+        "address": "Room 227, John A. Cherberg Building P.O. Box 40427, Olympia, WA 98504",
         "website": "https://leg.wa.gov/legislators/member/yasmin-trudeau",
         "social": {}
       }

@@ -1,9 +1,9 @@
 {
   "state": "FL",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "fl.csv": "42733355dd77898b269f735c1b1e81af2b74530158b25ec01964935e6af2976a"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "fl.csv": "025bf7b24a3b14604a916eef2eef4d312a8a245098dfaca65eefff241a8cf48c"
   },
   "byKey": {
     "FL:us-house:12": [
@@ -524,8 +524,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "adam.anderson@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5057",
+        "address": "Room 209, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4885&LegislativeTermId=90",
         "social": {}
       }
@@ -538,8 +538,8 @@
         "districtCode": "080",
         "contactUrl": null,
         "email": "adam.botana@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5080",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4782&LegislativeTermId=90",
         "social": {}
       }
@@ -552,8 +552,8 @@
         "districtCode": "112",
         "contactUrl": null,
         "email": "alex.rizo@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5112",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4796&LegislativeTermId=90",
         "social": {}
       }
@@ -566,8 +566,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "allison.tant@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5009",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4765&LegislativeTermId=90",
         "social": {}
       }
@@ -595,7 +595,7 @@
         "contactUrl": null,
         "email": "anthony.bonna@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5092",
         "social": {}
       }
@@ -623,7 +623,7 @@
         "contactUrl": null,
         "email": "ashley.herrmann@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5100",
         "social": {}
       }
@@ -678,8 +678,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "berny.jacques@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5059",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4886&LegislativeTermId=90",
         "social": {}
       }
@@ -692,8 +692,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "bill.conerly@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5072",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4920",
         "social": {}
       }
@@ -706,8 +706,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "bill.partington@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5028",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4912&LegislativeTermId=91",
         "social": {}
       }
@@ -720,8 +720,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "brad.yeager@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5056",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4882&LegislativeTermId=90",
         "social": {}
       }
@@ -735,7 +735,7 @@
         "contactUrl": null,
         "email": "brian.hawkins@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5108",
         "social": {}
       }
@@ -748,8 +748,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "brian.hodgers@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5032",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=5064&LegislativeTermId=91",
         "social": {}
       }
@@ -762,8 +762,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "bruce.antone@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5041",
+        "address": "Room 1101, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4269&LegislativeTermId=90",
         "social": {}
       }
@@ -776,8 +776,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "chase.tramont@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5030",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4867&LegislativeTermId=90",
         "social": {}
       }
@@ -790,8 +790,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "christine.hunschofsky@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5095",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4799&LegislativeTermId=90",
         "social": {}
       }
@@ -804,8 +804,8 @@
         "districtCode": "096",
         "contactUrl": null,
         "email": "dan.daley@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5096",
+        "address": "Room 403, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4757&LegislativeTermId=90",
         "social": {}
       }
@@ -832,8 +832,8 @@
         "districtCode": "084",
         "contactUrl": null,
         "email": "dana.trabulsy@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5084",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4788&LegislativeTermId=90",
         "social": {}
       }
@@ -846,8 +846,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "danny.nix@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5075",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4921&LegislativeTermId=91",
         "social": {}
       }
@@ -861,7 +861,7 @@
         "contactUrl": null,
         "email": "daphne.campbell@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4522",
         "social": {}
       }
@@ -875,7 +875,7 @@
         "contactUrl": null,
         "email": "darryl.block@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5095",
         "social": {}
       }
@@ -888,8 +888,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "daryl.campbell@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5099",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4843&LegislativeTermId=90",
         "social": {}
       }
@@ -902,8 +902,8 @@
         "districtCode": "111",
         "contactUrl": null,
         "email": "david.borrero@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5111",
+        "address": "Room 412, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4794&LegislativeTermId=90",
         "social": {}
       }
@@ -916,8 +916,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "dean.black@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5015",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4865&LegislativeTermId=90",
         "social": {}
       }
@@ -930,8 +930,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "debra.tendrich@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5089",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4924&LegislativeTermId=91",
         "social": {}
       }
@@ -944,8 +944,8 @@
         "districtCode": "114",
         "contactUrl": null,
         "email": "demi.busatta@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5114",
+        "address": "Room 222, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4800&LegislativeTermId=90",
         "social": {}
       }
@@ -959,7 +959,7 @@
         "contactUrl": null,
         "email": "elizabeth.holmes@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5101",
         "social": {}
       }
@@ -986,8 +986,8 @@
         "districtCode": "104",
         "contactUrl": null,
         "email": "felicia.robinson@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5104",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4791&LegislativeTermId=90",
         "social": {}
       }
@@ -1014,8 +1014,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "fiona.mcfarland@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5073",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4780&LegislativeTermId=90",
         "social": {}
       }
@@ -1028,8 +1028,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "gallop.franklin@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5008",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4863&LegislativeTermId=90",
         "social": {}
       }
@@ -1056,8 +1056,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "jj.grow@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5023",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4909",
         "social": {}
       }
@@ -1085,7 +1085,7 @@
         "contactUrl": null,
         "email": null,
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5082",
         "social": {}
       }
@@ -1099,7 +1099,7 @@
         "contactUrl": null,
         "email": "james.bush@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4011",
         "social": {}
       }
@@ -1112,8 +1112,8 @@
         "districtCode": "120",
         "contactUrl": null,
         "email": "james.mooney@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5120",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4797&LegislativeTermId=90",
         "social": {}
       }
@@ -1127,7 +1127,7 @@
         "contactUrl": null,
         "email": "jane.aman@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5097",
         "social": {}
       }
@@ -1154,8 +1154,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "jason.shoaf@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5007",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4756&LegislativeTermId=90",
         "social": {}
       }
@@ -1182,8 +1182,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "jennifer.jonsson@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5049",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4918",
         "social": {}
       }
@@ -1196,8 +1196,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "rita.harris@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5044",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4877&LegislativeTermId=90",
         "social": {}
       }
@@ -1210,8 +1210,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "jervonte.edmonds@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5088",
+        "address": "Room 1101, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4842&LegislativeTermId=90",
         "social": {}
       }
@@ -1224,8 +1224,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "jessica.baker@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5017",
+        "address": "Room 300, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4866&LegislativeTermId=90",
         "social": {}
       }
@@ -1238,8 +1238,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "john.snyder@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5086",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4787&LegislativeTermId=90",
         "social": {}
       }
@@ -1252,8 +1252,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "jon.albert@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5048",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4917&LegislativeTermId=91",
         "social": {}
       }
@@ -1267,7 +1267,7 @@
         "contactUrl": null,
         "email": "jon.fay@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5076",
         "social": {}
       }
@@ -1308,8 +1308,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "jose.alvarez@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5046",
+        "address": "Room 1402, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4916&LegislativeTermId=91",
         "social": {}
       }
@@ -1322,8 +1322,8 @@
         "districtCode": "119",
         "contactUrl": null,
         "email": "juancarlos.porras@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5119",
+        "address": "Room 334, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4898&LegislativeTermId=90",
         "social": {}
       }
@@ -1336,8 +1336,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "judson.sapp@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5020",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4907",
         "social": {}
       }
@@ -1350,8 +1350,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "karen.pittman@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5065",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4888&LegislativeTermId=90",
         "social": {}
       }
@@ -1364,8 +1364,8 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "kaylee.tuck@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5083",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4776&LegislativeTermId=90",
         "social": {}
       }
@@ -1378,8 +1378,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "kelly.skidmore@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5092",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4786&LegislativeTermId=90",
         "social": {}
       }
@@ -1392,8 +1392,8 @@
         "districtCode": "117",
         "contactUrl": null,
         "email": "kevin.chambliss@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5117",
+        "address": "Room 407, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4798&LegislativeTermId=90",
         "social": {}
       }
@@ -1406,8 +1406,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "kim.kendall@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5018",
+        "address": "PMB 223 2220 County Road 210 West, Suite 108, St. Johns, FL 32259",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4905",
         "social": {}
       }
@@ -1420,8 +1420,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "kim.berfield@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5058",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4210&LegislativeTermId=90",
         "social": {}
       }
@@ -1434,8 +1434,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "kimberly.daniels@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5014",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4652&LegislativeTermId=90",
         "social": {}
       }
@@ -1448,8 +1448,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "kiyan.michael@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5016",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4869&LegislativeTermId=90",
         "social": {}
       }
@@ -1476,8 +1476,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "leonard.spencer@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5045",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4915&LegislativeTermId=91",
         "social": {}
       }
@@ -1504,8 +1504,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "linda.chaney@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5061",
+        "address": "Room 303, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4778&LegislativeTermId=90",
         "social": {}
       }
@@ -1532,8 +1532,8 @@
         "districtCode": "097",
         "contactUrl": null,
         "email": "lisa.dunkley@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5097",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4893&LegislativeTermId=90",
         "social": {}
       }
@@ -1547,7 +1547,7 @@
         "contactUrl": null,
         "email": "lucia.baez-geller@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5098",
         "social": {}
       }
@@ -1588,8 +1588,8 @@
         "districtCode": "105",
         "contactUrl": null,
         "email": "marie.woodson@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5105",
+        "address": "Room 223, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4789&LegislativeTermId=90",
         "social": {}
       }
@@ -1644,8 +1644,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "michael.owen@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5070",
+        "address": "PMB 432 235 Apollo Beach Blvd., Apollo Beach, FL 33572",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4919",
         "social": {}
       }
@@ -1658,8 +1658,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "michelle.salzman@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5001",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4763&LegislativeTermId=90",
         "social": {}
       }
@@ -1673,7 +1673,7 @@
         "contactUrl": null,
         "email": "mike.friend@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5099",
         "social": {}
       }
@@ -1686,8 +1686,8 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "mike.giallombardo@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5079",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4783&LegislativeTermId=90",
         "social": {}
       }
@@ -1700,8 +1700,8 @@
         "districtCode": "118",
         "contactUrl": null,
         "email": "mike.redondo@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5118",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4902&LegislativeTermId=90",
         "social": {}
       }
@@ -1714,8 +1714,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "mitch.rosenwald@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5098",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4927&LegislativeTermId=91",
         "social": {}
       }
@@ -1728,8 +1728,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "nan.cobb@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5026",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4910",
         "social": {}
       }
@@ -1742,8 +1742,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "nathan.boyles@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5003",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=5063",
         "social": {}
       }
@@ -1757,7 +1757,7 @@
         "contactUrl": null,
         "email": "nick.pachota@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flhouse.gov/Sections/Representatives/details.aspx?MemberId=5079",
         "social": {}
       }
@@ -1798,8 +1798,8 @@
         "districtCode": "115",
         "contactUrl": null,
         "email": "omar.blanco@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5115",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4929",
         "social": {}
       }
@@ -1812,8 +1812,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "peggy.gossettseidman@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5091",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4891&LegislativeTermId=90",
         "social": {}
       }
@@ -1826,8 +1826,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rashon.young@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5040",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=5065",
         "social": {}
       }
@@ -1840,8 +1840,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "randy.maggard@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5054",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4758&LegislativeTermId=90",
         "social": {}
       }
@@ -1854,8 +1854,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "richard.gentry@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5027",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4911",
         "social": {}
       }
@@ -1868,8 +1868,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "rob.long@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5090",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5067",
         "social": {}
       }
@@ -1882,8 +1882,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "robert.brackett@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5034",
+        "address": "Room 209, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4870&LegislativeTermId=90",
         "social": {}
       }
@@ -1896,8 +1896,8 @@
         "districtCode": "103",
         "contactUrl": null,
         "email": "robin.bartleman@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5103",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4793&LegislativeTermId=90",
         "social": {}
       }
@@ -1910,8 +1910,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "ryan.chamberlin@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5024",
+        "address": "Room 1401, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4901&LegislativeTermId=90",
         "social": {}
       }
@@ -1925,7 +1925,7 @@
         "contactUrl": null,
         "email": "ryan.gill@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5077",
         "social": {}
       }
@@ -1938,8 +1938,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sam.garrison@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5011",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4767&LegislativeTermId=90",
         "social": {}
       }
@@ -1952,8 +1952,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sam.greco@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5019",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4906",
         "social": {}
       }
@@ -1966,8 +1966,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "samantha.scott@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5052",
+        "address": "Room 1401, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5070",
         "social": {}
       }
@@ -1981,7 +1981,7 @@
         "contactUrl": null,
         "email": "samuel.santiago@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5109",
         "social": {}
       }
@@ -1994,8 +1994,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "shane.abbott@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5005",
+        "address": "Room 200, House Office Building 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4864&LegislativeTermId=90",
         "social": {}
       }
@@ -2009,7 +2009,7 @@
         "contactUrl": null,
         "email": "susan.frantz@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5080",
         "social": {}
       }
@@ -2022,8 +2022,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "taylor.yarkosky@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5025",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4868&LegislativeTermId=90",
         "social": {}
       }
@@ -2050,8 +2050,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "patt.maney@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5004",
+        "address": "Room 222, The Capitol 402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4764&LegislativeTermId=90",
         "social": {}
       }
@@ -2064,8 +2064,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "tiffany.esposito@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5077",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4892&LegislativeTermId=90",
         "social": {}
       }
@@ -2079,7 +2079,7 @@
         "contactUrl": null,
         "email": "todd.delmay@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5102",
         "social": {}
       }
@@ -2092,8 +2092,8 @@
         "districtCode": "110",
         "contactUrl": null,
         "email": "tom.fabricio@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5110",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4792&LegislativeTermId=90",
         "social": {}
       }
@@ -2106,8 +2106,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "traci.koster@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5066",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4779&LegislativeTermId=90",
         "social": {}
       }
@@ -2121,7 +2121,7 @@
         "contactUrl": null,
         "email": "tricia.berry@flhouse.gov",
         "phone": null,
-        "address": null,
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5081",
         "social": {}
       }
@@ -2134,8 +2134,8 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "vanessa.oliver@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5076",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4922",
         "social": {}
       }
@@ -2148,8 +2148,8 @@
         "districtCode": "107",
         "contactUrl": null,
         "email": "wallace.aristide@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5107",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4928",
         "social": {}
       }
@@ -2176,8 +2176,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "webster.barnaby@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5029",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4770&LegislativeTermId=90",
         "social": {}
       }
@@ -2190,8 +2190,8 @@
         "districtCode": "081",
         "contactUrl": null,
         "email": "yvette.benarroch@flhouse.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-717-5081",
+        "address": "402 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/custom/details.aspx?MemberId=4923",
         "social": {}
       }
@@ -2204,8 +2204,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "calatayud.alexis@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5038",
+        "address": "Room 305, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S38",
         "social": {}
       }
@@ -2218,8 +2218,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rodriguez.anamaria@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5040",
+        "address": "Room 411, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S40",
         "social": {}
       }
@@ -2232,8 +2232,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "gantt.ashley@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5034",
+        "address": "Room 214, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4897&LegislativeTermId=90",
         "social": {}
       }
@@ -2246,8 +2246,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "sharief.barbara@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5035",
+        "address": "Room 205, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flsenate.gov/Senators/S35",
         "social": {}
       }
@@ -2260,8 +2260,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "albritton.ben@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5027",
+        "address": "Room 316, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S27",
         "social": {}
       }
@@ -2274,8 +2274,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "nathan.brian@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5014",
+        "address": "Room 224, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flsenate.gov/Senators/S14",
         "social": {}
       }
@@ -2288,8 +2288,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "smith.carlos@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5017",
+        "address": "Room 214, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flsenate.gov/Senators/S17",
         "social": {}
       }
@@ -2302,8 +2302,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "nocco.chris@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5021",
+        "address": "Room 202, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flsenate.gov/Senators/S21",
         "social": {}
       }
@@ -2316,8 +2316,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "yarborough.clay@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5004",
+        "address": "Room 412, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S4",
         "social": {}
       }
@@ -2330,8 +2330,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "burton.colleen@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5012",
+        "address": "Room 408, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S12",
         "social": {}
       }
@@ -2344,8 +2344,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "simon.corey@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5003",
+        "address": "Room 303, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S3",
         "social": {}
       }
@@ -2358,8 +2358,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "burgess.danny@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5023",
+        "address": "Room 411, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S23",
         "social": {}
       }
@@ -2372,8 +2372,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "silvers.david@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5026",
+        "address": "Room 228, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4627&LegislativeTermId=90",
         "social": {}
       }
@@ -2386,8 +2386,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "mayfield.debbie@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5019",
+        "address": "Room 302, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S19",
         "social": {}
       }
@@ -2400,8 +2400,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "gaetz.don@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5001",
+        "address": "Room 405, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flsenate.gov/Senators/s1",
         "social": {}
       }
@@ -2414,8 +2414,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "grall.erin@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5029",
+        "address": "Room 316, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S29",
         "social": {}
       }
@@ -2428,8 +2428,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "driskell.fentrice@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5016",
+        "address": "Room 212, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4745&LegislativeTermId=90",
         "social": {}
       }
@@ -2442,8 +2442,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "harrell.gayle@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5031",
+        "address": "Room 404, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S31",
         "social": {}
       }
@@ -2456,8 +2456,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "garcia.ileana@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5036",
+        "address": "Room 314, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S36",
         "social": {}
       }
@@ -2470,8 +2470,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "johansson.jake@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5008",
+        "address": "Room 412, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flsenate.gov/Senators/S8",
         "social": {}
       }
@@ -2484,8 +2484,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "buchanan.james@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5022",
+        "address": "Room 413, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4731&LegislativeTermId=90",
         "social": {}
       }
@@ -2498,8 +2498,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "pizzo.jason@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5037",
+        "address": "Room 305, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S37",
         "social": {}
       }
@@ -2512,8 +2512,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "trumbull.jay@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5002",
+        "address": "Room 416, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S2",
         "social": {}
       }
@@ -2526,8 +2526,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "bradley.jennifer@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5006",
+        "address": "Room 406, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S6",
         "social": {}
       }
@@ -2540,8 +2540,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "boyd.jim@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5020",
+        "address": "Room 409, The Capitol 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S20",
         "social": {}
       }
@@ -2568,8 +2568,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "martin.jonathan@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5033",
+        "address": "Room 315, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S33",
         "social": {}
       }
@@ -2582,8 +2582,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "truenow.keith@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5013",
+        "address": "Room 410, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4772&LegislativeTermId=90",
         "social": {}
       }
@@ -2596,8 +2596,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "arrington.kristen@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5025",
+        "address": "Room 210, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4774&LegislativeTermId=90",
         "social": {}
       }
@@ -2610,8 +2610,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "bracydavis.lavon@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5015",
+        "address": "Room 226, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4874&LegislativeTermId=90",
         "social": {}
       }
@@ -2624,8 +2624,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "book.lauren@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5030",
+        "address": "Room 220, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S35",
         "social": {}
       }
@@ -2638,8 +2638,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "melo.lauren@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5028",
+        "address": "Room 306, Senate Building 404 South Monroe Street, Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4784&LegislativeTermId=90",
         "social": {}
       }
@@ -2652,8 +2652,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "bernard.mack@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5024",
+        "address": "Room 216, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4422&SessionId=70",
         "social": {}
       }
@@ -2666,8 +2666,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "diceglie.nick@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5018",
+        "address": "Room 414, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S18",
         "social": {}
       }
@@ -2680,8 +2680,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "massullo.ralph@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5011",
+        "address": "Room 313, Senate Office Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4624&LegislativeTermId=90",
         "social": {}
       }
@@ -2694,8 +2694,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "osgood.rosalind@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5032",
+        "address": "Room 213, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S32",
         "social": {}
       }
@@ -2708,8 +2708,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "mcclain.stan@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5009",
+        "address": "Room 309, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4658&LegislativeTermId=90",
         "social": {}
       }
@@ -2722,8 +2722,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "leek.tom@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5007",
+        "address": "Room 413, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4662&LegislativeTermId=90",
         "social": {}
       }
@@ -2736,8 +2736,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "davis.tracie@flsenate.gov",
-        "phone": null,
-        "address": null,
+        "phone": "850-487-5005",
+        "address": "Room 222, Senate Building 404 S. Monroe St., Tallahassee, FL 32399",
         "website": "https://flsenate.gov/Senators/2022-2024/S5",
         "social": {}
       }

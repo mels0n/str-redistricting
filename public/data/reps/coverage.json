@@ -42,6 +42,11 @@
     }
   },
   "CA": {
+    "us-house": {
+      "vacant": [
+        "CA-34"
+      ]
+    },
     "state-house": {
       "matched": 80,
       "unmatched": []
@@ -52,6 +57,11 @@
     }
   },
   "CO": {
+    "us-house": {
+      "vacant": [
+        "CO-04"
+      ]
+    },
     "state-house": {
       "matched": 65,
       "unmatched": []
@@ -104,10 +114,8 @@
       "unmatched": []
     },
     "state-senate": {
-      "matched": 55,
-      "unmatched": [
-        "012"
-      ]
+      "matched": 56,
+      "unmatched": []
     }
   },
   "HI": {
@@ -166,8 +174,10 @@
   },
   "KS": {
     "state-house": {
-      "matched": 125,
-      "unmatched": []
+      "matched": 124,
+      "unmatched": [
+        "007"
+      ]
     },
     "state-senate": {
       "matched": 40,
@@ -205,8 +215,10 @@
       "unmatched": []
     },
     "state-senate": {
-      "matched": 35,
-      "unmatched": []
+      "matched": 34,
+      "unmatched": [
+        "029"
+      ]
     }
   },
   "MD": {
@@ -259,11 +271,8 @@
   },
   "MS": {
     "state-house": {
-      "matched": 120,
-      "unmatched": [
-        "070",
-        "077"
-      ]
+      "matched": 122,
+      "unmatched": []
     },
     "state-senate": {
       "matched": 51,
@@ -346,10 +355,8 @@
   },
   "NM": {
     "state-house": {
-      "matched": 67,
+      "matched": 69,
       "unmatched": [
-        "037",
-        "041",
         "064"
       ]
     },
@@ -364,9 +371,10 @@
       "unmatched": []
     },
     "state-senate": {
-      "matched": 62,
+      "matched": 61,
       "unmatched": [
-        "012"
+        "012",
+        "035"
       ]
     }
   },
@@ -392,10 +400,8 @@
   },
   "OH": {
     "state-house": {
-      "matched": 98,
-      "unmatched": [
-        "089"
-      ]
+      "matched": 99,
+      "unmatched": []
     },
     "state-senate": {
       "matched": 32,
@@ -406,17 +412,12 @@
   },
   "OK": {
     "state-house": {
-      "matched": 99,
-      "unmatched": [
-        "077",
-        "099"
-      ]
+      "matched": 101,
+      "unmatched": []
     },
     "state-senate": {
-      "matched": 47,
-      "unmatched": [
-        "024"
-      ]
+      "matched": 48,
+      "unmatched": []
     }
   },
   "OR": {
@@ -473,10 +474,8 @@
   },
   "TN": {
     "state-house": {
-      "matched": 98,
-      "unmatched": [
-        "084"
-      ]
+      "matched": 99,
+      "unmatched": []
     },
     "state-senate": {
       "matched": 33,
@@ -490,17 +489,17 @@
       ]
     },
     "state-house": {
-      "matched": 148,
+      "matched": 146,
       "unmatched": [
         "001",
-        "093"
+        "093",
+        "096",
+        "098"
       ]
     },
     "state-senate": {
-      "matched": 30,
-      "unmatched": [
-        "022"
-      ]
+      "matched": 31,
+      "unmatched": []
     }
   },
   "UT": {
@@ -527,10 +526,8 @@
   },
   "VA": {
     "state-house": {
-      "matched": 99,
-      "unmatched": [
-        "020"
-      ]
+      "matched": 100,
+      "unmatched": []
     },
     "state-senate": {
       "matched": 40,
@@ -549,8 +546,10 @@
   },
   "WV": {
     "state-house": {
-      "matched": 100,
-      "unmatched": []
+      "matched": 99,
+      "unmatched": [
+        "023"
+      ]
     },
     "state-senate": {
       "matched": 17,

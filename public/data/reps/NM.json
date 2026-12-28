@@ -1,9 +1,9 @@
 {
   "state": "NM",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "nm.csv": "77b6077755be7e82cf68cd34e1b80a9bd42a422ed8aeb34cf0e688c7bc5deed7"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "nm.csv": "d387f092c7ac340235f50003700491155de205d7ce5c0c7847a7a3a79c6a638e"
   },
   "byKey": {
     "NM:us-senate:state": [
@@ -101,8 +101,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "alan.martinez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4758",
+        "address": "State Capitol Room 125B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMAAL",
         "social": {}
       }
@@ -115,8 +115,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "andrea@andrearomero.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4344",
+        "address": "State Capitol Room 312A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/andreadromero/",
         "social": {
           "x": "aromero_nm",
@@ -133,8 +133,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "angelica.rubio@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4210",
+        "address": "State Capitol Room 204B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/angelicarubio/",
         "social": {
           "x": "anrubio",
@@ -151,8 +151,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "angelita.mejia@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4467",
+        "address": "Room 203F, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMEAN",
         "social": {}
       }
@@ -165,8 +165,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "anita.gonzales@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4255",
+        "address": "Room 203AN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HGOAN",
         "social": {}
       }
@@ -179,8 +179,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "art.delacruz@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4333",
+        "address": "State Capitol Room 327A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HDELA",
         "social": {}
       }
@@ -193,8 +193,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "bill.hall@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4336",
+        "address": "Room 203DN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HHABI",
         "social": {}
       }
@@ -207,8 +207,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "brian.baca@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4221",
+        "address": "State Capitol Room 202A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HBACB",
         "social": {}
       }
@@ -221,8 +221,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "catherine.cullen@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4226",
+        "address": "State Capitol Room 203B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HCUCA",
         "social": {}
       }
@@ -235,8 +235,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "c.brown.nm55@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4227",
+        "address": "State Capitol Room 203A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/cathrynnbrown/",
         "social": {
           "x": "cathrynnbrown",
@@ -252,8 +252,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "charlotte.little@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4432",
+        "address": "State Capitol Room 413F, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HLITC",
         "social": {}
       }
@@ -266,8 +266,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "christine.chandler@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4411",
+        "address": "State Capitol Room 308A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/christine-chandler-b567865a/",
         "social": {
           "x": "Christine4nm",
@@ -284,8 +284,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "cristina.parajon@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4436",
+        "address": "State Capitol Room 413C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HPARA",
         "social": {}
       }
@@ -298,8 +298,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "cynthia.borrego@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4236",
+        "address": "State Capitol Room 413E, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HBORR",
         "social": {}
       }
@@ -312,8 +312,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "dwonda.johnson@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4433",
+        "address": "State Capitol Room 413D, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HJOHD",
         "social": {
           "facebook": "DoreenWondaJohnson"
@@ -328,8 +328,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "dayan.hochman-vigil@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4777",
+        "address": "State Capitol Room 134C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/day-hochman-vigil-3536a036/",
         "social": {
           "x": "dayhochmanvigil",
@@ -346,8 +346,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "debbie.sarinana@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4438",
+        "address": "State Capitol Room 413B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/debra-sarinana-05a362141/",
         "social": {
           "x": "SarinanaDebbie",
@@ -363,8 +363,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "derrick.lente@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4420",
+        "address": "State Capitol Room 316B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HLENT",
         "social": {
           "facebook": "derrickjlentefornmhousedistrict65",
@@ -380,8 +380,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "diane.torres-velasquez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4255",
+        "address": "Room 203A, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HTOLE",
         "social": {}
       }
@@ -394,8 +394,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "doreen.gallegos@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4329",
+        "address": "State Capitol Room 306A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HGADO",
         "social": {
           "x": "doreen4staterep",
@@ -411,8 +411,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "elaine.senacortez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4450",
+        "address": "Room 203G, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HSEEL",
         "social": {}
       }
@@ -425,8 +425,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "eleanor.chavez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4242",
+        "address": "State Capitol Room 205B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HCHAL",
         "social": {}
       }
@@ -439,8 +439,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "liz.thomson@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4425",
+        "address": "State Capitol Room 314B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HTHOE",
         "social": {
           "x": "lizthomsonnm",
@@ -456,8 +456,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "andres.romero@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4842",
+        "address": "State Capitol Room 313B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HROMA",
         "social": {
           "x": "andresromeronm",
@@ -473,8 +473,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "gail@gailfornewmexico.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4758",
+        "address": "State Capitol Room 125C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HARMG",
         "social": {
           "x": "gail4nm",
@@ -491,8 +491,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "harlan.vincent@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4450",
+        "address": "Room 203GN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HVINC",
         "social": {}
       }
@@ -505,8 +505,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "jack.chatfield@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4467",
+        "address": "Room 203FN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HCHAT",
         "social": {
           "facebook": "jackchatfieldhd67"
@@ -521,8 +521,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "janelle.anyanonu@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4435",
+        "address": "State Capitol Room 413A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HANYA",
         "social": {}
       }
@@ -535,8 +535,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "javier.martinez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4782",
+        "address": "State Capitol Room 104, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMARJ",
         "social": {
           "x": "javierfornm",
@@ -553,8 +553,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "jenifer.jones@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4227",
+        "address": "State Capitol Room 203A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HJONJ",
         "social": {}
       }
@@ -567,8 +567,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "jimmy.mason@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4220",
+        "address": "State Capitol Room 202B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMASO",
         "social": {}
       }
@@ -581,8 +581,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "john.block@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4453",
+        "address": "Room 203H, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HBLOC",
         "social": {}
       }
@@ -595,8 +595,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "jonathan.henry@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4221",
+        "address": "State Capitol Room 202A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HHENR",
         "social": {}
       }
@@ -609,8 +609,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "joseph.hernandez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4233",
+        "address": "State Capitol Room 204A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HHEJO",
         "social": {}
       }
@@ -623,8 +623,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "joseph.sanchez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4233",
+        "address": "State Capitol Room 204A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HSAJO",
         "social": {
           "x": "josephsancheznm",
@@ -640,8 +640,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "joshua.hernandez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4215",
+        "address": "State Capitol Room 201A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HHERN",
         "social": {}
       }
@@ -654,8 +654,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "joy.garratt@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4341",
+        "address": "State Capitol Room 313A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/joygarratt/",
         "social": {
           "x": "joyousgarratt",
@@ -686,8 +686,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "kristina.ortez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4840",
+        "address": "State Capitol Room 312B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HORTE",
         "social": {}
       }
@@ -700,9 +700,23 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "linda.serrato@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4243",
+        "address": "State Capitol Room 205A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HSERR",
+        "social": {}
+      }
+    ],
+    "NM:state-house:037": [
+      {
+        "id": "ocd-person/2793d19f-05a1-4f8e-a118-f4a692692780",
+        "name": "Lori Martinez",
+        "office": "state-house",
+        "districtCode": "037",
+        "contactUrl": null,
+        "email": "lori.martinez@nmlegis.gov",
+        "phone": null,
+        "address": "Santa Fe, NM 87501",
+        "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMALO",
         "social": {}
       }
     ],
@@ -714,8 +728,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "luis.terrazas@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4336",
+        "address": "Room 203DN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HTERR",
         "social": {}
       }
@@ -728,8 +742,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "marian.matthews@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4248",
+        "address": "State Capitol Room 206B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/marianmatthews/",
         "social": {
           "x": "Hd27Marian",
@@ -745,8 +759,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "marianna.anaya@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4254",
+        "address": "Room 203CN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HANMA",
         "social": {}
       }
@@ -759,8 +773,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "mark.duncan@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4226",
+        "address": "State Capitol Room 203B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HDUNC",
         "social": {}
       }
@@ -773,8 +787,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "mark.murphy@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4454",
+        "address": "Room 203IN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMURP",
         "social": {}
       }
@@ -787,8 +801,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "martha.garcia@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4464",
+        "address": "Room 203B, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/members/Legislator?SponCode=HGAMA",
         "social": {}
       }
@@ -801,8 +815,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "martin.zamora@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4211",
+        "address": "Room 203E, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HZAMO",
         "social": {
           "x": "repmartinzamora"
@@ -817,8 +831,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "matthew.mcqueen@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4423",
+        "address": "State Capitol Room 316A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/matthew-mcqueen-86a8322/",
         "social": {
           "x": "mcqueenfornm",
@@ -834,8 +848,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "meredith.dixon@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4320",
+        "address": "State Capitol Room 304C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HDIXO",
         "social": {}
       }
@@ -848,8 +862,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "micaela.cadena@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4210",
+        "address": "State Capitol Room 204B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/micaela-cadena-95541a183/",
         "social": {
           "facebook": "laracadena4nm"
@@ -864,8 +878,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "miguel.garcia@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4242",
+        "address": "State Capitol Room 205B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HGAMP",
         "social": {}
       }
@@ -878,8 +892,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "nathan.small@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4319",
+        "address": "State Capitol Room 304B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/nathan-small-20685816/",
         "social": {
           "x": "nathanlcnm",
@@ -895,8 +909,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "nicole.chavez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4214",
+        "address": "State Capitol Room 201B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HCHNI",
         "social": {}
       }
@@ -909,9 +923,23 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "pamelya.herndon@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4248",
+        "address": "State Capitol Room 206B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HHEPA",
+        "social": {}
+      }
+    ],
+    "NM:state-house:041": [
+      {
+        "id": "ocd-person/c29904dc-d8b9-4944-9fa7-1587bdd7d234",
+        "name": "Pancha Jaramillo",
+        "office": "state-house",
+        "districtCode": "041",
+        "contactUrl": null,
+        "email": "yolanda.jaramillo@nmlegis.gov",
+        "phone": null,
+        "address": "Santa Fe, NM 87501",
+        "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HJAYO",
         "social": {}
       }
     ],
@@ -923,8 +951,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "patricia.lundstrom@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4249",
+        "address": "State Capitol Room 206A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/patty-lundstrom-a47ba450/",
         "social": {
           "facebook": "patricia.lundstrom.1"
@@ -939,8 +967,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "pat.roybalcaballero@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4416",
+        "address": "State Capitol Room 314A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/patricia-roybal-caballero-2007b135/",
         "social": {
           "x": "proybalcaballer",
@@ -957,8 +985,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "michelle.abeyta@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4254",
+        "address": "Room 203CN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/members/Legislator?SponCode=HABMI",
         "social": {}
       }
@@ -971,8 +999,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "randall.pettigrew@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4220",
+        "address": "State Capitol Room 202B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HPETT",
         "social": {}
       }
@@ -985,8 +1013,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "raymundo.lara@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4777",
+        "address": "State Capitol Room 134A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HLARA",
         "social": {
           "facebook": "RayLaraforStateRepresentative"
@@ -1001,8 +1029,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rebecca.dow@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4758",
+        "address": "State Capitol Room 125A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/rebecca-dow-43670a15/",
         "social": {
           "x": "reprebeccadow",
@@ -1019,8 +1047,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "reena.szczepanski@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4777",
+        "address": "State Capitol Room 134B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HSCZE",
         "social": {}
       }
@@ -1033,8 +1061,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "rod.montoya@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4454",
+        "address": "Room 203IN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMONR",
         "social": {
           "facebook": "rod.montoya.186"
@@ -1049,8 +1077,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "sarah.silva@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4436",
+        "address": "State Capitol Room 413C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HSISA",
         "social": {}
       }
@@ -1063,8 +1091,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "stefani.lord@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4453",
+        "address": "Room 203HN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HLORD",
         "social": {}
       }
@@ -1077,8 +1105,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "tanya.mirabalmoya@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4214",
+        "address": "State Capitol Room 201B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HMIRA",
         "social": {}
       }
@@ -1091,8 +1119,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "tara.lujan@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4236",
+        "address": "State Capitol Room 413E, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HLUTA",
         "social": {}
       }
@@ -1105,8 +1133,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "yanira.gurrola@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4435",
+        "address": "State Capitol Room 413A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HGURR",
         "social": {}
       }
@@ -1119,8 +1147,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "angel.charley@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4513",
+        "address": "State Capitol Room 416D, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SCHAR",
         "social": {}
       }
@@ -1133,8 +1161,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "anthony.thornton@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4274",
+        "address": "State Capitol Room 415E, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=STHOR",
         "social": {}
       }
@@ -1147,8 +1175,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "a.sedillolopez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4389",
+        "address": "State Capitol Room 218B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/antoinette-sedillo-lopez-ab3a5014/",
         "social": {
           "x": "asl4justice4all",
@@ -1165,8 +1193,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "antonio.maestas@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4373",
+        "address": "State Capitol Room 300C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://nmlegis.gov/Members/Legislator?SponCode=smaem",
         "social": {
           "x": "RepMoe",
@@ -1182,8 +1210,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "benny.shendo@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4264",
+        "address": "State Capitol Room 325A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SSHEN",
         "social": {
           "facebook": "BennyShendoforNMSenate"
@@ -1198,8 +1226,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "csecows@aol.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4381",
+        "address": "State Capitol Room 415H, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HEZZE",
         "social": {
           "x": "candyezzell",
@@ -1215,8 +1243,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "carrie.hamblen@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4310",
+        "address": "State Capitol Room 323A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SHAMB",
         "social": {}
       }
@@ -1229,8 +1257,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "cindy.nava@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4736",
+        "address": "State Capitol Room 120A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SNACI",
         "social": {}
       }
@@ -1243,8 +1271,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "craig.brandt@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4703",
+        "address": "State Capitol Room 414D, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/craigbrandtnm/",
         "social": {
           "x": "Craig4NM",
@@ -1260,8 +1288,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "crystal.diamond@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4369",
+        "address": "State Capitol Room 414C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SBRAC",
         "social": {}
       }
@@ -1274,8 +1302,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "david@ramirezandsonsinc.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4877",
+        "address": "State Capitol Room 109B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/david-gallegos-02427756/",
         "social": {
           "x": "gallegos4nm"
@@ -1290,8 +1318,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "debbie.o'malley@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4306",
+        "address": "State Capitol Room 218C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SOMAL",
         "social": {}
       }
@@ -1304,8 +1332,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "lstefanics@msn.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4377",
+        "address": "State Capitol Room 328B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/liz-stefanics-140488151/",
         "social": {
           "facebook": "SenatorLizStefanics"
@@ -1320,8 +1348,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "gabriel.ramos@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4391",
+        "address": "State Capitol Room 414A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/gabriel-ramos-a5aa74109/",
         "social": {
           "facebook": "NMSenRamos"
@@ -1336,8 +1364,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "george.munoz@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4371",
+        "address": "State Capitol Room 325B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SMUNO",
         "social": {
           "x": "munozfornm",
@@ -1353,8 +1381,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "harold.popejr@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4380",
+        "address": "State Capitol Room 301A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SPOPE",
         "social": {}
       }
@@ -1367,8 +1395,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "heather.berghmans@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4726",
+        "address": "State Capitol Room 416C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SBERG",
         "social": {}
       }
@@ -1381,8 +1409,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "townsend@pvtn.net",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4366",
+        "address": "State Capitol Room 415C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/jim-townsend-5897b633/",
         "social": {
           "x": "LeaderTownsend",
@@ -1398,8 +1426,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "jay.block@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4702",
+        "address": "State Capitol Room 415A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SBLOC",
         "social": {}
       }
@@ -1412,8 +1440,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "jeff.steinborn@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4862",
+        "address": "State Capitol Room 218A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/jeff-steinborn-57879346/",
         "social": {
           "x": "jeff4nm",
@@ -1429,8 +1457,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "joseph.cervantes@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4861",
+        "address": "State Capitol Room 319A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SCERV",
         "social": {
           "x": "senjoecervantes",
@@ -1446,8 +1474,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "jas4nm@gmail.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4375",
+        "address": "State Capitol Room 414B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SSANJ",
         "social": {}
       }
@@ -1460,8 +1488,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "katy.duhigg@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4270",
+        "address": "State Capitol Room 320A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SDUHI",
         "social": {}
       }
@@ -1474,8 +1502,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "larry.scott@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4701",
+        "address": "State Capitol Room 415B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HSCOT",
         "social": {}
       }
@@ -1488,8 +1516,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "leo.jaramillo@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4260",
+        "address": "State Capitol Room 300D, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SJARA",
         "social": {}
       }
@@ -1502,8 +1530,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "linda.lopez@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4482",
+        "address": "State Capitol Room 300A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/linda-lopez-018b9111/",
         "social": {
           "x": "lopez4gov",
@@ -1519,8 +1547,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "linda.trujillo@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4863",
+        "address": "State Capitol Room 119A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HTRUL",
         "social": {
           "x": "jellybeanlaw4"
@@ -1535,8 +1563,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "martin.hickey@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4487",
+        "address": "State Capitol Room 300B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SHICK",
         "social": {}
       }
@@ -1549,8 +1577,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "michael.padilla@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4361",
+        "address": "State Capitol Room 416E, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/michaelpadilla1/",
         "social": {
           "x": "SenPadilla",
@@ -1567,8 +1595,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "mimi.stewart@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4734",
+        "address": "State Capitol Room 105A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SSTEW",
         "social": {
           "x": "Sen_MimiStewart",
@@ -1585,8 +1613,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "natalie.figueroa@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4266",
+        "address": "State Capitol Room 416G, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/natalie-figueroa-150a0670/",
         "social": {
           "facebook": "Natalie4NM"
@@ -1601,8 +1629,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "nicole.tobiassen@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4278",
+        "address": "State Capitol Room 415G, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=STOBI",
         "social": {}
       }
@@ -1615,8 +1643,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "pat.boone@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4393",
+        "address": "State Capitol Room 415D, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SBOON",
         "social": {}
       }
@@ -1629,8 +1657,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "pat.woods@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4853",
+        "address": "State Capitol Room 109C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/pat-woods-abb44b46/",
         "social": {}
       }
@@ -1643,8 +1671,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "pete.campos@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4267",
+        "address": "State Capitol Room 302B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://petecampos.com",
         "social": {
           "x": "senpetecampos",
@@ -1660,8 +1688,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "peter.wirth@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4272",
+        "address": "State Capitol Room 416F, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SWIRT",
         "social": {
           "x": "senatorwirth"
@@ -1676,8 +1704,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "rex.wilson@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4395",
+        "address": "State Capitol Room 415F, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SWIRE",
         "social": {}
       }
@@ -1690,8 +1718,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "roberto.gonzales@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4362",
+        "address": "State Capitol Room 217A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SGONZ",
         "social": {}
       }
@@ -1704,8 +1732,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "shannon.pinto@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4835",
+        "address": "State Capitol Room 301B, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SPINS",
         "social": {
           "facebook": "Shannon4NM"
@@ -1720,8 +1748,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "steve.lanier@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4724",
+        "address": "State Capitol Room 415I, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SLANI",
         "social": {}
       }
@@ -1734,8 +1762,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "bill@williamsharer.com",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4877",
+        "address": "State Capitol Room 109A, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.linkedin.com/in/william-sharer-71248033/",
         "social": {
           "x": "billsharer",
@@ -1751,8 +1779,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "bill.soules@nmlegis.gov",
-        "phone": null,
-        "address": null,
+        "phone": "505-986-4834",
+        "address": "State Capitol Room 328C, New Mexico 490 Old Santa Fe Trail, Santa Fe, NM 87501",
         "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=SSOUL",
         "social": {
           "x": "senatorsoules",

@@ -1,9 +1,9 @@
 {
   "state": "UT",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "ut.csv": "2d09d4e0141eca1db8771b180fe70495fbed45a5e5eab06714b6dab3c19dff59"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "ut.csv": "b92fe891fd48896e91ab224744563e8f6918111fbfe2b779e5a99d20e7901cfe"
   },
   "byKey": {
     "UT:us-senate:state": [
@@ -120,8 +120,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "corymaloy@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414486",
         "social": {}
       }
@@ -134,8 +134,8 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "astoddard@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415014",
         "social": {}
       }
@@ -148,8 +148,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "angelaromero@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1411502",
         "social": {}
       }
@@ -162,8 +162,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "aloubet@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/LOUBEA/",
         "social": {}
       }
@@ -176,8 +176,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "adefay@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/DEFAYA/",
         "social": {}
       }
@@ -190,8 +190,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "amatthews@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415432",
         "social": {}
       }
@@ -204,8 +204,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "bbolinder@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/BOLINB/",
         "social": {}
       }
@@ -218,8 +218,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "croberts@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/ROBERC/",
         "social": {}
       }
@@ -232,8 +232,8 @@
         "districtCode": "049",
         "contactUrl": null,
         "email": "cpierucci@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415318",
         "social": {}
       }
@@ -246,8 +246,8 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "carlalbrecht@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414402",
         "social": {}
       }
@@ -260,8 +260,8 @@
         "districtCode": "034",
         "contactUrl": null,
         "email": "csmoss@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1248",
         "social": {}
       }
@@ -274,8 +274,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "csnider@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414881",
         "social": {}
       }
@@ -288,8 +288,8 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "cacton@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414828",
         "social": {}
       }
@@ -302,8 +302,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "christinewatkins@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/2078",
         "social": {}
       }
@@ -316,8 +316,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "cokerlund@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/OKERLC/",
         "social": {}
       }
@@ -330,8 +330,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "cjack@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/JACKC/",
         "social": {}
       }
@@ -344,8 +344,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "dshallenberger@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/SHALLD/",
         "social": {}
       }
@@ -358,8 +358,8 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "dfiefa@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/FIEFID/",
         "social": {}
       }
@@ -372,8 +372,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "dougowens@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415426",
         "social": {}
       }
@@ -386,8 +386,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "dwelton@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415458",
         "social": {}
       }
@@ -400,8 +400,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "gmiller@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/MILLGR/",
         "social": {}
       }
@@ -414,8 +414,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "gpace@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/PACEG/",
         "social": {}
       }
@@ -428,8 +428,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "hnguyen@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/NGUYEH/",
         "social": {}
       }
@@ -442,8 +442,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "jlarson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/LARSOJ/",
         "social": {}
       }
@@ -456,8 +456,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "jfitisemanu@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/FITISJ/",
         "social": {}
       }
@@ -470,8 +470,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "jsawyer@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/SAWYEJ/",
         "social": {}
       }
@@ -484,8 +484,8 @@
         "districtCode": "036",
         "contactUrl": null,
         "email": "jdunnigan@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1389",
         "social": {}
       }
@@ -498,8 +498,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "jkyle@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/KYLEJB/",
         "social": {}
       }
@@ -512,8 +512,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "jthompson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/THOMJA/",
         "social": {}
       }
@@ -526,8 +526,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "jdprovost@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414811",
         "social": {}
       }
@@ -540,8 +540,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "jkoford@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/KOFORJ/",
         "social": {}
       }
@@ -554,8 +554,8 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "jarthur@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/ARTHUJ/",
         "social": {}
       }
@@ -568,8 +568,8 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "jhawkins@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414969",
         "social": {}
       }
@@ -582,8 +582,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "jteuscher@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415423",
         "social": {}
       }
@@ -596,8 +596,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "jelison@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/ELISOJ/",
         "social": {}
       }
@@ -610,8 +610,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "kpeterson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415760",
         "social": {}
       }
@@ -624,8 +624,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "karilisonbee@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414516",
         "social": {}
       }
@@ -638,8 +638,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "khall@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/HALLK/",
         "social": {}
       }
@@ -652,8 +652,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "kchristofferson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1411621",
         "social": {}
       }
@@ -666,8 +666,8 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "kivory@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1409302",
         "social": {}
       }
@@ -680,8 +680,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "kchevrier@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/CHEVRK/",
         "social": {}
       }
@@ -694,8 +694,8 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "lhansen@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/LHANSEN/",
         "social": {}
       }
@@ -708,8 +708,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "lshepherd@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/SHEPHL/",
         "social": {}
       }
@@ -722,8 +722,8 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "lmonson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/MONSOL/",
         "social": {}
       }
@@ -736,8 +736,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "mstrong@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415024",
         "social": {}
       }
@@ -750,8 +750,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "mmacpherson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/MACPHM/",
         "social": {}
       }
@@ -764,8 +764,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "mballard@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415006",
         "social": {}
       }
@@ -778,8 +778,8 @@
         "districtCode": "059",
         "contactUrl": null,
         "email": "mkohler@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415490",
         "social": {}
       }
@@ -792,8 +792,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "mpetersen@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415376",
         "social": {}
       }
@@ -806,8 +806,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "mikeschultz@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412688",
         "social": {}
       }
@@ -820,8 +820,8 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "nabbott@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415393",
         "social": {}
       }
@@ -834,8 +834,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "npeck@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/PECKNI/",
         "social": {}
       }
@@ -848,8 +848,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "normthurston@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412615",
         "social": {}
       }
@@ -862,8 +862,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "pcutler@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/CUTLEP/",
         "social": {}
       }
@@ -876,8 +876,8 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "nwalter@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/WALTER/",
         "social": {}
       }
@@ -890,8 +890,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rayward@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412633",
         "social": {}
       }
@@ -904,8 +904,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "rshipp@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414994",
         "social": {}
       }
@@ -918,8 +918,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rbishop@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/BISHORW/",
         "social": {}
       }
@@ -932,8 +932,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "rdominguez@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/DOMINR/",
         "social": {}
       }
@@ -946,8 +946,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "ryanwilcox@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415472",
         "social": {}
       }
@@ -960,8 +960,8 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "shayes@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/HAYESS/",
         "social": {}
       }
@@ -974,8 +974,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "shollins@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412641",
         "social": {}
       }
@@ -988,8 +988,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "scottchew@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412742",
         "social": {}
       }
@@ -1002,8 +1002,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "sgricius@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/GRICIS/",
         "social": {}
       }
@@ -1016,8 +1016,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "swhyte@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415754",
         "social": {}
       }
@@ -1030,8 +1030,8 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "seliason@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1409528",
         "social": {}
       }
@@ -1044,8 +1044,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sbarlow@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1411299",
         "social": {}
       }
@@ -1058,8 +1058,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "tpeterson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utah.gov/rep/PETERT/",
         "social": {}
       }
@@ -1072,8 +1072,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "tauxier@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/AUXIET/",
         "social": {}
       }
@@ -1086,8 +1086,8 @@
         "districtCode": "045",
         "contactUrl": null,
         "email": "tmiller@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/MILLET/",
         "social": {}
       }
@@ -1100,8 +1100,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "tshelley@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/SHELLT/",
         "social": {}
       }
@@ -1114,8 +1114,8 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "vpeterson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1409531",
         "social": {}
       }
@@ -1128,8 +1128,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "vmauga@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://house.utleg.gov/rep/MAUGAV/",
         "social": {}
       }
@@ -1142,8 +1142,8 @@
         "districtCode": "075",
         "contactUrl": null,
         "email": "wbrooks@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414382",
         "social": {}
       }
@@ -1156,8 +1156,8 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "amillner@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412594",
         "social": {}
       }
@@ -1170,8 +1170,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "bbrammer@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415048",
         "social": {}
       }
@@ -1184,8 +1184,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "cmusselman@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415056",
         "social": {}
       }
@@ -1198,8 +1198,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "cwilson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "435-752-7355",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415396",
         "social": {}
       }
@@ -1212,8 +1212,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "dmccay@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1411368",
         "social": {}
       }
@@ -1226,8 +1226,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "dhinkins@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/2095",
         "social": {}
       }
@@ -1240,8 +1240,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "derrinowens@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414375",
         "social": {}
       }
@@ -1254,8 +1254,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "dipson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/2052",
         "social": {}
       }
@@ -1268,8 +1268,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "ebuss@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1029",
+        "address": "350 N. State St. Suite 320, Salt Lake City, UT 84114",
         "website": "https://senate.utah.gov/sen/BUSSEM/",
         "social": {}
       }
@@ -1282,8 +1282,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "evickers@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "435-586-9651",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/2085",
         "social": {}
       }
@@ -1296,8 +1296,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "hbalderree@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://le.utah.gov/asp/billsintro/SenResults.asp?Listbox2=BALDEH",
         "social": {}
       }
@@ -1310,8 +1310,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "jsadams@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1408736",
         "social": {}
       }
@@ -1324,8 +1324,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "jplumb@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://le.utah.gov/asp/billsintro/SenResults.asp?Listbox2=PLUMBJ",
         "social": {}
       }
@@ -1338,8 +1338,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "jwstevenson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1409402",
         "social": {}
       }
@@ -1352,8 +1352,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "jjohnson@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415473",
         "social": {}
       }
@@ -1366,8 +1366,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "kkwan@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412727",
         "social": {}
       }
@@ -1380,8 +1380,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "kriebe@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "385-222-1742",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414459",
         "social": {}
       }
@@ -1394,8 +1394,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "keithgrover@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1913",
         "social": {}
       }
@@ -1408,8 +1408,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "kstratton@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 350, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1413031",
         "social": {}
       }
@@ -1422,8 +1422,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "kcullimore@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1415051",
         "social": {}
       }
@@ -1436,8 +1436,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "lfillmore@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1413349",
         "social": {}
       }
@@ -1450,8 +1450,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "lescamilla@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1875",
         "social": {}
       }
@@ -1464,8 +1464,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "mmckell@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1411332",
         "social": {}
       }
@@ -1478,8 +1478,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "nblouin@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://le.utah.gov/asp/billsintro/SenResults.asp?Listbox2=BLOUIN",
         "social": {}
       }
@@ -1492,8 +1492,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "rwinterton@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "435-823-2727",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414932",
         "social": {}
       }
@@ -1506,8 +1506,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "ssandall@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412644",
         "social": {}
       }
@@ -1520,8 +1520,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "spitcher@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414982",
         "social": {}
       }
@@ -1534,8 +1534,8 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "tweiler@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1411361",
         "social": {}
       }
@@ -1548,8 +1548,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "wharper@le.utah.gov",
-        "phone": null,
-        "address": null,
+        "phone": "801-538-1035",
+        "address": "P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114",
         "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1070",
         "social": {}
       }

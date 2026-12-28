@@ -1,9 +1,9 @@
 {
   "state": "TN",
   "generatedFrom": {
-    "legislators-current.json": "8f25323ed63d8277f4a462e7305a8372716a5df8f43befd590f50089dbd0fd49",
-    "legislators-social-media.json": "087a9c27e698e83bf10da9818bf008519bd4fa2b46bf522183945985d4b26d41",
-    "tn.csv": "21d52488793110ce281d54ec4f36449f9a4a4a4a1a5b511c8ab2eae22727cca7"
+    "legislators-current.json": "bb62b4e82121e58f5715bf5062f9c5838a854440ca2ac402955310379a77c74e",
+    "legislators-social-media.json": "b087f83b8a1d7f3056b8693abb0db7f3e71b43e12468c98705cd943f439d2a5a",
+    "tn.csv": "0114df801e358d5e7100cb296480f511a5ac079c1e4f09e3549720a1b3156e35"
   },
   "byKey": {
     "TN:us-senate:state": [
@@ -205,9 +205,37 @@
         "districtCode": "051",
         "contactUrl": null,
         "email": "rep.aftyn.behn@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3229",
+        "address": "Room 574, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H51",
+        "social": {}
+      }
+    ],
+    "TN:state-house:075": [
+      {
+        "id": "ocd-person/d0d70310-8da7-4bea-a9f8-cd18de0f95a6",
+        "name": "Allie Phillips",
+        "office": "state-house",
+        "districtCode": "075",
+        "contactUrl": null,
+        "email": "rep.allie.phillips@capitol.tn.gov",
+        "phone": "615-741-6804",
+        "address": "Room 660, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H75",
+        "social": {}
+      }
+    ],
+    "TN:state-house:080": [
+      {
+        "id": "ocd-person/2f4ec54b-18c9-4547-b761-e17b8fb6640f",
+        "name": "Andrea Bond-Johnson",
+        "office": "state-house",
+        "districtCode": "080",
+        "contactUrl": null,
+        "email": "rep.andrea.bond.johnson@capitol.tn.gov",
+        "phone": "615-741-4538",
+        "address": "Room 570, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H80",
         "social": {}
       }
     ],
@@ -219,9 +247,23 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "rep.andrew.farmer@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4419",
+        "address": "Room 630, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H17",
+        "social": {}
+      }
+    ],
+    "TN:state-house:031": [
+      {
+        "id": "ocd-person/6b703274-8277-437d-a94d-99946bdaa3ed",
+        "name": "Andy Swafford",
+        "office": "state-house",
+        "districtCode": "031",
+        "contactUrl": null,
+        "email": "rep.andy.swafford@capitol.tn.gov",
+        "phone": "615-741-1450",
+        "address": "Room 534, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H31",
         "social": {}
       }
     ],
@@ -233,8 +275,8 @@
         "districtCode": "068",
         "contactUrl": null,
         "email": "rep.aron.maberry@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4341",
+        "address": "Room 576, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H68",
         "social": {}
       }
@@ -247,8 +289,8 @@
         "districtCode": "050",
         "contactUrl": null,
         "email": "rep.bo.mitchell@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4317",
+        "address": "Room 400, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H50",
         "social": {}
       }
@@ -261,9 +303,51 @@
         "districtCode": "056",
         "contactUrl": null,
         "email": "rep.bob.freeman@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-0709",
+        "address": "Room 592, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H56",
+        "social": {}
+      }
+    ],
+    "TN:state-house:081": [
+      {
+        "id": "ocd-person/9ed3d5c0-c4a2-441f-9416-881175885fc5",
+        "name": "Brett Giannini",
+        "office": "state-house",
+        "districtCode": "081",
+        "contactUrl": null,
+        "email": "rep.brett.giannini@capitol.tn.gov",
+        "phone": "615-741-3774",
+        "address": "Room 680, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H81",
+        "social": {}
+      }
+    ],
+    "TN:state-house:013": [
+      {
+        "id": "ocd-person/d28ae1db-5105-4b38-9263-8251ef127332",
+        "name": "Brett Windrow",
+        "office": "state-house",
+        "districtCode": "013",
+        "contactUrl": null,
+        "email": "rep.brett.windrow@capitol.tn.gov",
+        "phone": "615-741-3830",
+        "address": "Room 432, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H13",
+        "social": {}
+      }
+    ],
+    "TN:state-house:045": [
+      {
+        "id": "ocd-person/bbaafef6-5dcd-4572-a744-7e9f8330883b",
+        "name": "Brian Stewart",
+        "office": "state-house",
+        "districtCode": "045",
+        "contactUrl": null,
+        "email": "rep.brian.stewart@capitol.tn.gov",
+        "phone": "615-741-3893",
+        "address": "Room 608, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H45",
         "social": {}
       }
     ],
@@ -275,9 +359,23 @@
         "districtCode": "079",
         "contactUrl": null,
         "email": "rep.brock.martin@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7478",
+        "address": "Room 652, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:018": [
+      {
+        "id": "ocd-person/5b552620-cc02-4eea-8536-f19a946f04f8",
+        "name": "Bryan Goldberg",
+        "office": "state-house",
+        "districtCode": "018",
+        "contactUrl": null,
+        "email": "rep.bryan.goldberg@capitol.tn.gov",
+        "phone": "615-741-2287",
+        "address": "Room 562, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H18",
         "social": {}
       }
     ],
@@ -289,37 +387,9 @@
         "districtCode": "048",
         "contactUrl": null,
         "email": "rep.bryan.terry@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2180",
+        "address": "Room 646, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
-        "social": {}
-      }
-    ],
-    "TN:state-house:002": [
-      {
-        "id": "ocd-person/1e3046c6-b44b-43dd-9cb2-937f40e97a6a",
-        "name": "Bud Hulsey",
-        "office": "state-house",
-        "districtCode": "002",
-        "contactUrl": null,
-        "email": "rep.bud.hulsey@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H2",
-        "social": {}
-      }
-    ],
-    "TN:state-house:059": [
-      {
-        "id": "ocd-person/625050ba-cb23-4c09-b62b-818e544d987d",
-        "name": "Caleb Hemmer",
-        "office": "state-house",
-        "districtCode": "059",
-        "contactUrl": null,
-        "email": "rep.caleb.hemmer@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H59",
         "social": {}
       }
     ],
@@ -331,8 +401,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "speaker.cameron.sexton@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2343",
+        "address": "Room 600, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H25",
         "social": {}
       }
@@ -345,8 +415,8 @@
         "districtCode": "037",
         "contactUrl": null,
         "email": "rep.charlie.baum@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6849",
+        "address": "Room 620, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -359,8 +429,8 @@
         "districtCode": "082",
         "contactUrl": null,
         "email": "rep.chris.hurt@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2134",
+        "address": "Room 500, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -373,8 +443,8 @@
         "districtCode": "073",
         "contactUrl": null,
         "email": "rep.chris.todd@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7475",
+        "address": "Room 526, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -387,8 +457,8 @@
         "districtCode": "046",
         "contactUrl": null,
         "email": "rep.clark.boyd@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7086",
+        "address": "Room 528, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H46",
         "social": {}
       }
@@ -401,9 +471,23 @@
         "districtCode": "070",
         "contactUrl": null,
         "email": "rep.clay.doggett@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7476",
+        "address": "Room 636, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:049": [
+      {
+        "id": "ocd-person/928c2ab9-c427-4260-84b3-37621021ab2d",
+        "name": "Connie Casha",
+        "office": "state-house",
+        "districtCode": "049",
+        "contactUrl": null,
+        "email": "rep.connie.casha@capitol.tn.gov",
+        "phone": "615-741-6829",
+        "address": "Room 532, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H49",
         "social": {}
       }
     ],
@@ -415,8 +499,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "rep.dan.howell@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7799",
+        "address": "Room 556, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H22",
         "social": {}
       }
@@ -429,8 +513,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "rep.dave.wright@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6879",
+        "address": "Room 588, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -443,37 +527,9 @@
         "districtCode": "005",
         "contactUrl": null,
         "email": "rep.david.hawk@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7482",
+        "address": "Room 648, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
-        "social": {}
-      }
-    ],
-    "TN:state-house:081": [
-      {
-        "id": "ocd-person/d07683be-bda8-4af9-be0b-9bf3c1e441e7",
-        "name": "Debra Moody",
-        "office": "state-house",
-        "districtCode": "081",
-        "contactUrl": null,
-        "email": "rep.debra.moody@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H81",
-        "social": {}
-      }
-    ],
-    "TN:state-house:036": [
-      {
-        "id": "ocd-person/67643e56-9e53-437b-999d-987f8b0692c1",
-        "name": "Dennis Powers",
-        "office": "state-house",
-        "districtCode": "036",
-        "contactUrl": null,
-        "email": "rep.dennis.powers@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H36",
         "social": {}
       }
     ],
@@ -485,23 +541,9 @@
         "districtCode": "041",
         "contactUrl": null,
         "email": "rep.ed.butler@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1260",
+        "address": "Room 578, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H41",
-        "social": {}
-      }
-    ],
-    "TN:state-house:018": [
-      {
-        "id": "ocd-person/4c4c679e-fb3d-4ad2-bdfe-f7c077f2d82a",
-        "name": "Elaine Davis",
-        "office": "state-house",
-        "districtCode": "018",
-        "contactUrl": null,
-        "email": "rep.elaine.davis@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
         "social": {}
       }
     ],
@@ -513,8 +555,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "rep.esther.helton@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1934",
+        "address": "Room 502, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -527,23 +569,9 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "rep.fred.atchley@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-5981",
+        "address": "Room 640, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H12&ga=114",
-        "social": {}
-      }
-    ],
-    "TN:state-house:096": [
-      {
-        "id": "ocd-person/15ba8ea2-6fd3-47e2-8a3c-98e87712b367",
-        "name": "Gabby Salinas",
-        "office": "state-house",
-        "districtCode": "096",
-        "contactUrl": null,
-        "email": "rep.gabby.salinas@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H96&ga=114",
         "social": {}
       }
     ],
@@ -555,9 +583,23 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "rep.gary.hicks@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7480",
+        "address": "Room 606, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:002": [
+      {
+        "id": "ocd-person/237d4b3c-999a-4171-ab02-9faf25fc2011",
+        "name": "Gary Stidham",
+        "office": "state-house",
+        "districtCode": "002",
+        "contactUrl": null,
+        "email": "rep.gary.stidham@capitol.tn.gov",
+        "phone": "615-741-2886",
+        "address": "Room 519, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H2",
         "social": {}
       }
     ],
@@ -569,8 +611,8 @@
         "districtCode": "061",
         "contactUrl": null,
         "email": "rep.gino.bulso@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6808",
+        "address": "Room 520, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H61",
         "social": {}
       }
@@ -583,8 +625,8 @@
         "districtCode": "090",
         "contactUrl": null,
         "email": "rep.gloria.johnson@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2031",
+        "address": "Room 434, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H90",
         "social": {}
       }
@@ -597,8 +639,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "rep.greg.martin@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2548",
+        "address": "Room 586, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H26",
         "social": {}
       }
@@ -611,8 +653,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "rep.greg.vital@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3025",
+        "address": "Room 550, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -625,8 +667,8 @@
         "districtCode": "058",
         "contactUrl": null,
         "email": "rep.harold.love@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3831",
+        "address": "Room 668, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H58",
         "social": {}
       }
@@ -639,9 +681,23 @@
         "districtCode": "039",
         "contactUrl": null,
         "email": "rep.iris.rudder@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-8695",
+        "address": "Room 560, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:032": [
+      {
+        "id": "ocd-person/ba2100cf-0434-41d9-bec9-40e85978764b",
+        "name": "Jack Stockton",
+        "office": "state-house",
+        "districtCode": "032",
+        "contactUrl": null,
+        "email": "rep.jack.stockton@capitol.tn.gov",
+        "phone": "615-741-7658",
+        "address": "Room 430, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H32",
         "social": {}
       }
     ],
@@ -653,8 +709,8 @@
         "districtCode": "063",
         "contactUrl": null,
         "email": "rep.jake.mccalmon@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4389",
+        "address": "Room 564, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -667,8 +723,8 @@
         "districtCode": "053",
         "contactUrl": null,
         "email": "rep.jason.powell@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6861",
+        "address": "Room 418, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H53",
         "social": {}
       }
@@ -681,8 +737,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "rep.jason.zachary@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2264",
+        "address": "Room 616, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -695,37 +751,9 @@
         "districtCode": "074",
         "contactUrl": null,
         "email": "rep.jay.reedy@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7098",
+        "address": "Room 402, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H74",
-        "social": {}
-      }
-    ],
-    "TN:state-house:011": [
-      {
-        "id": "ocd-person/c01a4deb-373d-48a9-b4a2-19125c6e1fe2",
-        "name": "Jeremy Faison",
-        "office": "state-house",
-        "districtCode": "011",
-        "contactUrl": null,
-        "email": "rep.jeremy.faison@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {}
-      }
-    ],
-    "TN:state-house:008": [
-      {
-        "id": "ocd-person/27331b48-e198-4de9-ac44-e30509c8c26b",
-        "name": "Jerome Moon",
-        "office": "state-house",
-        "districtCode": "008",
-        "contactUrl": null,
-        "email": "rep.jerome.moon@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H8",
         "social": {}
       }
     ],
@@ -737,9 +765,37 @@
         "districtCode": "085",
         "contactUrl": null,
         "email": "rep.jesse.chism@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6954",
+        "address": "Room 504, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H85",
+        "social": {}
+      }
+    ],
+    "TN:state-house:097": [
+      {
+        "id": "ocd-person/48eaf5ba-40c7-41c3-a052-d67fac1f65b8",
+        "name": "Jesse Huseth",
+        "office": "state-house",
+        "districtCode": "097",
+        "contactUrl": null,
+        "email": "rep.jesse.huseth@capitol.tn.gov",
+        "phone": "615-741-8201",
+        "address": "Room 590, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H97",
+        "social": {}
+      }
+    ],
+    "TN:state-house:001": [
+      {
+        "id": "ocd-person/188da173-e47c-4c2e-bbc1-42ed149e1c5d",
+        "name": "Jessica Means",
+        "office": "state-house",
+        "districtCode": "001",
+        "contactUrl": null,
+        "email": "rep.jessica.means@capitol.tn.gov",
+        "phone": "615-741-7623",
+        "address": "Room 540, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H1",
         "social": {}
       }
     ],
@@ -751,37 +807,23 @@
         "districtCode": "069",
         "contactUrl": null,
         "email": "rep.jody.barrett@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3513",
+        "address": "Room 596, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H69",
         "social": {}
       }
     ],
-    "TN:state-house:001": [
+    "TN:state-house:093": [
       {
-        "id": "ocd-person/d1ead0ef-cc7a-48b3-9fec-0afc8b9d013d",
-        "name": "John Crawford",
+        "id": "ocd-person/f8575956-11ca-4c8f-ae46-62b13cadbfd8",
+        "name": "John Bradley",
         "office": "state-house",
-        "districtCode": "001",
+        "districtCode": "093",
         "contactUrl": null,
-        "email": "rep.john.crawford@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
-        "social": {}
-      }
-    ],
-    "TN:state-house:097": [
-      {
-        "id": "ocd-person/927edca0-8b67-40c6-b786-4cbfac5b344f",
-        "name": "John Gillespie",
-        "office": "state-house",
-        "districtCode": "097",
-        "contactUrl": null,
-        "email": "rep.john.gillespie@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
+        "email": "rep.john.bradley@capitol.tn.gov",
+        "phone": "615-741-5625",
+        "address": "Room 404, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H93",
         "social": {}
       }
     ],
@@ -793,37 +835,23 @@
         "districtCode": "055",
         "contactUrl": null,
         "email": "rep.john.ray.clemmons@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4410",
+        "address": "Room 662, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H55",
         "social": {}
       }
     ],
-    "TN:state-house:045": [
+    "TN:state-house:008": [
       {
-        "id": "ocd-person/8aeb3cc6-b0ca-4af6-ae9d-06aca0c6ae14",
-        "name": "Johnny Garrett",
+        "id": "ocd-person/f208c26b-8802-468b-8f97-b0028f87947f",
+        "name": "Jordan Henderson",
         "office": "state-house",
-        "districtCode": "045",
+        "districtCode": "008",
         "contactUrl": null,
-        "email": "rep.johnny.garrett@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H45",
-        "social": {}
-      }
-    ],
-    "TN:state-house:080": [
-      {
-        "id": "ocd-person/36e97a50-c2e3-42a4-8f2d-97b4f176ddb1",
-        "name": "Johnny Shaw",
-        "office": "state-house",
-        "districtCode": "080",
-        "contactUrl": null,
-        "email": "rep.johnny.shaw@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H80",
+        "email": "rep.jordan.henderson@capitol.tn.gov",
+        "phone": "615-741-5481",
+        "address": "Room 530, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H8",
         "social": {}
       }
     ],
@@ -835,8 +863,8 @@
         "districtCode": "086",
         "contactUrl": null,
         "email": "rep.justin.j.pearson@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4295",
+        "address": "Room 572, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H86",
         "social": {}
       }
@@ -849,8 +877,8 @@
         "districtCode": "052",
         "contactUrl": null,
         "email": "rep.justin.jones@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2184",
+        "address": "Room 422, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H52",
         "social": {}
       }
@@ -863,8 +891,8 @@
         "districtCode": "089",
         "contactUrl": null,
         "email": "rep.justin.lafferty@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4110",
+        "address": "Room 506, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H89",
         "social": {}
       }
@@ -877,8 +905,8 @@
         "districtCode": "087",
         "contactUrl": null,
         "email": "rep.karen.camper@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1898",
+        "address": "Room 664, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H87",
         "social": {}
       }
@@ -891,9 +919,23 @@
         "districtCode": "038",
         "contactUrl": null,
         "email": "rep.kelly.keisling@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6852",
+        "address": "Room 566, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:011": [
+      {
+        "id": "ocd-person/5ce3722f-e54e-4c6c-b253-4e02f59be081",
+        "name": "Kenny Cody",
+        "office": "state-house",
+        "districtCode": "011",
+        "contactUrl": null,
+        "email": "rep.kenny.cody@capitol.tn.gov",
+        "phone": "615-741-6871",
+        "address": "Room 518, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H11",
         "social": {}
       }
     ],
@@ -905,8 +947,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "rep.kevin.raper@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1350",
+        "address": "Room 508, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H24",
         "social": {}
       }
@@ -919,8 +961,8 @@
         "districtCode": "095",
         "contactUrl": null,
         "email": "rep.kevin.vaughan@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1866",
+        "address": "Room 622, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H95",
         "social": {}
       }
@@ -933,8 +975,8 @@
         "districtCode": "071",
         "contactUrl": null,
         "email": "rep.kip.capley@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2190",
+        "address": "Room 650, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -947,8 +989,8 @@
         "districtCode": "072",
         "contactUrl": null,
         "email": "rep.kirk.haston@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-0750",
+        "address": "Room 554, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H72",
         "social": {}
       }
@@ -961,8 +1003,8 @@
         "districtCode": "088",
         "contactUrl": null,
         "email": "rep.larry.miller@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4453",
+        "address": "Room 580, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H88",
         "social": {}
       }
@@ -975,8 +1017,8 @@
         "districtCode": "065",
         "contactUrl": null,
         "email": "rep.lee.reeves@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1864",
+        "address": "Room 552, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -989,8 +1031,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "rep.lowell.russell@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3736",
+        "address": "Room 634, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H21",
         "social": {}
       }
@@ -1003,9 +1045,23 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "rep.mark.cochran@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1725",
+        "address": "Room 642, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:059": [
+      {
+        "id": "ocd-person/dccc3b1e-4b7d-43c9-8175-b5b44742511a",
+        "name": "Mark Proctor",
+        "office": "state-house",
+        "districtCode": "059",
+        "contactUrl": null,
+        "email": "rep.mark.proctor@capitol.tn.gov",
+        "phone": "615-741-2035",
+        "address": "Room 412, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H59",
         "social": {}
       }
     ],
@@ -1017,23 +1073,23 @@
         "districtCode": "083",
         "contactUrl": null,
         "email": "rep.mark.white@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4415",
+        "address": "Room 624, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H83",
         "social": {}
       }
     ],
-    "TN:state-house:078": [
+    "TN:state-house:084": [
       {
-        "id": "ocd-person/ec8815da-568a-436a-88ed-1e9da240fe80",
-        "name": "Mary Littleton",
+        "id": "ocd-person/c35ce27a-42d0-4d68-a79f-d5c5aa0646f2",
+        "name": "Matthew Szalaj",
         "office": "state-house",
-        "districtCode": "078",
+        "districtCode": "084",
         "contactUrl": null,
-        "email": "rep.mary.littleton@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
+        "email": "rep.matthew.szalaj@capitol.tn.gov",
+        "phone": "615-741-2189",
+        "address": "Room 416, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://en.wikipedia.org/wiki/Matthew_Szalaj",
         "social": {}
       }
     ],
@@ -1045,23 +1101,9 @@
         "districtCode": "040",
         "contactUrl": null,
         "email": "rep.michael.hale@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2192",
+        "address": "Room 672, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H40",
-        "social": {}
-      }
-    ],
-    "TN:state-house:075": [
-      {
-        "id": "ocd-person/4ac298c0-370f-4b1d-b41c-29d3ec4f6f09",
-        "name": "Michael Lankford",
-        "office": "state-house",
-        "districtCode": "075",
-        "contactUrl": null,
-        "email": "rep.michael.lankford@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H75",
         "social": {}
       }
     ],
@@ -1073,8 +1115,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "rep.michele.carringer@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1721",
+        "address": "Room 510, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -1087,37 +1129,37 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "rep.michele.reneau@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2746",
+        "address": "Room 522, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
     ],
-    "TN:state-house:049": [
+    "TN:state-house:036": [
       {
-        "id": "ocd-person/092dd5d6-fb25-494c-ad16-78f0034df92f",
-        "name": "Mike Sparks",
+        "id": "ocd-person/1d7cc0eb-f9d0-49a1-94cf-31781dc188e7",
+        "name": "Noah Smith",
         "office": "state-house",
-        "districtCode": "049",
+        "districtCode": "036",
         "contactUrl": null,
-        "email": "rep.mike.sparks@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H49",
+        "email": "rep.noah.smith@capitol.tn.gov",
+        "phone": "615-741-3335",
+        "address": "Room 428, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H36&ga=115",
         "social": {}
       }
     ],
-    "TN:state-house:032": [
+    "TN:state-house:034": [
       {
-        "id": "ocd-person/eb738f26-e0b1-4c51-af77-024bfed96183",
-        "name": "Monty Fritts",
+        "id": "ocd-person/0e73466f-8b53-44e8-bbcf-938da5549129",
+        "name": "Owen Farnsworth",
         "office": "state-house",
-        "districtCode": "032",
+        "districtCode": "034",
         "contactUrl": null,
-        "email": "rep.monty.fritts@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
+        "email": "rep.owen.farnsworth@capitol.tn.gov",
+        "phone": "615-741-2804",
+        "address": "Room 544, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H34",
         "social": {}
       }
     ],
@@ -1129,8 +1171,8 @@
         "districtCode": "062",
         "contactUrl": null,
         "email": "rep.pat.marsh@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6824",
+        "address": "Room 610, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -1143,9 +1185,23 @@
         "districtCode": "043",
         "contactUrl": null,
         "email": "rep.paul.sherrell@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1963",
+        "address": "Room 670, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:078": [
+      {
+        "id": "ocd-person/c249125c-db94-4d02-88b8-2b23d9691644",
+        "name": "Perry Keenan",
+        "office": "state-house",
+        "districtCode": "078",
+        "contactUrl": null,
+        "email": "rep.perry.keenan@capitol.tn.gov",
+        "phone": "615-741-7477",
+        "address": "Room 632, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H78",
         "social": {}
       }
     ],
@@ -1157,8 +1213,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "rep.rebecca.alexander@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2251",
+        "address": "Room 516, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H7",
         "social": {}
       }
@@ -1171,8 +1227,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "rep.renea.jones@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7450",
+        "address": "Room 584, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H4",
         "social": {}
       }
@@ -1185,8 +1241,8 @@
         "districtCode": "098",
         "contactUrl": null,
         "email": "rep.antonio.parkinson@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4575",
+        "address": "Room 419, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H98",
         "social": {}
       }
@@ -1199,8 +1255,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "rep.rick.eldridge@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6877",
+        "address": "Room 542, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H10",
         "social": {}
       }
@@ -1213,23 +1269,9 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "rep.rick.scarbrough@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4400",
+        "address": "Room 614, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H33",
-        "social": {}
-      }
-    ],
-    "TN:state-house:013": [
-      {
-        "id": "ocd-person/c8be1020-e805-46a9-a8b0-79e206b57540",
-        "name": "Robert Stevens",
-        "office": "state-house",
-        "districtCode": "013",
-        "contactUrl": null,
-        "email": "rep.robert.stevens@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H13",
         "social": {}
       }
     ],
@@ -1241,23 +1283,9 @@
         "districtCode": "094",
         "contactUrl": null,
         "email": "rep.ron.gant@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6890",
+        "address": "Room 618, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H94",
-        "social": {}
-      }
-    ],
-    "TN:state-house:031": [
-      {
-        "id": "ocd-person/7429d345-6ad7-421c-936b-3ef9755c6d1f",
-        "name": "Ron Travis",
-        "office": "state-house",
-        "districtCode": "031",
-        "contactUrl": null,
-        "email": "rep.ron.travis@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": null,
         "social": {}
       }
     ],
@@ -1269,8 +1297,8 @@
         "districtCode": "067",
         "contactUrl": null,
         "email": "rep.ronnie.glynn@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2043",
+        "address": "Room 410, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H67",
         "social": {}
       }
@@ -1283,8 +1311,8 @@
         "districtCode": "047",
         "contactUrl": null,
         "email": "rep.rush.bricken@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7448",
+        "address": "Room 594, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H47",
         "social": {}
       }
@@ -1297,8 +1325,8 @@
         "districtCode": "077",
         "contactUrl": null,
         "email": "rep.rusty.grills@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-0718",
+        "address": "Room 644, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H77",
         "social": {}
       }
@@ -1311,8 +1339,8 @@
         "districtCode": "042",
         "contactUrl": null,
         "email": "rep.ryan.williams@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1875",
+        "address": "Room 612, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H42",
         "social": {}
       }
@@ -1325,8 +1353,8 @@
         "districtCode": "066",
         "contactUrl": null,
         "email": "rep.sabi.kumar@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2860",
+        "address": "Room 654, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H66",
         "social": {}
       }
@@ -1339,8 +1367,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "rep.sam.mckenzie@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-0768",
+        "address": "Room 512, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H15",
         "social": {}
       }
@@ -1353,8 +1381,8 @@
         "districtCode": "064",
         "contactUrl": null,
         "email": "rep.scott.cepicky@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3005",
+        "address": "Room 678, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -1367,8 +1395,8 @@
         "districtCode": "060",
         "contactUrl": null,
         "email": "rep.shaundelle.brooks@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6959",
+        "address": "Room 406, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H60",
         "social": {}
       }
@@ -1381,23 +1409,9 @@
         "districtCode": "057",
         "contactUrl": null,
         "email": "rep.susan.lynn@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7462",
+        "address": "Room 426, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
-        "social": {}
-      }
-    ],
-    "TN:state-house:093": [
-      {
-        "id": "ocd-person/fb96543d-2ccf-45c0-9ade-49f042bb715e",
-        "name": "T.J. Hardaway",
-        "office": "state-house",
-        "districtCode": "093",
-        "contactUrl": null,
-        "email": "rep.tj.hardaway@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H93",
         "social": {}
       }
     ],
@@ -1409,9 +1423,23 @@
         "districtCode": "076",
         "contactUrl": null,
         "email": "rep.tandy.darby@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7847",
+        "address": "Room 676, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
+        "social": {}
+      }
+    ],
+    "TN:state-house:096": [
+      {
+        "id": "ocd-person/9aeaac30-9c2f-4a4f-8957-157fc2b77e0c",
+        "name": "Telisa Franklin",
+        "office": "state-house",
+        "districtCode": "096",
+        "contactUrl": null,
+        "email": "rep.telisa.franklin@capitol.tn.gov",
+        "phone": "615-741-1920",
+        "address": "Room 420, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H96",
         "social": {}
       }
     ],
@@ -1423,23 +1451,9 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "rep.tim.hicks@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1717",
+        "address": "Room 604, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
-        "social": {}
-      }
-    ],
-    "TN:state-house:034": [
-      {
-        "id": "ocd-person/78c1a569-dcc0-446c-a995-f871964df056",
-        "name": "Tim Rudd",
-        "office": "state-house",
-        "districtCode": "034",
-        "contactUrl": null,
-        "email": "rep.tim.rudd@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H34",
         "social": {}
       }
     ],
@@ -1451,8 +1465,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "rep.timothy.hill@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2050",
+        "address": "Room 674, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -1465,8 +1479,8 @@
         "districtCode": "092",
         "contactUrl": null,
         "email": "rep.todd.warner@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4170",
+        "address": "Room 414, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -1479,8 +1493,8 @@
         "districtCode": "099",
         "contactUrl": null,
         "email": "rep.tom.leatherwood@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-7084",
+        "address": "Room 514, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": null,
         "social": {}
       }
@@ -1493,8 +1507,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "rep.tom.stinnett@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3560",
+        "address": "Room 424, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H20",
         "social": {}
       }
@@ -1507,8 +1521,8 @@
         "districtCode": "091",
         "contactUrl": null,
         "email": "rep.torrey.harris@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2239",
+        "address": "Room 582, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H91",
         "social": {}
       }
@@ -1521,8 +1535,8 @@
         "districtCode": "054",
         "contactUrl": null,
         "email": "rep.vincent.dixie@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1997",
+        "address": "Room 408, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H54",
         "social": {}
       }
@@ -1535,8 +1549,8 @@
         "districtCode": "044",
         "contactUrl": null,
         "email": "rep.william.lamberth@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1980",
+        "address": "Room 602, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H44",
         "social": {}
       }
@@ -1549,8 +1563,8 @@
         "districtCode": "035",
         "contactUrl": null,
         "email": "rep.william.slater@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2534",
+        "address": "Room 568, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H35",
         "social": {}
       }
@@ -1563,8 +1577,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "rep.yusuf.hakeem@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2702",
+        "address": "Room 524, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H28",
         "social": {}
       }
@@ -1577,8 +1591,8 @@
         "districtCode": "001",
         "contactUrl": null,
         "email": "sen.adam.lowe@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1946",
+        "address": "Room 732, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S1",
         "social": {}
       }
@@ -1591,8 +1605,8 @@
         "districtCode": "006",
         "contactUrl": null,
         "email": "sen.becky.massey@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1648",
+        "address": "Room 776, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S6",
         "social": {}
       }
@@ -1605,8 +1619,8 @@
         "districtCode": "022",
         "contactUrl": null,
         "email": "sen.bill.powers@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2374",
+        "address": "Room 772, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S22",
         "social": {}
       }
@@ -1619,8 +1633,8 @@
         "districtCode": "011",
         "contactUrl": null,
         "email": "sen.bo.watson@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3227",
+        "address": "Room 706, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S11",
         "social": {}
       }
@@ -1633,8 +1647,8 @@
         "districtCode": "004",
         "contactUrl": null,
         "email": "sen.bobby.harshbarger@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-5761",
+        "address": "Room 740, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S4",
         "social": {}
       }
@@ -1647,8 +1661,8 @@
         "districtCode": "031",
         "contactUrl": null,
         "email": "sen.brent.taylor@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3036",
+        "address": "Room 714, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S31",
         "social": {}
       }
@@ -1661,8 +1675,8 @@
         "districtCode": "019",
         "contactUrl": null,
         "email": "sen.charlane.oliver@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2453",
+        "address": "Room 766, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S19",
         "social": {}
       }
@@ -1675,8 +1689,8 @@
         "districtCode": "013",
         "contactUrl": null,
         "email": "sen.dawn.white@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6853",
+        "address": "Room 744, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S13",
         "social": {}
       }
@@ -1689,8 +1703,8 @@
         "districtCode": "025",
         "contactUrl": null,
         "email": "sen.ed.jackson@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1810",
+        "address": "Room 730, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S25",
         "social": {}
       }
@@ -1703,8 +1717,8 @@
         "districtCode": "018",
         "contactUrl": null,
         "email": "sen.ferrell.haile@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1999",
+        "address": "Room 708, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S18",
         "social": {}
       }
@@ -1717,8 +1731,8 @@
         "districtCode": "020",
         "contactUrl": null,
         "email": "sen.heidi.campbell@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6679",
+        "address": "Room 770, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S20",
         "social": {}
       }
@@ -1731,8 +1745,8 @@
         "districtCode": "027",
         "contactUrl": null,
         "email": "sen.jack.johnson@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2495",
+        "address": "Room 702, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S27",
         "social": {}
       }
@@ -1745,8 +1759,8 @@
         "districtCode": "016",
         "contactUrl": null,
         "email": "sen.janice.bowling@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6694",
+        "address": "Room 718, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S16",
         "social": {}
       }
@@ -1759,8 +1773,8 @@
         "districtCode": "021",
         "contactUrl": null,
         "email": "sen.jeff.yarbro@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3291",
+        "address": "Room 768, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S21",
         "social": {}
       }
@@ -1773,9 +1787,23 @@
         "districtCode": "008",
         "contactUrl": null,
         "email": "sen.jessie.seal@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2061",
+        "address": "Room 748, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S8&ga=114",
+        "social": {}
+      }
+    ],
+    "TN:state-senate:005": [
+      {
+        "id": "ocd-person/153ebddc-bc52-43e2-977f-2d9e3f56f1d1",
+        "name": "Jimmy Matlock",
+        "office": "state-senate",
+        "districtCode": "005",
+        "contactUrl": null,
+        "email": "sen.jimmy.matlock@capitol.tn.gov",
+        "phone": "615-741-6806",
+        "address": "Cordell Hull Building 425 Fifth Ave. North, Nashville, TN 37243",
+        "website": "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S5",
         "social": {}
       }
     ],
@@ -1787,8 +1815,8 @@
         "districtCode": "028",
         "contactUrl": null,
         "email": "sen.joey.hensley@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3100",
+        "address": "Room 742, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S28",
         "social": {}
       }
@@ -1801,8 +1829,8 @@
         "districtCode": "024",
         "contactUrl": null,
         "email": "sen.john.stevens@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4576",
+        "address": "Room 710, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S24",
         "social": {}
       }
@@ -1815,8 +1843,8 @@
         "districtCode": "012",
         "contactUrl": null,
         "email": "sen.ken.yager@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1449",
+        "address": "Room 704, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S12",
         "social": {}
       }
@@ -1829,8 +1857,8 @@
         "districtCode": "023",
         "contactUrl": null,
         "email": "sen.kerry.roberts@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4499",
+        "address": "Room 746, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S23",
         "social": {}
       }
@@ -1843,8 +1871,8 @@
         "districtCode": "033",
         "contactUrl": null,
         "email": "sen.london.lamar@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2509",
+        "address": "Room 762, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S33",
         "social": {}
       }
@@ -1857,8 +1885,8 @@
         "districtCode": "017",
         "contactUrl": null,
         "email": "sen.mark.pody@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2421",
+        "address": "Room 754, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S17",
         "social": {}
       }
@@ -1871,8 +1899,8 @@
         "districtCode": "026",
         "contactUrl": null,
         "email": "sen.page.walley@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2368",
+        "address": "Room 750, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S26",
         "social": {}
       }
@@ -1885,8 +1913,8 @@
         "districtCode": "015",
         "contactUrl": null,
         "email": "sen.paul.bailey@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3978",
+        "address": "Room 736, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://paulbaileyfortn.com/",
         "social": {}
       }
@@ -1899,23 +1927,9 @@
         "districtCode": "032",
         "contactUrl": null,
         "email": "sen.paul.rose@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1967",
+        "address": "Room 734, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S32",
-        "social": {}
-      }
-    ],
-    "TN:state-senate:005": [
-      {
-        "id": "ocd-person/e00c236d-6153-4618-96f8-12e6a1d639aa",
-        "name": "Randy McNally",
-        "office": "state-senate",
-        "districtCode": "005",
-        "contactUrl": null,
-        "email": "sen.randy.mcnally@capitol.tn.gov",
-        "phone": null,
-        "address": null,
-        "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S5",
         "social": {}
       }
     ],
@@ -1927,8 +1941,8 @@
         "districtCode": "029",
         "contactUrl": null,
         "email": "sen.raumesh.akbari@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1767",
+        "address": "Room 764, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S29",
         "social": {}
       }
@@ -1941,8 +1955,8 @@
         "districtCode": "007",
         "contactUrl": null,
         "email": "sen.richard.briggs@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1766",
+        "address": "Room 774, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S7",
         "social": {}
       }
@@ -1955,8 +1969,8 @@
         "districtCode": "003",
         "contactUrl": null,
         "email": "sen.rusty.crowe@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-2468",
+        "address": "Room 720, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S3",
         "social": {}
       }
@@ -1969,8 +1983,8 @@
         "districtCode": "030",
         "contactUrl": null,
         "email": "sen.sara.kyle@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-4167",
+        "address": "Room 760, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S30",
         "social": {}
       }
@@ -1983,8 +1997,8 @@
         "districtCode": "014",
         "contactUrl": null,
         "email": "sen.shane.reeves@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-1066",
+        "address": "Room 722, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S14",
         "social": {}
       }
@@ -1997,8 +2011,8 @@
         "districtCode": "009",
         "contactUrl": null,
         "email": "sen.steve.southerland@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-3851",
+        "address": "Room 712, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S9",
         "social": {}
       }
@@ -2011,8 +2025,8 @@
         "districtCode": "010",
         "contactUrl": null,
         "email": "sen.todd.gardenhire@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-6682",
+        "address": "Room 716, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S10",
         "social": {}
       }
@@ -2025,8 +2039,8 @@
         "districtCode": "002",
         "contactUrl": null,
         "email": "sen.tom.hatcher@capitol.tn.gov",
-        "phone": null,
-        "address": null,
+        "phone": "615-741-0981",
+        "address": "Room 752, Cordell Hull Building 425 Rep. John Lewis Way North, Nashville, TN 37243",
         "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S2&ga=114",
         "social": {}
       }
